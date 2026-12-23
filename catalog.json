@@ -1,0 +1,181 @@
+{
+  "brands": [
+    {
+      "id": "b-a245e4411c53",
+      "name": "GiGO",
+      "about": {
+        "ja": "ゲームセンターを展開するブランド。",
+        "zh": "經營遊樂場的品牌。"
+      },
+      "mapQuery": "GiGO総本店"
+    },
+    {
+      "id": "b-0d5cc8d20c1a",
+      "name": "CITY HUNTER",
+      "about": {
+        "ja": "北条司の漫画『シティーハンター』。",
+        "zh": "北條司的漫畫《城市獵人》。"
+      },
+      "mapQuery": "ハンズ新宿店"
+    },
+    {
+      "id": "b-0d9eeec63c08",
+      "name": "不二家洋菓子店",
+      "about": {
+        "ja": "ケーキなどを販売する不二家の洋菓子店。",
+        "zh": "不二家旗下的西點蛋糕店。"
+      },
+      "mapQuery": "不二家洋菓子店"
+    },
+    {
+      "id": "b-7297ba301eba",
+      "name": "ちいかわパーク",
+      "about": {
+        "ja": "東京・池袋にある「ちいかわ」の体験施設。",
+        "zh": "位於東京池袋的吉伊卡哇體驗設施。"
+      },
+      "mapQuery": "ちいかわパーク"
+    },
+    {
+      "id": "b-ae8297bb9f17",
+      "name": "お亀堂",
+      "about": {
+        "ja": "1950年創業、愛知県豊橋市の和菓子店。",
+        "zh": "1950 年創業，位於愛知縣豐橋市的和菓子店。"
+      },
+      "mapQuery": "お亀堂"
+    }
+  ],
+  "items": [
+    {
+      "id": "9725587b7421",
+      "brandID": "b-a245e4411c53",
+      "category": "collab",
+      "name": {
+        "ja": "LDH × GiGO「CATCH THE PERFECT YEAR」",
+        "zh": "LDH × GiGO 聯名活動「CATCH THE PERFECT YEAR」"
+      },
+      "summary": {
+        "ja": "LDHのライブをテーマにしたクレーンゲーム7台が登場。景品はライブグッズで、なくなり次第終了です。",
+        "zh": "店內有 7 台以 LDH 演唱會為主題的夾娃娃機，獎品是演唱會周邊，送完為止。"
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・池袋",
+        "zh": "東京・池袋"
+      },
+      "places": {
+        "ja": "GiGO総本店",
+        "zh": "GiGO 總本店"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001250.000034930.html",
+      "featured": true
+    },
+    {
+      "id": "807c1e74910f",
+      "brandID": "b-0d5cc8d20c1a",
+      "category": "popup",
+      "name": {
+        "ja": "CITY HUNTER POP UP STORE -Midnight Rendezvous- in 新宿",
+        "zh": "《城市獵人》新宿快閃店"
+      },
+      "summary": {
+        "ja": "イベント限定デザインの新作グッズが並びます。入場無料。1月1日と2日は休館です。",
+        "zh": "販售活動限定設計的新周邊，免費入場。1 月 1 日和 2 日休館。"
+      },
+      "price": null,
+      "startsOn": "2026-12-28",
+      "endsOn": "2027-01-12",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿"
+      },
+      "places": {
+        "ja": "ハンズ新宿店 5階",
+        "zh": "HANDS 新宿店 5 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000718.000073415.html",
+      "featured": true
+    },
+    {
+      "id": "cefbe9ac1e45",
+      "brandID": "b-0d9eeec63c08",
+      "category": "sweets",
+      "name": {
+        "ja": "マイスウィートピアノのふわふわケーキ",
+        "zh": "三麗鷗甜心鋼琴蓬蓬蛋糕"
+      },
+      "summary": {
+        "ja": "ミルキー味と苺味の2色ムースのドームケーキ。ペーパープレートとステッカー付き。取り扱いのない店舗もあります。",
+        "zh": "牛奶糖口味和草莓口味的雙色慕斯蛋糕，附紙盤和貼紙。部分店鋪沒有販售。"
+      },
+      "price": 658,
+      "startsOn": "2027-01-01",
+      "endsOn": null,
+      "area": {
+        "ja": "取扱店舗",
+        "zh": "販售店鋪"
+      },
+      "places": {
+        "ja": "不二家洋菓子店、一部の不二家レストラン",
+        "zh": "不二家洋菓子店、部分不二家餐廳"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000521.000097396.html",
+      "featured": true
+    },
+    {
+      "id": "0494fe507bbc",
+      "brandID": "b-7297ba301eba",
+      "category": "popup",
+      "name": {
+        "ja": "ちいかわパーク バレンタインイベント",
+        "zh": "吉伊卡哇樂園 情人節活動"
+      },
+      "summary": {
+        "ja": "限定衣装のちいかわたちに会えるほか、数量限定グッズも登場。入場料は大人3,500円です。",
+        "zh": "可以見到穿限定服裝的吉伊卡哇角色，也有限量商品。入場費成人 3,500 日圓。"
+      },
+      "price": null,
+      "startsOn": "2027-01-14",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "東京・池袋",
+        "zh": "東京・池袋"
+      },
+      "places": {
+        "ja": "ちいかわパーク（サンシャインシティ アネックス）",
+        "zh": "吉伊卡哇樂園（Sunshine City Annex）"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000150.000074811.html",
+      "featured": true
+    },
+    {
+      "id": "9ff4472977e8",
+      "brandID": "b-ae8297bb9f17",
+      "category": "sweets",
+      "name": {
+        "ja": "お亀堂 いちごフェア",
+        "zh": "龜堂 草莓祭"
+      },
+      "summary": {
+        "ja": "小粒いちごをたっぷり包んだ「ごろごろ爆弾大福」（780円）などが登場。売り切れ次第終了です。",
+        "zh": "推出包滿小顆草莓的「炸彈大福」（780 日圓）等商品，售完為止。"
+      },
+      "price": null,
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "愛知県",
+        "zh": "愛知縣"
+      },
+      "places": {
+        "ja": "お亀堂 直営6店舗",
+        "zh": "龜堂 6 間直營店"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000324.000074986.html",
+      "featured": true
+    }
+  ]
+}
