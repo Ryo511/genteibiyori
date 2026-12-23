@@ -51,6 +51,7 @@
       "id": "9725587b7421",
       "brandID": "b-a245e4411c53",
       "category": "collab",
+      "art": "crane",
       "name": {
         "ja": "LDH × GiGO「CATCH THE PERFECT YEAR」",
         "zh": "LDH × GiGO 聯名活動「CATCH THE PERFECT YEAR」"
@@ -77,6 +78,7 @@
       "id": "807c1e74910f",
       "brandID": "b-0d5cc8d20c1a",
       "category": "popup",
+      "art": null,
       "name": {
         "ja": "CITY HUNTER POP UP STORE -Midnight Rendezvous- in 新宿",
         "zh": "《城市獵人》新宿快閃店"
@@ -103,6 +105,7 @@
       "id": "cefbe9ac1e45",
       "brandID": "b-0d9eeec63c08",
       "category": "sweets",
+      "art": null,
       "name": {
         "ja": "マイスウィートピアノのふわふわケーキ",
         "zh": "三麗鷗甜心鋼琴蓬蓬蛋糕"
@@ -129,6 +132,7 @@
       "id": "0494fe507bbc",
       "brandID": "b-7297ba301eba",
       "category": "popup",
+      "art": "valentine",
       "name": {
         "ja": "ちいかわパーク バレンタインイベント",
         "zh": "吉伊卡哇樂園 情人節活動"
@@ -155,6 +159,7 @@
       "id": "9ff4472977e8",
       "brandID": "b-ae8297bb9f17",
       "category": "sweets",
+      "art": "daifuku",
       "name": {
         "ja": "お亀堂 いちごフェア",
         "zh": "龜堂 草莓祭"
