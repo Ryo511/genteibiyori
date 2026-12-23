@@ -1,6 +1,357 @@
 {
   "brands": [
     {
+      "id": "b-7989abc85b72",
+      "name": "J.S. PANCAKE CAFE",
+      "about": {
+        "ja": "J.S. パンケーキカフェ。パンケーキカフェ",
+        "zh": "鬆餅咖啡店"
+      },
+      "mapQuery": "J.S. PANCAKE CAFE"
+    },
+    {
+      "id": "b-b262cdc76122",
+      "name": "BOUL'ANGE",
+      "about": {
+        "ja": "ブール アンジュ。ベーカリー",
+        "zh": "麵包店"
+      },
+      "mapQuery": "ブールアンジュ"
+    },
+    {
+      "id": "b-37a28d47ebd4",
+      "name": "BLOFFFu",
+      "about": {
+        "ja": "セガ フェイブのハイブリッドトイ",
+        "zh": "SEGA FAVE 的絨毛玩具系列"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-707fb232a444",
+      "name": "KUROMI",
+      "about": {
+        "ja": "クロミ。サンリオのキャラクター",
+        "zh": "三麗鷗角色"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-92ab818618fe",
+      "name": "Hello Kitty",
+      "about": {
+        "ja": "ハローキティ。サンリオのキャラクター",
+        "zh": "三麗鷗角色"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-9fadede61256",
+      "name": "My Melody",
+      "about": {
+        "ja": "マイメロディ。サンリオのキャラクター",
+        "zh": "三麗鷗角色"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-15ee52db3507",
+      "name": "渋谷スクランブルスクエア",
+      "about": {
+        "ja": "渋谷駅直結の商業施設",
+        "zh": "澀谷車站上的商場"
+      },
+      "mapQuery": "渋谷スクランブルスクエア"
+    },
+    {
+      "id": "b-400fc0404e76",
+      "name": "横浜赤レンガ倉庫",
+      "about": {
+        "ja": "横浜の商業施設",
+        "zh": "橫濱的商場兼活動場地"
+      },
+      "mapQuery": "横浜赤レンガ倉庫"
+    },
+    {
+      "id": "b-ef474988d19e",
+      "name": "MEDICOM TOY",
+      "about": {
+        "ja": "メディコム・トイ。フィギュアと玩具のメーカー",
+        "zh": "公仔玩具品牌"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-219889437d59",
+      "name": "カードキャプターさくら",
+      "about": {
+        "ja": "なかよし連載の人気アニメ",
+        "zh": "人氣動漫《庫洛魔法使》"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-0a353e0d9d97",
+      "name": "POP IN SAND",
+      "about": {
+        "ja": "横浜発のサンドスイーツブランド",
+        "zh": "橫濱的夾心甜點品牌"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-0d9eeec63c08",
+      "name": "不二家洋菓子店",
+      "about": {
+        "ja": "ケーキなどを販売する不二家の洋菓子店。",
+        "zh": "不二家旗下的西點蛋糕店。"
+      },
+      "mapQuery": "不二家洋菓子店"
+    },
+    {
+      "id": "b-265609f0c256",
+      "name": "資生堂パーラー",
+      "about": {
+        "ja": "銀座の洋菓子とカフェの老舗",
+        "zh": "銀座洋菓子和咖啡老店"
+      },
+      "mapQuery": "資生堂パーラー"
+    },
+    {
+      "id": "b-2a2e21d43435",
+      "name": "KFC",
+      "about": {
+        "ja": "ケンタッキーフライドチキン。フライドチキンのチェーン",
+        "zh": "炸雞連鎖店"
+      },
+      "mapQuery": "ケンタッキーフライドチキン"
+    },
+    {
+      "id": "b-f9702ce8aeb5",
+      "name": "gelato pique cafe",
+      "about": {
+        "ja": "ジェラート ピケ カフェ。ルームウェアブランドのカフェ",
+        "zh": "居家服品牌開的咖啡店"
+      },
+      "mapQuery": "ジェラート ピケ カフェ"
+    },
+    {
+      "id": "b-14fdb7131ad9",
+      "name": "Cosme Kitchen",
+      "about": {
+        "ja": "コスメキッチン。ナチュラルコスメのセレクトショップ",
+        "zh": "天然美妝選品店"
+      },
+      "mapQuery": "コスメキッチン"
+    },
+    {
+      "id": "b-343dfe7ba456",
+      "name": "SNIDEL BEAUTY",
+      "about": {
+        "ja": "スナイデル ビューティ。日本のコスメブランド",
+        "zh": "日本彩妝品牌"
+      },
+      "mapQuery": "スナイデル ビューティ"
+    },
+    {
+      "id": "b-c9a5f3044e63",
+      "name": "THE BODY SHOP",
+      "about": {
+        "ja": "ザボディショップ。イギリスのボディケアブランド",
+        "zh": "英國身體保養品牌"
+      },
+      "mapQuery": "ザボディショップ"
+    },
+    {
+      "id": "b-4b40e3910efd",
+      "name": "INNISFREE",
+      "about": {
+        "ja": "イニスフリー。韓国のスキンケアブランド",
+        "zh": "韓國保養品牌"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-7f79fb67c581",
+      "name": "DIOR BEAUTY",
+      "about": {
+        "ja": "ディオール ビューティー。ディオールのコスメとフレグランス",
+        "zh": "Dior 的彩妝和香水"
+      },
+      "mapQuery": "ディオール ビューティー"
+    },
+    {
+      "id": "b-242dbeed104b",
+      "name": "Flora Notis JILL STUART",
+      "about": {
+        "ja": "フローラノーティス ジルスチュアート。香りとボディケアのブランド",
+        "zh": "香氛和身體保養品牌"
+      },
+      "mapQuery": "フローラノーティス ジルスチュアート"
+    },
+    {
+      "id": "b-dc4071f4d337",
+      "name": "POLA",
+      "about": {
+        "ja": "ポーラ。日本の化粧品ブランド",
+        "zh": "日本美妝保養品牌"
+      },
+      "mapQuery": "ポーラ ザ ビューティー"
+    },
+    {
+      "id": "b-e98d56057d11",
+      "name": "AQUALABEL",
+      "about": {
+        "ja": "アクアレーベル。資生堂のスキンケアブランド",
+        "zh": "資生堂旗下保養品牌"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-84d20ba3c3e2",
+      "name": "clé de peau BEAUTÉ",
+      "about": {
+        "ja": "クレ・ド・ポー ボーテ。資生堂の高級コスメブランド",
+        "zh": "資生堂旗下頂級美妝品牌"
+      },
+      "mapQuery": "クレ・ド・ポー ボーテ"
+    },
+    {
+      "id": "b-c06919ad159b",
+      "name": "narciso rodriguez",
+      "about": {
+        "ja": "ナルシソ ロドリゲス。フレグランスブランド",
+        "zh": "香水品牌"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-05ac2f404731",
+      "name": "SORIN",
+      "about": {
+        "ja": "ソリン。レディースファッションブランド",
+        "zh": "女裝品牌"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-308155567ca5",
+      "name": "FURFUR",
+      "about": {
+        "ja": "ファーファー。レディースファッションブランド",
+        "zh": "女裝品牌"
+      },
+      "mapQuery": "ファーファー"
+    },
+    {
+      "id": "b-032b33cf8036",
+      "name": "CALMER",
+      "about": {
+        "ja": "カルメール。レディースファッションブランド",
+        "zh": "女裝品牌"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-13341ed6341b",
+      "name": "JOURNAL STANDARD",
+      "about": {
+        "ja": "ジャーナル スタンダード。セレクトショップ",
+        "zh": "選品服飾店"
+      },
+      "mapQuery": "ジャーナルスタンダード"
+    },
+    {
+      "id": "b-1e7acc9fd470",
+      "name": "PEACH JOHN",
+      "about": {
+        "ja": "ピーチ・ジョン。下着とルームウェアのブランド",
+        "zh": "內衣和居家服品牌"
+      },
+      "mapQuery": "ピーチ・ジョン"
+    },
+    {
+      "id": "b-9892c8598a22",
+      "name": "Ron Herman",
+      "about": {
+        "ja": "ロンハーマン。セレクトショップ",
+        "zh": "選品服飾店"
+      },
+      "mapQuery": "ロンハーマン"
+    },
+    {
+      "id": "b-d5f42b181174",
+      "name": "PORTER",
+      "about": {
+        "ja": "ポーター。日本のかばんブランド",
+        "zh": "日本包袋品牌"
+      },
+      "mapQuery": "PORTER STORE"
+    },
+    {
+      "id": "b-01fc329e7ca3",
+      "name": "BVLGARI",
+      "about": {
+        "ja": "ブルガリ。ローマのハイジュエラー",
+        "zh": "羅馬珠寶品牌"
+      },
+      "mapQuery": "ブルガリ"
+    },
+    {
+      "id": "b-bd9352f819d9",
+      "name": "AMI PARIS",
+      "about": {
+        "ja": "アミ パリス。パリのファッションブランド",
+        "zh": "巴黎時尚品牌"
+      },
+      "mapQuery": "アミ パリス"
+    },
+    {
+      "id": "b-c63c8ec7f6e2",
+      "name": "COACH",
+      "about": {
+        "ja": "コーチ。ニューヨーク発のファッションブランド",
+        "zh": "紐約時尚品牌"
+      },
+      "mapQuery": "コーチ"
+    },
+    {
+      "id": "b-72e2e772f7d5",
+      "name": "BURBERRY",
+      "about": {
+        "ja": "バーバリー。イギリスのファッションブランド",
+        "zh": "英國精品品牌"
+      },
+      "mapQuery": "バーバリー"
+    },
+    {
+      "id": "b-18b53c4f2af7",
+      "name": "PRADA",
+      "about": {
+        "ja": "プラダ。イタリアのファッションブランド",
+        "zh": "義大利精品品牌"
+      },
+      "mapQuery": "プラダ"
+    },
+    {
+      "id": "b-dfa0da1116d7",
+      "name": "DIOR",
+      "about": {
+        "ja": "ディオール。フランスのファッションブランド",
+        "zh": "法國精品品牌"
+      },
+      "mapQuery": "ディオール"
+    },
+    {
+      "id": "b-e2c55692585c",
+      "name": "LOUIS VUITTON",
+      "about": {
+        "ja": "ルイ・ヴィトン。フランスのファッションブランド",
+        "zh": "法國精品品牌"
+      },
+      "mapQuery": "ルイ・ヴィトン"
+    },
+    {
       "id": "b-a245e4411c53",
       "name": "GiGO",
       "about": {
@@ -17,15 +368,6 @@
         "zh": "北條司的漫畫《城市獵人》。"
       },
       "mapQuery": "ハンズ新宿店"
-    },
-    {
-      "id": "b-0d9eeec63c08",
-      "name": "不二家洋菓子店",
-      "about": {
-        "ja": "ケーキなどを販売する不二家の洋菓子店。",
-        "zh": "不二家旗下的西點蛋糕店。"
-      },
-      "mapQuery": "不二家洋菓子店"
     },
     {
       "id": "b-7297ba301eba",
@@ -47,6 +389,1294 @@
     }
   ],
   "items": [
+    {
+      "id": "444702b5e5ef",
+      "brandID": "b-7989abc85b72",
+      "category": "sweets",
+      "art": "cake",
+      "name": {
+        "ja": "Winter Delights",
+        "zh": "冬季限定鬆餅 Winter Delights"
+      },
+      "summary": {
+        "ja": "ゆずクリームの白いモンブランパンケーキなど、いちごやゆずを使った冬のメニューです。",
+        "zh": "柚子奶油白色蒙布朗鬆餅等，使用草莓和柚子的冬季菜單。"
+      },
+      "price": null,
+      "startsOn": "2026-12-10",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "J.S. PANCAKE CAFE全店ほか",
+        "zh": "J.S. PANCAKE CAFE 全門市等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002812.000011498.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "835010305df8",
+      "brandID": "b-b262cdc76122",
+      "category": "sweets",
+      "art": "croissant",
+      "name": {
+        "ja": "ガレット・デ・ロワ",
+        "zh": "國王派"
+      },
+      "summary": {
+        "ja": "新年を祝うフランスのパイ菓子。期間限定のピスタチオフランボワーズ味もあります。",
+        "zh": "慶祝新年的法式派，有期間限定的開心果覆盆子口味。"
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "BOUL’ANGE全店",
+        "zh": "BOUL’ANGE 全門市"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002847.000011498.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "433d43b9596c",
+      "brandID": "b-37a28d47ebd4",
+      "category": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "BLOFFFu POP UP STORE",
+        "zh": "BLOFFFu 快閃店"
+      },
+      "summary": {
+        "ja": "ぬいぐるみと樹脂を組み合わせたおもちゃの店。きゃりーぱみゅぱみゅさんとのコラボも展示します。",
+        "zh": "結合絨毛和樹脂的玩具專賣店，也展出和卡莉怪妞的聯名款。"
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷"
+      },
+      "places": {
+        "ja": "渋谷PARCO 5F",
+        "zh": "澀谷 PARCO 5 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000882.000016101.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "023979157f10",
+      "brandID": "b-707fb232a444",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "KUROMI'S MYSTERIOUS DEPARTMENT STORE",
+        "zh": "酷洛米神秘百貨公司"
+      },
+      "summary": {
+        "ja": "3階建ての建物をまるごと使い、クロミのデパートを巡るイベントでした。",
+        "zh": "把整棟三層樓變成酷洛米的百貨公司。"
+      },
+      "price": null,
+      "startsOn": "2026-10-19",
+      "endsOn": "2026-11-01",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷"
+      },
+      "places": {
+        "ja": "MEDIA DEPARTMENT TOKYO",
+        "zh": "MEDIA DEPARTMENT TOKYO"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000765.000037629.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "83f5287eee97",
+      "brandID": "b-92ab818618fe",
+      "category": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "Hello Kitty’s Lounge",
+        "zh": "Hello Kitty’s Lounge 體驗活動"
+      },
+      "summary": {
+        "ja": "好きな音を組み合わせるなど、人とのつながりをテーマにした体験イベントでした。",
+        "zh": "以人與人的連結為主題，可以組合喜歡的聲音等。"
+      },
+      "price": null,
+      "startsOn": "2026-10-28",
+      "endsOn": "2026-11-08",
+      "area": {
+        "ja": "東京・表参道",
+        "zh": "東京・表參道"
+      },
+      "places": {
+        "ja": "表参道ヒルズ B3F スペース オー",
+        "zh": "表參道 Hills B3"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000768.000037629.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "714a5330b366",
+      "brandID": "b-9fadede61256",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "好きにすなおに生きている展 WITH MY MELODY",
+        "zh": "美樂蒂「坦率做自己」展"
+      },
+      "summary": {
+        "ja": "マイメロディの生き方を紹介する体験型の展示。写真スポットや先行販売のグッズもあります。",
+        "zh": "介紹美樂蒂生活態度的體驗展，有拍照區和搶先販售的周邊。"
+      },
+      "price": null,
+      "startsOn": "2027-01-14",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "東京・銀座",
+        "zh": "東京・銀座"
+      },
+      "places": {
+        "ja": "Ginza Sony Park 3F",
+        "zh": "Ginza Sony Park 3 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000778.000037629.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "367050c72e97",
+      "brandID": "b-15ee52db3507",
+      "category": "popup",
+      "art": "chocolate",
+      "name": {
+        "ja": "SCRAMBLE VALENTINE’S DAY 2027",
+        "zh": "澀谷 Scramble Square 情人節"
+      },
+      "summary": {
+        "ja": "「自分のため」がテーマのチョコレートフェア。限定ショップも出ます。",
+        "zh": "以「買給自己」為主題的巧克力展，也有限定店。"
+      },
+      "price": null,
+      "startsOn": "2027-01-28",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷"
+      },
+      "places": {
+        "ja": "渋谷スクランブルスクエア",
+        "zh": "澀谷 Scramble Square"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000192.000046405.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "4b2da9d96a43",
+      "brandID": "b-400fc0404e76",
+      "category": "popup",
+      "art": "parfait",
+      "name": {
+        "ja": "Yokohama Strawberry Festival 2027",
+        "zh": "2027 橫濱草莓節"
+      },
+      "summary": {
+        "ja": "いちごのスイーツが集まる屋外イベント。会場内のいちご狩りは今回が初めてです。",
+        "zh": "草莓甜點戶外活動，今年首次能在會場採草莓。"
+      },
+      "price": null,
+      "startsOn": "2027-02-04",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱"
+      },
+      "places": {
+        "ja": "横浜赤レンガ倉庫 イベント広場",
+        "zh": "橫濱紅磚倉庫活動廣場"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000266.000023251.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "a99d94076498",
+      "brandID": "b-ef474988d19e",
+      "category": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "MEDICOM TOY Xmas",
+        "zh": "MEDICOM TOY 聖誕快閃店"
+      },
+      "summary": {
+        "ja": "メディコム・トイが横浜に初めて出したポップアップストアです。",
+        "zh": "MEDICOM TOY 第一次在橫濱開的快閃店。"
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-13",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱"
+      },
+      "places": {
+        "ja": "横浜赤レンガ倉庫 2号館 1階",
+        "zh": "橫濱紅磚倉庫 2 號館 1 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000250.000023251.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "99ebf8cf08ca",
+      "brandID": "b-219889437d59",
+      "category": "popup",
+      "art": "gift",
+      "name": {
+        "ja": "TaKaRaBaKo POPUP SHOP",
+        "zh": "庫洛魔法使 TaKaRaBaKo 快閃店"
+      },
+      "summary": {
+        "ja": "ドレッサー型の小物入れやマグネットなどのグッズを販売。衣装の展示もあります。",
+        "zh": "販售梳妝台造型收納盒、磁鐵等周邊，也展出服裝。"
+      },
+      "price": null,
+      "startsOn": "2026-12-12",
+      "endsOn": "2027-01-04",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱"
+      },
+      "places": {
+        "ja": "横浜赤レンガ倉庫 2号館 1階",
+        "zh": "橫濱紅磚倉庫 2 號館 1 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000265.000023251.html",
+      "featured": true,
+      "event": true
+    },
+    {
+      "id": "ddc3791c677b",
+      "brandID": "b-0a353e0d9d97",
+      "category": "sweets",
+      "art": "cookie",
+      "name": {
+        "ja": "横浜赤レンガ倉庫 ポップアップストア",
+        "zh": "POP IN SAND 橫濱紅磚倉庫快閃店"
+      },
+      "summary": {
+        "ja": "カラフルなサブレサンドの新ブランド。ハローキティとのコラボ品もあります。",
+        "zh": "色彩繽紛的夾心酥餅新品牌，也有 Hello Kitty 聯名款。"
+      },
+      "price": null,
+      "startsOn": "2026-12-14",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱"
+      },
+      "places": {
+        "ja": "横浜赤レンガ倉庫 2号館 1階",
+        "zh": "橫濱紅磚倉庫 2 號館 1 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000267.000023251.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "d8561edaabcf",
+      "brandID": "b-0d9eeec63c08",
+      "category": "sweets",
+      "art": "donut",
+      "name": {
+        "ja": "苺フェア",
+        "zh": "不二家草莓祭"
+      },
+      "summary": {
+        "ja": "あまりんや淡雪など、産地にこだわった苺のケーキや生ドーナツ。順に発売されます。",
+        "zh": "用各產地草莓做的蛋糕和生甜甜圈，陸續上市。"
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "不二家洋菓子店（一部を除く）",
+        "zh": "不二家洋菓子店（部分除外）"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000517.000097396.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "cb4baeff1369",
+      "brandID": "b-265609f0c256",
+      "category": "sweets",
+      "art": "cookie",
+      "name": {
+        "ja": "東京ティー＆フルーツ",
+        "zh": "東京茶果餅乾"
+      },
+      "summary": {
+        "ja": "紅茶と果実を組み合わせた新しい焼き菓子。白猫のパッケージが目印です。",
+        "zh": "紅茶搭配水果的新款餅乾，包裝上有白貓。"
+      },
+      "price": null,
+      "startsOn": "2026-12-17",
+      "endsOn": null,
+      "area": {
+        "ja": "東京ほか",
+        "zh": "東京等地"
+      },
+      "places": {
+        "ja": "八重洲ショップ、エキュート渋谷店、ニューデイズ一部店舗",
+        "zh": "八重洲店、ecute 澀谷店、部分 NewDays"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001023.000006543.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "96a49285c455",
+      "brandID": "b-265609f0c256",
+      "category": "sweets",
+      "art": "parfait",
+      "name": {
+        "ja": "1月限定パフェ",
+        "zh": "資生堂 Parlour 1 月限定聖代"
+      },
+      "summary": {
+        "ja": "さぬきひめや美濃娘など、産地のちがう苺を使ったパフェやデザートです。",
+        "zh": "用讚岐姬、美濃娘等不同產地草莓做的聖代和甜點。"
+      },
+      "price": null,
+      "startsOn": "2027-01-03",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "東京・銀座",
+        "zh": "東京・銀座"
+      },
+      "places": {
+        "ja": "銀座本店 サロン・ド・カフェ",
+        "zh": "銀座本店 Salon de Café"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001028.000006543.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "2528fae9aba2",
+      "brandID": "b-2a2e21d43435",
+      "category": "food",
+      "art": "fries",
+      "name": {
+        "ja": "ドゥーム バーレル",
+        "zh": "復仇者聯盟 末日博士炸雞桶"
+      },
+      "summary": {
+        "ja": "映画「アベンジャーズ／ドゥームズデイ」とのコラボ。ライム風味の緑のソース付きでした。",
+        "zh": "《復仇者聯盟：末日》聯名炸雞桶，附綠色沾醬。"
+      },
+      "price": 1650,
+      "startsOn": "2026-11-25",
+      "endsOn": "2026-12-17",
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "全国のKFC",
+        "zh": "日本各地肯德基"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000503.000032088.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "aad9208baa4d",
+      "brandID": "b-2a2e21d43435",
+      "category": "food",
+      "art": "fries",
+      "name": {
+        "ja": "レッドホットチキン／レッドホットツイスター",
+        "zh": "肯德基紅辣炸雞、紅辣捲餅"
+      },
+      "summary": {
+        "ja": "毎年人気の辛口チキン（1個350円）と、それを巻いたツイスター（390円）です。",
+        "zh": "每年推出的辣味炸雞（1 塊 350 圓）和捲餅（390 圓）。"
+      },
+      "price": null,
+      "startsOn": "2027-01-04",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "全国のKFC（一部を除く）",
+        "zh": "日本各地肯德基（部分除外）"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000511.000032088.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "16f928c140c8",
+      "brandID": "b-f9702ce8aeb5",
+      "category": "sweets",
+      "art": "crepe",
+      "name": {
+        "ja": "Merry Bear Holiday",
+        "zh": "聖誕小熊可麗餅"
+      },
+      "summary": {
+        "ja": "チョコのマフラーを巻いたクマのクレープ。白と茶色の2種類です。",
+        "zh": "圍著巧克力圍巾的小熊可麗餅，有白色和棕色兩種。"
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "ジェラート ピケ カフェ全店",
+        "zh": "gelato pique cafe 全門市"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004668.000018505.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "6306cdabda0e",
+      "brandID": "b-f9702ce8aeb5",
+      "category": "sweets",
+      "art": "crepe",
+      "name": {
+        "ja": "ひつじクレープ",
+        "zh": "小羊熊可麗餅"
+      },
+      "summary": {
+        "ja": "ひつじ姿のクマをかたどったチョコジェラートのクレープ。2027年の干支にちなんでいます。",
+        "zh": "配合 2027 羊年，把巧克力冰淇淋做成穿羊裝的小熊。"
+      },
+      "price": 1390,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-21",
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "ジェラート ピケ カフェ全店",
+        "zh": "gelato pique cafe 全門市"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004722.000018505.html",
+      "featured": true,
+      "event": false
+    },
+    {
+      "id": "0dd2c8882f7e",
+      "brandID": "b-14fdb7131ad9",
+      "category": "beauty",
+      "art": "cosmetics",
+      "name": {
+        "ja": "PEANUTS × Cosme Kitchen 第4弾",
+        "zh": "史努比 × Cosme Kitchen 第 4 彈"
+      },
+      "summary": {
+        "ja": "スヌーピーをあしらったヘアケアやブラシ、ポーチ、グミなど全20種です。",
+        "zh": "史努比圖案的護髮品、梳子、化妝包和軟糖等，共 20 種。"
+      },
+      "price": null,
+      "startsOn": "2027-01-15",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "Cosme Kitchen、Biople、Biop の全国店舗、公式オンラインストア",
+        "zh": "Cosme Kitchen、Biople、Biop 門市和官方網路商店"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004664.000018505.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "2e32aed03605",
+      "brandID": "b-343dfe7ba456",
+      "category": "beauty",
+      "art": "valentine",
+      "name": {
+        "ja": "バレンタイン コレクション 2027",
+        "zh": "SNIDEL BEAUTY 2027 情人節彩妝"
+      },
+      "summary": {
+        "ja": "毎年テーマが変わるバレンタインの限定コスメ。予約は1月6日に始まります。",
+        "zh": "每年換主題的情人節限定彩妝，1/6 開始預購。"
+      },
+      "price": null,
+      "startsOn": "2027-01-20",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "スナイデル ビューティ全店、公式オンラインストアほか",
+        "zh": "SNIDEL BEAUTY 全門市、官方網路商店等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004693.000018505.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "e5d61d2aa3cc",
+      "brandID": "b-c9a5f3044e63",
+      "category": "beauty",
+      "art": "skincare",
+      "name": {
+        "ja": "ボディバター HP",
+        "zh": "大麻籽油身體滋潤霜"
+      },
+      "summary": {
+        "ja": "ヘンプ（麻の種）のオイルを使った、冬だけの高保湿ボディバターです。",
+        "zh": "用大麻籽油製作的冬季限定高保濕身體霜。"
+      },
+      "price": null,
+      "startsOn": "2027-01-07",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "取扱店は公式サイトで確認",
+        "zh": "販售門市請看官網"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000232.000019887.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "a1f3db449121",
+      "brandID": "b-4b40e3910efd",
+      "category": "beauty",
+      "art": "matcha",
+      "name": {
+        "ja": "ミルクミスト マッチャ",
+        "zh": "抹茶保濕噴霧"
+      },
+      "summary": {
+        "ja": "チェジュ島の抹茶を使った、抹茶ラテのような香りのミスト化粧水です。",
+        "zh": "用濟州島抹茶製作，帶有抹茶拿鐵香味的噴霧化妝水。"
+      },
+      "price": 1760,
+      "startsOn": "2027-01-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "取扱店は公式サイトで確認",
+        "zh": "販售門市請看官網"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000225.000031376.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "8f7ad92ebe0f",
+      "brandID": "b-7f79fb67c581",
+      "category": "beauty",
+      "art": "gift",
+      "name": {
+        "ja": "スウィート アトリエ オブ ドリームズ",
+        "zh": "Dior 夢幻甜點工坊"
+      },
+      "summary": {
+        "ja": "お菓子の世界をイメージした入場無料のイベント。限定色のリップもあります。予約優先です。",
+        "zh": "以甜點世界為主題的免費活動，有限定色唇彩，預約者優先入場。"
+      },
+      "price": null,
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・表参道",
+        "zh": "東京・表參道"
+      },
+      "places": {
+        "ja": "表参道ヒルズ 本館 B3 スペース オー",
+        "zh": "表參道 Hills 本館 B3"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000672.000014810.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "30b2215558d6",
+      "brandID": "b-7f79fb67c581",
+      "category": "beauty",
+      "art": "cosmetics",
+      "name": {
+        "ja": "スプリング コレクション 2027〈レモン ブルーム〉",
+        "zh": "2027 春妝系列〈Lemon Bloom〉"
+      },
+      "summary": {
+        "ja": "イエローを主役にした春のメイク。リップやチーク、アイカラーが数量限定で並びます。",
+        "zh": "以黃色為主角的春妝，有唇彩、腮紅和眼影，數量限定。"
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "全国のディオール ビューティー取扱店",
+        "zh": "日本各地 Dior 美妝櫃點"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000681.000014810.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "1b2ab993d0f4",
+      "brandID": "b-242dbeed104b",
+      "category": "beauty",
+      "art": "sakura",
+      "name": {
+        "ja": "チェリーブロッサム&アフタヌーンティーブレンド",
+        "zh": "櫻花下午茶香氛系列"
+      },
+      "summary": {
+        "ja": "Afternoon Tea LIVINGとのコラボ。桜と紅茶の香りの限定品が再び発売されます。",
+        "zh": "和 Afternoon Tea LIVING 聯名的櫻花紅茶香氛，再次限定販售。"
+      },
+      "price": null,
+      "startsOn": "2027-01-15",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "フローラノーティス ジルスチュアート全店ほか",
+        "zh": "Flora Notis JILL STUART 全門市等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000139.000047340.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "60e206d352d9",
+      "brandID": "b-dc4071f4d337",
+      "category": "beauty",
+      "art": "skincare",
+      "name": {
+        "ja": "B.A ライト セレクター スペシャルボックス LM",
+        "zh": "POLA B.A 防曬組合"
+      },
+      "summary": {
+        "ja": "日中用の紫外線ケアに、ローションとミルクのミニサイズが付いた数量限定セットです。",
+        "zh": "日間防曬品搭配化妝水和乳液小樣的數量限定組合。"
+      },
+      "price": 12100,
+      "startsOn": "2027-03-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "ポーラ ザ ビューティー、百貨店、公式オンラインストアほか",
+        "zh": "POLA THE BEAUTY、百貨、官方網路商店等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000768.000036737.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "461df812d506",
+      "brandID": "b-e98d56057d11",
+      "category": "beauty",
+      "art": "skincare",
+      "name": {
+        "ja": "スペシャルジェルクリーム EX（ブライトニングケア）",
+        "zh": "水之印美白保養凝霜（新版）"
+      },
+      "summary": {
+        "ja": "1品で何役もこなす美白ケア用のジェルクリームが新しくなります。",
+        "zh": "一罐多用的美白保養凝霜，改版上市。"
+      },
+      "price": null,
+      "startsOn": "2027-02-21",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "ドラッグストア、化粧品専門店、資生堂オンラインストアほか",
+        "zh": "藥妝店、化妝品專賣店、資生堂網路商店等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003264.000005794.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "ad1387a0a1d3",
+      "brandID": "b-84d20ba3c3e2",
+      "category": "beauty",
+      "art": "cosmetics",
+      "name": {
+        "ja": "ル・レオスールデクラ 限定パッケージ",
+        "zh": "肌膚之鑰打亮蜜粉限定版"
+      },
+      "summary": {
+        "ja": "アーティストのステファン・キエルさんが、愛の音楽をテーマに描いた限定デザインです。",
+        "zh": "由藝術家 Stéphane Kiehl 以「愛的音樂」為主題設計的限定包裝。"
+      },
+      "price": 9350,
+      "startsOn": "2027-01-21",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "クレ・ド・ポー ボーテの取扱店",
+        "zh": "肌膚之鑰販售門市"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003267.000005794.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "7c53cf00a15f",
+      "brandID": "b-c06919ad159b",
+      "category": "beauty",
+      "art": "perfume",
+      "name": {
+        "ja": "オールオブミー フローラル オードパルファム",
+        "zh": "ALL OF ME 花香淡香精"
+      },
+      "summary": {
+        "ja": "フローラルとムスクを合わせた、「オールオブミー」シリーズの数量限定の香水です。",
+        "zh": "ALL OF ME 系列的花香麝香調香水，數量限定。"
+      },
+      "price": null,
+      "startsOn": "2027-01-20",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "SHISEIDO THE STORE、資生堂オンラインストア、取扱百貨店ほか",
+        "zh": "SHISEIDO THE STORE、資生堂網路商店、部分百貨等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003271.000005794.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "1617093a4235",
+      "brandID": "b-05ac2f404731",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "SORIN LIMITED CONCEPT STORE",
+        "zh": "SORIN 原宿快閃店"
+      },
+      "summary": {
+        "ja": "ラフォーレ原宿への初出店。アウターや冬の新作が並びました。",
+        "zh": "首次在 Laforet 原宿開店，展售外套和冬季新品。"
+      },
+      "price": null,
+      "startsOn": "2026-11-27",
+      "endsOn": "2026-12-07",
+      "area": {
+        "ja": "東京・原宿",
+        "zh": "東京・原宿"
+      },
+      "places": {
+        "ja": "ラフォーレ原宿 1階",
+        "zh": "Laforet 原宿 1 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004612.000018505.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "ad23278d534d",
+      "brandID": "b-308155567ca5",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "FURFUR 20周年 POP UP STORE",
+        "zh": "FURFUR 20 週年快閃店"
+      },
+      "summary": {
+        "ja": "ブランド20周年の記念ショップ。チャームのカスタムイベントもありました。",
+        "zh": "品牌 20 週年紀念店，還能自製吊飾。"
+      },
+      "price": null,
+      "startsOn": "2026-12-02",
+      "endsOn": "2026-12-11",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿"
+      },
+      "places": {
+        "ja": "ルミネ新宿 ルミネ2 2階",
+        "zh": "LUMINE 新宿 LUMINE 2 的 2 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004665.000018505.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "66abd2211856",
+      "brandID": "b-032b33cf8036",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "CALMER POP UP STORE",
+        "zh": "CALMER 快閃店"
+      },
+      "summary": {
+        "ja": "コートやニットなど、冬の服をそろえた単独ポップアップです。",
+        "zh": "展售大衣、針織等冬裝的快閃店。"
+      },
+      "price": null,
+      "startsOn": "2026-12-10",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・二子玉川",
+        "zh": "東京・二子玉川"
+      },
+      "places": {
+        "ja": "二子玉川ライズ タウンフロント 1F",
+        "zh": "二子玉川 RISE 1 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002818.000011498.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "bc88f5fb4fda",
+      "brandID": "b-13341ed6341b",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "NEW ERA × JOURNAL STANDARD 別注キャップ",
+        "zh": "NEW ERA × JOURNAL STANDARD 限定棒球帽"
+      },
+      "summary": {
+        "ja": "イタリアの毛織物メーカーなどの生地で仕立てた、別注の9FORTYキャップです。",
+        "zh": "用義大利布料製作的特別訂製 9FORTY 棒球帽。"
+      },
+      "price": null,
+      "startsOn": "2026-12-25",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "JOURNAL STANDARD各店ほか",
+        "zh": "JOURNAL STANDARD 門市等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002862.000011498.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "a189a2253d37",
+      "brandID": "b-1e7acc9fd470",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "HELLO KITTY × PEACH JOHN 第2弾",
+        "zh": "Hello Kitty × PEACH JOHN 第 2 彈"
+      },
+      "summary": {
+        "ja": "日焼けしたギャル風のハローキティを使った、下着やルームウェアの数量限定品です。",
+        "zh": "以日曬辣妹風 Hello Kitty 設計的內衣和居家服，數量限定。"
+      },
+      "price": null,
+      "startsOn": "2026-11-11",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "公式通販サイト、全国の店舗（一部を除く）",
+        "zh": "官方網路商店、日本各門市（部分除外）"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000816.000009170.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "67ba2eac8092",
+      "brandID": "b-1e7acc9fd470",
+      "category": "fashion",
+      "art": "kagamimochi",
+      "name": {
+        "ja": "福ブラ",
+        "zh": "開運福氣內衣"
+      },
+      "summary": {
+        "ja": "鶴と亀、招き猫、七福神をデザインしたブラとショーツ。ゆずの香りのスプレーもあります。",
+        "zh": "以鶴龜、招財貓、七福神設計的內衣褲，還有柚子香味噴霧。"
+      },
+      "price": null,
+      "startsOn": "2026-12-23",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "公式通販サイトほか",
+        "zh": "官方網路商店等"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000823.000009170.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "f088bf7d12d9",
+      "brandID": "b-9892c8598a22",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "新年のスペシャルコレクション",
+        "zh": "Ron Herman 新年特別系列"
+      },
+      "summary": {
+        "ja": "さまざまなブランドとのコラボ服や小物です。1月1日から順に発売され、一部は1月9日からです。",
+        "zh": "和多個品牌聯名的服裝和配件，1/1 起陸續發售，部分商品 1/9 開賣。"
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "ロンハーマン各店、オンラインストア",
+        "zh": "Ron Herman 門市、網路商店"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000449.000140499.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "338e41cfc9b2",
+      "brandID": "b-d5f42b181174",
+      "category": "fashion",
+      "art": "gift",
+      "name": {
+        "ja": "PEAR QUILT",
+        "zh": "PEAR QUILT 洋梨菱格皮夾"
+      },
+      "summary": {
+        "ja": "洋梨から着想したキルトレザーの財布シリーズ。全5型です。",
+        "zh": "以洋梨為靈感的絎縫皮革皮夾，共 5 款。"
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "ポーターの取扱店",
+        "zh": "PORTER 販售門市"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000090.000054486.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "93bdd4251fc7",
+      "brandID": "b-d5f42b181174",
+      "category": "fashion",
+      "art": "handbag",
+      "name": {
+        "ja": "Pokemon × POTR",
+        "zh": "寶可夢 × POTR 聯名包"
+      },
+      "summary": {
+        "ja": "ピカチュウとメタモンをデザインに取り入れたバッグ5型と、チャームやTシャツです。",
+        "zh": "以皮卡丘和百變怪設計的 5 款包包，另有吊飾和 T 恤。"
+      },
+      "price": null,
+      "startsOn": "2026-12-23",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "国内のPORTER STORE、POTR STORE",
+        "zh": "日本的 PORTER STORE、POTR STORE"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000089.000054486.html",
+      "featured": false,
+      "event": false
+    },
+    {
+      "id": "a8d914bb813e",
+      "brandID": "b-01fc329e7ca3",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "ブルガリ ホリデー ポップアップ",
+        "zh": "寶格麗佳節快閃店"
+      },
+      "summary": {
+        "ja": "ジュエリーや時計のほか、先行発売や期間限定の品も並びます。",
+        "zh": "展售珠寶和手錶，也有搶先發售和期間限定的款式。"
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 1階 コトコトステージ11",
+        "zh": "阪急梅田本店 1 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001909.000005631.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "1dd48ac1597b",
+      "brandID": "b-bd9352f819d9",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "ホリデーポップアップ",
+        "zh": "AMI PARIS 佳節快閃店"
+      },
+      "summary": {
+        "ja": "ギフトボックスを積んだツリーが目印。冬のコレクション「Ami d’Hiver」を販売します。",
+        "zh": "有禮物盒堆成的聖誕樹，販售冬季系列「Ami d’Hiver」。"
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 3階 コトコトステージ31",
+        "zh": "阪急梅田本店 3 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000064.000087547.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "845c2ab1221e",
+      "brandID": "b-c63c8ec7f6e2",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "ホリデー ポップアップ「A PLACE TO SPARKLE」",
+        "zh": "Coach 佳節快閃店「A PLACE TO SPARKLE」"
+      },
+      "summary": {
+        "ja": "ニューヨークの冬をイメージした会場に、「タビー」の新作バッグやギフトが並びます。",
+        "zh": "以紐約冬天為主題，展售 Tabby 新款包包和禮物。"
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田"
+      },
+      "places": {
+        "ja": "グラングリーン大阪 うめきた公園 サウスパーク",
+        "zh": "GRAND GREEN OSAKA 梅北公園"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000337.000027522.html",
+      "featured": true,
+      "event": true
+    },
+    {
+      "id": "fe89a6968055",
+      "brandID": "b-72e2e772f7d5",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "トレンチコート ポップアップ",
+        "zh": "Burberry 風衣快閃店"
+      },
+      "summary": {
+        "ja": "巨大なトレンチコートの袖をかたどった展示で、ブランドの定番コートを紹介しました。",
+        "zh": "用巨大的風衣袖子裝置，介紹品牌的經典風衣。"
+      },
+      "price": null,
+      "startsOn": "2026-12-09",
+      "endsOn": "2026-12-15",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 1階 コトコトステージ11",
+        "zh": "阪急梅田本店 1 樓"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000635.000002612.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "2ba20b6ff6d0",
+      "brandID": "b-18b53c4f2af7",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "プラダ ポップアップ（新宿・銀座）",
+        "zh": "Prada 快閃店（新宿、銀座）"
+      },
+      "summary": {
+        "ja": "ブルーの空間に服やバッグが並びます。伊勢丹新宿店の本館は12/25、メンズ館は12/30に終わります。",
+        "zh": "藍色空間裡展售服裝和包包。伊勢丹新宿店本館到 12/25，男士館到 12/30。"
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2027-01-05",
+      "area": {
+        "ja": "東京・新宿、銀座",
+        "zh": "東京・新宿、銀座"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 本館・メンズ館、銀座三越",
+        "zh": "伊勢丹新宿店本館和男士館、銀座三越"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000025.000194421.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "6443e01747e6",
+      "brandID": "b-dfa0da1116d7",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "伊勢丹新宿店 ポップアップ",
+        "zh": "Dior 伊勢丹新宿快閃店"
+      },
+      "summary": {
+        "ja": "ジョナサン・アンダーソンによる初のクルーズ コレクションを紹介するポップアップです。",
+        "zh": "展出 Jonathan Anderson 為 Dior 設計的第一個早春度假系列。"
+      },
+      "price": null,
+      "startsOn": "2027-01-10",
+      "endsOn": "2027-01-19",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 ザ・ステージ",
+        "zh": "伊勢丹新宿店 The Stage"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003258.000008795.html",
+      "featured": true,
+      "event": true
+    },
+    {
+      "id": "cd9d2f38293f",
+      "brandID": "b-e2c55692585c",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "2026 ホリデー・インスタレーション in 渋谷",
+        "zh": "2026 澀谷佳節限定店"
+      },
+      "summary": {
+        "ja": "渋谷メンズ店の年末限定の装飾です。限定品と先行発売品が並び、ウィメンズも初登場します。",
+        "zh": "澀谷男裝店的年末限定布置，有限定和搶先發售的商品，也首次賣女裝。"
+      },
+      "price": null,
+      "startsOn": "2026-11-07",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷"
+      },
+      "places": {
+        "ja": "ルイ・ヴィトン 渋谷メンズ店",
+        "zh": "路易威登澀谷男裝店"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002702.000060591.html",
+      "featured": false,
+      "event": true
+    },
+    {
+      "id": "a7b27e2eef07",
+      "brandID": "b-e2c55692585c",
+      "category": "fashion",
+      "art": "handbag",
+      "name": {
+        "ja": "キース・へリング コレクション",
+        "zh": "凱斯・哈林系列"
+      },
+      "summary": {
+        "ja": "アーティスト、キース・ヘリングの作品をバッグや服、靴、香水に取り入れた新作です。",
+        "zh": "把藝術家凱斯・哈林的作品放進包包、服裝、鞋子和香水的新系列。"
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全日本"
+      },
+      "places": {
+        "ja": "ルイ・ヴィトン ストア",
+        "zh": "路易威登門市"
+      },
+      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002729.000060591.html",
+      "featured": true,
+      "event": false
+    },
     {
       "id": "9725587b7421",
       "brandID": "b-a245e4411c53",
@@ -72,7 +1702,8 @@
         "zh": "GiGO 總本店"
       },
       "sourceURL": "https://prtimes.jp/main/html/rd/p/000001250.000034930.html",
-      "featured": true
+      "featured": true,
+      "event": null
     },
     {
       "id": "807c1e74910f",
@@ -99,7 +1730,8 @@
         "zh": "HANDS 新宿店 5 樓"
       },
       "sourceURL": "https://prtimes.jp/main/html/rd/p/000000718.000073415.html",
-      "featured": true
+      "featured": true,
+      "event": null
     },
     {
       "id": "cefbe9ac1e45",
@@ -126,7 +1758,8 @@
         "zh": "不二家洋菓子店、部分不二家餐廳"
       },
       "sourceURL": "https://prtimes.jp/main/html/rd/p/000000521.000097396.html",
-      "featured": true
+      "featured": true,
+      "event": null
     },
     {
       "id": "0494fe507bbc",
@@ -153,7 +1786,8 @@
         "zh": "吉伊卡哇樂園（Sunshine City Annex）"
       },
       "sourceURL": "https://prtimes.jp/main/html/rd/p/000000150.000074811.html",
-      "featured": true
+      "featured": true,
+      "event": null
     },
     {
       "id": "9ff4472977e8",
@@ -180,7 +1814,8 @@
         "zh": "龜堂 6 間直營店"
       },
       "sourceURL": "https://prtimes.jp/main/html/rd/p/000000324.000074986.html",
-      "featured": true
+      "featured": true,
+      "event": null
     }
   ]
 }
