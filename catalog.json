@@ -1,1821 +1,1301 @@
 {
   "brands": [
     {
-      "id": "b-7989abc85b72",
-      "name": "J.S. PANCAKE CAFE",
+      "id": "b-cc3110c3e2e3",
+      "name": "みなとみらい Christmas Market",
       "about": {
-        "ja": "J.S. パンケーキカフェ。パンケーキカフェ",
-        "zh": "鬆餅咖啡店"
-      },
-      "mapQuery": "J.S. PANCAKE CAFE"
-    },
-    {
-      "id": "b-b262cdc76122",
-      "name": "BOUL'ANGE",
-      "about": {
-        "ja": "ブール アンジュ。ベーカリー",
-        "zh": "麵包店"
-      },
-      "mapQuery": "ブールアンジュ"
-    },
-    {
-      "id": "b-37a28d47ebd4",
-      "name": "BLOFFFu",
-      "about": {
-        "ja": "セガ フェイブのハイブリッドトイ",
-        "zh": "SEGA FAVE 的絨毛玩具系列"
+        "ja": "クリスマスマーケット",
+        "zh": "聖誕市集",
+        "en": "Christmas market"
       },
       "mapQuery": null
     },
     {
-      "id": "b-707fb232a444",
-      "name": "KUROMI",
+      "id": "b-5328b8bff4ac",
+      "name": "ドラゴンクエスト×ファイナルファンタジー",
       "about": {
-        "ja": "クロミ。サンリオのキャラクター",
-        "zh": "三麗鷗角色"
+        "ja": "ゲーム",
+        "zh": "電玩遊戲",
+        "en": "Video game series"
       },
       "mapQuery": null
     },
     {
-      "id": "b-92ab818618fe",
-      "name": "Hello Kitty",
+      "id": "b-eda9fc32ac72",
+      "name": "ヨルノヨ",
       "about": {
-        "ja": "ハローキティ。サンリオのキャラクター",
-        "zh": "三麗鷗角色"
+        "ja": "横浜のイルミネーションイベント",
+        "zh": "橫濱燈飾活動",
+        "en": "Yokohama illumination event"
       },
       "mapQuery": null
     },
     {
-      "id": "b-9fadede61256",
-      "name": "My Melody",
+      "id": "b-2203d96199c4",
+      "name": "ザ・サウザンド京都",
       "about": {
-        "ja": "マイメロディ。サンリオのキャラクター",
-        "zh": "三麗鷗角色"
+        "ja": "ホテル",
+        "zh": "飯店",
+        "en": "Hotel"
+      },
+      "mapQuery": "ザ・サウザンド京都"
+    },
+    {
+      "id": "b-443372f505dd",
+      "name": "文豪ストレイドッグス",
+      "about": {
+        "ja": "アニメ",
+        "zh": "動畫",
+        "en": "Anime"
+      },
+      "mapQuery": "東京駅一番街"
+    },
+    {
+      "id": "b-d8cb65342e76",
+      "name": "ヨコハマミライト",
+      "about": {
+        "ja": "イルミネーション",
+        "zh": "燈飾活動",
+        "en": "Illumination event"
       },
       "mapQuery": null
     },
     {
-      "id": "b-15ee52db3507",
-      "name": "渋谷スクランブルスクエア",
+      "id": "b-bac6bcb8dddf",
+      "name": "ブルーアーカイブ",
       "about": {
-        "ja": "渋谷駅直結の商業施設",
-        "zh": "澀谷車站上的商場"
-      },
-      "mapQuery": "渋谷スクランブルスクエア"
-    },
-    {
-      "id": "b-400fc0404e76",
-      "name": "横浜赤レンガ倉庫",
-      "about": {
-        "ja": "横浜の商業施設",
-        "zh": "橫濱的商場兼活動場地"
-      },
-      "mapQuery": "横浜赤レンガ倉庫"
-    },
-    {
-      "id": "b-ef474988d19e",
-      "name": "MEDICOM TOY",
-      "about": {
-        "ja": "メディコム・トイ。フィギュアと玩具のメーカー",
-        "zh": "公仔玩具品牌"
+        "ja": "ゲーム",
+        "zh": "遊戲",
+        "en": "Game"
       },
       "mapQuery": null
     },
     {
-      "id": "b-219889437d59",
-      "name": "カードキャプターさくら",
+      "id": "b-74ab30c3d85e",
+      "name": "ハリー・ポッター",
       "about": {
-        "ja": "なかよし連載の人気アニメ",
-        "zh": "人氣動漫《庫洛魔法使》"
+        "ja": "映画",
+        "zh": "電影",
+        "en": "Film"
       },
       "mapQuery": null
-    },
-    {
-      "id": "b-0a353e0d9d97",
-      "name": "POP IN SAND",
-      "about": {
-        "ja": "横浜発のサンドスイーツブランド",
-        "zh": "橫濱的夾心甜點品牌"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-0d9eeec63c08",
-      "name": "不二家洋菓子店",
-      "about": {
-        "ja": "ケーキなどを販売する不二家の洋菓子店。",
-        "zh": "不二家旗下的西點蛋糕店。"
-      },
-      "mapQuery": "不二家洋菓子店"
-    },
-    {
-      "id": "b-265609f0c256",
-      "name": "資生堂パーラー",
-      "about": {
-        "ja": "銀座の洋菓子とカフェの老舗",
-        "zh": "銀座洋菓子和咖啡老店"
-      },
-      "mapQuery": "資生堂パーラー"
-    },
-    {
-      "id": "b-2a2e21d43435",
-      "name": "KFC",
-      "about": {
-        "ja": "ケンタッキーフライドチキン。フライドチキンのチェーン",
-        "zh": "炸雞連鎖店"
-      },
-      "mapQuery": "ケンタッキーフライドチキン"
-    },
-    {
-      "id": "b-f9702ce8aeb5",
-      "name": "gelato pique cafe",
-      "about": {
-        "ja": "ジェラート ピケ カフェ。ルームウェアブランドのカフェ",
-        "zh": "居家服品牌開的咖啡店"
-      },
-      "mapQuery": "ジェラート ピケ カフェ"
-    },
-    {
-      "id": "b-14fdb7131ad9",
-      "name": "Cosme Kitchen",
-      "about": {
-        "ja": "コスメキッチン。ナチュラルコスメのセレクトショップ",
-        "zh": "天然美妝選品店"
-      },
-      "mapQuery": "コスメキッチン"
-    },
-    {
-      "id": "b-343dfe7ba456",
-      "name": "SNIDEL BEAUTY",
-      "about": {
-        "ja": "スナイデル ビューティ。日本のコスメブランド",
-        "zh": "日本彩妝品牌"
-      },
-      "mapQuery": "スナイデル ビューティ"
-    },
-    {
-      "id": "b-c9a5f3044e63",
-      "name": "THE BODY SHOP",
-      "about": {
-        "ja": "ザボディショップ。イギリスのボディケアブランド",
-        "zh": "英國身體保養品牌"
-      },
-      "mapQuery": "ザボディショップ"
-    },
-    {
-      "id": "b-4b40e3910efd",
-      "name": "INNISFREE",
-      "about": {
-        "ja": "イニスフリー。韓国のスキンケアブランド",
-        "zh": "韓國保養品牌"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-7f79fb67c581",
-      "name": "DIOR BEAUTY",
-      "about": {
-        "ja": "ディオール ビューティー。ディオールのコスメとフレグランス",
-        "zh": "Dior 的彩妝和香水"
-      },
-      "mapQuery": "ディオール ビューティー"
-    },
-    {
-      "id": "b-242dbeed104b",
-      "name": "Flora Notis JILL STUART",
-      "about": {
-        "ja": "フローラノーティス ジルスチュアート。香りとボディケアのブランド",
-        "zh": "香氛和身體保養品牌"
-      },
-      "mapQuery": "フローラノーティス ジルスチュアート"
-    },
-    {
-      "id": "b-dc4071f4d337",
-      "name": "POLA",
-      "about": {
-        "ja": "ポーラ。日本の化粧品ブランド",
-        "zh": "日本美妝保養品牌"
-      },
-      "mapQuery": "ポーラ ザ ビューティー"
-    },
-    {
-      "id": "b-e98d56057d11",
-      "name": "AQUALABEL",
-      "about": {
-        "ja": "アクアレーベル。資生堂のスキンケアブランド",
-        "zh": "資生堂旗下保養品牌"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-84d20ba3c3e2",
-      "name": "clé de peau BEAUTÉ",
-      "about": {
-        "ja": "クレ・ド・ポー ボーテ。資生堂の高級コスメブランド",
-        "zh": "資生堂旗下頂級美妝品牌"
-      },
-      "mapQuery": "クレ・ド・ポー ボーテ"
-    },
-    {
-      "id": "b-c06919ad159b",
-      "name": "narciso rodriguez",
-      "about": {
-        "ja": "ナルシソ ロドリゲス。フレグランスブランド",
-        "zh": "香水品牌"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-05ac2f404731",
-      "name": "SORIN",
-      "about": {
-        "ja": "ソリン。レディースファッションブランド",
-        "zh": "女裝品牌"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-308155567ca5",
-      "name": "FURFUR",
-      "about": {
-        "ja": "ファーファー。レディースファッションブランド",
-        "zh": "女裝品牌"
-      },
-      "mapQuery": "ファーファー"
-    },
-    {
-      "id": "b-032b33cf8036",
-      "name": "CALMER",
-      "about": {
-        "ja": "カルメール。レディースファッションブランド",
-        "zh": "女裝品牌"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-13341ed6341b",
-      "name": "JOURNAL STANDARD",
-      "about": {
-        "ja": "ジャーナル スタンダード。セレクトショップ",
-        "zh": "選品服飾店"
-      },
-      "mapQuery": "ジャーナルスタンダード"
-    },
-    {
-      "id": "b-1e7acc9fd470",
-      "name": "PEACH JOHN",
-      "about": {
-        "ja": "ピーチ・ジョン。下着とルームウェアのブランド",
-        "zh": "內衣和居家服品牌"
-      },
-      "mapQuery": "ピーチ・ジョン"
-    },
-    {
-      "id": "b-9892c8598a22",
-      "name": "Ron Herman",
-      "about": {
-        "ja": "ロンハーマン。セレクトショップ",
-        "zh": "選品服飾店"
-      },
-      "mapQuery": "ロンハーマン"
-    },
-    {
-      "id": "b-d5f42b181174",
-      "name": "PORTER",
-      "about": {
-        "ja": "ポーター。日本のかばんブランド",
-        "zh": "日本包袋品牌"
-      },
-      "mapQuery": "PORTER STORE"
-    },
-    {
-      "id": "b-01fc329e7ca3",
-      "name": "BVLGARI",
-      "about": {
-        "ja": "ブルガリ。ローマのハイジュエラー",
-        "zh": "羅馬珠寶品牌"
-      },
-      "mapQuery": "ブルガリ"
-    },
-    {
-      "id": "b-bd9352f819d9",
-      "name": "AMI PARIS",
-      "about": {
-        "ja": "アミ パリス。パリのファッションブランド",
-        "zh": "巴黎時尚品牌"
-      },
-      "mapQuery": "アミ パリス"
-    },
-    {
-      "id": "b-c63c8ec7f6e2",
-      "name": "COACH",
-      "about": {
-        "ja": "コーチ。ニューヨーク発のファッションブランド",
-        "zh": "紐約時尚品牌"
-      },
-      "mapQuery": "コーチ"
-    },
-    {
-      "id": "b-72e2e772f7d5",
-      "name": "BURBERRY",
-      "about": {
-        "ja": "バーバリー。イギリスのファッションブランド",
-        "zh": "英國精品品牌"
-      },
-      "mapQuery": "バーバリー"
-    },
-    {
-      "id": "b-18b53c4f2af7",
-      "name": "PRADA",
-      "about": {
-        "ja": "プラダ。イタリアのファッションブランド",
-        "zh": "義大利精品品牌"
-      },
-      "mapQuery": "プラダ"
-    },
-    {
-      "id": "b-dfa0da1116d7",
-      "name": "DIOR",
-      "about": {
-        "ja": "ディオール。フランスのファッションブランド",
-        "zh": "法國精品品牌"
-      },
-      "mapQuery": "ディオール"
-    },
-    {
-      "id": "b-e2c55692585c",
-      "name": "LOUIS VUITTON",
-      "about": {
-        "ja": "ルイ・ヴィトン。フランスのファッションブランド",
-        "zh": "法國精品品牌"
-      },
-      "mapQuery": "ルイ・ヴィトン"
-    },
-    {
-      "id": "b-a245e4411c53",
-      "name": "GiGO",
-      "about": {
-        "ja": "ゲームセンターを展開するブランド。",
-        "zh": "經營遊樂場的品牌。"
-      },
-      "mapQuery": "GiGO総本店"
-    },
-    {
-      "id": "b-0d5cc8d20c1a",
-      "name": "CITY HUNTER",
-      "about": {
-        "ja": "北条司の漫画『シティーハンター』。",
-        "zh": "北條司的漫畫《城市獵人》。"
-      },
-      "mapQuery": "ハンズ新宿店"
-    },
-    {
-      "id": "b-7297ba301eba",
-      "name": "ちいかわパーク",
-      "about": {
-        "ja": "東京・池袋にある「ちいかわ」の体験施設。",
-        "zh": "位於東京池袋的吉伊卡哇體驗設施。"
-      },
-      "mapQuery": "ちいかわパーク"
-    },
-    {
-      "id": "b-ae8297bb9f17",
-      "name": "お亀堂",
-      "about": {
-        "ja": "1950年創業、愛知県豊橋市の和菓子店。",
-        "zh": "1950 年創業，位於愛知縣豐橋市的和菓子店。"
-      },
-      "mapQuery": "お亀堂"
     }
   ],
   "items": [
     {
-      "id": "444702b5e5ef",
-      "brandID": "b-7989abc85b72",
-      "category": "sweets",
-      "art": "cake",
-      "name": {
-        "ja": "Winter Delights",
-        "zh": "冬季限定鬆餅 Winter Delights"
-      },
-      "summary": {
-        "ja": "ゆずクリームの白いモンブランパンケーキなど、いちごやゆずを使った冬のメニューです。",
-        "zh": "柚子奶油白色蒙布朗鬆餅等，使用草莓和柚子的冬季菜單。"
-      },
-      "price": null,
-      "startsOn": "2026-12-10",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "J.S. PANCAKE CAFE全店ほか",
-        "zh": "J.S. PANCAKE CAFE 全門市等"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002812.000011498.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "835010305df8",
-      "brandID": "b-b262cdc76122",
-      "category": "sweets",
-      "art": "croissant",
-      "name": {
-        "ja": "ガレット・デ・ロワ",
-        "zh": "國王派"
-      },
-      "summary": {
-        "ja": "新年を祝うフランスのパイ菓子。期間限定のピスタチオフランボワーズ味もあります。",
-        "zh": "慶祝新年的法式派，有期間限定的開心果覆盆子口味。"
-      },
-      "price": null,
-      "startsOn": "2026-12-26",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "BOUL’ANGE全店",
-        "zh": "BOUL’ANGE 全門市"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002847.000011498.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "433d43b9596c",
-      "brandID": "b-37a28d47ebd4",
-      "category": "popup",
-      "art": "plush",
-      "name": {
-        "ja": "BLOFFFu POP UP STORE",
-        "zh": "BLOFFFu 快閃店"
-      },
-      "summary": {
-        "ja": "ぬいぐるみと樹脂を組み合わせたおもちゃの店。きゃりーぱみゅぱみゅさんとのコラボも展示します。",
-        "zh": "結合絨毛和樹脂的玩具專賣店，也展出和卡莉怪妞的聯名款。"
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷"
-      },
-      "places": {
-        "ja": "渋谷PARCO 5F",
-        "zh": "澀谷 PARCO 5 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000882.000016101.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "023979157f10",
-      "brandID": "b-707fb232a444",
+      "id": "8b5dd40fb997",
+      "brandID": "b-cc3110c3e2e3",
       "category": "popup",
       "art": "shop",
       "name": {
-        "ja": "KUROMI'S MYSTERIOUS DEPARTMENT STORE",
-        "zh": "酷洛米神秘百貨公司"
+        "ja": "みなとみらい Christmas Market 2026",
+        "zh": "港未來聖誕市集2026",
+        "en": "Minatomirai Christmas Market 2026"
       },
       "summary": {
-        "ja": "3階建ての建物をまるごと使い、クロミのデパートを巡るイベントでした。",
-        "zh": "把整棟三層樓變成酷洛米的百貨公司。"
+        "ja": "グランモール公園に木製の露店が並び、クリスマスらしい飲食を楽しめる期間限定マーケットです。",
+        "zh": "在格蘭摩爾公園設置木屋攤位，可以品嚐聖誕風味餐飲的期間限定市集。",
+        "en": "A seasonal market with wooden huts around Grand Mall Park offering Christmas food and drinks."
       },
       "price": null,
-      "startsOn": "2026-10-19",
-      "endsOn": "2026-11-01",
+      "startsOn": "2026-11-13",
+      "endsOn": "2026-12-25",
       "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷"
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Kanagawa, Yokohama"
       },
       "places": {
-        "ja": "MEDIA DEPARTMENT TOKYO",
-        "zh": "MEDIA DEPARTMENT TOKYO"
+        "ja": "グランモール公園「美術の広場」周辺",
+        "zh": "格蘭摩爾公園「美術廣場」周邊",
+        "en": "Around Museum Plaza, Grand Mall Park"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000765.000037629.html",
-      "featured": false,
-      "event": true
+      "sourceURL": "https://ymm21-illumination.jp/",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "クリスマスの装飾を施した多数のヒュッテが並びます。",
+            "zh": "現場設有多間帶有聖誕裝飾的木屋攤位。",
+            "en": "Numerous wooden huts decorated for Christmas line the venue."
+          },
+          {
+            "ja": "クリスマスならではのフードやドリンクなどが販売されます。",
+            "zh": "販售聖誕節限定的餐點與飲品等。",
+            "en": "Christmas-style food, drinks and related items are sold."
+          },
+          {
+            "ja": "ヨコハマミライトのイルミネーションと合わせて夜の散策を楽しめます。",
+            "zh": "可以搭配橫濱未來之光燈飾一起欣賞夜景散步。",
+            "en": "It can be enjoyed together with the YOKOHAMA MIRIGHT illuminations."
+          },
+          {
+            "ja": "初日の11月13日は16:00開始で、通常は11:00〜21:30営業です。",
+            "zh": "首日11月13日從16:00開始，平常營業時間為11:00至21:30。",
+            "en": "It opens at 16:00 on November 13, and normally operates 11:00-21:30."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:00〜21:30（ラストオーダー21:00） ※11月13日のみ16:00〜21:30",
+          "zh": "11:00〜21:30（最後點餐21:00） ※11月13日僅16:00〜21:30",
+          "en": "11:00-21:30 (last order 21:00); only 16:00-21:30 on Nov. 13"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
     },
     {
-      "id": "83f5287eee97",
-      "brandID": "b-92ab818618fe",
-      "category": "popup",
-      "art": "plush",
+      "id": "df6ba290f87e",
+      "brandID": "b-5328b8bff4ac",
+      "category": "collab",
+      "art": "meal",
       "name": {
-        "ja": "Hello Kitty’s Lounge",
-        "zh": "Hello Kitty’s Lounge 體驗活動"
+        "ja": "みなとみらいクリスマスマーケット2026 DQ×FF特別コラボメニュー",
+        "zh": "港未來聖誕市集2026 DQ×FF特別聯名餐飲",
+        "en": "Minatomirai Christmas Market 2026 DQ x FF Special Menu"
       },
       "summary": {
-        "ja": "好きな音を組み合わせるなど、人とのつながりをテーマにした体験イベントでした。",
-        "zh": "以人與人的連結為主題，可以組合喜歡的聲音等。"
+        "ja": "グランモール公園のマーケットでここだけのドリンクやフードが楽しめる限定企画です。",
+        "zh": "在Grand Mall公園市集中品嚐只有這裡才有的飲品與餐點的限定企劃。",
+        "en": "Limited drinks and foods available only at the market in Grand Mall Park."
       },
       "price": null,
-      "startsOn": "2026-10-28",
-      "endsOn": "2026-11-08",
+      "startsOn": "2026-11-13",
+      "endsOn": "2026-12-25",
       "area": {
-        "ja": "東京・表参道",
-        "zh": "東京・表參道"
+        "ja": "神奈川・横浜・みなとみらい",
+        "zh": "神奈川・橫濱・港未來",
+        "en": "Kanagawa, Yokohama, Minatomirai"
       },
       "places": {
-        "ja": "表参道ヒルズ B3F スペース オー",
-        "zh": "表參道 Hills B3"
+        "ja": "グランモール公園 美術の広場周辺",
+        "zh": "GRAND MALL公園 美術廣場周邊",
+        "en": "Grand Mall Park, Art Square area"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000768.000037629.html",
-      "featured": false,
-      "event": true
+      "sourceURL": "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "DQとFFの特別コラボメニューが登場し、限定ドリンクやフードを味わえる。",
+            "zh": "推出DQ與FF特別聯名菜單，可品嚐限定飲品與餐點。",
+            "en": "Special collaboration drinks and foods are offered for this event only."
+          },
+          {
+            "ja": "マーケットは11時から21時半まで営業し、ラストオーダーは21時になる。",
+            "zh": "市集營業時間為11點至21點半，最後點餐為21點。",
+            "en": "Market hours are 11:00-21:30 with last orders at 21:00."
+          },
+          {
+            "ja": "初日のみ16時スタートとなるため、時間に注意が必要。",
+            "zh": "只有首日為16點開始，需注意時間。",
+            "en": "Note the first day opens at 16:00 only."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:00～21:30（L.O.21:00）※初日のみ16:00スタート",
+          "zh": "11:00～21:30（最後點餐21:00）※首日僅16:00開始",
+          "en": "11:00-21:30 (L.O. 21:00), first day from 16:00 only"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
     },
     {
-      "id": "714a5330b366",
-      "brandID": "b-9fadede61256",
+      "id": "96b6efe0a2a3",
+      "brandID": "b-5328b8bff4ac",
+      "category": "collab",
+      "art": "ticket",
+      "name": {
+        "ja": "DQ×FFスタンプラリー",
+        "zh": "DQ×FF集章活動",
+        "en": "DQ x FF Stamp Rally"
+      },
+      "summary": {
+        "ja": "2施設6か所を回ってスタンプを集めるとクーポンやステッカーがもらえる回遊企画です。",
+        "zh": "走訪兩棟設施共6個地點集章，可獲得優惠券與貼紙的巡遊企劃。",
+        "en": "Visit six spots across two facilities to collect stamps for a coupon and stickers."
+      },
+      "price": null,
+      "startsOn": "2026-11-11",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "神奈川・横浜・みなとみらい",
+        "zh": "神奈川・橫濱・港未來",
+        "en": "Kanagawa, Yokohama, Minatomirai"
+      },
+      "places": {
+        "ja": "ランドマークプラザ、MARK IS みなとみらい",
+        "zh": "LANDMARK PLAZA、MARK IS 港未來",
+        "en": "Landmark Plaza, MARK IS Minatomirai"
+      },
+      "sourceURL": "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "スライムとチョコボが描かれたコラボ台紙をもらって6か所のスタンプを集めて回れる。",
+            "zh": "可領取印有史萊姆與陸行鳥的聯名集章卡，走訪6個地點集章。",
+            "en": "Get a special Slime and Chocobo card and collect stamps at six locations."
+          },
+          {
+            "ja": "スタンプ3つでみなとみらいポイントアプリ200円クーポン、6つで特製ステッカーがもらえる。",
+            "zh": "集滿3個可得港未來POINT APP 200日圓優惠券，6個可得特製貼紙。",
+            "en": "Three stamps earn a 200-yen app coupon, six stamps earn special stickers."
+          },
+          {
+            "ja": "200円クーポンは1日先着1000名で、アプリのダウンロードと期間中1人1回利用の条件がある。",
+            "zh": "200日圓優惠券每日限量1000名，需下載APP且活動期間每人限領一次。",
+            "en": "Daily coupon limited to first 1,000 people, requires app download, once per person."
+          },
+          {
+            "ja": "引換はランドマークプラザ3F特設カウンターで11時から19時まで受け付ける。",
+            "zh": "兌換地點為LANDMARK PLAZA 3樓特設櫃檯，時間為11點至19點。",
+            "en": "Redeem at the Landmark Plaza 3F counter from 11:00 to 19:00."
+          },
+          {
+            "ja": "ステッカーは数に限りがあり、なくなり次第終了となる。",
+            "zh": "貼紙數量有限，送完為止。",
+            "en": "Stickers are limited and available while supplies last."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "クーポン・ステッカー引換 11:00～19:00",
+          "zh": "優惠券・貼紙兌換 11:00～19:00",
+          "en": "Coupon and sticker redemption 11:00-19:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "06de73d79a63",
+      "brandID": "b-eda9fc32ac72",
+      "category": "popup",
+      "art": "tree",
+      "name": {
+        "ja": "ヨルノヨ2026",
+        "zh": "YORUNOYO 2026 橫濱夜景燈光秀",
+        "en": "YORUNOYO 2026"
+      },
+      "summary": {
+        "ja": "横浜の臨海部全体を使い、光と音楽が連動するショーや大規模なプロジェクションマッピングが楽しめる無料の夜景イベント。",
+        "zh": "在橫濱臨海地區舉辦的免費夜景燈飾活動，可欣賞燈光音樂連動秀與大型戶外光雕投影。",
+        "en": "A free nighttime illumination across Yokohama's waterfront featuring coordinated light-and-music shows and large-scale projection mapping."
+      },
+      "price": null,
+      "startsOn": "2026-12-04",
+      "endsOn": "2026-12-30",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Kanagawa, Yokohama"
+      },
+      "places": {
+        "ja": "横浜都心臨海部（横浜港大さん橋国際客船ターミナル、山下公園ほか）",
+        "zh": "橫濱都心臨海地區（橫濱港大棧橋國際客船航站、山下公園等）",
+        "en": "Yokohama waterfront (Osanbashi Terminal, Yamashita Park and others)"
+      },
+      "sourceURL": "https://yorunoyo.yokohama",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "大さん橋",
+            "zh": "大棧橋",
+            "en": "Osanbashi Pier"
+          },
+          "lat": 35.4517,
+          "lon": 139.648
+        },
+        {
+          "name": {
+            "ja": "山下公園",
+            "zh": "山下公園",
+            "en": "Yamashita Park"
+          },
+          "lat": 35.444874,
+          "lon": 139.653641
+        }
+      ],
+      "details": {
+        "points": [
+          {
+            "ja": "街全体が光と音楽で連動する約5分間のショーを過去最多の50施設で展開する。",
+            "zh": "全市50處設施連動演出約5分鐘的燈光音樂秀，為歷年最多規模。",
+            "en": "A five-minute light-and-music show links a record 50 facilities across the city."
+          },
+          {
+            "ja": "大さん橋では屋上全体を使った参加型の屋外プロジェクションマッピングを楽しめる。",
+            "zh": "在大棧橋可體驗覆蓋整個屋頂的大型參與型戶外光雕投影。",
+            "en": "Osanbashi hosts a large participatory outdoor projection mapping across the rooftop."
+          },
+          {
+            "ja": "山下公園には高さ10メートルの光のキューブが登場し、光と音に包まれる空間を作る。",
+            "zh": "山下公園設置高10公尺的光之立方，打造被光與聲音包圍的空間。",
+            "en": "Yamashita Park features a 10-meter-tall cube of light creating an immersive sound-and-light space."
+          },
+          {
+            "ja": "帆船日本丸の船体を使った360度のマッピングや、水辺のサーチライト演出もある。",
+            "zh": "還有以帆船日本丸船身為舞台的360度投影，以及水岸探照燈演出。",
+            "en": "Other highlights include 360-degree mapping on the Nippon Maru ship and searchlight effects along the waterfront."
+          },
+          {
+            "ja": "入場は無料で、期間中は毎日17時から21時05分まで開催される。",
+            "zh": "活動免費入場，期間內每天下午5點至晚上9點05分舉行。",
+            "en": "Admission is free and the event runs daily from 5:00 PM to 9:05 PM during the period."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "17:00〜21:05（毎日開催）",
+          "zh": "17:00～21:05（每天舉辦）",
+          "en": "17:00-21:05 (held daily)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "9c8b2ed592f9",
+      "brandID": "b-2203d96199c4",
+      "category": "drink",
+      "art": "matcha",
+      "name": {
+        "ja": "大福茶",
+        "zh": "大福茶",
+        "en": "Daifuku-cha"
+      },
+      "summary": {
+        "ja": "大晦日に宿泊する客室向けに無病息災を願って用意される京都伝統の祝い茶です。",
+        "zh": "為除夕當晚住宿房客準備、祈求無病消災的京都傳統賀年茶。",
+        "en": "A traditional Kyoto New Year tea for good health, prepared for rooms on New Year's Eve."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "ザ・サウザンド京都 客室",
+        "zh": "THE THOUSAND KYOTO 客房",
+        "en": "THE THOUSAND KYOTO Guest Rooms"
+      },
+      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
+      "featured": true,
+      "event": false,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "大晦日に宿泊する全ての客室に届けられる限定のおもてなしです。",
+            "zh": "僅提供給除夕當晚入住的所有客房的限定款待。",
+            "en": "Exclusive hospitality for all rooms staying on New Year's Eve."
+          },
+          {
+            "ja": "1室につき1缶が用意され、新年の始まりに味わえます。",
+            "zh": "每間房提供一罐，可在新年之初品嚐。",
+            "en": "One can is provided per room to enjoy at the start of the new year."
+          },
+          {
+            "ja": "疫病を鎮めた伝承に由来する縁起物のお茶です。",
+            "zh": "是源自鎮壓疫病傳說的吉祥茶飲。",
+            "en": "A lucky tea rooted in a legend of quelling plague."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "20e962736546",
+      "brandID": "b-2203d96199c4",
+      "category": "drink",
+      "art": "beer",
+      "name": {
+        "ja": "振る舞い酒",
+        "zh": "新年敬酒款待",
+        "en": "New Year Sake Service"
+      },
+      "summary": {
+        "ja": "新年を祝ってソムリエ厳選の日本酒をロビーで配る元日限定の振る舞いです。",
+        "zh": "元旦當天在大廳免費提供侍酒師挑選清酒的新年祝賀活動。",
+        "en": "A New Year's Day hospitality serving sake selected by a sommelier in the lobby."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "1階 ロビー",
+        "zh": "1樓 大廳",
+        "en": "1F Lobby"
+      },
+      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "来館者の無病息災と幸せを願って日本酒が振る舞われます。",
+            "zh": "為祈願來訪者健康幸福而提供日本酒。",
+            "en": "Sake is served to wish visitors good health and happiness."
+          },
+          {
+            "ja": "ソムリエが選んだ日本酒を楽しめるのが特徴です。",
+            "zh": "特色是能品嚐到侍酒師精選的日本酒。",
+            "en": "Features sake specially selected by a sommelier."
+          },
+          {
+            "ja": "子ども向けには甘酒が用意され、誰でも無料で参加できます。",
+            "zh": "另為孩童準備甜酒釀，所有人皆可免費參加。",
+            "en": "Amazake is available for children, and participation is free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00～12:00",
+          "zh": "9:00～12:00",
+          "en": "9:00 AM - 12:00 PM"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "16986b1acdfa",
+      "brandID": "b-2203d96199c4",
+      "category": "popup",
+      "art": "mic",
+      "name": {
+        "ja": "三味線コンサート",
+        "zh": "三味線現場演奏會",
+        "en": "Shamisen Concert"
+      },
+      "summary": {
+        "ja": "ロビーの大階段で津軽三味線の生演奏を間近で楽しめる正月限定の無料コンサートです。",
+        "zh": "在飯店大廳階梯近距離欣賞津輕三味線現場演奏的新年限定免費音樂會。",
+        "en": "A free New Year concert offering live Tsugaru-shamisen performances up close in the lobby."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-02",
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "1階 ロビー大階段",
+        "zh": "1樓 大廳大階梯",
+        "en": "1F Lobby Grand Stairs"
+      },
+      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "津軽三味線奏者の寂空-JACK-氏と谷川祐司氏が演奏を担当します。",
+            "zh": "由寂空-JACK-與谷川祐司兩位津輕三味線演奏家擔綱演出。",
+            "en": "Features live performances by Tsugaru-shamisen players Jakku and Yuji Tanikawa."
+          },
+          {
+            "ja": "元日は3部制、2日は2部制で開催され、宿泊者以外も参加できます。",
+            "zh": "元旦分三場、1月2日分兩場舉行，住客以外也能參加。",
+            "en": "Three sets on New Year's Day and two sets on Jan 2, open to visitors as well as guests."
+          },
+          {
+            "ja": "観覧は無料で、ロビーの開放的な空間で楽しめます。",
+            "zh": "免費觀賞，可在大廳開闊空間欣賞。",
+            "en": "Admission is free in the open lobby space."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "1月1日 9:30～、17:00～、18:00～、1月2日 17:00～、18:00～",
+          "zh": "1月1日 9:30、17:00、18:00起，1月2日 17:00、18:00起",
+          "en": "Jan 1 from 9:30, 17:00, 18:00; Jan 2 from 17:00, 18:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "2d869dc9a7bf",
+      "brandID": "b-2203d96199c4",
+      "category": "food",
+      "art": "bento",
+      "name": {
+        "ja": "年末年始特別会席",
+        "zh": "年末年初特別會席料理",
+        "en": "Year-End Special Kaiseki"
+      },
+      "summary": {
+        "ja": "庭を望む日本料理店で新年を祝う食材を使った年末年始限定の会席です。",
+        "zh": "在可眺望庭園的日本料理店品嚐、慶祝新年的年末年初限定會席料理。",
+        "en": "A limited year-end kaiseki celebrating the New Year at the garden-view Japanese restaurant."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "2階 日本料理「KIZAHASHI」",
+        "zh": "2樓 日本料理「KIZAHASHI」",
+        "en": "2F Japanese Restaurant KIZAHASHI"
+      },
+      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ランチ2種とディナー2種があり、1日昼はお節御膳のみの提供です。",
+            "zh": "有午餐兩種與晚餐兩種，1月1日午餐僅提供御節御膳。",
+            "en": "Two lunch and two dinner options; lunch on Jan 1 is osechi set only."
+          },
+          {
+            "ja": "期間中はアラカルトの提供がなく、会席のみで営業します。",
+            "zh": "期間內不提供單點，僅提供會席料理。",
+            "en": "No a la carte during the period; kaiseki only."
+          },
+          {
+            "ja": "深緑の庭を望む落ち着いた空間で食事ができます。",
+            "zh": "可在眺望深綠庭園的寧靜空間中用餐。",
+            "en": "Dine in a tranquil space overlooking the lush garden."
+          },
+          {
+            "ja": "表示価格にはサービス料15%と消費税が含まれています。",
+            "zh": "標示價格已含15%服務費與消費稅。",
+            "en": "Prices include 15% service charge and consumption tax."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "ランチ 凛",
+              "zh": "午餐 凛",
+              "en": "Lunch Rin"
+            },
+            "price": 12000
+          },
+          {
+            "name": {
+              "ja": "ランチ 紫",
+              "zh": "午餐 紫",
+              "en": "Lunch Murasaki"
+            },
+            "price": 15000
+          },
+          {
+            "name": {
+              "ja": "ディナー 光",
+              "zh": "晚餐 光",
+              "en": "Dinner Hikari"
+            },
+            "price": 20000
+          },
+          {
+            "name": {
+              "ja": "ディナー 雅",
+              "zh": "晚餐 雅",
+              "en": "Dinner Miyabi"
+            },
+            "price": 23000
+          },
+          {
+            "name": {
+              "ja": "1月1日ランチ お節御膳",
+              "zh": "1月1日午餐 御節御膳",
+              "en": "Jan 1 Lunch Osechi Set"
+            },
+            "price": 12000
+          }
+        ],
+        "hours": {
+          "ja": "ランチ 11:30～15:30（L.O.14:30）、ディナー 17:30～21:30（L.O.20:00）",
+          "zh": "午餐 11:30～15:30（最後點餐14:30）、晚餐 17:30～21:30（最後點餐20:00）",
+          "en": "Lunch 11:30-15:30 (L.O. 14:30), Dinner 17:30-21:30 (L.O. 20:00)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "f8b42e19c73f",
+      "brandID": "b-2203d96199c4",
       "category": "popup",
       "art": "frame",
       "name": {
-        "ja": "好きにすなおに生きている展 WITH MY MELODY",
-        "zh": "美樂蒂「坦率做自己」展"
+        "ja": "千の大絵馬",
+        "zh": "千人大型繪馬",
+        "en": "Thousand O-Ema"
       },
       "summary": {
-        "ja": "マイメロディの生き方を紹介する体験型の展示。写真スポットや先行販売のグッズもあります。",
-        "zh": "介紹美樂蒂生活態度的體驗展，有拍照區和搶先販售的周邊。"
+        "ja": "大きな絵馬型タペストリーに願い事を書き込めるホテル恒例の正月企画です。",
+        "zh": "可在大型繪馬造型掛布上寫下心願的飯店例行新年企劃。",
+        "en": "An annual New Year project where visitors write wishes on a large ema-shaped tapestry."
       },
       "price": null,
-      "startsOn": "2027-01-14",
-      "endsOn": "2027-01-24",
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-03",
       "area": {
-        "ja": "東京・銀座",
-        "zh": "東京・銀座"
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
       },
       "places": {
-        "ja": "Ginza Sony Park 3F",
-        "zh": "Ginza Sony Park 3 樓"
+        "ja": "1階 アートギャラリー",
+        "zh": "1樓 藝廊",
+        "en": "1F Art Gallery"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000778.000037629.html",
+      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
       "featured": false,
-      "event": true
+      "event": true,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "来館者なら誰でも自由に願い事を書き込むことができます。",
+            "zh": "來館者皆可自由寫下心願。",
+            "en": "Anyone visiting the hotel can freely write a wish."
+          },
+          {
+            "ja": "好きな時間に参加できるため、滞在の合間に立ち寄れます。",
+            "zh": "可在喜歡的時間參加，方便在住宿空檔前往。",
+            "en": "You can join at any time during the display period."
+          },
+          {
+            "ja": "集まった願いは成就を祈って石清水八幡宮へ奉納されます。",
+            "zh": "收集到的心願將祈求實現後奉納至石清水八幡宮。",
+            "en": "Collected wishes will be dedicated to Iwashimizu Hachimangu for fulfillment."
+          },
+          {
+            "ja": "参加は無料です。",
+            "zh": "參加免費。",
+            "en": "Participation is free."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      }
     },
     {
-      "id": "367050c72e97",
-      "brandID": "b-15ee52db3507",
-      "category": "popup",
-      "art": "chocolate",
+      "id": "e1f279f97d10",
+      "brandID": "b-2203d96199c4",
+      "category": "food",
+      "art": "meal",
       "name": {
-        "ja": "SCRAMBLE VALENTINE’S DAY 2027",
-        "zh": "澀谷 Scramble Square 情人節"
+        "ja": "年末年始限定イタリアンランチ＆ディナー",
+        "zh": "年末年初限定義大利午餐與晚餐",
+        "en": "Year-End Limited Italian Lunch & Dinner"
       },
       "summary": {
-        "ja": "「自分のため」がテーマのチョコレートフェア。限定ショップも出ます。",
-        "zh": "以「買給自己」為主題的巧克力展，也有限定店。"
+        "ja": "オープンキッチンのレストランで味わう年末年始だけのランチとディナーのコースです。",
+        "zh": "在開放式廚房餐廳品嚐的 only 年末年初限定的午餐與晚餐套餐。",
+        "en": "Limited year-end lunch and dinner courses served at the open-kitchen Italian restaurant."
       },
       "price": null,
-      "startsOn": "2027-01-28",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷"
-      },
-      "places": {
-        "ja": "渋谷スクランブルスクエア",
-        "zh": "澀谷 Scramble Square"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000192.000046405.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "4b2da9d96a43",
-      "brandID": "b-400fc0404e76",
-      "category": "popup",
-      "art": "parfait",
-      "name": {
-        "ja": "Yokohama Strawberry Festival 2027",
-        "zh": "2027 橫濱草莓節"
-      },
-      "summary": {
-        "ja": "いちごのスイーツが集まる屋外イベント。会場内のいちご狩りは今回が初めてです。",
-        "zh": "草莓甜點戶外活動，今年首次能在會場採草莓。"
-      },
-      "price": null,
-      "startsOn": "2027-02-04",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "神奈川・横浜",
-        "zh": "神奈川・橫濱"
-      },
-      "places": {
-        "ja": "横浜赤レンガ倉庫 イベント広場",
-        "zh": "橫濱紅磚倉庫活動廣場"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000266.000023251.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "a99d94076498",
-      "brandID": "b-ef474988d19e",
-      "category": "popup",
-      "art": "plush",
-      "name": {
-        "ja": "MEDICOM TOY Xmas",
-        "zh": "MEDICOM TOY 聖誕快閃店"
-      },
-      "summary": {
-        "ja": "メディコム・トイが横浜に初めて出したポップアップストアです。",
-        "zh": "MEDICOM TOY 第一次在橫濱開的快閃店。"
-      },
-      "price": null,
-      "startsOn": "2026-12-01",
-      "endsOn": "2026-12-13",
-      "area": {
-        "ja": "神奈川・横浜",
-        "zh": "神奈川・橫濱"
-      },
-      "places": {
-        "ja": "横浜赤レンガ倉庫 2号館 1階",
-        "zh": "橫濱紅磚倉庫 2 號館 1 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000250.000023251.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "99ebf8cf08ca",
-      "brandID": "b-219889437d59",
-      "category": "popup",
-      "art": "gift",
-      "name": {
-        "ja": "TaKaRaBaKo POPUP SHOP",
-        "zh": "庫洛魔法使 TaKaRaBaKo 快閃店"
-      },
-      "summary": {
-        "ja": "ドレッサー型の小物入れやマグネットなどのグッズを販売。衣装の展示もあります。",
-        "zh": "販售梳妝台造型收納盒、磁鐵等周邊，也展出服裝。"
-      },
-      "price": null,
-      "startsOn": "2026-12-12",
+      "startsOn": "2026-12-30",
       "endsOn": "2027-01-04",
       "area": {
-        "ja": "神奈川・横浜",
-        "zh": "神奈川・橫濱"
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
       },
       "places": {
-        "ja": "横浜赤レンガ倉庫 2号館 1階",
-        "zh": "橫濱紅磚倉庫 2 號館 1 樓"
+        "ja": "2階 イタリア料理「SCALAE」",
+        "zh": "2樓 義大利料理「SCALAE」",
+        "en": "2F Italian Restaurant SCALAE"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000265.000023251.html",
-      "featured": true,
-      "event": true
+      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ランチ2種とディナー2種から予算や場面に合わせて選べます。",
+            "zh": "午餐兩種、晚餐兩種，可依預算與場合選擇。",
+            "en": "Choose from two lunch and two dinner courses to suit your budget and occasion."
+          },
+          {
+            "ja": "活気あるオープンキッチンの音や香りに包まれて食事ができます。",
+            "zh": "可在充滿活力的開放式廚房聲音與香氣中用餐。",
+            "en": "Dine surrounded by the sounds and aromas of the lively open kitchen."
+          },
+          {
+            "ja": "表示価格にはサービス料15%と消費税が含まれています。",
+            "zh": "標示價格已含15%服務費與消費稅。",
+            "en": "Prices include 15% service charge and consumption tax."
+          },
+          {
+            "ja": "12月22日～1月4日は休まず毎日営業します。",
+            "zh": "12月22日至1月4日期間每天營業不休息。",
+            "en": "Open daily from Dec 22 to Jan 4 with no holidays."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "ランチ Auguri",
+              "zh": "午餐 Auguri",
+              "en": "Lunch Auguri"
+            },
+            "price": 8000
+          },
+          {
+            "name": {
+              "ja": "ランチ Sorriso",
+              "zh": "午餐 Sorriso",
+              "en": "Lunch Sorriso"
+            },
+            "price": 12000
+          },
+          {
+            "name": {
+              "ja": "ディナー Speranza",
+              "zh": "晚餐 Speranza",
+              "en": "Dinner Speranza"
+            },
+            "price": 16000
+          },
+          {
+            "name": {
+              "ja": "ディナー Futuro",
+              "zh": "晚餐 Futuro",
+              "en": "Dinner Futuro"
+            },
+            "price": 20000
+          }
+        ],
+        "hours": {
+          "ja": "ランチ 11:30～15:30（L.O.14:30）、ディナー 17:30～21:30（L.O.20:30）",
+          "zh": "午餐 11:30～15:30（最後點餐14:30）、晚餐 17:30～21:30（最後點餐20:30）",
+          "en": "Lunch 11:30-15:30 (L.O. 14:30), Dinner 17:30-21:30 (L.O. 20:30)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
     },
     {
-      "id": "ddc3791c677b",
-      "brandID": "b-0a353e0d9d97",
+      "id": "898c3be4c53c",
+      "brandID": "b-2203d96199c4",
       "category": "sweets",
-      "art": "cookie",
+      "art": "cake",
       "name": {
-        "ja": "横浜赤レンガ倉庫 ポップアップストア",
-        "zh": "POP IN SAND 橫濱紅磚倉庫快閃店"
+        "ja": "5種の御重スイーツセット",
+        "zh": "五款御重甜點組",
+        "en": "5-Kind Ojubako Sweets Set"
       },
       "summary": {
-        "ja": "カラフルなサブレサンドの新ブランド。ハローキティとのコラボ品もあります。",
-        "zh": "色彩繽紛的夾心酥餅新品牌，也有 Hello Kitty 聯名款。"
+        "ja": "和風スイーツや定番ケーキ5種を重箱に詰め、好みの飲み物と楽しむ年末年始メニューです。",
+        "zh": "把和風甜點與經典蛋糕等五款裝進重箱、搭配飲品享用的年末年初甜點。",
+        "en": "A year-end set of five Japanese-style and classic mini sweets in a jubako box with drinks."
       },
       "price": null,
-      "startsOn": "2026-12-14",
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-07",
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "2階 カフェ＆バー「TEA AND BAR」",
+        "zh": "2樓 咖啡廳與酒吧「TEA AND BAR」",
+        "en": "2F Cafe & Bar TEA AND BAR"
+      },
+      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "5種のミニスイーツを重箱に詰めた見た目も華やかなセットです。",
+            "zh": "五款迷你甜點裝在重箱中，外觀華麗。",
+            "en": "Five mini sweets presented in a festive jubako box."
+          },
+          {
+            "ja": "家族やグループで分けて食べるのにも向いています。",
+            "zh": "適合家人或朋友一起分享食用。",
+            "en": "Suitable for sharing with family or friends."
+          },
+          {
+            "ja": "コーヒーや和紅茶などと合わせて新春のひとときを過ごせます。",
+            "zh": "可搭配咖啡、和紅茶等飲品度過新春時光。",
+            "en": "Enjoy with coffee, Japanese black tea and other drinks."
+          },
+          {
+            "ja": "お席の利用は2時間までで、フリーフローは2日前正午までの予約が必要です。",
+            "zh": "用餐限時2小時，暢飲方案需於兩天前中午前預約。",
+            "en": "Seating is limited to 2 hours; the free-flow plan requires booking by noon two days prior."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "5種の御重スイーツ ドリンクセット",
+              "zh": "五款御重甜點附飲料套餐",
+              "en": "Ojubako Sweets with Drink Set"
+            },
+            "price": 2800
+          },
+          {
+            "name": {
+              "ja": "5種の御重スイーツ フリーフロープラン",
+              "zh": "五款御重甜點暢飲方案",
+              "en": "Ojubako Sweets Free-Flow Plan"
+            },
+            "price": 3800
+          }
+        ],
+        "hours": {
+          "ja": "11:30～20:00（L.O.）",
+          "zh": "11:30～20:00（最後點餐）",
+          "en": "11:30 AM - 8:00 PM (L.O.)"
+        },
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      }
+    },
+    {
+      "id": "3b81081a9e7e",
+      "brandID": "b-5328b8bff4ac",
+      "category": "collab",
+      "art": "tree",
+      "name": {
+        "ja": "横浜・みなとみらい Winter Holiday 2026 ホリデーツリー＆オブジェ・トピアリー",
+        "zh": "橫濱・港未來 Winter Holiday 2026 假日聖誕樹與裝置・綠雕",
+        "en": "Minatomirai Winter Holiday 2026 Holiday Tree, Object and Topiary"
+      },
+      "summary": {
+        "ja": "ドラクエとFFのキャラクターが集まるツリーや大型オブジェ、公園の植物造形を巡って写真が楽しめる冬の展示です。",
+        "zh": "集結勇者鬥惡龍與太空戰士角色的聖誕樹、大型裝置和公園綠雕，可以邊逛邊拍照的冬季展示。",
+        "en": "A winter display with trees, large objects and park topiaries featuring characters from both series to enjoy and photograph."
+      },
+      "price": null,
+      "startsOn": "2026-11-11",
       "endsOn": "2027-01-11",
       "area": {
-        "ja": "神奈川・横浜",
-        "zh": "神奈川・橫濱"
+        "ja": "神奈川・横浜・みなとみらい",
+        "zh": "神奈川・橫濱・港未來",
+        "en": "Kanagawa, Yokohama, Minatomirai"
       },
       "places": {
-        "ja": "横浜赤レンガ倉庫 2号館 1階",
-        "zh": "橫濱紅磚倉庫 2 號館 1 樓"
+        "ja": "ランドマークプラザ1F サカタのタネ ガーデンスクエア、MARK IS みなとみらい1F グランドガレリア、グランモール公園 美術の広場ほか",
+        "zh": "LANDMARK PLAZA 1樓、MARK IS 港未來 1樓、GRAND MALL公園 美術廣場等地",
+        "en": "Landmark Plaza 1F, MARK IS Minatomirai 1F, Grand Mall Park and other venues"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000267.000023251.html",
+      "sourceURL": "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030",
       "featured": false,
-      "event": true
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "DQ×FFコラボのホリデーツリーのもとに人気キャラクターが集まり、雪と星空の森をイメージした世界が見られる。",
+            "zh": "DQ×FF聯名聖誕樹下聚集人氣角色，可以看到雪夜星空森林意象的場景。",
+            "en": "A collaborative holiday tree gathers popular characters in a snowy, starry forest-inspired setting."
+          },
+          {
+            "ja": "スライムとチョコボが出迎える宝箱モチーフの大型オブジェで、箱いっぱいのモンスターと写真が撮れる。",
+            "zh": "由史萊姆與陸行鳥迎接的寶箱造型大型裝置，裝滿怪物可以一起合照。",
+            "en": "A large treasure-chest object with Slime and Chocobo packed with monsters for photos."
+          },
+          {
+            "ja": "グランモール公園にはキングスライムとチョコボのトピアリーが登場し、夜はライトアップされる。",
+            "zh": "GRAND MALL公園展出史萊姆王與陸行鳥綠雕，夜間會點燈。",
+            "en": "King Slime and Chocobo topiaries appear in Grand Mall Park with nighttime illumination."
+          },
+          {
+            "ja": "館内各所のフォトスポットで個性豊かなキャラクターと一緒に撮影できる。",
+            "zh": "在館內各處的拍照點，可以和各具特色的角色合影。",
+            "en": "Photo spots throughout the facilities let you take pictures with various characters."
+          },
+          {
+            "ja": "12月26日以降はツリーとオブジェの装飾が変更になるため、早めの来場がおすすめ。",
+            "zh": "12月26日之後聖誕樹與裝置裝飾會更換，建議提早前往。",
+            "en": "Decorations change after December 26, so visiting earlier is recommended."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "ホリデーツリー・オブジェ点灯 7:00～24:00／トピアリー点灯 15:00～24:00",
+          "zh": "聖誕樹・裝置點燈 7:00～24:00／綠雕點燈 15:00～24:00",
+          "en": "Tree & object illumination 7:00-24:00 / Topiary illumination 15:00-24:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
     },
     {
-      "id": "d8561edaabcf",
-      "brandID": "b-0d9eeec63c08",
-      "category": "sweets",
-      "art": "donut",
+      "id": "a6c3ed7363ec",
+      "brandID": "b-443372f505dd",
+      "category": "popup",
+      "art": "badge",
       "name": {
-        "ja": "苺フェア",
-        "zh": "不二家草莓祭"
+        "ja": "文豪ストレイドッグス “出張” POP UP SHOP ～黒の時代篇～",
+        "zh": "文豪野犬「出差」快閃店 ～黑之時代篇～",
+        "en": "Bungo Stray Dogs Pop-Up Shop: Dark Era Arc"
       },
       "summary": {
-        "ja": "あまりんや淡雪など、産地にこだわった苺のケーキや生ドーナツ。順に発売されます。",
-        "zh": "用各產地草莓做的蛋糕和生甜甜圈，陸續上市。"
+        "ja": "アニメ10周年を記念した第2弾の出張ポップアップで、黒の時代をテーマにした描き下ろし・描き起こしグッズを販売します。",
+        "zh": "為紀念動畫開播十週年舉辦的第二彈出差快閃店，以黑之時代為主題販售全新繪製周邊。",
+        "en": "A second traveling pop-up shop celebrating the anime's 10th anniversary, selling new Dark Era-themed merchandise."
       },
       "price": null,
-      "startsOn": "2026-12-26",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "不二家洋菓子店（一部を除く）",
-        "zh": "不二家洋菓子店（部分除外）"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000517.000097396.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "cb4baeff1369",
-      "brandID": "b-265609f0c256",
-      "category": "sweets",
-      "art": "cookie",
-      "name": {
-        "ja": "東京ティー＆フルーツ",
-        "zh": "東京茶果餅乾"
-      },
-      "summary": {
-        "ja": "紅茶と果実を組み合わせた新しい焼き菓子。白猫のパッケージが目印です。",
-        "zh": "紅茶搭配水果的新款餅乾，包裝上有白貓。"
-      },
-      "price": null,
-      "startsOn": "2026-12-17",
-      "endsOn": null,
-      "area": {
-        "ja": "東京ほか",
-        "zh": "東京等地"
-      },
-      "places": {
-        "ja": "八重洲ショップ、エキュート渋谷店、ニューデイズ一部店舗",
-        "zh": "八重洲店、ecute 澀谷店、部分 NewDays"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001023.000006543.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "96a49285c455",
-      "brandID": "b-265609f0c256",
-      "category": "sweets",
-      "art": "parfait",
-      "name": {
-        "ja": "1月限定パフェ",
-        "zh": "資生堂 Parlour 1 月限定聖代"
-      },
-      "summary": {
-        "ja": "さぬきひめや美濃娘など、産地のちがう苺を使ったパフェやデザートです。",
-        "zh": "用讚岐姬、美濃娘等不同產地草莓做的聖代和甜點。"
-      },
-      "price": null,
-      "startsOn": "2027-01-03",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "東京・銀座",
-        "zh": "東京・銀座"
-      },
-      "places": {
-        "ja": "銀座本店 サロン・ド・カフェ",
-        "zh": "銀座本店 Salon de Café"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001028.000006543.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "2528fae9aba2",
-      "brandID": "b-2a2e21d43435",
-      "category": "food",
-      "art": "fries",
-      "name": {
-        "ja": "ドゥーム バーレル",
-        "zh": "復仇者聯盟 末日博士炸雞桶"
-      },
-      "summary": {
-        "ja": "映画「アベンジャーズ／ドゥームズデイ」とのコラボ。ライム風味の緑のソース付きでした。",
-        "zh": "《復仇者聯盟：末日》聯名炸雞桶，附綠色沾醬。"
-      },
-      "price": 1650,
-      "startsOn": "2026-11-25",
-      "endsOn": "2026-12-17",
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "全国のKFC",
-        "zh": "日本各地肯德基"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000503.000032088.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "aad9208baa4d",
-      "brandID": "b-2a2e21d43435",
-      "category": "food",
-      "art": "fries",
-      "name": {
-        "ja": "レッドホットチキン／レッドホットツイスター",
-        "zh": "肯德基紅辣炸雞、紅辣捲餅"
-      },
-      "summary": {
-        "ja": "毎年人気の辛口チキン（1個350円）と、それを巻いたツイスター（390円）です。",
-        "zh": "每年推出的辣味炸雞（1 塊 350 圓）和捲餅（390 圓）。"
-      },
-      "price": null,
-      "startsOn": "2027-01-04",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "全国のKFC（一部を除く）",
-        "zh": "日本各地肯德基（部分除外）"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000511.000032088.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "16f928c140c8",
-      "brandID": "b-f9702ce8aeb5",
-      "category": "sweets",
-      "art": "crepe",
-      "name": {
-        "ja": "Merry Bear Holiday",
-        "zh": "聖誕小熊可麗餅"
-      },
-      "summary": {
-        "ja": "チョコのマフラーを巻いたクマのクレープ。白と茶色の2種類です。",
-        "zh": "圍著巧克力圍巾的小熊可麗餅，有白色和棕色兩種。"
-      },
-      "price": null,
-      "startsOn": "2026-12-01",
-      "endsOn": "2026-12-25",
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "ジェラート ピケ カフェ全店",
-        "zh": "gelato pique cafe 全門市"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004668.000018505.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "6306cdabda0e",
-      "brandID": "b-f9702ce8aeb5",
-      "category": "sweets",
-      "art": "crepe",
-      "name": {
-        "ja": "ひつじクレープ",
-        "zh": "小羊熊可麗餅"
-      },
-      "summary": {
-        "ja": "ひつじ姿のクマをかたどったチョコジェラートのクレープ。2027年の干支にちなんでいます。",
-        "zh": "配合 2027 羊年，把巧克力冰淇淋做成穿羊裝的小熊。"
-      },
-      "price": 1390,
-      "startsOn": "2026-12-26",
+      "startsOn": "2027-01-08",
       "endsOn": "2027-01-21",
       "area": {
-        "ja": "全国",
-        "zh": "全日本"
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
       },
       "places": {
-        "ja": "ジェラート ピケ カフェ全店",
-        "zh": "gelato pique cafe 全門市"
+        "ja": "東京駅一番街 B1「いちばんプラザ」、東京キャラクターストリート オンラインプラザ",
+        "zh": "東京車站一番街B1「一番廣場」、東京角色街線上廣場",
+        "en": "Tokyo Station Ichibangai B1, Ichiban Plaza and Tokyo Character Street Online Plaza"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004722.000018505.html",
-      "featured": true,
-      "event": false
+      "sourceURL": "https://marimocraft.co.jp/event/bsd0108/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "東京駅一番街",
+            "zh": "東京車站一番街",
+            "en": "First Avenue Tokyo Station"
+          },
+          "lat": 35.681252,
+          "lon": 139.767242
+        }
+      ],
+      "details": {
+        "points": [
+          {
+            "ja": "アニメ十周年記念の第二弾で、黒の時代篇をテーマにした描き下ろし・描き起こし商品を多数用意している。",
+            "zh": "動畫十週年紀念第二彈，以黑之時代篇為主題，準備了多款全新繪製商品。",
+            "en": "The second anniversary edition themed on the Dark Era, offering many newly drawn and newly illustrated goods."
+          },
+          {
+            "ja": "1月8日～10日の各日10:00～13:00はLivePocketによる事前予約制で、抽選後に先着受付がある。",
+            "zh": "1月8日至10日每天10:00～13:00採LivePocket事前預約制，先抽選、之後再開放先到先得名額。",
+            "en": "Entry from 10:00-13:00 on Jan 8-10 requires advance reservation via LivePocket, first by lottery then first-come if slots remain."
+          },
+          {
+            "ja": "1月8日～10日の13時以降とその他の日はフリー入場予定だが、混雑時は整理券が配られる場合がある。",
+            "zh": "1月8日至10日13點之後及其他日期預計自由入場，但混雜時可能會發放整理券。",
+            "en": "Other times are planned for free entry, but numbered tickets may be distributed when crowded."
+          },
+          {
+            "ja": "税込8,800円以上の購入でアクリルスタンド1点とステッカー1点がもらえ、ホログラムステッカーはランダム配布になる。",
+            "zh": "單筆消費滿含稅8,800日圓可獲得壓克力立牌1個及貼紙1張，其中全息貼紙為隨機發放。",
+            "en": "Spend 8,800 yen or more including tax to receive one acrylic stand and one sticker; holographic stickers are random."
+          },
+          {
+            "ja": "同時期にオンラインプラザでも販売があり、一部取扱いのない商品や異なるノベルティ条件がある。",
+            "zh": "同期也有線上商城販售，但部分商品沒有上架，贈品條件也與店面不同。",
+            "en": "An online shop will also operate during the event with some items excluded and different novelty conditions."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10：00～20：30（最終日は18：00まで）",
+          "zh": "10:00～20:30（最後一天至18:00）",
+          "en": "10:00-20:30 (until 18:00 on the last day)"
+        },
+        "fee": null,
+        "reservation": true,
+        "lottery": true
+      }
     },
     {
-      "id": "0dd2c8882f7e",
-      "brandID": "b-14fdb7131ad9",
-      "category": "beauty",
-      "art": "cosmetics",
+      "id": "8fb061b13945",
+      "brandID": "b-d8cb65342e76",
+      "category": "popup",
+      "art": "tree",
       "name": {
-        "ja": "PEANUTS × Cosme Kitchen 第4弾",
-        "zh": "史努比 × Cosme Kitchen 第 4 彈"
+        "ja": "ヨコハマミライト〜みらいを照らす、光のまち〜",
+        "zh": "橫濱未來之光燈飾",
+        "en": "YOKOHAMA MIRIGHT Illumination"
       },
       "summary": {
-        "ja": "スヌーピーをあしらったヘアケアやブラシ、ポーチ、グミなど全20種です。",
-        "zh": "史努比圖案的護髮品、梳子、化妝包和軟糖等，共 20 種。"
+        "ja": "横浜駅東口からみなとみらいにかけて約1.5kmが光でつながる、市内最大級の冬のイルミネーションです。",
+        "zh": "從橫濱車站東口延伸到港未來約1.5公里，是橫濱市內最大規模的冬季燈飾活動。",
+        "en": "A city-scale winter illumination stretching about 1.5 km from Yokohama Station East Exit to the Minatomirai area."
       },
       "price": null,
-      "startsOn": "2027-01-15",
+      "startsOn": "2026-11-13",
+      "endsOn": "2027-03-31",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Kanagawa, Yokohama"
+      },
+      "places": {
+        "ja": "横浜駅東口からグランモール公園を中心としたみなとみらいエリア",
+        "zh": "從橫濱車站東口到以格蘭摩爾公園為中心的港未來地區",
+        "en": "Minatomirai area centered on Grand Mall Park from Yokohama Station East Exit"
+      },
+      "sourceURL": "https://ymm21-illumination.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "全長約1.5kmにわたり、かもめ歩道橋からぷかりさん橋まで広範囲で点灯します。",
+            "zh": "燈飾全長約1.5公里，從海鷗步道橋一路延伸到浮棧橋一帶。",
+            "en": "Lights cover about 1.5 km, from Kamome Footbridge to Pukari-san Bridge."
+          },
+          {
+            "ja": "今年で9回目の開催となる、横浜の冬を代表するイルミネーションです。",
+            "zh": "今年邁入第9屆，是代表橫濱冬季的固定活動。",
+            "en": "Now in its 9th year, it is a signature winter event for Yokohama."
+          },
+          {
+            "ja": "点灯時間は16:00〜23:00で、一部エリアでは時間が変わる場合があります。",
+            "zh": "點燈時間為16:00至23:00，部分區域時間可能有所不同。",
+            "en": "Lights are on from 16:00 to 23:00, with possible variations in some areas."
+          },
+          {
+            "ja": "賛同施設による連携イルミネーションもあり、エリアにより期間や点灯時間が異なる場合があります。",
+            "zh": "還有周邊設施配合的連動燈飾，不同區域的展期與點燈時間可能不一樣。",
+            "en": "Partner facilities add linked illuminations, and dates and hours may differ by area."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "点灯時間 16:00〜23:00 ※一部エリアは点灯時間が変更となる可能性あり",
+          "zh": "點燈時間 16:00〜23:00 ※部分區域時間可能變更",
+          "en": "Lighting hours 16:00-23:00, subject to change in some areas"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "2ca5d79f9466",
+      "brandID": "b-bac6bcb8dddf",
+      "category": "collab",
+      "art": "goods",
+      "name": {
+        "ja": "一番くじ ブルーアーカイブ vol.4",
+        "zh": "一番賞 蔚藍檔案 vol.4",
+        "en": "Ichiban Kuji Blue Archive vol.4"
+      },
+      "summary": {
+        "ja": "人気ゲームをテーマにしたハズレなしのくじで、店頭とオンラインで順次販売されます。",
+        "zh": "以人氣遊戲為主題的必中一番賞，將在實體店鋪與線上陸續開賣。",
+        "en": "A guaranteed-win lottery featuring the popular game, sold in stores and online."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
       "endsOn": null,
       "area": {
         "ja": "全国",
-        "zh": "全日本"
+        "zh": "全國",
+        "en": "Nationwide"
       },
       "places": {
-        "ja": "Cosme Kitchen、Biople、Biop の全国店舗、公式オンラインストア",
-        "zh": "Cosme Kitchen、Biople、Biop 門市和官方網路商店"
+        "ja": "一番くじ取扱店、一番くじONLINE",
+        "zh": "一番賞販售店、一番賞ONLINE",
+        "en": "Ichiban Kuji stores, Ichiban Kuji ONLINE"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004664.000018505.html",
+      "sourceURL": "https://1kuji.com",
       "featured": false,
-      "event": false
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "店頭では2026年12月26日から順次発売される。",
+            "zh": "實體店鋪從2026年12月26日起陸續開賣。",
+            "en": "In-store sales start sequentially from December 26, 2026."
+          },
+          {
+            "ja": "オンラインでは2027年1月15日17時から販売開始予定。",
+            "zh": "線上預計從2027年1月15日17點開始販售。",
+            "en": "Online sales are scheduled to start from 17:00 on January 15, 2027."
+          },
+          {
+            "ja": "ハズレなしでいずれかのオリジナルグッズが必ず当たる。",
+            "zh": "保證不會落空，一定會抽中其中一款原創周邊。",
+            "en": "Every ticket wins one of the original goods with no losing tickets."
+          },
+          {
+            "ja": "最後のくじを引くとラストワン賞が手に入る仕組み。",
+            "zh": "抽走最後一張籤還能獲得最後賞的機制。",
+            "en": "Whoever draws the last ticket also receives a special Last One prize."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
     },
     {
-      "id": "2e32aed03605",
-      "brandID": "b-343dfe7ba456",
-      "category": "beauty",
-      "art": "valentine",
+      "id": "f2a76c2b7a49",
+      "brandID": "b-74ab30c3d85e",
+      "category": "collab",
+      "art": "goods",
       "name": {
-        "ja": "バレンタイン コレクション 2027",
-        "zh": "SNIDEL BEAUTY 2027 情人節彩妝"
+        "ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
+        "zh": "一番賞 哈利波特 ～Welcome to Hogwarts～",
+        "en": "Ichiban Kuji Harry Potter ~Welcome to Hogwarts~"
       },
       "summary": {
-        "ja": "毎年テーマが変わるバレンタインの限定コスメ。予約は1月6日に始まります。",
-        "zh": "每年換主題的情人節限定彩妝，1/6 開始預購。"
-      },
-      "price": null,
-      "startsOn": "2027-01-20",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "スナイデル ビューティ全店、公式オンラインストアほか",
-        "zh": "SNIDEL BEAUTY 全門市、官方網路商店等"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004693.000018505.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "e5d61d2aa3cc",
-      "brandID": "b-c9a5f3044e63",
-      "category": "beauty",
-      "art": "skincare",
-      "name": {
-        "ja": "ボディバター HP",
-        "zh": "大麻籽油身體滋潤霜"
-      },
-      "summary": {
-        "ja": "ヘンプ（麻の種）のオイルを使った、冬だけの高保湿ボディバターです。",
-        "zh": "用大麻籽油製作的冬季限定高保濕身體霜。"
-      },
-      "price": null,
-      "startsOn": "2027-01-07",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "取扱店は公式サイトで確認",
-        "zh": "販售門市請看官網"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000232.000019887.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "a1f3db449121",
-      "brandID": "b-4b40e3910efd",
-      "category": "beauty",
-      "art": "matcha",
-      "name": {
-        "ja": "ミルクミスト マッチャ",
-        "zh": "抹茶保濕噴霧"
-      },
-      "summary": {
-        "ja": "チェジュ島の抹茶を使った、抹茶ラテのような香りのミスト化粧水です。",
-        "zh": "用濟州島抹茶製作，帶有抹茶拿鐵香味的噴霧化妝水。"
-      },
-      "price": 1760,
-      "startsOn": "2027-01-01",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "取扱店は公式サイトで確認",
-        "zh": "販售門市請看官網"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000225.000031376.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "8f7ad92ebe0f",
-      "brandID": "b-7f79fb67c581",
-      "category": "beauty",
-      "art": "gift",
-      "name": {
-        "ja": "スウィート アトリエ オブ ドリームズ",
-        "zh": "Dior 夢幻甜點工坊"
-      },
-      "summary": {
-        "ja": "お菓子の世界をイメージした入場無料のイベント。限定色のリップもあります。予約優先です。",
-        "zh": "以甜點世界為主題的免費活動，有限定色唇彩，預約者優先入場。"
-      },
-      "price": null,
-      "startsOn": "2026-12-11",
-      "endsOn": "2026-12-27",
-      "area": {
-        "ja": "東京・表参道",
-        "zh": "東京・表參道"
-      },
-      "places": {
-        "ja": "表参道ヒルズ 本館 B3 スペース オー",
-        "zh": "表參道 Hills 本館 B3"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000672.000014810.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "30b2215558d6",
-      "brandID": "b-7f79fb67c581",
-      "category": "beauty",
-      "art": "cosmetics",
-      "name": {
-        "ja": "スプリング コレクション 2027〈レモン ブルーム〉",
-        "zh": "2027 春妝系列〈Lemon Bloom〉"
-      },
-      "summary": {
-        "ja": "イエローを主役にした春のメイク。リップやチーク、アイカラーが数量限定で並びます。",
-        "zh": "以黃色為主角的春妝，有唇彩、腮紅和眼影，數量限定。"
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "全国のディオール ビューティー取扱店",
-        "zh": "日本各地 Dior 美妝櫃點"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000681.000014810.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "1b2ab993d0f4",
-      "brandID": "b-242dbeed104b",
-      "category": "beauty",
-      "art": "sakura",
-      "name": {
-        "ja": "チェリーブロッサム&アフタヌーンティーブレンド",
-        "zh": "櫻花下午茶香氛系列"
-      },
-      "summary": {
-        "ja": "Afternoon Tea LIVINGとのコラボ。桜と紅茶の香りの限定品が再び発売されます。",
-        "zh": "和 Afternoon Tea LIVING 聯名的櫻花紅茶香氛，再次限定販售。"
-      },
-      "price": null,
-      "startsOn": "2027-01-15",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "フローラノーティス ジルスチュアート全店ほか",
-        "zh": "Flora Notis JILL STUART 全門市等"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000139.000047340.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "60e206d352d9",
-      "brandID": "b-dc4071f4d337",
-      "category": "beauty",
-      "art": "skincare",
-      "name": {
-        "ja": "B.A ライト セレクター スペシャルボックス LM",
-        "zh": "POLA B.A 防曬組合"
-      },
-      "summary": {
-        "ja": "日中用の紫外線ケアに、ローションとミルクのミニサイズが付いた数量限定セットです。",
-        "zh": "日間防曬品搭配化妝水和乳液小樣的數量限定組合。"
-      },
-      "price": 12100,
-      "startsOn": "2027-03-01",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "ポーラ ザ ビューティー、百貨店、公式オンラインストアほか",
-        "zh": "POLA THE BEAUTY、百貨、官方網路商店等"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000768.000036737.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "461df812d506",
-      "brandID": "b-e98d56057d11",
-      "category": "beauty",
-      "art": "skincare",
-      "name": {
-        "ja": "スペシャルジェルクリーム EX（ブライトニングケア）",
-        "zh": "水之印美白保養凝霜（新版）"
-      },
-      "summary": {
-        "ja": "1品で何役もこなす美白ケア用のジェルクリームが新しくなります。",
-        "zh": "一罐多用的美白保養凝霜，改版上市。"
-      },
-      "price": null,
-      "startsOn": "2027-02-21",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "ドラッグストア、化粧品専門店、資生堂オンラインストアほか",
-        "zh": "藥妝店、化妝品專賣店、資生堂網路商店等"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003264.000005794.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "ad1387a0a1d3",
-      "brandID": "b-84d20ba3c3e2",
-      "category": "beauty",
-      "art": "cosmetics",
-      "name": {
-        "ja": "ル・レオスールデクラ 限定パッケージ",
-        "zh": "肌膚之鑰打亮蜜粉限定版"
-      },
-      "summary": {
-        "ja": "アーティストのステファン・キエルさんが、愛の音楽をテーマに描いた限定デザインです。",
-        "zh": "由藝術家 Stéphane Kiehl 以「愛的音樂」為主題設計的限定包裝。"
-      },
-      "price": 9350,
-      "startsOn": "2027-01-21",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "クレ・ド・ポー ボーテの取扱店",
-        "zh": "肌膚之鑰販售門市"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003267.000005794.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "7c53cf00a15f",
-      "brandID": "b-c06919ad159b",
-      "category": "beauty",
-      "art": "perfume",
-      "name": {
-        "ja": "オールオブミー フローラル オードパルファム",
-        "zh": "ALL OF ME 花香淡香精"
-      },
-      "summary": {
-        "ja": "フローラルとムスクを合わせた、「オールオブミー」シリーズの数量限定の香水です。",
-        "zh": "ALL OF ME 系列的花香麝香調香水，數量限定。"
-      },
-      "price": null,
-      "startsOn": "2027-01-20",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "SHISEIDO THE STORE、資生堂オンラインストア、取扱百貨店ほか",
-        "zh": "SHISEIDO THE STORE、資生堂網路商店、部分百貨等"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003271.000005794.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "1617093a4235",
-      "brandID": "b-05ac2f404731",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "SORIN LIMITED CONCEPT STORE",
-        "zh": "SORIN 原宿快閃店"
-      },
-      "summary": {
-        "ja": "ラフォーレ原宿への初出店。アウターや冬の新作が並びました。",
-        "zh": "首次在 Laforet 原宿開店，展售外套和冬季新品。"
-      },
-      "price": null,
-      "startsOn": "2026-11-27",
-      "endsOn": "2026-12-07",
-      "area": {
-        "ja": "東京・原宿",
-        "zh": "東京・原宿"
-      },
-      "places": {
-        "ja": "ラフォーレ原宿 1階",
-        "zh": "Laforet 原宿 1 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004612.000018505.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "ad23278d534d",
-      "brandID": "b-308155567ca5",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "FURFUR 20周年 POP UP STORE",
-        "zh": "FURFUR 20 週年快閃店"
-      },
-      "summary": {
-        "ja": "ブランド20周年の記念ショップ。チャームのカスタムイベントもありました。",
-        "zh": "品牌 20 週年紀念店，還能自製吊飾。"
-      },
-      "price": null,
-      "startsOn": "2026-12-02",
-      "endsOn": "2026-12-11",
-      "area": {
-        "ja": "東京・新宿",
-        "zh": "東京・新宿"
-      },
-      "places": {
-        "ja": "ルミネ新宿 ルミネ2 2階",
-        "zh": "LUMINE 新宿 LUMINE 2 的 2 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000004665.000018505.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "66abd2211856",
-      "brandID": "b-032b33cf8036",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "CALMER POP UP STORE",
-        "zh": "CALMER 快閃店"
-      },
-      "summary": {
-        "ja": "コートやニットなど、冬の服をそろえた単独ポップアップです。",
-        "zh": "展售大衣、針織等冬裝的快閃店。"
-      },
-      "price": null,
-      "startsOn": "2026-12-10",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・二子玉川",
-        "zh": "東京・二子玉川"
-      },
-      "places": {
-        "ja": "二子玉川ライズ タウンフロント 1F",
-        "zh": "二子玉川 RISE 1 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002818.000011498.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "bc88f5fb4fda",
-      "brandID": "b-13341ed6341b",
-      "category": "fashion",
-      "art": "tshirt",
-      "name": {
-        "ja": "NEW ERA × JOURNAL STANDARD 別注キャップ",
-        "zh": "NEW ERA × JOURNAL STANDARD 限定棒球帽"
-      },
-      "summary": {
-        "ja": "イタリアの毛織物メーカーなどの生地で仕立てた、別注の9FORTYキャップです。",
-        "zh": "用義大利布料製作的特別訂製 9FORTY 棒球帽。"
+        "ja": "ホグワーツの世界観を楽しめるハズレなしのくじが店頭で発売されます。",
+        "zh": "能享受霍格華茲世界觀的必中一番賞將在實體店鋪開賣。",
+        "en": "A guaranteed-win lottery inspired by the world of Hogwarts, sold in stores."
       },
       "price": null,
       "startsOn": "2026-12-25",
       "endsOn": null,
       "area": {
         "ja": "全国",
-        "zh": "全日本"
+        "zh": "全國",
+        "en": "Nationwide"
       },
       "places": {
-        "ja": "JOURNAL STANDARD各店ほか",
-        "zh": "JOURNAL STANDARD 門市等"
+        "ja": "一番くじ取扱店",
+        "zh": "一番賞販售店",
+        "en": "Ichiban Kuji stores"
       },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002862.000011498.html",
+      "sourceURL": "https://1kuji.com",
       "featured": false,
-      "event": false
-    },
-    {
-      "id": "a189a2253d37",
-      "brandID": "b-1e7acc9fd470",
-      "category": "fashion",
-      "art": "tshirt",
-      "name": {
-        "ja": "HELLO KITTY × PEACH JOHN 第2弾",
-        "zh": "Hello Kitty × PEACH JOHN 第 2 彈"
-      },
-      "summary": {
-        "ja": "日焼けしたギャル風のハローキティを使った、下着やルームウェアの数量限定品です。",
-        "zh": "以日曬辣妹風 Hello Kitty 設計的內衣和居家服，數量限定。"
-      },
-      "price": null,
-      "startsOn": "2026-11-11",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "公式通販サイト、全国の店舗（一部を除く）",
-        "zh": "官方網路商店、日本各門市（部分除外）"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000816.000009170.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "67ba2eac8092",
-      "brandID": "b-1e7acc9fd470",
-      "category": "fashion",
-      "art": "kagamimochi",
-      "name": {
-        "ja": "福ブラ",
-        "zh": "開運福氣內衣"
-      },
-      "summary": {
-        "ja": "鶴と亀、招き猫、七福神をデザインしたブラとショーツ。ゆずの香りのスプレーもあります。",
-        "zh": "以鶴龜、招財貓、七福神設計的內衣褲，還有柚子香味噴霧。"
-      },
-      "price": null,
-      "startsOn": "2026-12-23",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "公式通販サイトほか",
-        "zh": "官方網路商店等"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000823.000009170.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "f088bf7d12d9",
-      "brandID": "b-9892c8598a22",
-      "category": "fashion",
-      "art": "tshirt",
-      "name": {
-        "ja": "新年のスペシャルコレクション",
-        "zh": "Ron Herman 新年特別系列"
-      },
-      "summary": {
-        "ja": "さまざまなブランドとのコラボ服や小物です。1月1日から順に発売され、一部は1月9日からです。",
-        "zh": "和多個品牌聯名的服裝和配件，1/1 起陸續發售，部分商品 1/9 開賣。"
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "ロンハーマン各店、オンラインストア",
-        "zh": "Ron Herman 門市、網路商店"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000449.000140499.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "338e41cfc9b2",
-      "brandID": "b-d5f42b181174",
-      "category": "fashion",
-      "art": "gift",
-      "name": {
-        "ja": "PEAR QUILT",
-        "zh": "PEAR QUILT 洋梨菱格皮夾"
-      },
-      "summary": {
-        "ja": "洋梨から着想したキルトレザーの財布シリーズ。全5型です。",
-        "zh": "以洋梨為靈感的絎縫皮革皮夾，共 5 款。"
-      },
-      "price": null,
-      "startsOn": "2026-12-19",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "ポーターの取扱店",
-        "zh": "PORTER 販售門市"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000090.000054486.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "93bdd4251fc7",
-      "brandID": "b-d5f42b181174",
-      "category": "fashion",
-      "art": "handbag",
-      "name": {
-        "ja": "Pokemon × POTR",
-        "zh": "寶可夢 × POTR 聯名包"
-      },
-      "summary": {
-        "ja": "ピカチュウとメタモンをデザインに取り入れたバッグ5型と、チャームやTシャツです。",
-        "zh": "以皮卡丘和百變怪設計的 5 款包包，另有吊飾和 T 恤。"
-      },
-      "price": null,
-      "startsOn": "2026-12-23",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "国内のPORTER STORE、POTR STORE",
-        "zh": "日本的 PORTER STORE、POTR STORE"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000089.000054486.html",
-      "featured": false,
-      "event": false
-    },
-    {
-      "id": "a8d914bb813e",
-      "brandID": "b-01fc329e7ca3",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "ブルガリ ホリデー ポップアップ",
-        "zh": "寶格麗佳節快閃店"
-      },
-      "summary": {
-        "ja": "ジュエリーや時計のほか、先行発売や期間限定の品も並びます。",
-        "zh": "展售珠寶和手錶，也有搶先發售和期間限定的款式。"
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2026-12-25",
-      "area": {
-        "ja": "大阪・梅田",
-        "zh": "大阪・梅田"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 1階 コトコトステージ11",
-        "zh": "阪急梅田本店 1 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001909.000005631.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "1dd48ac1597b",
-      "brandID": "b-bd9352f819d9",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "ホリデーポップアップ",
-        "zh": "AMI PARIS 佳節快閃店"
-      },
-      "summary": {
-        "ja": "ギフトボックスを積んだツリーが目印。冬のコレクション「Ami d’Hiver」を販売します。",
-        "zh": "有禮物盒堆成的聖誕樹，販售冬季系列「Ami d’Hiver」。"
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "大阪・梅田",
-        "zh": "大阪・梅田"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 3階 コトコトステージ31",
-        "zh": "阪急梅田本店 3 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000064.000087547.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "845c2ab1221e",
-      "brandID": "b-c63c8ec7f6e2",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "ホリデー ポップアップ「A PLACE TO SPARKLE」",
-        "zh": "Coach 佳節快閃店「A PLACE TO SPARKLE」"
-      },
-      "summary": {
-        "ja": "ニューヨークの冬をイメージした会場に、「タビー」の新作バッグやギフトが並びます。",
-        "zh": "以紐約冬天為主題，展售 Tabby 新款包包和禮物。"
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2026-12-27",
-      "area": {
-        "ja": "大阪・梅田",
-        "zh": "大阪・梅田"
-      },
-      "places": {
-        "ja": "グラングリーン大阪 うめきた公園 サウスパーク",
-        "zh": "GRAND GREEN OSAKA 梅北公園"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000337.000027522.html",
-      "featured": true,
-      "event": true
-    },
-    {
-      "id": "fe89a6968055",
-      "brandID": "b-72e2e772f7d5",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "トレンチコート ポップアップ",
-        "zh": "Burberry 風衣快閃店"
-      },
-      "summary": {
-        "ja": "巨大なトレンチコートの袖をかたどった展示で、ブランドの定番コートを紹介しました。",
-        "zh": "用巨大的風衣袖子裝置，介紹品牌的經典風衣。"
-      },
-      "price": null,
-      "startsOn": "2026-12-09",
-      "endsOn": "2026-12-15",
-      "area": {
-        "ja": "大阪・梅田",
-        "zh": "大阪・梅田"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 1階 コトコトステージ11",
-        "zh": "阪急梅田本店 1 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000635.000002612.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "2ba20b6ff6d0",
-      "brandID": "b-18b53c4f2af7",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "プラダ ポップアップ（新宿・銀座）",
-        "zh": "Prada 快閃店（新宿、銀座）"
-      },
-      "summary": {
-        "ja": "ブルーの空間に服やバッグが並びます。伊勢丹新宿店の本館は12/25、メンズ館は12/30に終わります。",
-        "zh": "藍色空間裡展售服裝和包包。伊勢丹新宿店本館到 12/25，男士館到 12/30。"
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2027-01-05",
-      "area": {
-        "ja": "東京・新宿、銀座",
-        "zh": "東京・新宿、銀座"
-      },
-      "places": {
-        "ja": "伊勢丹新宿店 本館・メンズ館、銀座三越",
-        "zh": "伊勢丹新宿店本館和男士館、銀座三越"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000025.000194421.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "6443e01747e6",
-      "brandID": "b-dfa0da1116d7",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "伊勢丹新宿店 ポップアップ",
-        "zh": "Dior 伊勢丹新宿快閃店"
-      },
-      "summary": {
-        "ja": "ジョナサン・アンダーソンによる初のクルーズ コレクションを紹介するポップアップです。",
-        "zh": "展出 Jonathan Anderson 為 Dior 設計的第一個早春度假系列。"
-      },
-      "price": null,
-      "startsOn": "2027-01-10",
-      "endsOn": "2027-01-19",
-      "area": {
-        "ja": "東京・新宿",
-        "zh": "東京・新宿"
-      },
-      "places": {
-        "ja": "伊勢丹新宿店 ザ・ステージ",
-        "zh": "伊勢丹新宿店 The Stage"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000003258.000008795.html",
-      "featured": true,
-      "event": true
-    },
-    {
-      "id": "cd9d2f38293f",
-      "brandID": "b-e2c55692585c",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "2026 ホリデー・インスタレーション in 渋谷",
-        "zh": "2026 澀谷佳節限定店"
-      },
-      "summary": {
-        "ja": "渋谷メンズ店の年末限定の装飾です。限定品と先行発売品が並び、ウィメンズも初登場します。",
-        "zh": "澀谷男裝店的年末限定布置，有限定和搶先發售的商品，也首次賣女裝。"
-      },
-      "price": null,
-      "startsOn": "2026-11-07",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷"
-      },
-      "places": {
-        "ja": "ルイ・ヴィトン 渋谷メンズ店",
-        "zh": "路易威登澀谷男裝店"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002702.000060591.html",
-      "featured": false,
-      "event": true
-    },
-    {
-      "id": "a7b27e2eef07",
-      "brandID": "b-e2c55692585c",
-      "category": "fashion",
-      "art": "handbag",
-      "name": {
-        "ja": "キース・へリング コレクション",
-        "zh": "凱斯・哈林系列"
-      },
-      "summary": {
-        "ja": "アーティスト、キース・ヘリングの作品をバッグや服、靴、香水に取り入れた新作です。",
-        "zh": "把藝術家凱斯・哈林的作品放進包包、服裝、鞋子和香水的新系列。"
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全日本"
-      },
-      "places": {
-        "ja": "ルイ・ヴィトン ストア",
-        "zh": "路易威登門市"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000002729.000060591.html",
-      "featured": true,
-      "event": false
-    },
-    {
-      "id": "9725587b7421",
-      "brandID": "b-a245e4411c53",
-      "category": "collab",
-      "art": "crane",
-      "name": {
-        "ja": "LDH × GiGO「CATCH THE PERFECT YEAR」",
-        "zh": "LDH × GiGO 聯名活動「CATCH THE PERFECT YEAR」"
-      },
-      "summary": {
-        "ja": "LDHのライブをテーマにしたクレーンゲーム7台が登場。景品はライブグッズで、なくなり次第終了です。",
-        "zh": "店內有 7 台以 LDH 演唱會為主題的夾娃娃機，獎品是演唱會周邊，送完為止。"
-      },
-      "price": null,
-      "startsOn": "2026-12-26",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・池袋",
-        "zh": "東京・池袋"
-      },
-      "places": {
-        "ja": "GiGO総本店",
-        "zh": "GiGO 總本店"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000001250.000034930.html",
-      "featured": true,
-      "event": null
-    },
-    {
-      "id": "807c1e74910f",
-      "brandID": "b-0d5cc8d20c1a",
-      "category": "popup",
-      "art": null,
-      "name": {
-        "ja": "CITY HUNTER POP UP STORE -Midnight Rendezvous- in 新宿",
-        "zh": "《城市獵人》新宿快閃店"
-      },
-      "summary": {
-        "ja": "イベント限定デザインの新作グッズが並びます。入場無料。1月1日と2日は休館です。",
-        "zh": "販售活動限定設計的新周邊，免費入場。1 月 1 日和 2 日休館。"
-      },
-      "price": null,
-      "startsOn": "2026-12-28",
-      "endsOn": "2027-01-12",
-      "area": {
-        "ja": "東京・新宿",
-        "zh": "東京・新宿"
-      },
-      "places": {
-        "ja": "ハンズ新宿店 5階",
-        "zh": "HANDS 新宿店 5 樓"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000718.000073415.html",
-      "featured": true,
-      "event": null
-    },
-    {
-      "id": "cefbe9ac1e45",
-      "brandID": "b-0d9eeec63c08",
-      "category": "sweets",
-      "art": null,
-      "name": {
-        "ja": "マイスウィートピアノのふわふわケーキ",
-        "zh": "三麗鷗甜心鋼琴蓬蓬蛋糕"
-      },
-      "summary": {
-        "ja": "ミルキー味と苺味の2色ムースのドームケーキ。ペーパープレートとステッカー付き。取り扱いのない店舗もあります。",
-        "zh": "牛奶糖口味和草莓口味的雙色慕斯蛋糕，附紙盤和貼紙。部分店鋪沒有販售。"
-      },
-      "price": 658,
-      "startsOn": "2027-01-01",
-      "endsOn": null,
-      "area": {
-        "ja": "取扱店舗",
-        "zh": "販售店鋪"
-      },
-      "places": {
-        "ja": "不二家洋菓子店、一部の不二家レストラン",
-        "zh": "不二家洋菓子店、部分不二家餐廳"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000521.000097396.html",
-      "featured": true,
-      "event": null
-    },
-    {
-      "id": "0494fe507bbc",
-      "brandID": "b-7297ba301eba",
-      "category": "popup",
-      "art": "valentine",
-      "name": {
-        "ja": "ちいかわパーク バレンタインイベント",
-        "zh": "吉伊卡哇樂園 情人節活動"
-      },
-      "summary": {
-        "ja": "限定衣装のちいかわたちに会えるほか、数量限定グッズも登場。入場料は大人3,500円です。",
-        "zh": "可以見到穿限定服裝的吉伊卡哇角色，也有限量商品。入場費成人 3,500 日圓。"
-      },
-      "price": null,
-      "startsOn": "2027-01-14",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "東京・池袋",
-        "zh": "東京・池袋"
-      },
-      "places": {
-        "ja": "ちいかわパーク（サンシャインシティ アネックス）",
-        "zh": "吉伊卡哇樂園（Sunshine City Annex）"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000150.000074811.html",
-      "featured": true,
-      "event": null
-    },
-    {
-      "id": "9ff4472977e8",
-      "brandID": "b-ae8297bb9f17",
-      "category": "sweets",
-      "art": "daifuku",
-      "name": {
-        "ja": "お亀堂 いちごフェア",
-        "zh": "龜堂 草莓祭"
-      },
-      "summary": {
-        "ja": "小粒いちごをたっぷり包んだ「ごろごろ爆弾大福」（780円）などが登場。売り切れ次第終了です。",
-        "zh": "推出包滿小顆草莓的「炸彈大福」（780 日圓）等商品，售完為止。"
-      },
-      "price": null,
-      "startsOn": "2027-01-15",
-      "endsOn": "2027-01-24",
-      "area": {
-        "ja": "愛知県",
-        "zh": "愛知縣"
-      },
-      "places": {
-        "ja": "お亀堂 直営6店舗",
-        "zh": "龜堂 6 間直營店"
-      },
-      "sourceURL": "https://prtimes.jp/main/html/rd/p/000000324.000074986.html",
-      "featured": true,
-      "event": null
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "details": {
+        "points": [
+          {
+            "ja": "店頭では2026年12月25日から順次発売される。",
+            "zh": "實體店鋪從2026年12月25日起陸續開賣。",
+            "en": "In-store sales start sequentially from December 25, 2026."
+          },
+          {
+            "ja": "ホグワーツをテーマにしたオリジナルグッズが当たる。",
+            "zh": "有機會抽中霍格華茲主題的原創周邊。",
+            "en": "You can win original goods themed around Hogwarts."
+          },
+          {
+            "ja": "ハズレなしで必ずいずれかの賞品が手に入る。",
+            "zh": "不會落空，一定能帶回其中一個獎項。",
+            "en": "Every draw guarantees one of the prizes."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
     }
   ]
 }
