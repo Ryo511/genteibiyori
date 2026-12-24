@@ -116,7 +116,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "グランモール公園",
+            "zh": "グランモール公園",
+            "en": "Grand Mall Park"
+          },
+          "lat": 35.457167,
+          "lon": 139.631167
+        }
+      ],
       "details": {
         "points": [
           {
@@ -185,7 +195,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "グランモール公園",
+            "zh": "グランモール公園",
+            "en": "Grand Mall Park"
+          },
+          "lat": 35.457167,
+          "lon": 139.631167
+        }
+      ],
       "details": {
         "points": [
           {
@@ -249,7 +269,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "MARK IS みなとみらい",
+            "zh": "MARK IS みなとみらい",
+            "en": "MARK IS Minato Mirai"
+          },
+          "lat": 35.457528,
+          "lon": 139.63175
+        }
+      ],
       "details": {
         "points": [
           {
@@ -420,7 +450,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ザ・サウザンド京都",
+            "zh": "THE THOUSAND KYOTO",
+            "en": "THE THOUSAND KYOTO"
+          },
+          "lat": 34.986465,
+          "lon": 135.761749
+        }
+      ],
       "details": {
         "points": [
           {
@@ -470,9 +510,9 @@
         "en": "Kyoto"
       },
       "places": {
-        "ja": "1階 ロビー",
-        "zh": "1樓 大廳",
-        "en": "1F Lobby"
+        "ja": "ザ・サウザンド京都 1階 ロビー",
+        "zh": "THE THOUSAND KYOTO 1樓 大廳",
+        "en": "THE THOUSAND KYOTO 1F Lobby"
       },
       "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
       "featured": false,
@@ -480,7 +520,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ザ・サウザンド京都",
+            "zh": "THE THOUSAND KYOTO",
+            "en": "THE THOUSAND KYOTO"
+          },
+          "lat": 34.986465,
+          "lon": 135.761749
+        }
+      ],
       "details": {
         "points": [
           {
@@ -538,9 +588,9 @@
         "en": "Kyoto"
       },
       "places": {
-        "ja": "1階 ロビー大階段",
-        "zh": "1樓 大廳大階梯",
-        "en": "1F Lobby Grand Stairs"
+        "ja": "ザ・サウザンド京都 1階 ロビー大階段",
+        "zh": "THE THOUSAND KYOTO 1樓 大廳大階梯",
+        "en": "THE THOUSAND KYOTO 1F Lobby Grand Stairs"
       },
       "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
       "featured": false,
@@ -548,7 +598,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ザ・サウザンド京都",
+            "zh": "THE THOUSAND KYOTO",
+            "en": "THE THOUSAND KYOTO"
+          },
+          "lat": 34.986465,
+          "lon": 135.761749
+        }
+      ],
       "details": {
         "points": [
           {
@@ -606,9 +666,9 @@
         "en": "Kyoto"
       },
       "places": {
-        "ja": "2階 日本料理「KIZAHASHI」",
-        "zh": "2樓 日本料理「KIZAHASHI」",
-        "en": "2F Japanese Restaurant KIZAHASHI"
+        "ja": "ザ・サウザンド京都 2階 日本料理「KIZAHASHI」",
+        "zh": "THE THOUSAND KYOTO 2樓 日本料理「KIZAHASHI」",
+        "en": "THE THOUSAND KYOTO 2F Japanese Restaurant KIZAHASHI"
       },
       "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
       "featured": false,
@@ -616,7 +676,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ザ・サウザンド京都",
+            "zh": "THE THOUSAND KYOTO",
+            "en": "THE THOUSAND KYOTO"
+          },
+          "lat": 34.986465,
+          "lon": 135.761749
+        }
+      ],
       "details": {
         "points": [
           {
@@ -716,9 +786,9 @@
         "en": "Kyoto"
       },
       "places": {
-        "ja": "1階 アートギャラリー",
-        "zh": "1樓 藝廊",
-        "en": "1F Art Gallery"
+        "ja": "ザ・サウザンド京都 1階 アートギャラリー",
+        "zh": "THE THOUSAND KYOTO 1樓 藝廊",
+        "en": "THE THOUSAND KYOTO 1F Art Gallery"
       },
       "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
       "featured": false,
@@ -726,7 +796,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ザ・サウザンド京都",
+            "zh": "THE THOUSAND KYOTO",
+            "en": "THE THOUSAND KYOTO"
+          },
+          "lat": 34.986465,
+          "lon": 135.761749
+        }
+      ],
       "details": {
         "points": [
           {
@@ -785,9 +865,9 @@
         "en": "Kyoto"
       },
       "places": {
-        "ja": "2階 イタリア料理「SCALAE」",
-        "zh": "2樓 義大利料理「SCALAE」",
-        "en": "2F Italian Restaurant SCALAE"
+        "ja": "ザ・サウザンド京都 2階 イタリア料理「SCALAE」",
+        "zh": "THE THOUSAND KYOTO 2樓 義大利料理「SCALAE」",
+        "en": "THE THOUSAND KYOTO 2F Italian Restaurant SCALAE"
       },
       "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
       "featured": false,
@@ -795,7 +875,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ザ・サウザンド京都",
+            "zh": "THE THOUSAND KYOTO",
+            "en": "THE THOUSAND KYOTO"
+          },
+          "lat": 34.986465,
+          "lon": 135.761749
+        }
+      ],
       "details": {
         "points": [
           {
@@ -887,9 +977,9 @@
         "en": "Kyoto"
       },
       "places": {
-        "ja": "2階 カフェ＆バー「TEA AND BAR」",
-        "zh": "2樓 咖啡廳與酒吧「TEA AND BAR」",
-        "en": "2F Cafe & Bar TEA AND BAR"
+        "ja": "ザ・サウザンド京都 2階 カフェ＆バー「TEA AND BAR」",
+        "zh": "THE THOUSAND KYOTO 2樓 咖啡廳與酒吧「TEA AND BAR」",
+        "en": "THE THOUSAND KYOTO 2F Cafe & Bar TEA AND BAR"
       },
       "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
       "featured": false,
@@ -897,7 +987,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ザ・サウザンド京都",
+            "zh": "THE THOUSAND KYOTO",
+            "en": "THE THOUSAND KYOTO"
+          },
+          "lat": 34.986465,
+          "lon": 135.761749
+        }
+      ],
       "details": {
         "points": [
           {
@@ -983,7 +1083,26 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "MARK IS みなとみらい",
+            "zh": "MARK IS みなとみらい",
+            "en": "MARK IS Minato Mirai"
+          },
+          "lat": 35.457528,
+          "lon": 139.63175
+        },
+        {
+          "name": {
+            "ja": "グランモール公園",
+            "zh": "グランモール公園",
+            "en": "Grand Mall Park"
+          },
+          "lat": 35.457167,
+          "lon": 139.631167
+        }
+      ],
       "details": {
         "points": [
           {
