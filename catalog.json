@@ -319,6 +319,16 @@
         "en": "Film"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-6f74be2cc5af",
+      "name": "Muse",
+      "about": {
+        "ja": "MetaのAIエージェント",
+        "zh": "Meta 的 AI 助理",
+        "en": "Meta's AI agent"
+      },
+      "mapQuery": "六本木ヒルズアリーナ"
     }
   ],
   "items": [
@@ -657,7 +667,7 @@
         "en": "Landmark Plaza, MARK IS Minatomirai"
       },
       "sourceURL": "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030",
-      "featured": true,
+      "featured": false,
       "event": true,
       "prefectures": [
         "kanagawa"
@@ -3624,6 +3634,85 @@
         "lineup": [],
         "hours": null,
         "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "f147acb899c3",
+      "brandID": "b-6f74be2cc5af",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "Meet your Muse",
+        "zh": "Meet your Muse 快閃活動",
+        "en": "Meet your Muse"
+      },
+      "summary": {
+        "ja": "MetaのAI「Muse」を、キャラクターのジョリーが暮らす家をめぐりながら体験できる、日本初のポップアップイベントです。",
+        "zh": "Meta 的 AI「Muse」首次在日本舉辦快閃活動，可以走進角色 Jolly 的家，體驗 AI 能幫上哪些忙。",
+        "en": "Japan's first pop-up for Meta's AI agent Muse, where you explore the homes of its character Jolly and try it out."
+      },
+      "price": null,
+      "startsOn": "2026-12-23",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・六本木",
+        "zh": "東京・六本木",
+        "en": "Tokyo, Roppongi"
+      },
+      "places": {
+        "ja": "六本木ヒルズアリーナ",
+        "zh": "六本木之丘 露天廣場（六本木ヒルズアリーナ）",
+        "en": "Roppongi Hills Arena"
+      },
+      "sourceURL": "https://about.fb.com/ja/news/2026/12/meet-your-muse/",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場でMuseに用事を頼むと、ジョリーの限定グッズが当たるカプセルトイに挑戦できます。",
+            "zh": "在現場請 Muse 幫忙做一件事，就能轉扭蛋，有機會得到 Jolly 限定周邊。",
+            "en": "Give Muse a task at the venue to try the capsule toys for limited Jolly goods."
+          },
+          {
+            "ja": "Museアプリをダウンロードした人は、温かい飲み物とジョリーのクッキーを数量限定でもらえます。",
+            "zh": "下載 Muse App 的人可以領取熱飲和 Jolly 餅乾，數量有限。",
+            "en": "Visitors who download the Muse app can get a hot drink and a Jolly cookie while supplies last."
+          },
+          {
+            "ja": "ジョリーと一緒に写真を撮れるフォトエリアがあります。",
+            "zh": "設有拍照區，可以和 Jolly 合照。",
+            "en": "There is a photo area where you can take a picture with Jolly."
+          },
+          {
+            "ja": "対象は18歳以上で、18歳未満は保護者と一緒なら入場できます。",
+            "zh": "活動對象為18歲以上，未滿18歲須由監護人陪同入場。",
+            "en": "For ages 18 and over; under-18s may enter with a guardian."
+          },
+          {
+            "ja": "混雑時は待ち時間が出たり、入場受付が早めに終わったりすることがあります。",
+            "zh": "人多時可能需要排隊，也可能提早停止入場。",
+            "en": "When crowded, you may have to wait or entry may close early."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:30～20:00（最終入場は19:30ごろ）",
+          "zh": "11:30～20:00（最後入場約19:30）",
+          "en": "11:30-20:00 (last entry around 19:30)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
         "reservation": null,
         "lottery": null
       }
