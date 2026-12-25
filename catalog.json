@@ -1,6 +1,16 @@
 {
   "brands": [
     {
+      "id": "b-982169af8e40",
+      "name": "ブルガリ",
+      "about": {
+        "ja": "ラグジュアリーブランド",
+        "zh": "奢華品牌",
+        "en": "Luxury brand"
+      },
+      "mapQuery": "阪急うめだ本店"
+    },
+    {
       "id": "b-cc3110c3e2e3",
       "name": "みなとみらい Christmas Market",
       "about": {
@@ -39,56 +49,6 @@
         "en": "Hotel"
       },
       "mapQuery": "ザ・サウザンド京都"
-    },
-    {
-      "id": "b-443372f505dd",
-      "name": "文豪ストレイドッグス",
-      "about": {
-        "ja": "アニメ",
-        "zh": "動畫",
-        "en": "Anime"
-      },
-      "mapQuery": "東京駅一番街"
-    },
-    {
-      "id": "b-d8cb65342e76",
-      "name": "ヨコハマミライト",
-      "about": {
-        "ja": "イルミネーション",
-        "zh": "燈飾活動",
-        "en": "Illumination event"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-bac6bcb8dddf",
-      "name": "ブルーアーカイブ",
-      "about": {
-        "ja": "ゲーム",
-        "zh": "遊戲",
-        "en": "Game"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-74ab30c3d85e",
-      "name": "ハリー・ポッター",
-      "about": {
-        "ja": "映画",
-        "zh": "電影",
-        "en": "Film"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-982169af8e40",
-      "name": "ブルガリ",
-      "about": {
-        "ja": "ラグジュアリーブランド",
-        "zh": "奢華品牌",
-        "en": "Luxury brand"
-      },
-      "mapQuery": "阪急うめだ本店"
     },
     {
       "id": "b-a8429b011292",
@@ -141,6 +101,26 @@
       "mapQuery": "NEEDS心斎橋 by T&G WEDDING"
     },
     {
+      "id": "b-443372f505dd",
+      "name": "文豪ストレイドッグス",
+      "about": {
+        "ja": "アニメ",
+        "zh": "動畫",
+        "en": "Anime"
+      },
+      "mapQuery": "東京駅一番街"
+    },
+    {
+      "id": "b-d8cb65342e76",
+      "name": "ヨコハマミライト",
+      "about": {
+        "ja": "イルミネーション",
+        "zh": "燈飾活動",
+        "en": "Illumination event"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-6b8fae73b0ca",
       "name": "GODIVA café",
       "about": {
@@ -149,9 +129,280 @@
         "en": "Café"
       },
       "mapQuery": "GODIVA café"
+    },
+    {
+      "id": "b-bac6bcb8dddf",
+      "name": "ブルーアーカイブ",
+      "about": {
+        "ja": "ゲーム",
+        "zh": "遊戲",
+        "en": "Game"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-74ab30c3d85e",
+      "name": "ハリー・ポッター",
+      "about": {
+        "ja": "映画",
+        "zh": "電影",
+        "en": "Film"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-32d48b20f87b",
+      "name": "CAFE OHZAN",
+      "about": {
+        "ja": "スイーツ店",
+        "zh": "甜點店",
+        "en": "Sweets shop"
+      },
+      "mapQuery": "マイング"
+    },
+    {
+      "id": "b-f85b58f4b2e3",
+      "name": "プラダ",
+      "about": {
+        "ja": "ファッションブランド",
+        "zh": "時尚品牌",
+        "en": "Fashion brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-2734225656b2",
+      "name": "STAND OIL",
+      "about": {
+        "ja": "バッグブランド",
+        "zh": "包包品牌",
+        "en": "Bag brand"
+      },
+      "mapQuery": "ソラリアプラザ"
+    },
+    {
+      "id": "b-02f8c62da81b",
+      "name": "阪急うめだ本店",
+      "about": {
+        "ja": "百貨店",
+        "zh": "百貨公司",
+        "en": "Department store"
+      },
+      "mapQuery": "阪急うめだ本店"
+    },
+    {
+      "id": "b-a17d08e97e1a",
+      "name": "ワンサードリサーチ、ハイベックス",
+      "about": {
+        "ja": "フットウェアブランド",
+        "zh": "鞋履品牌",
+        "en": "Footwear brands"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-a939a9384c59",
+      "name": "MOMOTARO JEANS",
+      "about": {
+        "ja": "ジーンズブランド",
+        "zh": "牛仔褲品牌",
+        "en": "Jeans brand"
+      },
+      "mapQuery": "伊勢丹新宿店"
+    },
+    {
+      "id": "b-6208a3eeaa23",
+      "name": "シンヤコヅカ",
+      "about": {
+        "ja": "ファッションブランド",
+        "zh": "時尚品牌",
+        "en": "Fashion brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-04e08f0d2dba",
+      "name": "モモタロウジーンズ",
+      "about": {
+        "ja": "デニムブランド",
+        "zh": "丹寧品牌",
+        "en": "Denim brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-0ed3f3de422d",
+      "name": "Forever ever DARUMARKET",
+      "about": {
+        "ja": "だるま市",
+        "zh": "達摩市集",
+        "en": "Daruma market"
+      },
+      "mapQuery": "伊勢丹新宿店"
+    },
+    {
+      "id": "b-2c19bcb86120",
+      "name": "STEINS;GATE",
+      "about": {
+        "ja": "科学ADV・テレビアニメ",
+        "zh": "科幻冒險遊戲・動畫",
+        "en": "Sci-fi adventure game & anime"
+      },
+      "mapQuery": "ハンズ博多店"
+    },
+    {
+      "id": "b-33369f88d199",
+      "name": "ムーレー",
+      "about": {
+        "ja": "アウターブランド",
+        "zh": "外套品牌",
+        "en": "Outerwear brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-703f93506f45",
+      "name": "アーレス",
+      "about": {
+        "ja": "ビューティーブランド",
+        "zh": "美妝品牌",
+        "en": "Beauty brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-af54de4f7df0",
+      "name": "バトナー",
+      "about": {
+        "ja": "ニットブランド",
+        "zh": "針織品牌",
+        "en": "Knitwear brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-73f606647a3b",
+      "name": "Maison de 博多の森 / Pretty Fukuoka",
+      "about": {
+        "ja": "スイーツブランド",
+        "zh": "甜點品牌",
+        "en": "Sweets brands"
+      },
+      "mapQuery": "マイング"
+    },
+    {
+      "id": "b-59ffe604e62f",
+      "name": "バーバリー",
+      "about": {
+        "ja": "ファッションブランド",
+        "zh": "時尚品牌",
+        "en": "Fashion brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-cd809b7021ca",
+      "name": "ITOSHIMA MASAKI",
+      "about": {
+        "ja": "生ドレッシング店",
+        "zh": "生拌醬專賣店",
+        "en": "Fresh dressing shop"
+      },
+      "mapQuery": "マイング"
+    },
+    {
+      "id": "b-5f2d920310a5",
+      "name": "嬉野茶",
+      "about": {
+        "ja": "日本茶",
+        "zh": "日本茶",
+        "en": "Japanese tea"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
+    },
+    {
+      "id": "b-283522ceb70a",
+      "name": "サンローラン",
+      "about": {
+        "ja": "ファッションブランド",
+        "zh": "時尚品牌",
+        "en": "Fashion brand"
+      },
+      "mapQuery": "伊勢丹新宿店メンズ館"
     }
   ],
   "items": [
+    {
+      "id": "1c1137a9aa07",
+      "brandID": "b-982169af8e40",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "ブルガリ ホリデー ポップアップ",
+        "zh": "寶格麗假日快閃店",
+        "en": "BVLGARI Holiday Pop-up"
+      },
+      "summary": {
+        "ja": "ホリデーシーズンにあわせて1階に期間限定で登場する企画です。",
+        "zh": "配合假日季在1樓推出的期間限定企劃。",
+        "en": "A limited-time holiday installation on the first floor."
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田",
+        "en": "Osaka Umeda"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 1階 コトコトステージ11",
+        "zh": "阪急梅田本店 1樓 KOTOKOTO STAGE 11",
+        "en": "Hankyu Umeda Main Store, 1F Kotokoto Stage 11"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急百貨店梅田本店",
+            "en": "Hankyu Department Store Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1階 コトコトステージ11での開催と案内されている。",
+            "zh": "公告地點為1樓 KOTOKOTO STAGE 11。",
+            "en": "The listed location is Kotokoto Stage 11 on the 1st floor."
+          },
+          {
+            "ja": "12月16日から12月25日までの期間限定である。",
+            "zh": "期間限定為12月16日至12月25日。",
+            "en": "It runs for a limited period from December 16 to December 25."
+          },
+          {
+            "ja": "ホリデーをテーマにしたポップアップとして紹介されている。",
+            "zh": "以假日為主題的快閃企劃。",
+            "en": "It is presented as a holiday-themed pop-up."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
     {
       "id": "8b5dd40fb997",
       "brandID": "b-cc3110c3e2e3",
@@ -421,7 +672,7 @@
         "en": "Yokohama waterfront (Osanbashi Terminal, Yamashita Park and others)"
       },
       "sourceURL": "https://yorunoyo.yokohama",
-      "featured": true,
+      "featured": false,
       "event": true,
       "prefectures": [
         "kanagawa"
@@ -841,6 +1092,81 @@
       }
     },
     {
+      "id": "e7b971adbd24",
+      "brandID": "b-a8429b011292",
+      "category": "popup",
+      "art": "kagamimochi",
+      "name": {
+        "ja": "六本木ヒルズのお正月 2027",
+        "zh": "六本木之丘的新年 2027",
+        "en": "Roppongi Hills New Year 2027"
+      },
+      "summary": {
+        "ja": "和太鼓や獅子舞、餅つきや昔遊びなど、家族で楽しめる新春の行事をアリーナで開く2日間の催しです。",
+        "zh": "在露天廣場舉辦為期兩天的新春活動，有太鼓、舞獅、搗麻糬和童玩體驗，適合全家同樂。",
+        "en": "A two-day New Year event at the Arena with taiko drums, lion dances, mochi-making and traditional games for families."
+      },
+      "price": null,
+      "startsOn": "2027-01-02",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "東京・六本木",
+        "zh": "東京・六本木",
+        "en": "Tokyo, Roppongi"
+      },
+      "places": {
+        "ja": "六本木ヒルズアリーナ",
+        "zh": "六本木ヒルズアリーナ",
+        "en": "Roppongi Hills Arena"
+      },
+      "sourceURL": "https://www.roppongihills.com/events/2027/01/0660.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "両日とも和太鼓道場ドンドコの演奏と獅子舞があり、時間帯ごとにステージで見られます。",
+            "zh": "兩天都有太鼓演奏和舞獅表演，依時刻表在舞台上演出。",
+            "en": "Both days feature taiko performances and lion dances on stage at scheduled times."
+          },
+          {
+            "ja": "1月2日は先着200名の振舞酒があり、当日12時から会場の整理券配布所で整理券を受け取ります。",
+            "zh": "1月2日提供限量200名的迎賓酒，當天中午12點起在會場整理券發放處領取號碼牌。",
+            "en": "On Jan 2, celebratory sake is offered to the first 200 guests with numbered tickets from noon at the venue counter."
+          },
+          {
+            "ja": "1月3日は琴の演奏と体験、餅つきと振舞餅のほか、コマやけん玉などの昔遊びを親子で体験できます。",
+            "zh": "1月3日有古箏演奏與體驗、搗麻糬與分送麻糬，還有陀螺、劍玉等親子童玩體驗。",
+            "en": "On Jan 3, enjoy koto performances and trials, mochi-pounding and mochi giveaways, plus classic toys for parents and kids."
+          },
+          {
+            "ja": "餅つきは先着50名、振舞餅は先着150名で、それぞれ整理券が必要で、昔遊びは無料で参加できます。",
+            "zh": "搗麻糬限額50名、分送麻糬限額150名，都需要整理券，童玩體驗則可免費參加。",
+            "en": "Mochi-pounding is limited to 50 and mochi giveaway to 150 guests with tickets, while traditional games are free."
+          },
+          {
+            "ja": "岡畑農園の蜂蜜梅干しなどの出店もあり、荒天中止や混雑時の待ち時間に注意が必要です。",
+            "zh": "現場還有岡畑農園的蜂蜜醃梅等攤位，惡劣天氣可能取消，擁擠時可能需要等候。",
+            "en": "An Okahata Farm umeboshi stall is also on site; the event may be canceled in bad weather and waits may occur when crowded."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "1月2日：12:00～15:00、1月3日：11:00～16:00",
+          "zh": "1月2日：12:00～15:00、1月3日：11:00～16:00",
+          "en": "Jan 2: 12:00-15:00, Jan 3: 11:00-16:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
       "id": "f8b42e19c73f",
       "brandID": "b-2203d96199c4",
       "category": "popup",
@@ -1131,6 +1457,77 @@
       }
     },
     {
+      "id": "60cbcad1c735",
+      "brandID": "b-0b605f90328b",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "鋼の錬金術師×黄泉のツガイ展",
+        "zh": "鋼之鍊金術師×黃泉裂變展",
+        "en": "Fullmetal Alchemist x Daemons of the Shadow Realm Exhibition"
+      },
+      "summary": {
+        "ja": "二つの作品をあわせて紹介する期間限定の展覧会です。",
+        "zh": "同時介紹兩部作品的期間限定展覽。",
+        "en": "A limited-time exhibition featuring two manga series together."
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2027-01-10",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田",
+        "en": "Osaka Umeda"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 9階 阪急うめだギャラリー、アートステージ",
+        "zh": "阪急梅田本店 9樓 阪急梅田藝廊、藝術舞台",
+        "en": "Hankyu Umeda Main Store, 9F Hankyu Umeda Gallery and Art Stage"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急百貨店梅田本店",
+            "en": "Hankyu Department Store Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "9階のギャラリーとアートステージが会場として案内されている。",
+            "zh": "會場為9樓阪急梅田藝廊與藝術舞台。",
+            "en": "The venue is the 9th-floor gallery and art stage."
+          },
+          {
+            "ja": "12月16日から翌年1月10日までの開催と案内されている。",
+            "zh": "展期為12月16日至隔年1月10日。",
+            "en": "It runs from December 16 to January 10 of the following year."
+          },
+          {
+            "ja": "二作品の合同展として紹介されている。",
+            "zh": "屬於兩部作品的聯合展覽。",
+            "en": "It is presented as a joint exhibition of the two titles."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
       "id": "3b81081a9e7e",
       "brandID": "b-5328b8bff4ac",
       "category": "collab",
@@ -1219,501 +1616,6 @@
           "zh": "聖誕樹・裝置點燈 7:00～24:00／綠雕點燈 15:00～24:00",
           "en": "Tree & object illumination 7:00-24:00 / Topiary illumination 15:00-24:00"
         },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "a6c3ed7363ec",
-      "brandID": "b-443372f505dd",
-      "category": "popup",
-      "art": "badge",
-      "name": {
-        "ja": "文豪ストレイドッグス “出張” POP UP SHOP ～黒の時代篇～",
-        "zh": "文豪野犬「出差」快閃店 ～黑之時代篇～",
-        "en": "Bungo Stray Dogs Pop-Up Shop: Dark Era Arc"
-      },
-      "summary": {
-        "ja": "アニメ10周年を記念した第2弾の出張ポップアップで、黒の時代をテーマにした描き下ろし・描き起こしグッズを販売します。",
-        "zh": "為紀念動畫開播十週年舉辦的第二彈出差快閃店，以黑之時代為主題販售全新繪製周邊。",
-        "en": "A second traveling pop-up shop celebrating the anime's 10th anniversary, selling new Dark Era-themed merchandise."
-      },
-      "price": null,
-      "startsOn": "2027-01-08",
-      "endsOn": "2027-01-21",
-      "area": {
-        "ja": "東京",
-        "zh": "東京",
-        "en": "Tokyo"
-      },
-      "places": {
-        "ja": "東京駅一番街 B1「いちばんプラザ」、東京キャラクターストリート オンラインプラザ",
-        "zh": "東京車站一番街B1「一番廣場」、東京角色街線上廣場",
-        "en": "Tokyo Station Ichibangai B1, Ichiban Plaza and Tokyo Character Street Online Plaza"
-      },
-      "sourceURL": "https://marimocraft.co.jp/event/bsd0108/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "東京駅一番街",
-            "zh": "東京車站一番街",
-            "en": "First Avenue Tokyo Station"
-          },
-          "lat": 35.681252,
-          "lon": 139.767242
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "アニメ十周年記念の第二弾で、黒の時代篇をテーマにした描き下ろし・描き起こし商品を多数用意している。",
-            "zh": "動畫十週年紀念第二彈，以黑之時代篇為主題，準備了多款全新繪製商品。",
-            "en": "The second anniversary edition themed on the Dark Era, offering many newly drawn and newly illustrated goods."
-          },
-          {
-            "ja": "1月8日～10日の各日10:00～13:00はLivePocketによる事前予約制で、抽選後に先着受付がある。",
-            "zh": "1月8日至10日每天10:00～13:00採LivePocket事前預約制，先抽選、之後再開放先到先得名額。",
-            "en": "Entry from 10:00-13:00 on Jan 8-10 requires advance reservation via LivePocket, first by lottery then first-come if slots remain."
-          },
-          {
-            "ja": "1月8日～10日の13時以降とその他の日はフリー入場予定だが、混雑時は整理券が配られる場合がある。",
-            "zh": "1月8日至10日13點之後及其他日期預計自由入場，但混雜時可能會發放整理券。",
-            "en": "Other times are planned for free entry, but numbered tickets may be distributed when crowded."
-          },
-          {
-            "ja": "税込8,800円以上の購入でアクリルスタンド1点とステッカー1点がもらえ、ホログラムステッカーはランダム配布になる。",
-            "zh": "單筆消費滿含稅8,800日圓可獲得壓克力立牌1個及貼紙1張，其中全息貼紙為隨機發放。",
-            "en": "Spend 8,800 yen or more including tax to receive one acrylic stand and one sticker; holographic stickers are random."
-          },
-          {
-            "ja": "同時期にオンラインプラザでも販売があり、一部取扱いのない商品や異なるノベルティ条件がある。",
-            "zh": "同期也有線上商城販售，但部分商品沒有上架，贈品條件也與店面不同。",
-            "en": "An online shop will also operate during the event with some items excluded and different novelty conditions."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10：00～20：30（最終日は18：00まで）",
-          "zh": "10:00～20:30（最後一天至18:00）",
-          "en": "10:00-20:30 (until 18:00 on the last day)"
-        },
-        "fee": null,
-        "reservation": true,
-        "lottery": true
-      }
-    },
-    {
-      "id": "8fb061b13945",
-      "brandID": "b-d8cb65342e76",
-      "category": "popup",
-      "art": "tree",
-      "name": {
-        "ja": "ヨコハマミライト〜みらいを照らす、光のまち〜",
-        "zh": "橫濱未來之光燈飾",
-        "en": "YOKOHAMA MIRIGHT Illumination"
-      },
-      "summary": {
-        "ja": "横浜駅東口からみなとみらいにかけて約1.5kmが光でつながる、市内最大級の冬のイルミネーションです。",
-        "zh": "從橫濱車站東口延伸到港未來約1.5公里，是橫濱市內最大規模的冬季燈飾活動。",
-        "en": "A city-scale winter illumination stretching about 1.5 km from Yokohama Station East Exit to the Minatomirai area."
-      },
-      "price": null,
-      "startsOn": "2026-11-13",
-      "endsOn": "2027-03-31",
-      "area": {
-        "ja": "神奈川・横浜",
-        "zh": "神奈川・橫濱",
-        "en": "Kanagawa, Yokohama"
-      },
-      "places": {
-        "ja": "横浜駅東口からグランモール公園を中心としたみなとみらいエリア",
-        "zh": "從橫濱車站東口到以格蘭摩爾公園為中心的港未來地區",
-        "en": "Minatomirai area centered on Grand Mall Park from Yokohama Station East Exit"
-      },
-      "sourceURL": "https://ymm21-illumination.jp/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "全長約1.5kmにわたり、かもめ歩道橋からぷかりさん橋まで広範囲で点灯します。",
-            "zh": "燈飾全長約1.5公里，從海鷗步道橋一路延伸到浮棧橋一帶。",
-            "en": "Lights cover about 1.5 km, from Kamome Footbridge to Pukari-san Bridge."
-          },
-          {
-            "ja": "今年で9回目の開催となる、横浜の冬を代表するイルミネーションです。",
-            "zh": "今年邁入第9屆，是代表橫濱冬季的固定活動。",
-            "en": "Now in its 9th year, it is a signature winter event for Yokohama."
-          },
-          {
-            "ja": "点灯時間は16:00〜23:00で、一部エリアでは時間が変わる場合があります。",
-            "zh": "點燈時間為16:00至23:00，部分區域時間可能有所不同。",
-            "en": "Lights are on from 16:00 to 23:00, with possible variations in some areas."
-          },
-          {
-            "ja": "賛同施設による連携イルミネーションもあり、エリアにより期間や点灯時間が異なる場合があります。",
-            "zh": "還有周邊設施配合的連動燈飾，不同區域的展期與點燈時間可能不一樣。",
-            "en": "Partner facilities add linked illuminations, and dates and hours may differ by area."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "点灯時間 16:00〜23:00 ※一部エリアは点灯時間が変更となる可能性あり",
-          "zh": "點燈時間 16:00〜23:00 ※部分區域時間可能變更",
-          "en": "Lighting hours 16:00-23:00, subject to change in some areas"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "2ca5d79f9466",
-      "brandID": "b-bac6bcb8dddf",
-      "category": "collab",
-      "art": "goods",
-      "name": {
-        "ja": "一番くじ ブルーアーカイブ vol.4",
-        "zh": "一番賞 蔚藍檔案 vol.4",
-        "en": "Ichiban Kuji Blue Archive vol.4"
-      },
-      "summary": {
-        "ja": "人気ゲームをテーマにしたハズレなしのくじで、店頭とオンラインで順次販売されます。",
-        "zh": "以人氣遊戲為主題的必中一番賞，將在實體店鋪與線上陸續開賣。",
-        "en": "A guaranteed-win lottery featuring the popular game, sold in stores and online."
-      },
-      "price": null,
-      "startsOn": "2026-12-26",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "一番くじ取扱店、一番くじONLINE",
-        "zh": "一番賞販售店、一番賞ONLINE",
-        "en": "Ichiban Kuji stores, Ichiban Kuji ONLINE"
-      },
-      "sourceURL": "https://1kuji.com",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "店頭では2026年12月26日から順次発売される。",
-            "zh": "實體店鋪從2026年12月26日起陸續開賣。",
-            "en": "In-store sales start sequentially from December 26, 2026."
-          },
-          {
-            "ja": "オンラインでは2027年1月15日17時から販売開始予定。",
-            "zh": "線上預計從2027年1月15日17點開始販售。",
-            "en": "Online sales are scheduled to start from 17:00 on January 15, 2027."
-          },
-          {
-            "ja": "ハズレなしでいずれかのオリジナルグッズが必ず当たる。",
-            "zh": "保證不會落空，一定會抽中其中一款原創周邊。",
-            "en": "Every ticket wins one of the original goods with no losing tickets."
-          },
-          {
-            "ja": "最後のくじを引くとラストワン賞が手に入る仕組み。",
-            "zh": "抽走最後一張籤還能獲得最後賞的機制。",
-            "en": "Whoever draws the last ticket also receives a special Last One prize."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "f2a76c2b7a49",
-      "brandID": "b-74ab30c3d85e",
-      "category": "collab",
-      "art": "goods",
-      "name": {
-        "ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
-        "zh": "一番賞 哈利波特 ～Welcome to Hogwarts～",
-        "en": "Ichiban Kuji Harry Potter ~Welcome to Hogwarts~"
-      },
-      "summary": {
-        "ja": "ホグワーツの世界観を楽しめるハズレなしのくじが店頭で発売されます。",
-        "zh": "能享受霍格華茲世界觀的必中一番賞將在實體店鋪開賣。",
-        "en": "A guaranteed-win lottery inspired by the world of Hogwarts, sold in stores."
-      },
-      "price": null,
-      "startsOn": "2026-12-25",
-      "endsOn": null,
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "一番くじ取扱店",
-        "zh": "一番賞販售店",
-        "en": "Ichiban Kuji stores"
-      },
-      "sourceURL": "https://1kuji.com",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "店頭では2026年12月25日から順次発売される。",
-            "zh": "實體店鋪從2026年12月25日起陸續開賣。",
-            "en": "In-store sales start sequentially from December 25, 2026."
-          },
-          {
-            "ja": "ホグワーツをテーマにしたオリジナルグッズが当たる。",
-            "zh": "有機會抽中霍格華茲主題的原創周邊。",
-            "en": "You can win original goods themed around Hogwarts."
-          },
-          {
-            "ja": "ハズレなしで必ずいずれかの賞品が手に入る。",
-            "zh": "不會落空，一定能帶回其中一個獎項。",
-            "en": "Every draw guarantees one of the prizes."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "1c1137a9aa07",
-      "brandID": "b-982169af8e40",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "ブルガリ ホリデー ポップアップ",
-        "zh": "寶格麗假日快閃店",
-        "en": "BVLGARI Holiday Pop-up"
-      },
-      "summary": {
-        "ja": "ホリデーシーズンにあわせて1階に期間限定で登場する企画です。",
-        "zh": "配合假日季在1樓推出的期間限定企劃。",
-        "en": "A limited-time holiday installation on the first floor."
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2026-12-25",
-      "area": {
-        "ja": "大阪・梅田",
-        "zh": "大阪・梅田",
-        "en": "Osaka Umeda"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 1階 コトコトステージ11",
-        "zh": "阪急梅田本店 1樓 KOTOKOTO STAGE 11",
-        "en": "Hankyu Umeda Main Store, 1F Kotokoto Stage 11"
-      },
-      "sourceURL": "https://www.hankyu-dept.co.jp",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "阪急うめだ本店",
-            "zh": "阪急百貨店梅田本店",
-            "en": "Hankyu Department Store Umeda Main Store"
-          },
-          "lat": 34.70281,
-          "lon": 135.49858
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1階 コトコトステージ11での開催と案内されている。",
-            "zh": "公告地點為1樓 KOTOKOTO STAGE 11。",
-            "en": "The listed location is Kotokoto Stage 11 on the 1st floor."
-          },
-          {
-            "ja": "12月16日から12月25日までの期間限定である。",
-            "zh": "期間限定為12月16日至12月25日。",
-            "en": "It runs for a limited period from December 16 to December 25."
-          },
-          {
-            "ja": "ホリデーをテーマにしたポップアップとして紹介されている。",
-            "zh": "以假日為主題的快閃企劃。",
-            "en": "It is presented as a holiday-themed pop-up."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "e7b971adbd24",
-      "brandID": "b-a8429b011292",
-      "category": "popup",
-      "art": "kagamimochi",
-      "name": {
-        "ja": "六本木ヒルズのお正月 2027",
-        "zh": "六本木之丘的新年 2027",
-        "en": "Roppongi Hills New Year 2027"
-      },
-      "summary": {
-        "ja": "和太鼓や獅子舞、餅つきや昔遊びなど、家族で楽しめる新春の行事をアリーナで開く2日間の催しです。",
-        "zh": "在露天廣場舉辦為期兩天的新春活動，有太鼓、舞獅、搗麻糬和童玩體驗，適合全家同樂。",
-        "en": "A two-day New Year event at the Arena with taiko drums, lion dances, mochi-making and traditional games for families."
-      },
-      "price": null,
-      "startsOn": "2027-01-02",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "東京・六本木",
-        "zh": "東京・六本木",
-        "en": "Tokyo, Roppongi"
-      },
-      "places": {
-        "ja": "六本木ヒルズアリーナ",
-        "zh": "六本木ヒルズアリーナ",
-        "en": "Roppongi Hills Arena"
-      },
-      "sourceURL": "https://www.roppongihills.com/events/2027/01/0660.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "両日とも和太鼓道場ドンドコの演奏と獅子舞があり、時間帯ごとにステージで見られます。",
-            "zh": "兩天都有太鼓演奏和舞獅表演，依時刻表在舞台上演出。",
-            "en": "Both days feature taiko performances and lion dances on stage at scheduled times."
-          },
-          {
-            "ja": "1月2日は先着200名の振舞酒があり、当日12時から会場の整理券配布所で整理券を受け取ります。",
-            "zh": "1月2日提供限量200名的迎賓酒，當天中午12點起在會場整理券發放處領取號碼牌。",
-            "en": "On Jan 2, celebratory sake is offered to the first 200 guests with numbered tickets from noon at the venue counter."
-          },
-          {
-            "ja": "1月3日は琴の演奏と体験、餅つきと振舞餅のほか、コマやけん玉などの昔遊びを親子で体験できます。",
-            "zh": "1月3日有古箏演奏與體驗、搗麻糬與分送麻糬，還有陀螺、劍玉等親子童玩體驗。",
-            "en": "On Jan 3, enjoy koto performances and trials, mochi-pounding and mochi giveaways, plus classic toys for parents and kids."
-          },
-          {
-            "ja": "餅つきは先着50名、振舞餅は先着150名で、それぞれ整理券が必要で、昔遊びは無料で参加できます。",
-            "zh": "搗麻糬限額50名、分送麻糬限額150名，都需要整理券，童玩體驗則可免費參加。",
-            "en": "Mochi-pounding is limited to 50 and mochi giveaway to 150 guests with tickets, while traditional games are free."
-          },
-          {
-            "ja": "岡畑農園の蜂蜜梅干しなどの出店もあり、荒天中止や混雑時の待ち時間に注意が必要です。",
-            "zh": "現場還有岡畑農園的蜂蜜醃梅等攤位，惡劣天氣可能取消，擁擠時可能需要等候。",
-            "en": "An Okahata Farm umeboshi stall is also on site; the event may be canceled in bad weather and waits may occur when crowded."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "1月2日：12:00～15:00、1月3日：11:00～16:00",
-          "zh": "1月2日：12:00～15:00、1月3日：11:00～16:00",
-          "en": "Jan 2: 12:00-15:00, Jan 3: 11:00-16:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "60cbcad1c735",
-      "brandID": "b-0b605f90328b",
-      "category": "popup",
-      "art": "frame",
-      "name": {
-        "ja": "鋼の錬金術師×黄泉のツガイ展",
-        "zh": "鋼之鍊金術師×黃泉裂變展",
-        "en": "Fullmetal Alchemist x Daemons of the Shadow Realm Exhibition"
-      },
-      "summary": {
-        "ja": "二つの作品をあわせて紹介する期間限定の展覧会です。",
-        "zh": "同時介紹兩部作品的期間限定展覽。",
-        "en": "A limited-time exhibition featuring two manga series together."
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2027-01-10",
-      "area": {
-        "ja": "大阪・梅田",
-        "zh": "大阪・梅田",
-        "en": "Osaka Umeda"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 9階 阪急うめだギャラリー、アートステージ",
-        "zh": "阪急梅田本店 9樓 阪急梅田藝廊、藝術舞台",
-        "en": "Hankyu Umeda Main Store, 9F Hankyu Umeda Gallery and Art Stage"
-      },
-      "sourceURL": "https://www.hankyu-dept.co.jp",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "阪急うめだ本店",
-            "zh": "阪急百貨店梅田本店",
-            "en": "Hankyu Department Store Umeda Main Store"
-          },
-          "lat": 34.70281,
-          "lon": 135.49858
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "9階のギャラリーとアートステージが会場として案内されている。",
-            "zh": "會場為9樓阪急梅田藝廊與藝術舞台。",
-            "en": "The venue is the 9th-floor gallery and art stage."
-          },
-          {
-            "ja": "12月16日から翌年1月10日までの開催と案内されている。",
-            "zh": "展期為12月16日至隔年1月10日。",
-            "en": "It runs from December 16 to January 10 of the following year."
-          },
-          {
-            "ja": "二作品の合同展として紹介されている。",
-            "zh": "屬於兩部作品的聯合展覽。",
-            "en": "It is presented as a joint exhibition of the two titles."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
         "fee": null,
         "reservation": null,
         "lottery": null
@@ -2012,6 +1914,161 @@
       }
     },
     {
+      "id": "a6c3ed7363ec",
+      "brandID": "b-443372f505dd",
+      "category": "popup",
+      "art": "badge",
+      "name": {
+        "ja": "文豪ストレイドッグス “出張” POP UP SHOP ～黒の時代篇～",
+        "zh": "文豪野犬「出差」快閃店 ～黑之時代篇～",
+        "en": "Bungo Stray Dogs Pop-Up Shop: Dark Era Arc"
+      },
+      "summary": {
+        "ja": "アニメ10周年を記念した第2弾の出張ポップアップで、黒の時代をテーマにした描き下ろし・描き起こしグッズを販売します。",
+        "zh": "為紀念動畫開播十週年舉辦的第二彈出差快閃店，以黑之時代為主題販售全新繪製周邊。",
+        "en": "A second traveling pop-up shop celebrating the anime's 10th anniversary, selling new Dark Era-themed merchandise."
+      },
+      "price": null,
+      "startsOn": "2027-01-08",
+      "endsOn": "2027-01-21",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "東京駅一番街 B1「いちばんプラザ」、東京キャラクターストリート オンラインプラザ",
+        "zh": "東京車站一番街B1「一番廣場」、東京角色街線上廣場",
+        "en": "Tokyo Station Ichibangai B1, Ichiban Plaza and Tokyo Character Street Online Plaza"
+      },
+      "sourceURL": "https://marimocraft.co.jp/event/bsd0108/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "東京駅一番街",
+            "zh": "東京車站一番街",
+            "en": "First Avenue Tokyo Station"
+          },
+          "lat": 35.681252,
+          "lon": 139.767242
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "アニメ十周年記念の第二弾で、黒の時代篇をテーマにした描き下ろし・描き起こし商品を多数用意している。",
+            "zh": "動畫十週年紀念第二彈，以黑之時代篇為主題，準備了多款全新繪製商品。",
+            "en": "The second anniversary edition themed on the Dark Era, offering many newly drawn and newly illustrated goods."
+          },
+          {
+            "ja": "1月8日～10日の各日10:00～13:00はLivePocketによる事前予約制で、抽選後に先着受付がある。",
+            "zh": "1月8日至10日每天10:00～13:00採LivePocket事前預約制，先抽選、之後再開放先到先得名額。",
+            "en": "Entry from 10:00-13:00 on Jan 8-10 requires advance reservation via LivePocket, first by lottery then first-come if slots remain."
+          },
+          {
+            "ja": "1月8日～10日の13時以降とその他の日はフリー入場予定だが、混雑時は整理券が配られる場合がある。",
+            "zh": "1月8日至10日13點之後及其他日期預計自由入場，但混雜時可能會發放整理券。",
+            "en": "Other times are planned for free entry, but numbered tickets may be distributed when crowded."
+          },
+          {
+            "ja": "税込8,800円以上の購入でアクリルスタンド1点とステッカー1点がもらえ、ホログラムステッカーはランダム配布になる。",
+            "zh": "單筆消費滿含稅8,800日圓可獲得壓克力立牌1個及貼紙1張，其中全息貼紙為隨機發放。",
+            "en": "Spend 8,800 yen or more including tax to receive one acrylic stand and one sticker; holographic stickers are random."
+          },
+          {
+            "ja": "同時期にオンラインプラザでも販売があり、一部取扱いのない商品や異なるノベルティ条件がある。",
+            "zh": "同期也有線上商城販售，但部分商品沒有上架，贈品條件也與店面不同。",
+            "en": "An online shop will also operate during the event with some items excluded and different novelty conditions."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10：00～20：30（最終日は18：00まで）",
+          "zh": "10:00～20:30（最後一天至18:00）",
+          "en": "10:00-20:30 (until 18:00 on the last day)"
+        },
+        "fee": null,
+        "reservation": true,
+        "lottery": true
+      }
+    },
+    {
+      "id": "8fb061b13945",
+      "brandID": "b-d8cb65342e76",
+      "category": "popup",
+      "art": "tree",
+      "name": {
+        "ja": "ヨコハマミライト〜みらいを照らす、光のまち〜",
+        "zh": "橫濱未來之光燈飾",
+        "en": "YOKOHAMA MIRIGHT Illumination"
+      },
+      "summary": {
+        "ja": "横浜駅東口からみなとみらいにかけて約1.5kmが光でつながる、市内最大級の冬のイルミネーションです。",
+        "zh": "從橫濱車站東口延伸到港未來約1.5公里，是橫濱市內最大規模的冬季燈飾活動。",
+        "en": "A city-scale winter illumination stretching about 1.5 km from Yokohama Station East Exit to the Minatomirai area."
+      },
+      "price": null,
+      "startsOn": "2026-11-13",
+      "endsOn": "2027-03-31",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Kanagawa, Yokohama"
+      },
+      "places": {
+        "ja": "横浜駅東口からグランモール公園を中心としたみなとみらいエリア",
+        "zh": "從橫濱車站東口到以格蘭摩爾公園為中心的港未來地區",
+        "en": "Minatomirai area centered on Grand Mall Park from Yokohama Station East Exit"
+      },
+      "sourceURL": "https://ymm21-illumination.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "全長約1.5kmにわたり、かもめ歩道橋からぷかりさん橋まで広範囲で点灯します。",
+            "zh": "燈飾全長約1.5公里，從海鷗步道橋一路延伸到浮棧橋一帶。",
+            "en": "Lights cover about 1.5 km, from Kamome Footbridge to Pukari-san Bridge."
+          },
+          {
+            "ja": "今年で9回目の開催となる、横浜の冬を代表するイルミネーションです。",
+            "zh": "今年邁入第9屆，是代表橫濱冬季的固定活動。",
+            "en": "Now in its 9th year, it is a signature winter event for Yokohama."
+          },
+          {
+            "ja": "点灯時間は16:00〜23:00で、一部エリアでは時間が変わる場合があります。",
+            "zh": "點燈時間為16:00至23:00，部分區域時間可能有所不同。",
+            "en": "Lights are on from 16:00 to 23:00, with possible variations in some areas."
+          },
+          {
+            "ja": "賛同施設による連携イルミネーションもあり、エリアにより期間や点灯時間が異なる場合があります。",
+            "zh": "還有周邊設施配合的連動燈飾，不同區域的展期與點燈時間可能不一樣。",
+            "en": "Partner facilities add linked illuminations, and dates and hours may differ by area."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "点灯時間 16:00〜23:00 ※一部エリアは点灯時間が変更となる可能性あり",
+          "zh": "點燈時間 16:00〜23:00 ※部分區域時間可能變更",
+          "en": "Lighting hours 16:00-23:00, subject to change in some areas"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
       "id": "05242d43f5af",
       "brandID": "b-6b8fae73b0ca",
       "category": "sweets",
@@ -2109,6 +2166,1534 @@
           }
         ],
         "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "2ca5d79f9466",
+      "brandID": "b-bac6bcb8dddf",
+      "category": "collab",
+      "art": "goods",
+      "name": {
+        "ja": "一番くじ ブルーアーカイブ vol.4",
+        "zh": "一番賞 蔚藍檔案 vol.4",
+        "en": "Ichiban Kuji Blue Archive vol.4"
+      },
+      "summary": {
+        "ja": "人気ゲームをテーマにしたハズレなしのくじで、店頭とオンラインで順次販売されます。",
+        "zh": "以人氣遊戲為主題的必中一番賞，將在實體店鋪與線上陸續開賣。",
+        "en": "A guaranteed-win lottery featuring the popular game, sold in stores and online."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "一番くじ取扱店、一番くじONLINE",
+        "zh": "一番賞販售店、一番賞ONLINE",
+        "en": "Ichiban Kuji stores, Ichiban Kuji ONLINE"
+      },
+      "sourceURL": "https://1kuji.com",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "店頭では2026年12月26日から順次発売される。",
+            "zh": "實體店鋪從2026年12月26日起陸續開賣。",
+            "en": "In-store sales start sequentially from December 26, 2026."
+          },
+          {
+            "ja": "オンラインでは2027年1月15日17時から販売開始予定。",
+            "zh": "線上預計從2027年1月15日17點開始販售。",
+            "en": "Online sales are scheduled to start from 17:00 on January 15, 2027."
+          },
+          {
+            "ja": "ハズレなしでいずれかのオリジナルグッズが必ず当たる。",
+            "zh": "保證不會落空，一定會抽中其中一款原創周邊。",
+            "en": "Every ticket wins one of the original goods with no losing tickets."
+          },
+          {
+            "ja": "最後のくじを引くとラストワン賞が手に入る仕組み。",
+            "zh": "抽走最後一張籤還能獲得最後賞的機制。",
+            "en": "Whoever draws the last ticket also receives a special Last One prize."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "f2a76c2b7a49",
+      "brandID": "b-74ab30c3d85e",
+      "category": "collab",
+      "art": "goods",
+      "name": {
+        "ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
+        "zh": "一番賞 哈利波特 ～Welcome to Hogwarts～",
+        "en": "Ichiban Kuji Harry Potter ~Welcome to Hogwarts~"
+      },
+      "summary": {
+        "ja": "ホグワーツの世界観を楽しめるハズレなしのくじが店頭で発売されます。",
+        "zh": "能享受霍格華茲世界觀的必中一番賞將在實體店鋪開賣。",
+        "en": "A guaranteed-win lottery inspired by the world of Hogwarts, sold in stores."
+      },
+      "price": null,
+      "startsOn": "2026-12-25",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "一番くじ取扱店",
+        "zh": "一番賞販售店",
+        "en": "Ichiban Kuji stores"
+      },
+      "sourceURL": "https://1kuji.com",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "店頭では2026年12月25日から順次発売される。",
+            "zh": "實體店鋪從2026年12月25日起陸續開賣。",
+            "en": "In-store sales start sequentially from December 25, 2026."
+          },
+          {
+            "ja": "ホグワーツをテーマにしたオリジナルグッズが当たる。",
+            "zh": "有機會抽中霍格華茲主題的原創周邊。",
+            "en": "You can win original goods themed around Hogwarts."
+          },
+          {
+            "ja": "ハズレなしで必ずいずれかの賞品が手に入る。",
+            "zh": "不會落空，一定能帶回其中一個獎項。",
+            "en": "Every draw guarantees one of the prizes."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "fda2d227ca59",
+      "brandID": "b-32d48b20f87b",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "CAFE OHZAN(カフェ オーザン) POP UP SHOP",
+        "zh": "CAFE OHZAN 快閃店",
+        "en": "CAFE OHZAN POP UP SHOP"
+      },
+      "summary": {
+        "ja": "宝石のように見えるジュエリースイーツを扱う人気店が、マイングに期間限定で再出店します。",
+        "zh": "以珠寶般外觀甜點聞名的人氣店家，將在博多Ming期間限定再次登場。",
+        "en": "A popular shop known for jewel-like sweets returns to Ming for a limited time."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "福岡・博多",
+        "zh": "福岡・博多",
+        "en": "Fukuoka, Hakata"
+      },
+      "places": {
+        "ja": "マイング POP UP SPACE",
+        "zh": "博多Ming購物中心 POP UP SPACE",
+        "en": "Ming Hakata POP UP SPACE"
+      },
+      "sourceURL": "https://ming.or.jp/events/popupspace.php",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "マイング POP UP SPACE",
+            "zh": "博多Ming購物中心 POP UP SPACE",
+            "en": "Ming Hakata POP UP SPACE"
+          },
+          "lat": 33.589912,
+          "lon": 130.420395
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "好評だったスイーツ店の再出店として登場します。",
+            "zh": "這是曾經大受好評的甜點店再次登場。",
+            "en": "This is a return appearance by a popular sweets shop."
+          },
+          {
+            "ja": "宝石のような見た目のジュエリースイーツが並びます。",
+            "zh": "現場販售外觀如珠寶般精緻的甜點。",
+            "en": "Jewel-like sweets with a gemstone appearance are on sale."
+          },
+          {
+            "ja": "2026年12月25日までの期間限定開催です。",
+            "zh": "活動只到2026年12月25日為止。",
+            "en": "The event runs for a limited time until December 25, 2026."
+          },
+          {
+            "ja": "JR博多駅直結のマイングで立ち寄れます。",
+            "zh": "地點在JR博多車站直結的Ming，交通方便。",
+            "en": "It is located in Ming, directly connected to JR Hakata Station."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00～21:00（マイング営業時間、店舗により異なる）",
+          "zh": "9:00～21:00（Ming營業時間，各店鋪可能不同）",
+          "en": "9:00-21:00 (Ming hours; hours vary by shop)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "6b35f7d55c31",
+      "brandID": "b-f85b58f4b2e3",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "＜プラダ＞メンズポップアップストア",
+        "zh": "Prada男裝快閃店",
+        "en": "Prada Men's Pop-up Store"
+      },
+      "summary": {
+        "ja": "メンズアイテムを紹介する期間限定ストアです。",
+        "zh": "介紹男裝單品的期間限定快閃店。",
+        "en": "A limited-time store presenting men's items."
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2026-12-30",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店メンズ館",
+        "zh": "伊勢丹新宿店男士館",
+        "en": "Isetan Shinjuku Men's Building"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "メンズ館で期間限定の売場が開かれます。",
+            "zh": "在男士館開設期間限定的賣場。",
+            "en": "A limited-time space opens in the Men's Building."
+          },
+          {
+            "ja": "メンズ向けのラインナップを見ることができます。",
+            "zh": "可以看到男裝系列的商品。",
+            "en": "You can view the men's lineup."
+          },
+          {
+            "ja": "会期は12月16日から12月30日までです。",
+            "zh": "會期為12月16日至12月30日。",
+            "en": "It runs from December 16 to December 30."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "9efdac85b359",
+      "brandID": "b-2734225656b2",
+      "category": "fashion",
+      "art": "handbag",
+      "name": {
+        "ja": "STAND OIL",
+        "zh": "STAND OIL",
+        "en": "STAND OIL"
+      },
+      "summary": {
+        "ja": "STAND OILがソラリアプラザの1階に期間限定で出店する。",
+        "zh": "STAND OIL在SOLARIA PLAZA的1樓限時開店。",
+        "en": "STAND OIL is opening a limited-time shop on the 1st floor of Solaria Plaza."
+      },
+      "price": null,
+      "startsOn": "2026-12-18",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "福岡・天神",
+        "zh": "福岡・天神",
+        "en": "Fukuoka, Tenjin"
+      },
+      "places": {
+        "ja": "ソラリアプラザ 1F",
+        "zh": "SOLARIA PLAZA 1樓",
+        "en": "Solaria Plaza 1F"
+      },
+      "sourceURL": "https://www.solariaplaza.com/news/solarianews_detail_33266.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "ソラリアプラザ",
+            "zh": "ソラリアプラザ",
+            "en": "Solaria Plaza"
+          },
+          "lat": 33.589056,
+          "lon": 130.398917
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ソラリアプラザの1Fに期間限定ショップとして出店する。",
+            "zh": "在SOLARIA PLAZA的1樓以期間限定店形式登場。",
+            "en": "It will open as a limited-time shop on the 1st floor of Solaria Plaza."
+          },
+          {
+            "ja": "2026年12月18日から2027年1月3日まで利用できる。",
+            "zh": "從2026年12月18日營業至2027年1月3日。",
+            "en": "It is open from December 18, 2026 to January 3, 2027."
+          },
+          {
+            "ja": "冬の夜とホリデーをテーマにした世界観の中で買い物できる。",
+            "zh": "可以在以冬夜與假日為主題的空間中選購。",
+            "en": "You can shop in a space themed around winter nights and the holidays."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "0322056e43cc",
+      "brandID": "b-02f8c62da81b",
+      "category": "popup",
+      "art": "luckybag",
+      "name": {
+        "ja": "阪急の福袋",
+        "zh": "阪急福袋",
+        "en": "Hankyu Lucky Bag"
+      },
+      "summary": {
+        "ja": "2027年1月3日と4日に販売される福袋の案内です。一部ブランドでは予約を受け付けています。",
+        "zh": "2027年1月3日與4日販售的福袋活動，部分品牌有接受預約。",
+        "en": "A lucky bag event sold on January 3 and 4, 2027, with reservations accepted for selected brands."
+      },
+      "price": null,
+      "startsOn": "2027-01-03",
+      "endsOn": "2027-01-04",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田",
+        "en": "Osaka Umeda"
+      },
+      "places": {
+        "ja": "阪急うめだ本店",
+        "zh": "阪急梅田本店",
+        "en": "Hankyu Umeda Main Store"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急百貨店梅田本店",
+            "en": "Hankyu Department Store Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2027年1月3日と4日の販売と案内されている。",
+            "zh": "公告販售日為2027年1月3日與4日。",
+            "en": "Sales are listed for January 3 and 4, 2027."
+          },
+          {
+            "ja": "一部ブランドでは予約を受け付けていると案内されている。",
+            "zh": "公告指出部分品牌有接受預約。",
+            "en": "Advance reservations are noted for selected brands."
+          },
+          {
+            "ja": "年始の恒例企画として案内されている。",
+            "zh": "屬於新年期間的福袋企劃。",
+            "en": "It is presented as a New Year lucky-bag program."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "37bf3b1191a7",
+      "brandID": "b-a17d08e97e1a",
+      "category": "fashion",
+      "art": "shoes",
+      "name": {
+        "ja": "日本発フットウェアブランド＜ワンサードリサーチ＞、＜ハイベックス＞紹介｜EDIT by ISETAN MEN'S",
+        "zh": "日本鞋履品牌ONE THIRD RESEARCH、HIVEX介紹",
+        "en": "Japanese Footwear Brands One Third Research and HIVEX Feature by EDIT by ISETAN MEN'S"
+      },
+      "summary": {
+        "ja": "日本発のスニーカー2ブランドを紹介する期間限定企画です。",
+        "zh": "介紹兩個日本本土運動鞋品牌的期間限定企劃。",
+        "en": "A limited-time feature introducing two Japanese sneaker brands."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-05",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店メンズ館",
+        "zh": "伊勢丹新宿店男士館",
+        "en": "Isetan Shinjuku Men's Building"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "＜ワンサードリサーチ＞と＜ハイベックス＞のスニーカーが並びます。",
+            "zh": "現場會陳列ONE THIRD RESEARCH與HIVEX的運動鞋。",
+            "en": "Sneakers from One Third Research and HIVEX will be presented."
+          },
+          {
+            "ja": "イセタンメンズがディレクションする企画です。",
+            "zh": "由伊勢丹男士館監修選品的企劃。",
+            "en": "It is a project directed by Isetan Men's."
+          },
+          {
+            "ja": "期間は12月26日から1月5日までです。",
+            "zh": "期間為12月26日至1月5日。",
+            "en": "It runs from December 26 to January 5."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "971bdbb6e20d",
+      "brandID": "b-a939a9384c59",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "MOMOTARO JEANS 伊勢丹新宿店 メンズ館 期間限定",
+        "zh": "MOMOTARO JEANS 伊勢丹新宿店男士館期間限定活動",
+        "en": "MOMOTARO JEANS Limited Event at Isetan Shinjuku Men's Building"
+      },
+      "summary": {
+        "ja": "桃太郎ジーンズが伊勢丹新宿店メンズ館で年末年始に期間限定で展開する。",
+        "zh": "桃太郎牛仔褲將在伊勢丹新宿店男士館於年末年始期間限定登場。",
+        "en": "MOMOTARO JEANS will hold a limited-time event at Isetan Shinjuku Men's Building during the year-end and New Year period."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-05",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿",
+        "en": "Tokyo, Shinjuku"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 メンズ館",
+        "zh": "伊勢丹新宿店 男士館",
+        "en": "Isetan Shinjuku Men's Building"
+      },
+      "sourceURL": "https://momotarojeans.com",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "伊勢丹新宿店のメンズ館で期間限定の展開が行われる。",
+            "zh": "在伊勢丹新宿店男士館期間限定登場。",
+            "en": "A limited-time presentation will be held at Isetan Shinjuku Men's Building."
+          },
+          {
+            "ja": "期間は12月26日から1月5日までの年末年始にあたる。",
+            "zh": "期間為12月26日至1月5日，橫跨年末年始。",
+            "en": "It runs from December 26 to January 5 over the year-end and New Year period."
+          },
+          {
+            "ja": "詳しい内容や取扱商品は公式サイトのニュースで確認が必要だ。",
+            "zh": "詳細內容與販售商品請以官方網站公告為準。",
+            "en": "Check the official news post for details and offerings."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "ccf5c93c0514",
+      "brandID": "b-6208a3eeaa23",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "＜シンヤコヅカ＞ポップアップストア",
+        "zh": "SHINYAKOZUKA快閃店",
+        "en": "Shinyakozuka Pop-up Store"
+      },
+      "summary": {
+        "ja": "先行販売の定番アレンジと復刻モデルが並ぶ期間限定店です。",
+        "zh": "集合搶先販售的經典改良款與復刻款的期間限定店。",
+        "en": "A limited-time store with early-release updated classics and a reissued model."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-05",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 メンズ館1階 プロモーション",
+        "zh": "伊勢丹新宿店男士館1樓 Promotion區",
+        "en": "Isetan Shinjuku Men's Building 1F Promotion"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "定番をアレンジした2型を全国に先駆けて買うことができます。",
+            "zh": "可以搶先全日本購入兩款經典改良版。",
+            "en": "You can buy two updated classic models ahead of the nationwide release."
+          },
+          {
+            "ja": "好評だった「dear, baggy」の復刻モデルが登場します。",
+            "zh": "曾受好評的「dear, baggy」將以復刻款登場。",
+            "en": "A reissue of the popular dear, baggy model will be offered."
+          },
+          {
+            "ja": "2027年春夏「ISSUE#10」も紹介されます。",
+            "zh": "同時也會介紹2027年春夏「ISSUE#10」。",
+            "en": "Spring-summer 2027 ISSUE#10 will also be presented."
+          },
+          {
+            "ja": "期間は12月26日から1月5日までです。",
+            "zh": "期間為12月26日至1月5日。",
+            "en": "It runs from December 26 to January 5."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "e867e47d1a94",
+      "brandID": "b-04e08f0d2dba",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "＜モモタロウジーンズ＞ポップアップショップ「Contemporary」",
+        "zh": "桃太郎牛仔褲快閃店「Contemporary」",
+        "en": "Momotaro Jeans Pop-up Shop Contemporary"
+      },
+      "summary": {
+        "ja": "最新デニムレーベル「Contemporary」を中心に紹介する期間限定ショップです。",
+        "zh": "以最新丹寧支線「Contemporary」為主角的期間限定快閃店。",
+        "en": "A limited-time pop-up featuring the latest denim label Contemporary."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-05",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店メンズ館",
+        "zh": "伊勢丹新宿店男士館",
+        "en": "Isetan Shinjuku Men's Building"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "最新レーベル「Contemporary」のデニムを見ることができます。",
+            "zh": "可以看到最新支線「Contemporary」的丹寧服飾。",
+            "en": "You can see denim from the latest Contemporary label."
+          },
+          {
+            "ja": "メンズ館での期間限定ショップとして開かれます。",
+            "zh": "在男士館以期間限定的形式舉辦。",
+            "en": "It is held as a limited-time shop in the Men's Building."
+          },
+          {
+            "ja": "開催期間は12月26日から1月5日までです。",
+            "zh": "舉辦期間為12月26日至1月5日。",
+            "en": "It runs from December 26 to January 5."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "ea20b608a02e",
+      "brandID": "b-0ed3f3de422d",
+      "category": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "Forever ever DARUMARKET 2027",
+        "zh": "Forever ever DARUMARKET 2027達摩市集",
+        "en": "Forever ever DARUMARKET 2027"
+      },
+      "summary": {
+        "ja": "個性豊かなだるまが集まる新年向けの販売イベントです。",
+        "zh": "集合各種風格達摩的不倒翁販售活動，適合迎接新年。",
+        "en": "A New Year sales event gathering daruma dolls with distinctive designs."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-05",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店",
+        "zh": "伊勢丹新宿店",
+        "en": "Isetan Shinjuku"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店",
+            "zh": "伊勢丹新宿店",
+            "en": "Isetan Shinjuku"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "さまざまな表情やデザインのだるまが並びます。",
+            "zh": "現場會陳列表情與設計各異的達摩。",
+            "en": "Daruma dolls with various faces and designs will be on display."
+          },
+          {
+            "ja": "新年の縁起物として選ぶことができます。",
+            "zh": "可以作為新年的吉祥物挑選。",
+            "en": "You can choose one as a lucky charm for the New Year."
+          },
+          {
+            "ja": "開催期間は12月26日から1月5日までです。",
+            "zh": "舉辦期間為12月26日至1月5日。",
+            "en": "It runs from December 26 to January 5."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "82c200305c69",
+      "brandID": "b-2c19bcb86120",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "シュタインズ・ゲート 15th ANNIVERSARY POP UP STORE",
+        "zh": "命運石之門 15週年快閃店",
+        "en": "STEINS;GATE 15th Anniversary Pop Up Store"
+      },
+      "summary": {
+        "ja": "描き下ろしイラストの限定グッズを購入特典付きで販売する物販中心の催事で、展示はありません。",
+        "zh": "販售使用全新繪製插畫的限定周邊並附贈購物特典，是不設展示的物販快閃店。",
+        "en": "A merchandise-focused pop-up selling limited goods with newly drawn art and purchase bonuses, with no exhibits."
+      },
+      "price": null,
+      "startsOn": "2026-12-18",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "福岡",
+        "zh": "福岡",
+        "en": "Fukuoka"
+      },
+      "places": {
+        "ja": "ハンズ博多店 5階",
+        "zh": "Hands博多店 5樓",
+        "en": "Hands Hakata Store 5F"
+      },
+      "sourceURL": "https://cb-event.net/steinsgate15th/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "ハンズ博多店",
+            "zh": "Hands博多店",
+            "en": "Hands Hakata Store"
+          },
+          "lat": 33.589912,
+          "lon": 130.420395
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "展示の用意はなく、物販のみのPOP UP STOREです。",
+            "zh": "本快閃店僅販售商品，不設展示區。",
+            "en": "This is a sales-only pop-up with no exhibits."
+          },
+          {
+            "ja": "オリジナル描き下ろしイラストを使った限定グッズを多数販売します。",
+            "zh": "販售多款使用原創全新繪製插畫的限定周邊。",
+            "en": "Many limited goods featuring original newly drawn illustrations are available."
+          },
+          {
+            "ja": "POP UP STOREでの購入は購入特典の付与対象になります。",
+            "zh": "在快閃店購買可獲得購物特典。",
+            "en": "Purchases at this pop-up qualify for purchase bonuses."
+          },
+          {
+            "ja": "会場はハンズ博多店の5階です。",
+            "zh": "會場位於Hands博多店5樓。",
+            "en": "The venue is on the 5th floor of Hands Hakata Store."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "c07a724e9f15",
+      "brandID": "b-33369f88d199",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "＜ムーレー＞ポップアップ",
+        "zh": "MooRER快閃店",
+        "en": "MooRER Pop-up"
+      },
+      "summary": {
+        "ja": "2026年秋冬を中心に多彩なアウターを揃える期間限定店です。",
+        "zh": "以2026年秋冬系列為主，集合多款外套的期間限定店。",
+        "en": "A limited-time shop offering a range of outerwear centered on fall-winter 2026."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-12",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 メンズ館1階 ザ・ステージ",
+        "zh": "伊勢丹新宿店男士館1樓 THE STAGE",
+        "en": "Isetan Shinjuku Men's Building 1F The Stage"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "イタリア製のグースダウンアウターを見ることができます。",
+            "zh": "可以看到義大利製造的鵝絨外套。",
+            "en": "You can see Italian-made goose-down outerwear."
+          },
+          {
+            "ja": "ボタンやファスナーなど細部までこだわった作りが特徴です。",
+            "zh": "鈕扣、拉鍊等細節都十分講究。",
+            "en": "It features detailed craftsmanship down to buttons and zippers."
+          },
+          {
+            "ja": "2026年秋冬コレクションを中心に紹介されます。",
+            "zh": "以2026年秋冬系列為核心進行介紹。",
+            "en": "The presentation centers on the fall-winter 2026 collection."
+          },
+          {
+            "ja": "期間は12月31日から1月12日までです。",
+            "zh": "期間為12月31日至1月12日。",
+            "en": "It runs from December 31 to January 12."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "c9e3fc2fa11d",
+      "brandID": "b-703f93506f45",
+      "category": "beauty",
+      "art": "perfume",
+      "name": {
+        "ja": "＜アーレス＞フレグランスと冬のケアアイテム紹介",
+        "zh": "AHRES香氛與冬季保養品介紹",
+        "en": "AHRES Fragrance and Winter Care Promotion"
+      },
+      "summary": {
+        "ja": "年末年始におすすめの香りとケア用品を時期別に紹介する企画です。",
+        "zh": "依不同時段介紹適合年末年始的香氛與保養品。",
+        "en": "A promotion introducing recommended fragrances and care items for the year-end and New Year period."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-12",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店メンズ館1階 コスメティクス",
+        "zh": "伊勢丹新宿店男士館1樓化妝品區",
+        "en": "Isetan Shinjuku Men's Building 1F Cosmetics"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "香りやギフト向けキット、セルフケア用品を見ることができます。",
+            "zh": "可以看到香氛、送禮組合與自我保養用品。",
+            "en": "You can view fragrances, gift kits, and self-care items."
+          },
+          {
+            "ja": "12月26日から1月5日はお出かけやギフト向けが中心です。",
+            "zh": "12月26日至1月5日以出門用香氛與送禮組合為主。",
+            "en": "From December 26 to January 5 the focus is on outing fragrances and gifts."
+          },
+          {
+            "ja": "1月6日から1月12日は新年の香りと真冬のケアが中心です。",
+            "zh": "1月6日至1月12日則以新年香氛與深冬保養為主。",
+            "en": "From January 6 to January 12 the focus is on New Year scents and midwinter care."
+          },
+          {
+            "ja": "期間全体は12月26日から1月12日までです。",
+            "zh": "整體期間為12月26日至1月12日。",
+            "en": "The full period runs from December 26 to January 12."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "e03e0475c091",
+      "brandID": "b-af54de4f7df0",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "＜バトナー＞プロモーション",
+        "zh": "BATONER期間限定展售",
+        "en": "Batoner Promotion"
+      },
+      "summary": {
+        "ja": "定番カシミヤと春夏新作を中心にものづくりを紹介する催しです。",
+        "zh": "以經典喀什米爾與春夏新作為主軸，介紹品牌工藝的活動。",
+        "en": "An event presenting its craftsmanship with classic cashmere pieces and new spring-summer items."
+      },
+      "price": null,
+      "startsOn": "2027-01-06",
+      "endsOn": "2027-01-12",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 メンズ館1階",
+        "zh": "伊勢丹新宿店男士館1樓",
+        "en": "Isetan Shinjuku Men's Building 1F"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "定番のカシミヤシリーズを中心に見ることができます。",
+            "zh": "可以一次看到經典喀什米爾系列。",
+            "en": "You can view the signature cashmere series."
+          },
+          {
+            "ja": "2027年春夏の新作が紹介されます。",
+            "zh": "會介紹2027年春夏新作。",
+            "en": "New spring-summer 2027 items will be introduced."
+          },
+          {
+            "ja": "この催しのために作られたカシミヤのセットアップが登場します。",
+            "zh": "會推出為本次活動製作的喀什米爾套裝。",
+            "en": "A cashmere setup made for this event will be offered."
+          },
+          {
+            "ja": "素材のなめらかさや表情を確かめられます。",
+            "zh": "可以實際感受材質的觸感與質地。",
+            "en": "You can check the smooth texture and character of the materials."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "a44646fbc9d5",
+      "brandID": "b-73f606647a3b",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "Maison de 博多の森 / Pretty Fukuoka POP UP SHOP",
+        "zh": "Maison de 博多之森 / Pretty Fukuoka 快閃店",
+        "en": "Maison de Hakata no Mori / Pretty Fukuoka POP UP SHOP"
+      },
+      "summary": {
+        "ja": "ララシャンス博多の森のシェフ・パティシエが手がける福岡の新しいスイーツ2ブランドが同時出店します。",
+        "zh": "由Lala Chance博多之森主廚甜點師打造的兩個福岡新甜點品牌將同時登場。",
+        "en": "Two new Fukuoka sweets brands by the chef patissier of Lalashance Hakata no Mori open together for a limited time."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-01-13",
+      "area": {
+        "ja": "福岡・博多",
+        "zh": "福岡・博多",
+        "en": "Fukuoka, Hakata"
+      },
+      "places": {
+        "ja": "マイング POP UP SPACE",
+        "zh": "博多Ming購物中心 POP UP SPACE",
+        "en": "Ming Hakata POP UP SPACE"
+      },
+      "sourceURL": "https://ming.or.jp/events/popupspace.php",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "マイング POP UP SPACE",
+            "zh": "博多Ming購物中心 POP UP SPACE",
+            "en": "Ming Hakata POP UP SPACE"
+          },
+          "lat": 33.589912,
+          "lon": 130.420395
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "Maison de 博多の森とPretty Fukuokaの2ブランドが同時出店します。",
+            "zh": "Maison de 博多之森與Pretty Fukuoka兩個品牌同時展店。",
+            "en": "Two brands, Maison de Hakata no Mori and Pretty Fukuoka, open at the same time."
+          },
+          {
+            "ja": "ララシャンス博多の森のシェフ・パティシエが手がけています。",
+            "zh": "由Lala Chance博多之森的主廚甜點師監製。",
+            "en": "The sweets are created by the chef patissier of Lalashance Hakata no Mori."
+          },
+          {
+            "ja": "上品で贅沢なスイーツと福岡らしさを意識したスイーツが並びます。",
+            "zh": "現場有優雅奢華的甜點，以及充滿福岡特色的可愛甜點。",
+            "en": "The lineup features elegant, luxurious sweets with a Fukuoka touch."
+          },
+          {
+            "ja": "JR博多駅直結のマイングで購入できます。",
+            "zh": "可在JR博多車站直結的Ming購買。",
+            "en": "Items are available at Ming, directly connected to JR Hakata Station."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00～21:00（マイング営業時間、店舗により異なる）",
+          "zh": "9:00～21:00（Ming營業時間，各店鋪可能不同）",
+          "en": "9:00-21:00 (Ming hours; hours vary by shop)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "5b55857bc915",
+      "brandID": "b-59ffe604e62f",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "＜バーバリー＞アウターウェア ポップアップストア",
+        "zh": "Burberry外套快閃店",
+        "en": "Burberry Outerwear Pop-up Store"
+      },
+      "summary": {
+        "ja": "アイコニックなアウターとバッグを集めた期間限定店です。",
+        "zh": "集合代表性外套與包款的期間限定店。",
+        "en": "A limited-time store featuring iconic outerwear and bags."
+      },
+      "price": null,
+      "startsOn": "2027-01-06",
+      "endsOn": "2027-01-19",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 メンズ館1階 プロモーション",
+        "zh": "伊勢丹新宿店男士館1樓 Promotion區",
+        "en": "Isetan Shinjuku Men's Building 1F Promotion"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "アウターウェアとバッグを中心に見ることができます。",
+            "zh": "可以一次看到外套與包款等商品。",
+            "en": "You can view outerwear and bags in one place."
+          },
+          {
+            "ja": "メンズ館では通常扱いのないアウターが登場します。",
+            "zh": "會推出男士館平常沒有販售的外套。",
+            "en": "Outerwear not normally carried in the Men's Building will be offered."
+          },
+          {
+            "ja": "ダリアピンクのトレンチコートやコットンキャンバスのアウターが紹介されています。",
+            "zh": "介紹包含粉色系風衣與棉帆布外套等款式。",
+            "en": "Items such as a dahlia-pink trench coat and cotton-canvas outerwear are introduced."
+          },
+          {
+            "ja": "伊勢丹新宿店先行発売のバッグが登場します。",
+            "zh": "會推出伊勢丹新宿店搶先販售的包款。",
+            "en": "Bags available ahead of general release at Isetan Shinjuku will be offered."
+          },
+          {
+            "ja": "期間は1月6日から1月19日までです。",
+            "zh": "期間為1月6日至1月19日。",
+            "en": "It runs from January 6 to January 19."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "881b21c24fea",
+      "brandID": "b-cd809b7021ca",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "ITOSHIMA MASAKI POP UP SHOP",
+        "zh": "ITOSHIMA MASAKI 快閃店",
+        "en": "ITOSHIMA MASAKI POP UP SHOP"
+      },
+      "summary": {
+        "ja": "旬の糸島野菜を贅沢に使った生ドレッシングを販売する期間限定ショップです。",
+        "zh": "販售大量使用當季系島蔬菜製成的生拌醬的期間限定商店。",
+        "en": "A limited-time shop selling fresh dressings made with seasonal Itoshima vegetables."
+      },
+      "price": null,
+      "startsOn": "2027-01-14",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "福岡・博多",
+        "zh": "福岡・博多",
+        "en": "Fukuoka, Hakata"
+      },
+      "places": {
+        "ja": "マイング POP UP SPACE",
+        "zh": "博多Ming購物中心 POP UP SPACE",
+        "en": "Ming Hakata POP UP SPACE"
+      },
+      "sourceURL": "https://ming.or.jp/events/popupspace.php",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "マイング POP UP SPACE",
+            "zh": "博多Ming購物中心 POP UP SPACE",
+            "en": "Ming Hakata POP UP SPACE"
+          },
+          "lat": 33.589912,
+          "lon": 130.420395
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "糸島野菜を食べる生ドレッシングを販売します。",
+            "zh": "販售可以品嚐系島蔬菜美味的生拌醬。",
+            "en": "Fresh dressings for enjoying Itoshima vegetables are on sale."
+          },
+          {
+            "ja": "旬の糸島野菜を贅沢に使用しているのが特徴です。",
+            "zh": "特色是奢華地使用了當季系島蔬菜。",
+            "en": "They are characterized by generous use of seasonal Itoshima vegetables."
+          },
+          {
+            "ja": "2027年1月14日から1月31日までの期間限定です。",
+            "zh": "活動期間為2027年1月14日至1月31日。",
+            "en": "The event is limited to January 14 to January 31, 2027."
+          },
+          {
+            "ja": "JR博多駅直結のマイングで購入できます。",
+            "zh": "可在JR博多車站直結的Ming購買。",
+            "en": "Items are available at Ming, directly connected to JR Hakata Station."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00～21:00（マイング営業時間、店舗により異なる）",
+          "zh": "9:00～21:00（Ming營業時間，各店鋪可能不同）",
+          "en": "9:00-21:00 (Ming hours; hours vary by shop)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "84d2297fd357",
+      "brandID": "b-5f2d920310a5",
+      "category": "drink",
+      "art": "matcha",
+      "name": {
+        "ja": "招福茶",
+        "zh": "招福茶",
+        "en": "Shofuku-cha Lucky New Year Tea"
+      },
+      "summary": {
+        "ja": "松葉と柚子を使った新年向けの縁起茶です。",
+        "zh": "使用松葉與柚子、迎接新年的吉祥茶。",
+        "en": "A lucky New Year tea made with pine needles and yuzu."
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": null,
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 メンズ館8階 イセタンメンズ レジデンス",
+        "zh": "伊勢丹新宿店男士館8樓 ISETAN MEN'S RESIDENCE",
+        "en": "Isetan Shinjuku Men's Building 8F Isetan Men's Residence"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "松葉煎茶と柚子緑茶の2種類が用意されています。",
+            "zh": "共有松葉煎茶與柚子綠茶兩種。",
+            "en": "Two types are offered: pine-needle sencha and yuzu green tea."
+          },
+          {
+            "ja": "松葉と有機煎茶、自家製ゆずピールと有機煎茶を組み合わせています。",
+            "zh": "分別結合松葉與有機煎茶、自家製柚子皮與有機煎茶。",
+            "en": "They blend pine needles with organic sencha, and homemade yuzu peel with organic sencha."
+          },
+          {
+            "ja": "新年の縁起物として楽しめます。",
+            "zh": "可以作為新年的吉祥物享受。",
+            "en": "You can enjoy it as a lucky item for the New Year."
+          },
+          {
+            "ja": "12月19日から発売予定です。",
+            "zh": "預計12月19日起開賣。",
+            "en": "It is scheduled to go on sale from December 19."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "松葉煎茶",
+              "zh": "松葉煎茶",
+              "en": "Pine-needle sencha"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "柚子緑茶",
+              "zh": "柚子綠茶",
+              "en": "Yuzu green tea"
+            },
+            "price": null
+          }
+        ],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "956772ef74cc",
+      "brandID": "b-283522ceb70a",
+      "category": "fashion",
+      "art": "tshirt",
+      "name": {
+        "ja": "＜サンローラン＞レザーブルゾン",
+        "zh": "SAINT LAURENT皮革外套",
+        "en": "Saint Laurent Leather Blouson"
+      },
+      "summary": {
+        "ja": "店舗刷新に合わせて登場する伊勢丹新宿店先行の革ジャンです。",
+        "zh": "配合店鋪改裝登場、伊勢丹新宿店搶先販售的皮外套。",
+        "en": "An Isetan Shinjuku advance-release leather blouson launched with the store renewal."
+      },
+      "price": 876700,
+      "startsOn": "2026-12-16",
+      "endsOn": null,
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 メンズ館3階 メンズデザイナーズ",
+        "zh": "伊勢丹新宿店男士館3樓男裝設計師區",
+        "en": "Isetan Shinjuku Men's Building 3F Men's Designers"
+      },
+      "sourceURL": "https://www.imn.jp",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店メンズ館",
+            "zh": "伊勢丹新宿店男士館",
+            "en": "Isetan Shinjuku Men's Building"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "伊勢丹新宿店で先行販売される特別なモデルです。",
+            "zh": "為伊勢丹新宿店搶先販售的特別款式。",
+            "en": "It is a special model sold in advance at Isetan Shinjuku."
+          },
+          {
+            "ja": "メゾンの美学を取り入れた新しい売場で買うことができます。",
+            "zh": "可以在融入品牌美學的新賣場購買。",
+            "en": "You can buy it in the renewed shop reflecting the maison's aesthetic."
+          },
+          {
+            "ja": "最新コレクションとあわせて見ることができます。",
+            "zh": "可以連同最新系列一起參觀選購。",
+            "en": "You can view it together with the latest collection."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "レザーブルゾン",
+              "zh": "皮革外套",
+              "en": "Leather blouson"
+            },
+            "price": 876700
+          }
+        ],
+        "hours": {
+          "ja": "午前10時～午後8時",
+          "zh": "上午10點至晚上8點",
+          "en": "10:00 AM - 8:00 PM"
+        },
         "fee": null,
         "reservation": null,
         "lottery": null
