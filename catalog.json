@@ -79,6 +79,76 @@
         "en": "Film"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-982169af8e40",
+      "name": "ブルガリ",
+      "about": {
+        "ja": "ラグジュアリーブランド",
+        "zh": "奢華品牌",
+        "en": "Luxury brand"
+      },
+      "mapQuery": "阪急うめだ本店"
+    },
+    {
+      "id": "b-a8429b011292",
+      "name": "六本木ヒルズ",
+      "about": {
+        "ja": "複合施設",
+        "zh": "複合商業設施",
+        "en": "Mixed-use complex"
+      },
+      "mapQuery": "六本木ヒルズアリーナ"
+    },
+    {
+      "id": "b-0b605f90328b",
+      "name": "鋼の錬金術師×黄泉のツガイ",
+      "about": {
+        "ja": "マンガ作品",
+        "zh": "漫畫作品",
+        "en": "Manga series"
+      },
+      "mapQuery": "阪急うめだ本店"
+    },
+    {
+      "id": "b-041911f7282a",
+      "name": "ガチャガチャ展",
+      "about": {
+        "ja": "カプセルトイの展覧会",
+        "zh": "扭蛋展覽",
+        "en": "Capsule-toy exhibition"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-feb06a3a4df4",
+      "name": "しろたん",
+      "about": {
+        "ja": "キャラクター",
+        "zh": "角色",
+        "en": "Character"
+      },
+      "mapQuery": "LOOK UP CAFE TOKYO SKYTREE"
+    },
+    {
+      "id": "b-b6ab90d366ac",
+      "name": "FunFenFant",
+      "about": {
+        "ja": "親子イベント",
+        "zh": "親子活動",
+        "en": "Parent-child event"
+      },
+      "mapQuery": "NEEDS心斎橋 by T&G WEDDING"
+    },
+    {
+      "id": "b-6b8fae73b0ca",
+      "name": "GODIVA café",
+      "about": {
+        "ja": "カフェ",
+        "zh": "咖啡店",
+        "en": "Café"
+      },
+      "mapQuery": "GODIVA café"
     }
   ],
   "items": [
@@ -449,7 +519,7 @@
         "en": "THE THOUSAND KYOTO Guest Rooms"
       },
       "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": true,
+      "featured": false,
       "event": false,
       "prefectures": [
         "kyoto"
@@ -1426,6 +1496,618 @@
           }
         ],
         "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "1c1137a9aa07",
+      "brandID": "b-982169af8e40",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "ブルガリ ホリデー ポップアップ",
+        "zh": "寶格麗假日快閃店",
+        "en": "BVLGARI Holiday Pop-up"
+      },
+      "summary": {
+        "ja": "ホリデーシーズンにあわせて1階に期間限定で登場する企画です。",
+        "zh": "配合假日季在1樓推出的期間限定企劃。",
+        "en": "A limited-time holiday installation on the first floor."
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田",
+        "en": "Osaka Umeda"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 1階 コトコトステージ11",
+        "zh": "阪急梅田本店 1樓 KOTOKOTO STAGE 11",
+        "en": "Hankyu Umeda Main Store, 1F Kotokoto Stage 11"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急百貨店梅田本店",
+            "en": "Hankyu Department Store Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1階 コトコトステージ11での開催と案内されている。",
+            "zh": "公告地點為1樓 KOTOKOTO STAGE 11。",
+            "en": "The listed location is Kotokoto Stage 11 on the 1st floor."
+          },
+          {
+            "ja": "12月16日から12月25日までの期間限定である。",
+            "zh": "期間限定為12月16日至12月25日。",
+            "en": "It runs for a limited period from December 16 to December 25."
+          },
+          {
+            "ja": "ホリデーをテーマにしたポップアップとして紹介されている。",
+            "zh": "以假日為主題的快閃企劃。",
+            "en": "It is presented as a holiday-themed pop-up."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "e7b971adbd24",
+      "brandID": "b-a8429b011292",
+      "category": "popup",
+      "art": "kagamimochi",
+      "name": {
+        "ja": "六本木ヒルズのお正月 2027",
+        "zh": "六本木之丘的新年 2027",
+        "en": "Roppongi Hills New Year 2027"
+      },
+      "summary": {
+        "ja": "和太鼓や獅子舞、餅つきや昔遊びなど、家族で楽しめる新春の行事をアリーナで開く2日間の催しです。",
+        "zh": "在露天廣場舉辦為期兩天的新春活動，有太鼓、舞獅、搗麻糬和童玩體驗，適合全家同樂。",
+        "en": "A two-day New Year event at the Arena with taiko drums, lion dances, mochi-making and traditional games for families."
+      },
+      "price": null,
+      "startsOn": "2027-01-02",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "東京・六本木",
+        "zh": "東京・六本木",
+        "en": "Tokyo, Roppongi"
+      },
+      "places": {
+        "ja": "六本木ヒルズアリーナ",
+        "zh": "六本木ヒルズアリーナ",
+        "en": "Roppongi Hills Arena"
+      },
+      "sourceURL": "https://www.roppongihills.com/events/2027/01/0660.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "両日とも和太鼓道場ドンドコの演奏と獅子舞があり、時間帯ごとにステージで見られます。",
+            "zh": "兩天都有太鼓演奏和舞獅表演，依時刻表在舞台上演出。",
+            "en": "Both days feature taiko performances and lion dances on stage at scheduled times."
+          },
+          {
+            "ja": "1月2日は先着200名の振舞酒があり、当日12時から会場の整理券配布所で整理券を受け取ります。",
+            "zh": "1月2日提供限量200名的迎賓酒，當天中午12點起在會場整理券發放處領取號碼牌。",
+            "en": "On Jan 2, celebratory sake is offered to the first 200 guests with numbered tickets from noon at the venue counter."
+          },
+          {
+            "ja": "1月3日は琴の演奏と体験、餅つきと振舞餅のほか、コマやけん玉などの昔遊びを親子で体験できます。",
+            "zh": "1月3日有古箏演奏與體驗、搗麻糬與分送麻糬，還有陀螺、劍玉等親子童玩體驗。",
+            "en": "On Jan 3, enjoy koto performances and trials, mochi-pounding and mochi giveaways, plus classic toys for parents and kids."
+          },
+          {
+            "ja": "餅つきは先着50名、振舞餅は先着150名で、それぞれ整理券が必要で、昔遊びは無料で参加できます。",
+            "zh": "搗麻糬限額50名、分送麻糬限額150名，都需要整理券，童玩體驗則可免費參加。",
+            "en": "Mochi-pounding is limited to 50 and mochi giveaway to 150 guests with tickets, while traditional games are free."
+          },
+          {
+            "ja": "岡畑農園の蜂蜜梅干しなどの出店もあり、荒天中止や混雑時の待ち時間に注意が必要です。",
+            "zh": "現場還有岡畑農園的蜂蜜醃梅等攤位，惡劣天氣可能取消，擁擠時可能需要等候。",
+            "en": "An Okahata Farm umeboshi stall is also on site; the event may be canceled in bad weather and waits may occur when crowded."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "1月2日：12:00～15:00、1月3日：11:00～16:00",
+          "zh": "1月2日：12:00～15:00、1月3日：11:00～16:00",
+          "en": "Jan 2: 12:00-15:00, Jan 3: 11:00-16:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "60cbcad1c735",
+      "brandID": "b-0b605f90328b",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "鋼の錬金術師×黄泉のツガイ展",
+        "zh": "鋼之鍊金術師×黃泉裂變展",
+        "en": "Fullmetal Alchemist x Daemons of the Shadow Realm Exhibition"
+      },
+      "summary": {
+        "ja": "二つの作品をあわせて紹介する期間限定の展覧会です。",
+        "zh": "同時介紹兩部作品的期間限定展覽。",
+        "en": "A limited-time exhibition featuring two manga series together."
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2027-01-10",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田",
+        "en": "Osaka Umeda"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 9階 阪急うめだギャラリー、アートステージ",
+        "zh": "阪急梅田本店 9樓 阪急梅田藝廊、藝術舞台",
+        "en": "Hankyu Umeda Main Store, 9F Hankyu Umeda Gallery and Art Stage"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急百貨店梅田本店",
+            "en": "Hankyu Department Store Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "9階のギャラリーとアートステージが会場として案内されている。",
+            "zh": "會場為9樓阪急梅田藝廊與藝術舞台。",
+            "en": "The venue is the 9th-floor gallery and art stage."
+          },
+          {
+            "ja": "12月16日から翌年1月10日までの開催と案内されている。",
+            "zh": "展期為12月16日至隔年1月10日。",
+            "en": "It runs from December 16 to January 10 of the following year."
+          },
+          {
+            "ja": "二作品の合同展として紹介されている。",
+            "zh": "屬於兩部作品的聯合展覽。",
+            "en": "It is presented as a joint exhibition of the two titles."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "145cfc8b09fd",
+      "brandID": "b-041911f7282a",
+      "category": "popup",
+      "art": "capsule",
+      "name": {
+        "ja": "ガチャガチャ展 in 大阪",
+        "zh": "大阪扭蛋展",
+        "en": "Gacha Gacha Exhibition in Osaka"
+      },
+      "summary": {
+        "ja": "カプセルトイの歴史や仕組みをクイズラリーなどを交えて楽しめる体験型の展覧会です。",
+        "zh": "可以透過集章解謎等方式認識扭蛋文化與機關的體驗型展覽。",
+        "en": "An interactive exhibition where visitors can learn about capsule-toy culture and mechanisms."
+      },
+      "price": null,
+      "startsOn": "2026-12-03",
+      "endsOn": "2027-01-12",
+      "area": {
+        "ja": "大阪・難波",
+        "zh": "大阪・難波",
+        "en": "Osaka, Namba"
+      },
+      "places": {
+        "ja": "なんばスカイオ 7階 コンベンションホール",
+        "zh": "難波SkyO 7樓 會議展演廳",
+        "en": "Namba SkyO 7F Convention Hall"
+      },
+      "sourceURL": "https://www.tv-osaka.co.jp/event/gacha/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "参加型のクイズラリーを楽しみながらカプセルトイについて学べます。",
+            "zh": "可以邊參加解謎集章活動，邊認識扭蛋的相關知識。",
+            "en": "Visitors can learn about capsule toys while joining a participatory quiz rally."
+          },
+          {
+            "ja": "大阪会場だけの限定企画も用意されています。",
+            "zh": "現場還設有只有大阪會場才有的限定企劃。",
+            "en": "The Osaka venue also features exclusive limited programs."
+          },
+          {
+            "ja": "一般1,500円、高校生1,300円、小中学生1,100円で、未就学児は無料です。",
+            "zh": "一般票1,500日圓、高中生1,300日圓、中小學生1,100日圓，學齡前兒童免費。",
+            "en": "Admission is 1,500 yen for adults, 1,300 yen for high school students, and 1,100 yen for elementary and junior high students; preschoolers enter free."
+          },
+          {
+            "ja": "会場での当日券の支払いは現金のみです。",
+            "zh": "在會場購買當日票僅接受現金付款。",
+            "en": "Same-day tickets sold at the venue can be paid for in cash only."
+          },
+          {
+            "ja": "1月1日は休館で、混雑時は入場待ちや入場整理が行われる場合があります。",
+            "zh": "1月1日休館，擁擠時可能需要等候入場或實施入場管制。",
+            "en": "Closed on January 1, and entry may involve waiting or crowd control when busy."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00～19:00（最終入場18:30）、1月1日は休館",
+          "zh": "10:00～19:00（最後入場18:30），1月1日休館",
+          "en": "10:00-19:00 (last entry 18:30), closed January 1"
+        },
+        "fee": {
+          "ja": "一般1,500円、高校生1,300円、小中学生1,100円、未就学児無料（税込）",
+          "zh": "一般1,500日圓、高中生1,300日圓、中小學生1,100日圓、學齡前兒童免費（含稅）",
+          "en": "Adults 1,500 yen, high school students 1,300 yen, elementary/junior high students 1,100 yen, preschoolers free (tax incl.)"
+        },
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "d4859952d09d",
+      "brandID": "b-feb06a3a4df4",
+      "category": "collab",
+      "art": "shop",
+      "name": {
+        "ja": "TVアニメ「しろたん」放送記念 コラボカフェ",
+        "zh": "TV動畫《しろたん》播出紀念聯名咖啡廳",
+        "en": "TV Anime Shirotan Broadcast Commemorative Collaboration Cafe"
+      },
+      "summary": {
+        "ja": "しろたんのTVアニメ放送を記念して、東京スカイツリー内のカフェで限定ドリンクやパフェを提供するコラボです。",
+        "zh": "為紀念小白海豹TV動畫播出，在東京晴空塔內的咖啡廳推出限定飲品和聖代的聯名活動。",
+        "en": "A collaboration cafe at Tokyo Skytree offering limited drinks and a parfait to celebrate the Shirotan TV anime."
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": "2027-01-19",
+      "area": {
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
+      },
+      "places": {
+        "ja": "LOOK UP CAFE TOKYO SKYTREE® 東京スカイツリー5階",
+        "zh": "LOOK UP CAFE TOKYO SKYTREE® 東京晴空塔5樓",
+        "en": "LOOK UP CAFE TOKYO SKYTREE, Tokyo Skytree 5F"
+      },
+      "sourceURL": "https://sirotan-nonbiri-fuwafuwa.com/cafe.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "フェアリーテーマのドリンク3種と選べるプリントラテ2種、ピーチベリーパフェが味わえます。",
+            "zh": "可以品嚐3款仙子主題特調、2款可選圖案的打印拿鐵，以及蜜桃莓果聖代。",
+            "en": "Enjoy three fairy-themed drinks, two selectable print lattes, and a peach berry parfait."
+          },
+          {
+            "ja": "対象メニュー1品注文ごとに、絵柄3種の紙コースターをランダムで1枚もらえます。",
+            "zh": "每點一份活動限定餐點，即可隨機獲得1張共3款圖案的紙杯墊。",
+            "en": "Get one random paper coaster from 3 designs with each limited menu item ordered."
+          },
+          {
+            "ja": "カフェ利用に予約や展覧会チケットは不要で、先着順で入店できます。",
+            "zh": "使用咖啡廳不需預約或展覽門票，依到場順序入店。",
+            "en": "No reservation or exhibition ticket is needed; entry is first-come, first-served."
+          },
+          {
+            "ja": "1回の入店で注文できるのは1人6品までで、各メニュー1点ずつです。",
+            "zh": "每次入店每人最多可點6品，每種品項限點一份。",
+            "en": "Up to 6 items per person per visit, limited to one of each menu item."
+          },
+          {
+            "ja": "コースターは数量限定で、なくなり次第配布終了となります。",
+            "zh": "杯墊為數量限定，送完即結束發放。",
+            "en": "Coasters are limited in quantity and will end when out of stock."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "フェアリーしろたんのふわふわホワイトドリンク",
+              "zh": "仙子しろたん的 fluffy 白色飲品",
+              "en": "Fairy Shirotan Fluffy White Drink"
+            },
+            "price": 1100
+          },
+          {
+            "name": {
+              "ja": "フェアリーらむねのぱちぱちラムネソーダ",
+              "zh": "仙子拉姆涅的啪滋彈珠汽水",
+              "en": "Fairy Ramune Popping Ramune Soda"
+            },
+            "price": 1100
+          },
+          {
+            "name": {
+              "ja": "フェアリーらっこいぬとしぇるのキャラメルミルク",
+              "zh": "仙子海獺犬與小Shell的焦糖牛奶",
+              "en": "Fairy Rakkoinu and Shell Caramel Milk"
+            },
+            "price": 1100
+          },
+          {
+            "name": {
+              "ja": "にっこりしろたんのプリントラテ",
+              "zh": "微笑しろたん打印拿鐵",
+              "en": "Smiling Shirotan Print Latte"
+            },
+            "price": 880
+          },
+          {
+            "name": {
+              "ja": "フェアリーしろたんたちのプリントラテ",
+              "zh": "仙子しろたん們打印拿鐵",
+              "en": "Fairy Shirotan Friends Print Latte"
+            },
+            "price": 880
+          },
+          {
+            "name": {
+              "ja": "フェアリーしろたんたちのごほうびピーチベリーパフェ",
+              "zh": "仙子しろたん們的獎勵蜜桃莓果聖代",
+              "en": "Fairy Shirotan Reward Peach Berry Parfait"
+            },
+            "price": 1540
+          }
+        ],
+        "hours": {
+          "ja": "月～金 10:15～21:00［L.O.20:30］、土日祝 10:00～21:00［L.O.20:30］",
+          "zh": "週一至週五 10:15～21:00（最後點餐20:30）、週六日假日 10:00～21:00（最後點餐20:30）",
+          "en": "Mon-Fri 10:15-21:00 [L.O. 20:30], Sat/Sun/Holidays 10:00-21:00 [L.O. 20:30]"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "81f53824b55b",
+      "brandID": "b-b6ab90d366ac",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "FunFenFant 大阪",
+        "zh": "FunFenFant 大阪親子活動",
+        "en": "FunFenFant Osaka"
+      },
+      "summary": {
+        "ja": "大阪・心斎橋の結婚式場でマルシェやワークショップ、フォト撮影が楽しめる親子向けイベントを2日間開催する。",
+        "zh": "在大阪心齋橋的婚宴會館舉辦為期兩天的親子活動，提供市集、工作坊與拍攝體驗。",
+        "en": "A two-day parent-child event at a wedding venue in Shinsaibashi, Osaka, featuring marche booths, workshops and photo sessions."
+      },
+      "price": null,
+      "startsOn": "2027-01-19",
+      "endsOn": "2027-01-20",
+      "area": {
+        "ja": "大阪",
+        "zh": "大阪",
+        "en": "Osaka"
+      },
+      "places": {
+        "ja": "NEEDS心斎橋 by T&G WEDDING",
+        "zh": "NEEDS心斎橋 by T&G WEDDING",
+        "en": "NEEDS Shinsaibashi by T&G WEDDING"
+      },
+      "sourceURL": "https://www.tgn.co.jp/funfenfant/event/202701hi/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "NEEDS心斎橋 by T&G WEDDING",
+            "zh": "NEEDS心斎橋 by T&G WEDDING",
+            "en": "NEEDS Shinsaibashi by T&G WEDDING"
+          },
+          "lat": 34.675362,
+          "lon": 135.50708
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "マルシェブースやワークショップ、フォト撮影などのコンテンツを回ってスタンプを集められる。",
+            "zh": "可以逛市集攤位、參加手作工作坊與拍攝體驗並收集印章。",
+            "en": "Visit marche booths, workshops and photo sessions to collect stamps."
+          },
+          {
+            "ja": "スタンプを集めると抽選会に参加でき、鼻吸い器やベビーフード、オリジナルグッズなどの景品が用意される。",
+            "zh": "集滿印章可參加抽獎，有機會獲得吸鼻器、寶寶食品與原創小物等獎品。",
+            "en": "Collected stamps can be entered into a raffle for prizes such as a nasal aspirator, baby food and original goods."
+          },
+          {
+            "ja": "入場予約は無料で、予約者には特典が付く。",
+            "zh": "免費預約入場即可獲得特典。",
+            "en": "Admission reservations are free and include special benefits."
+          },
+          {
+            "ja": "授乳室やおむつ替え室、離乳食の温め対応など赤ちゃん連れに配慮した設備が整っている。",
+            "zh": "會場設有哺乳室、換尿布區並可加熱副食品，方便帶寶寶的家庭參加。",
+            "en": "The venue offers nursing rooms, diaper-changing areas and baby-food warming for families with infants."
+          },
+          {
+            "ja": "館内での飲食は可能だが販売はなく、駐車場とWi-Fiはないため事前の準備が必要。",
+            "zh": "館內可飲食但無販售，且沒有停車場與Wi-Fi，前往前需要先做好準備。",
+            "en": "Eating and drinking are allowed but not sold on site, and there is no parking or Wi-Fi."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00-16:00",
+          "zh": "10:00-16:00",
+          "en": "10:00-16:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "05242d43f5af",
+      "brandID": "b-6b8fae73b0ca",
+      "category": "sweets",
+      "art": "cake",
+      "name": {
+        "ja": "テリーヌ ショコラベリー",
+        "zh": "莓果巧克力泰林蛋糕",
+        "en": "Terrine Chocolat Berry"
+      },
+      "summary": {
+        "ja": "口どけのよい濃厚なチョコレートテリーヌにベリーの酸味を合わせた、冬に楽しむデザートです。",
+        "zh": "濃郁滑順的巧克力泰林搭配酸甜莓果，是適合在冬天品嚐的甜點。",
+        "en": "A smooth, rich chocolate terrine with tart berries, perfect for the winter season."
+      },
+      "price": 1100,
+      "startsOn": "2026-12-02",
+      "endsOn": null,
+      "area": {
+        "ja": "東京・神奈川・埼玉・大阪・沖縄",
+        "zh": "東京・神奈川・埼玉・大阪・沖繩",
+        "en": "Tokyo, Kanagawa, Saitama, Osaka, Okinawa"
+      },
+      "places": {
+        "ja": "GODIVA café Tokyo、日比谷、飯田橋、二子玉川、みなとみらい、大宮、ディアモール大阪、ホテルコレクティブ沖縄",
+        "zh": "GODIVA café Tokyo、日比谷、飯田橋、二子玉川、港未來、大宮、大阪DIAMOR、沖繩HOTEL COLLECTIVE",
+        "en": "GODIVA café Tokyo, Hibiya, Iidabashi, Futakotamagawa, Minatomirai, Omiya, DIAMOR OSAKA, HOTEL COLLECTIVE Okinawa"
+      },
+      "sourceURL": "https://www.godiva.co.jp/cafe/",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "tokyo",
+        "kanagawa",
+        "saitama",
+        "osaka",
+        "okinawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "二子玉川",
+            "zh": "二子玉川",
+            "en": "Futako-Tamagawa"
+          },
+          "lat": 35.6115,
+          "lon": 139.626611
+        },
+        {
+          "name": {
+            "ja": "みなとみらい",
+            "zh": "港未來町",
+            "en": "Minatomirai"
+          },
+          "lat": 35.462261,
+          "lon": 139.632239
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "なめらかな口どけのチョコレートテリーヌがベースです。",
+            "zh": "以口感滑順的巧克力泰林為基底。",
+            "en": "Features a smooth, melt-in-your-mouth chocolate terrine."
+          },
+          {
+            "ja": "ラズベリーソースとベリーのコンポートを合わせています。",
+            "zh": "搭配了覆盆子醬與莓果蜜餞。",
+            "en": "Served with raspberry sauce and berry compote."
+          },
+          {
+            "ja": "チョコレートの深い味わいとベリーの華やかな風味が楽しめます。",
+            "zh": "可以同時享受巧克力的濃郁與莓果的繽紛風味。",
+            "en": "Enjoy deep chocolate flavor with bright berry notes."
+          },
+          {
+            "ja": "ホリデーシーズンに向けたデザートとして案内されています。",
+            "zh": "是配合假日季節推出的甜點。",
+            "en": "Presented as a dessert for the holiday season."
+          },
+          {
+            "ja": "指定された8店舗での取り扱いです。",
+            "zh": "僅在指定的8間店鋪販售。",
+            "en": "Available only at eight designated stores."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "テリーヌ ショコラベリー",
+              "zh": "莓果巧克力泰林蛋糕",
+              "en": "Terrine Chocolat Berry"
+            },
+            "price": 1100
+          }
+        ],
         "hours": null,
         "fee": null,
         "reservation": null,
