@@ -1,6 +1,46 @@
 {
   "brands": [
     {
+      "id": "b-4f75b95d6857",
+      "name": "青の洞窟 SHIBUYA",
+      "about": {
+        "ja": "イルミネーションイベント",
+        "zh": "燈飾活動",
+        "en": "Illumination event"
+      },
+      "mapQuery": "代々木公園ケヤキ並木"
+    },
+    {
+      "id": "b-4102b319958e",
+      "name": "表参道イルミネーション",
+      "about": {
+        "ja": "イルミネーションイベント",
+        "zh": "燈飾活動",
+        "en": "Illumination event"
+      },
+      "mapQuery": "表参道ケヤキ並木"
+    },
+    {
+      "id": "b-2de55550197c",
+      "name": "ムーミン",
+      "about": {
+        "ja": "キャラクター",
+        "zh": "角色",
+        "en": "Character"
+      },
+      "mapQuery": "松屋銀座"
+    },
+    {
+      "id": "b-09ac609fcdb5",
+      "name": "Blend",
+      "about": {
+        "ja": "BL漫画プロデュースブランド",
+        "zh": "BL漫畫品牌",
+        "en": "BL manga brand"
+      },
+      "mapQuery": "HMV&BOOKS SHIBUYA"
+    },
+    {
       "id": "b-5328b8bff4ac",
       "name": "ドラゴンクエスト×ファイナルファンタジー",
       "about": {
@@ -442,6 +482,291 @@
     }
   ],
   "items": [
+    {
+      "id": "921465ec97f9",
+      "brandID": "b-4f75b95d6857",
+      "category": "popup",
+      "art": "tree",
+      "name": {
+        "ja": "青の洞窟 SHIBUYA",
+        "zh": "澀谷青之洞窟燈飾",
+        "en": "Ao no Dokutsu SHIBUYA"
+      },
+      "summary": {
+        "ja": "渋谷公園通りから代々木公園ケヤキ並木まで約50万球の青い光に包まれる冬のイルミネーションです。",
+        "zh": "從澀谷公園通到代代木公園櫸木大道，約50萬顆藍色燈泡包覆整條街道的冬季燈飾。",
+        "en": "Winter illumination with about 500,000 blue lights from Shibuya Koen-dori to the Yoyogi Park zelkova avenue."
+      },
+      "price": null,
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷",
+        "en": "Tokyo, Shibuya"
+      },
+      "places": {
+        "ja": "渋谷公園通り〜代々木公園ケヤキ並木",
+        "zh": "澀谷公園通〜代代木公園櫸木大道",
+        "en": "Shibuya Koen-dori to Yoyogi Park zelkova avenue"
+      },
+      "sourceURL": "https://shibuya-aonodokutsu.jp/",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "代々木公園ケヤキ並木",
+            "zh": "代代木公園櫸木大道",
+            "en": "Yoyogi Park zelkova avenue"
+          },
+          "lat": 35.6717,
+          "lon": 139.6949
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "12月27日が最終日で、点灯は17時から22時までです。",
+            "zh": "12月27日是最後一天，點燈時間17點到22點。",
+            "en": "Final day is Dec 27, lights on from 17:00 to 22:00."
+          },
+          {
+            "ja": "今年はクリスマスツリー型サイネージ「青の洞窟 THE BLUE TREE」が初登場しています。",
+            "zh": "今年首次登場聖誕樹型大型看板「青の洞窟 THE BLUE TREE」。",
+            "en": "This year features the new Christmas-tree signage, THE BLUE TREE."
+          },
+          {
+            "ja": "JR原宿駅・明治神宮前駅から徒歩約10分です。",
+            "zh": "從JR原宿站、明治神宮前站步行約10分鐘。",
+            "en": "About a 10-minute walk from Harajuku or Meiji-jingumae Station."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "点灯 17:00〜22:00",
+          "zh": "點燈 17:00〜22:00",
+          "en": "Lights on 17:00-22:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "000ceef9e91e",
+      "brandID": "b-4102b319958e",
+      "category": "popup",
+      "art": "tree",
+      "name": {
+        "ja": "表参道 ディオール イルミネーション 2026",
+        "zh": "表參道 Dior 燈飾 2026",
+        "en": "Omotesando Dior Illumination 2026"
+      },
+      "summary": {
+        "ja": "神宮橋交差点から表参道交差点まで約1kmのケヤキ並木がシャンパンゴールドに輝く冬の風物詩です。",
+        "zh": "從神宮橋路口到表參道路口約1公里的櫸木大道，點亮香檳金色燈飾的冬季風物詩。",
+        "en": "A winter tradition lighting the 1 km zelkova avenue from Jingubashi to Omotesando crossing in champagne gold."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・表参道",
+        "zh": "東京・表參道",
+        "en": "Tokyo, Omotesando"
+      },
+      "places": {
+        "ja": "表参道 神宮橋交差点〜表参道交差点",
+        "zh": "表參道 神宮橋路口〜表參道路口",
+        "en": "Omotesando, Jingubashi to Omotesando crossing"
+      },
+      "sourceURL": "https://chiba-style.com/event/24620/",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "表参道ケヤキ並木",
+            "zh": "表參道櫸木大道",
+            "en": "Omotesando zelkova avenue"
+          },
+          "lat": 35.6652,
+          "lon": 139.7124
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ケヤキ並木の点灯は12月27日までで、植栽帯の低木は2027年1月5日まで続きます。",
+            "zh": "櫸木大道的點燈到12月27日為止，低矮植栽的燈飾持續到2027年1月5日。",
+            "en": "The zelkova avenue lights end Dec 27; low shrubs stay lit until Jan 5, 2027."
+          },
+          {
+            "ja": "約150本のケヤキにLED約90万球が灯ります。",
+            "zh": "約150棵櫸樹上點亮約90萬顆LED。",
+            "en": "About 900,000 LEDs on roughly 150 zelkova trees."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "点灯 日没〜22:00",
+          "zh": "點燈 日落〜22:00",
+          "en": "Lights on sunset-22:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "1d935a5eea14",
+      "brandID": "b-2de55550197c",
+      "category": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "ムーミンマーケット2027",
+        "zh": "嚕嚕米市集2027",
+        "en": "Moomin Market 2027"
+      },
+      "summary": {
+        "ja": "松屋銀座で開催されるムーミンの催事で、開催記念グッズや限定商品、フォトスポットが楽しめます。",
+        "zh": "在松屋銀座舉辦的嚕嚕米展售活動，有紀念商品、限定商品和拍照景點。",
+        "en": "A Moomin fair at Matsuya Ginza with commemorative and limited goods plus photo spots."
+      },
+      "price": null,
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・銀座",
+        "zh": "東京・銀座",
+        "en": "Tokyo, Ginza"
+      },
+      "places": {
+        "ja": "松屋銀座 8階イベントスクエア",
+        "zh": "松屋銀座 8樓活動廣場",
+        "en": "Matsuya Ginza 8F Event Square"
+      },
+      "sourceURL": "https://www.moomin.co.jp/news/products/6b16549a054b7",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "松屋銀座",
+            "zh": "松屋銀座",
+            "en": "Matsuya Ginza"
+          },
+          "lat": 35.6717,
+          "lon": 139.765
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "入場無料で、最終日は17時閉場と早いので注意が必要です。",
+            "zh": "免費入場，最後一天17點就關門，要注意時間。",
+            "en": "Free entry; note the early 17:00 closing on the final day."
+          },
+          {
+            "ja": "1会計3,000円以上で日替わり缶バッジが先着でもらえます。",
+            "zh": "單筆消費滿3,000日圓可獲得每日不同款的徽章，數量有限。",
+            "en": "Spend 3,000 yen or more for a daily-design badge while supplies last."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:00〜20:00（最終日12月27日は17:00閉場、最終入場16:30）",
+          "zh": "11:00〜20:00（最後一天12月27日17:00關門，最後入場16:30）",
+          "en": "11:00-20:00 (final day Dec 27 closes 17:00, last entry 16:30)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "377d3c88e6b8",
+      "brandID": "b-09ac609fcdb5",
+      "category": "popup",
+      "art": "goods",
+      "name": {
+        "ja": "Blend POP UP SHOP -Winter Gift Celebration-",
+        "zh": "Blend 快閃店 -Winter Gift Celebration-",
+        "en": "Blend POP UP SHOP -Winter Gift Celebration-"
+      },
+      "summary": {
+        "ja": "BL漫画ブランド「Blend」の5作品を集めたポップアップショップで、描き下ろしグッズが販売されます。",
+        "zh": "集結BL漫畫品牌「Blend」5部作品的快閃店，販售新繪製圖的周邊商品。",
+        "en": "A pop-up shop gathering five works from BL manga brand Blend, selling newly illustrated goods."
+      },
+      "price": null,
+      "startsOn": "2026-12-18",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・渋谷／新宿",
+        "zh": "東京・澀谷／新宿",
+        "en": "Tokyo, Shibuya / Shinjuku"
+      },
+      "places": {
+        "ja": "HMV&BOOKS SHIBUYA 5F、HMV&BOOKS SPOT SHINJUKU",
+        "zh": "HMV&BOOKS SHIBUYA 5樓、HMV&BOOKS SPOT SHINJUKU",
+        "en": "HMV&BOOKS SHIBUYA 5F, HMV&BOOKS SPOT SHINJUKU"
+      },
+      "sourceURL": "https://www.hmv.co.jp/news/article/261106155/",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "HMV&BOOKS SHIBUYA",
+            "zh": "HMV&BOOKS SHIBUYA",
+            "en": "HMV&BOOKS SHIBUYA"
+          },
+          "lat": 35.6619,
+          "lon": 139.7009
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "新宿会場は一部グッズのみの取り扱いで、セレクト複製原画は渋谷会場のみです。",
+            "zh": "新宿會場只販售部分商品，精選複製原畫只有澀谷會場有。",
+            "en": "Shinjuku carries only some goods; select reproduction art is Shibuya-only."
+          },
+          {
+            "ja": "5,000円以上のお買い上げでポストカードがもらえます（予定数に達し次第終了）。",
+            "zh": "消費滿5,000日圓可獲得明信片，送完為止。",
+            "en": "Spend 5,000 yen or more for a postcard while supplies last."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "渋谷 10:00〜21:00／新宿 土日祝10:30〜21:00",
+          "zh": "澀谷 10:00〜21:00／新宿 假日10:30〜21:00",
+          "en": "Shibuya 10:00-21:00 / Shinjuku weekends 10:30-21:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
     {
       "id": "96b6efe0a2a3",
       "brandID": "b-5328b8bff4ac",
