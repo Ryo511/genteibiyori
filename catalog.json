@@ -1,26 +1,6 @@
 {
   "brands": [
     {
-      "id": "b-982169af8e40",
-      "name": "ブルガリ",
-      "about": {
-        "ja": "ラグジュアリーブランド",
-        "zh": "奢華品牌",
-        "en": "Luxury brand"
-      },
-      "mapQuery": "阪急うめだ本店"
-    },
-    {
-      "id": "b-cc3110c3e2e3",
-      "name": "みなとみらい Christmas Market",
-      "about": {
-        "ja": "クリスマスマーケット",
-        "zh": "聖誕市集",
-        "en": "Christmas market"
-      },
-      "mapQuery": null
-    },
-    {
       "id": "b-5328b8bff4ac",
       "name": "ドラゴンクエスト×ファイナルファンタジー",
       "about": {
@@ -31,14 +11,14 @@
       "mapQuery": null
     },
     {
-      "id": "b-32d48b20f87b",
-      "name": "CAFE OHZAN",
+      "id": "b-6f74be2cc5af",
+      "name": "Muse",
       "about": {
-        "ja": "スイーツ店",
-        "zh": "甜點店",
-        "en": "Sweets shop"
+        "ja": "MetaのAIエージェント",
+        "zh": "Meta 的 AI 助理",
+        "en": "Meta's AI agent"
       },
-      "mapQuery": "マイング"
+      "mapQuery": "六本木ヒルズアリーナ"
     },
     {
       "id": "b-eda9fc32ac72",
@@ -321,323 +301,147 @@
       "mapQuery": null
     },
     {
-      "id": "b-6f74be2cc5af",
-      "name": "Muse",
+      "id": "b-b75ea69f7566",
+      "name": "FIRST DOWN USA",
       "about": {
-        "ja": "MetaのAIエージェント",
-        "zh": "Meta 的 AI 助理",
-        "en": "Meta's AI agent"
+        "ja": "アパレルブランド",
+        "zh": "服飾品牌",
+        "en": "Apparel brand"
       },
-      "mapQuery": "六本木ヒルズアリーナ"
+      "mapQuery": "FIRST DOWN USA 吉祥寺店"
+    },
+    {
+      "id": "b-f22d1e20800f",
+      "name": "MINITEEN",
+      "about": {
+        "ja": "キャラクター",
+        "zh": "角色",
+        "en": "Characters"
+      },
+      "mapQuery": "SHIBUYA TSUTAYA"
+    },
+    {
+      "id": "b-b881578358c8",
+      "name": "ニデック京都タワー",
+      "about": {
+        "ja": "展望台",
+        "zh": "觀景台",
+        "en": "Observation deck"
+      },
+      "mapQuery": "ニデック京都タワー"
+    },
+    {
+      "id": "b-44d8ffe68114",
+      "name": "エルメス",
+      "about": {
+        "ja": "ファッションブランド",
+        "zh": "時尚品牌",
+        "en": "Fashion brand"
+      },
+      "mapQuery": "銀座メゾンエルメス"
+    },
+    {
+      "id": "b-d7f3d986dfe3",
+      "name": "ラブライブ！虹ヶ咲学園スクールアイドル同好会",
+      "about": {
+        "ja": "アニメ",
+        "zh": "動畫",
+        "en": "Anime series"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-941f34afd429",
+      "name": "日展",
+      "about": {
+        "ja": "総合公募展",
+        "zh": "綜合公開徵展",
+        "en": "General open art exhibition"
+      },
+      "mapQuery": "京都市京セラ美術館"
+    },
+    {
+      "id": "b-a9a9014ed4d5",
+      "name": "Kanagawa Innovators Day",
+      "about": {
+        "ja": "イノベーションサミット",
+        "zh": "創新峰會",
+        "en": "Innovation summit"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-36ed70e65ca8",
+      "name": "YOXO FESTIVAL",
+      "about": {
+        "ja": "未来体験フェス",
+        "zh": "未來體驗節",
+        "en": "Future tech festival"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-324414a0b834",
+      "name": "KATSEYE",
+      "about": {
+        "ja": "グローバル・ガール・グループ",
+        "zh": "全球女子團體",
+        "en": "Global girl group"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-79e08d46f8cf",
+      "name": "堂本印象美術館",
+      "about": {
+        "ja": "美術館",
+        "zh": "美術館",
+        "en": "Art museum"
+      },
+      "mapQuery": "京都府立堂本印象美術館"
+    },
+    {
+      "id": "b-123eba735b2d",
+      "name": "然花抄院",
+      "about": {
+        "ja": "菓子処",
+        "zh": "甜點店",
+        "en": "Japanese confectionery shop"
+      },
+      "mapQuery": "然花抄院 室町本店"
+    },
+    {
+      "id": "b-32d48b20f87b",
+      "name": "CAFE OHZAN",
+      "about": {
+        "ja": "スイーツ店",
+        "zh": "甜點店",
+        "en": "Sweets shop"
+      },
+      "mapQuery": "マイング"
+    },
+    {
+      "id": "b-982169af8e40",
+      "name": "ブルガリ",
+      "about": {
+        "ja": "ラグジュアリーブランド",
+        "zh": "奢華品牌",
+        "en": "Luxury brand"
+      },
+      "mapQuery": "阪急うめだ本店"
+    },
+    {
+      "id": "b-cc3110c3e2e3",
+      "name": "みなとみらい Christmas Market",
+      "about": {
+        "ja": "クリスマスマーケット",
+        "zh": "聖誕市集",
+        "en": "Christmas market"
+      },
+      "mapQuery": null
     }
   ],
   "items": [
-    {
-      "id": "1c1137a9aa07",
-      "brandID": "b-982169af8e40",
-      "category": "fashion",
-      "art": "shop",
-      "name": {
-        "ja": "ブルガリ ホリデー ポップアップ",
-        "zh": "寶格麗假日快閃店",
-        "en": "BVLGARI Holiday Pop-up"
-      },
-      "summary": {
-        "ja": "ホリデーシーズンにあわせて1階に期間限定で登場する企画です。",
-        "zh": "配合假日季在1樓推出的期間限定企劃。",
-        "en": "A limited-time holiday installation on the first floor."
-      },
-      "price": null,
-      "startsOn": "2026-12-16",
-      "endsOn": "2026-12-25",
-      "area": {
-        "ja": "大阪・梅田",
-        "zh": "大阪・梅田",
-        "en": "Osaka Umeda"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 1階 コトコトステージ11",
-        "zh": "阪急梅田本店 1樓 KOTOKOTO STAGE 11",
-        "en": "Hankyu Umeda Main Store, 1F Kotokoto Stage 11"
-      },
-      "sourceURL": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12721972_2067.html?area_topbanner",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "阪急うめだ本店",
-            "zh": "阪急百貨店梅田本店",
-            "en": "Hankyu Department Store Umeda Main Store"
-          },
-          "lat": 34.70281,
-          "lon": 135.49858
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1階 コトコトステージ11での開催と案内されている。",
-            "zh": "公告地點為1樓 KOTOKOTO STAGE 11。",
-            "en": "The listed location is Kotokoto Stage 11 on the 1st floor."
-          },
-          {
-            "ja": "12月16日から12月25日までの期間限定である。",
-            "zh": "期間限定為12月16日至12月25日。",
-            "en": "It runs for a limited period from December 16 to December 25."
-          },
-          {
-            "ja": "ホリデーをテーマにしたポップアップとして紹介されている。",
-            "zh": "以假日為主題的快閃企劃。",
-            "en": "It is presented as a holiday-themed pop-up."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "8b5dd40fb997",
-      "brandID": "b-cc3110c3e2e3",
-      "category": "popup",
-      "art": "shop",
-      "name": {
-        "ja": "みなとみらい Christmas Market 2026",
-        "zh": "港未來聖誕市集2026",
-        "en": "Minatomirai Christmas Market 2026"
-      },
-      "summary": {
-        "ja": "グランモール公園に木製の露店が並び、クリスマスらしい飲食を楽しめる期間限定マーケットです。",
-        "zh": "在格蘭摩爾公園設置木屋攤位，可以品嚐聖誕風味餐飲的期間限定市集。",
-        "en": "A seasonal market with wooden huts around Grand Mall Park offering Christmas food and drinks."
-      },
-      "price": null,
-      "startsOn": "2026-11-13",
-      "endsOn": "2026-12-25",
-      "area": {
-        "ja": "神奈川・横浜",
-        "zh": "神奈川・橫濱",
-        "en": "Kanagawa, Yokohama"
-      },
-      "places": {
-        "ja": "グランモール公園「美術の広場」周辺",
-        "zh": "格蘭摩爾公園「美術廣場」周邊",
-        "en": "Around Museum Plaza, Grand Mall Park"
-      },
-      "sourceURL": "https://ymm21-illumination.jp/",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "グランモール公園",
-            "zh": "グランモール公園",
-            "en": "Grand Mall Park"
-          },
-          "lat": 35.457167,
-          "lon": 139.631167
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "クリスマスの装飾を施した多数のヒュッテが並びます。",
-            "zh": "現場設有多間帶有聖誕裝飾的木屋攤位。",
-            "en": "Numerous wooden huts decorated for Christmas line the venue."
-          },
-          {
-            "ja": "クリスマスならではのフードやドリンクなどが販売されます。",
-            "zh": "販售聖誕節限定的餐點與飲品等。",
-            "en": "Christmas-style food, drinks and related items are sold."
-          },
-          {
-            "ja": "ヨコハマミライトのイルミネーションと合わせて夜の散策を楽しめます。",
-            "zh": "可以搭配橫濱未來之光燈飾一起欣賞夜景散步。",
-            "en": "It can be enjoyed together with the YOKOHAMA MIRIGHT illuminations."
-          },
-          {
-            "ja": "初日の11月13日は16:00開始で、通常は11:00〜21:30営業です。",
-            "zh": "首日11月13日從16:00開始，平常營業時間為11:00至21:30。",
-            "en": "It opens at 16:00 on November 13, and normally operates 11:00-21:30."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "11:00〜21:30（ラストオーダー21:00） ※11月13日のみ16:00〜21:30",
-          "zh": "11:00〜21:30（最後點餐21:00） ※11月13日僅16:00〜21:30",
-          "en": "11:00-21:30 (last order 21:00); only 16:00-21:30 on Nov. 13"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "df6ba290f87e",
-      "brandID": "b-5328b8bff4ac",
-      "category": "collab",
-      "art": "meal",
-      "name": {
-        "ja": "みなとみらいクリスマスマーケット2026 DQ×FF特別コラボメニュー",
-        "zh": "港未來聖誕市集2026 DQ×FF特別聯名餐飲",
-        "en": "Minatomirai Christmas Market 2026 DQ x FF Special Menu"
-      },
-      "summary": {
-        "ja": "グランモール公園のマーケットでここだけのドリンクやフードが楽しめる限定企画です。",
-        "zh": "在Grand Mall公園市集中品嚐只有這裡才有的飲品與餐點的限定企劃。",
-        "en": "Limited drinks and foods available only at the market in Grand Mall Park."
-      },
-      "price": null,
-      "startsOn": "2026-11-13",
-      "endsOn": "2026-12-25",
-      "area": {
-        "ja": "神奈川・横浜・みなとみらい",
-        "zh": "神奈川・橫濱・港未來",
-        "en": "Kanagawa, Yokohama, Minatomirai"
-      },
-      "places": {
-        "ja": "グランモール公園 美術の広場周辺",
-        "zh": "GRAND MALL公園 美術廣場周邊",
-        "en": "Grand Mall Park, Art Square area"
-      },
-      "sourceURL": "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "グランモール公園",
-            "zh": "グランモール公園",
-            "en": "Grand Mall Park"
-          },
-          "lat": 35.457167,
-          "lon": 139.631167
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "DQとFFの特別コラボメニューが登場し、限定ドリンクやフードを味わえる。",
-            "zh": "推出DQ與FF特別聯名菜單，可品嚐限定飲品與餐點。",
-            "en": "Special collaboration drinks and foods are offered for this event only."
-          },
-          {
-            "ja": "マーケットは11時から21時半まで営業し、ラストオーダーは21時になる。",
-            "zh": "市集營業時間為11點至21點半，最後點餐為21點。",
-            "en": "Market hours are 11:00-21:30 with last orders at 21:00."
-          },
-          {
-            "ja": "初日のみ16時スタートとなるため、時間に注意が必要。",
-            "zh": "只有首日為16點開始，需注意時間。",
-            "en": "Note the first day opens at 16:00 only."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "11:00～21:30（L.O.21:00）※初日のみ16:00スタート",
-          "zh": "11:00～21:30（最後點餐21:00）※首日僅16:00開始",
-          "en": "11:00-21:30 (L.O. 21:00), first day from 16:00 only"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
-    {
-      "id": "fda2d227ca59",
-      "brandID": "b-32d48b20f87b",
-      "category": "popup",
-      "art": "shop",
-      "name": {
-        "ja": "CAFE OHZAN(カフェ オーザン) POP UP SHOP",
-        "zh": "CAFE OHZAN 快閃店",
-        "en": "CAFE OHZAN POP UP SHOP"
-      },
-      "summary": {
-        "ja": "宝石のように見えるジュエリースイーツを扱う人気店が、マイングに期間限定で再出店します。",
-        "zh": "以珠寶般外觀甜點聞名的人氣店家，將在博多Ming期間限定再次登場。",
-        "en": "A popular shop known for jewel-like sweets returns to Ming for a limited time."
-      },
-      "price": null,
-      "startsOn": "2026-12-01",
-      "endsOn": "2026-12-25",
-      "area": {
-        "ja": "福岡・博多",
-        "zh": "福岡・博多",
-        "en": "Fukuoka, Hakata"
-      },
-      "places": {
-        "ja": "マイング POP UP SPACE",
-        "zh": "博多Ming購物中心 POP UP SPACE",
-        "en": "Ming Hakata POP UP SPACE"
-      },
-      "sourceURL": "https://ming.or.jp/events/popupspace.php",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "fukuoka"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "マイング POP UP SPACE",
-            "zh": "博多Ming購物中心 POP UP SPACE",
-            "en": "Ming Hakata POP UP SPACE"
-          },
-          "lat": 33.589912,
-          "lon": 130.420395
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "好評だったスイーツ店の再出店として登場します。",
-            "zh": "這是曾經大受好評的甜點店再次登場。",
-            "en": "This is a return appearance by a popular sweets shop."
-          },
-          {
-            "ja": "宝石のような見た目のジュエリースイーツが並びます。",
-            "zh": "現場販售外觀如珠寶般精緻的甜點。",
-            "en": "Jewel-like sweets with a gemstone appearance are on sale."
-          },
-          {
-            "ja": "2026年12月25日までの期間限定開催です。",
-            "zh": "活動只到2026年12月25日為止。",
-            "en": "The event runs for a limited time until December 25, 2026."
-          },
-          {
-            "ja": "JR博多駅直結のマイングで立ち寄れます。",
-            "zh": "地點在JR博多車站直結的Ming，交通方便。",
-            "en": "It is located in Ming, directly connected to JR Hakata Station."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00～21:00（マイング営業時間、店舗により異なる）",
-          "zh": "9:00～21:00（Ming營業時間，各店鋪可能不同）",
-          "en": "9:00-21:00 (Ming hours; hours vary by shop)"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      }
-    },
     {
       "id": "96b6efe0a2a3",
       "brandID": "b-5328b8bff4ac",
@@ -667,7 +471,7 @@
         "en": "Landmark Plaza, MARK IS Minatomirai"
       },
       "sourceURL": "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030",
-      "featured": false,
+      "featured": true,
       "event": true,
       "prefectures": [
         "kanagawa"
@@ -719,6 +523,85 @@
           "en": "Coupon and sticker redemption 11:00-19:00"
         },
         "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "f147acb899c3",
+      "brandID": "b-6f74be2cc5af",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "Meet your Muse",
+        "zh": "Meet your Muse 快閃活動",
+        "en": "Meet your Muse"
+      },
+      "summary": {
+        "ja": "MetaのAI「Muse」を、キャラクターのジョリーが暮らす家をめぐりながら体験できる、日本初のポップアップイベントです。",
+        "zh": "Meta 的 AI「Muse」首次在日本舉辦快閃活動，可以走進角色 Jolly 的家，體驗 AI 能幫上哪些忙。",
+        "en": "Japan's first pop-up for Meta's AI agent Muse, where you explore the homes of its character Jolly and try it out."
+      },
+      "price": null,
+      "startsOn": "2026-12-23",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・六本木",
+        "zh": "東京・六本木",
+        "en": "Tokyo, Roppongi"
+      },
+      "places": {
+        "ja": "六本木ヒルズアリーナ",
+        "zh": "六本木之丘 露天廣場（六本木ヒルズアリーナ）",
+        "en": "Roppongi Hills Arena"
+      },
+      "sourceURL": "https://about.fb.com/ja/news/2026/12/meet-your-muse/",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場でMuseに用事を頼むと、ジョリーの限定グッズが当たるカプセルトイに挑戦できます。",
+            "zh": "在現場請 Muse 幫忙做一件事，就能轉扭蛋，有機會得到 Jolly 限定周邊。",
+            "en": "Give Muse a task at the venue to try the capsule toys for limited Jolly goods."
+          },
+          {
+            "ja": "Museアプリをダウンロードした人は、温かい飲み物とジョリーのクッキーを数量限定でもらえます。",
+            "zh": "下載 Muse App 的人可以領取熱飲和 Jolly 餅乾，數量有限。",
+            "en": "Visitors who download the Muse app can get a hot drink and a Jolly cookie while supplies last."
+          },
+          {
+            "ja": "ジョリーと一緒に写真を撮れるフォトエリアがあります。",
+            "zh": "設有拍照區，可以和 Jolly 合照。",
+            "en": "There is a photo area where you can take a picture with Jolly."
+          },
+          {
+            "ja": "対象は18歳以上で、18歳未満は保護者と一緒なら入場できます。",
+            "zh": "活動對象為18歲以上，未滿18歲須由監護人陪同入場。",
+            "en": "For ages 18 and over; under-18s may enter with a guardian."
+          },
+          {
+            "ja": "混雑時は待ち時間が出たり、入場受付が早めに終わったりすることがあります。",
+            "zh": "人多時可能需要排隊，也可能提早停止入場。",
+            "en": "When crowded, you may have to wait or entry may close early."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:30～20:00（最終入場は19:30ごろ）",
+          "zh": "11:30～20:00（最後入場約19:30）",
+          "en": "11:30-20:00 (last entry around 19:30)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
         "reservation": null,
         "lottery": null
       }
@@ -3639,34 +3522,34 @@
       }
     },
     {
-      "id": "f147acb899c3",
-      "brandID": "b-6f74be2cc5af",
-      "category": "popup",
-      "art": "shop",
+      "id": "0bc8b1ce6df4",
+      "brandID": "b-b75ea69f7566",
+      "category": "fashion",
+      "art": "tshirt",
       "name": {
-        "ja": "Meet your Muse",
-        "zh": "Meet your Muse 快閃活動",
-        "en": "Meet your Muse"
+        "ja": "chami × FIRST DOWN USA｜2026 WINTER COLLECTION & POP UP",
+        "zh": "chami × FIRST DOWN USA 2026冬季聯名系列＆快閃店",
+        "en": "chami x FIRST DOWN USA 2026 Winter Collection & Pop Up"
       },
       "summary": {
-        "ja": "MetaのAI「Muse」を、キャラクターのジョリーが暮らす家をめぐりながら体験できる、日本初のポップアップイベントです。",
-        "zh": "Meta 的 AI「Muse」首次在日本舉辦快閃活動，可以走進角色 Jolly 的家，體驗 AI 能幫上哪些忙。",
-        "en": "Japan's first pop-up for Meta's AI agent Muse, where you explore the homes of its character Jolly and try it out."
+        "ja": "ぬいぐるみアーティストchamiとFIRST DOWN USAによる冬の服や雑貨のコラボレーションを、吉祥寺店の期間限定ショップで販売します。",
+        "zh": "絨毛玩偶藝術家chami與FIRST DOWN USA推出的冬季服飾與雜貨聯名系列，在吉祥寺店期間限定販售。",
+        "en": "A winter apparel and goods collaboration between plush artist chami and FIRST DOWN USA, sold at a limited-time shop in Kichijoji."
       },
       "price": null,
-      "startsOn": "2026-12-23",
+      "startsOn": "2026-12-19",
       "endsOn": "2026-12-27",
       "area": {
-        "ja": "東京・六本木",
-        "zh": "東京・六本木",
-        "en": "Tokyo, Roppongi"
+        "ja": "東京",
+        "zh": "東京",
+        "en": "Tokyo"
       },
       "places": {
-        "ja": "六本木ヒルズアリーナ",
-        "zh": "六本木之丘 露天廣場（六本木ヒルズアリーナ）",
-        "en": "Roppongi Hills Arena"
+        "ja": "FIRST DOWN USA 吉祥寺店",
+        "zh": "FIRST DOWN USA 吉祥寺店",
+        "en": "FIRST DOWN USA KICHIJOJI"
       },
-      "sourceURL": "https://about.fb.com/ja/news/2026/12/meet-your-muse/",
+      "sourceURL": "https://firstdown-official.com/pages/chami-firstdown-2026-02",
       "featured": true,
       "event": true,
       "prefectures": [
@@ -3677,42 +3560,1847 @@
       "details": {
         "points": [
           {
-            "ja": "会場でMuseに用事を頼むと、ジョリーの限定グッズが当たるカプセルトイに挑戦できます。",
-            "zh": "在現場請 Muse 幫忙做一件事，就能轉扭蛋，有機會得到 Jolly 限定周邊。",
-            "en": "Give Muse a task at the venue to try the capsule toys for limited Jolly goods."
+            "ja": "ぬいぐるみの柄や色と連動した、リバーシブルで着られるボアのバブルダウンジャケットが登場します。",
+            "zh": "推出與玩偶花色連動的雙面穿絨毛泡泡羽絨外套，可以直接穿在身上。",
+            "en": "A reversible boa bubble down jacket linked to the plush colors and pattern is available to wear."
           },
           {
-            "ja": "Museアプリをダウンロードした人は、温かい飲み物とジョリーのクッキーを数量限定でもらえます。",
-            "zh": "下載 Muse App 的人可以領取熱飲和 Jolly 餅乾，數量有限。",
-            "en": "Visitors who download the Muse app can get a hot drink and a Jolly cookie while supplies last."
+            "ja": "ふっくらしたボアのダウンミニトートや、描き下ろしキャラクターのTシャツ2種がそろいます。",
+            "zh": "還有蓬鬆絨毛材質的羽絨迷你托特包，以及兩款全新繪製角色短袖T恤。",
+            "en": "The lineup also includes a puffy boa down mini tote and two graphic short-sleeve tees with original characters."
           },
           {
-            "ja": "ジョリーと一緒に写真を撮れるフォトエリアがあります。",
-            "zh": "設有拍照區，可以和 Jolly 合照。",
-            "en": "There is a photo area where you can take a picture with Jolly."
+            "ja": "ステッカー3枚セットやアクリルキーホルダーなど、身近に置ける小さなグッズもあります。",
+            "zh": "另有三入貼紙組與壓克力吊飾等，可以放在身邊的小物。",
+            "en": "Small goods such as a three-piece sticker set and an acrylic key holder are also offered."
           },
           {
-            "ja": "対象は18歳以上で、18歳未満は保護者と一緒なら入場できます。",
-            "zh": "活動對象為18歲以上，未滿18歲須由監護人陪同入場。",
-            "en": "For ages 18 and over; under-18s may enter with a guardian."
+            "ja": "店頭限定のオリジナルぬいぐるみマスコットは、店頭のQRコードから1人1回まで抽選に応募できます。",
+            "zh": "店鋪限定的原創玩偶吊飾採店頭抽選販售，掃描店內QR碼報名，每人限一次。",
+            "en": "The store-exclusive original plush mascot is sold by in-store lottery, with one entry per person via the QR code form."
           },
           {
-            "ja": "混雑時は待ち時間が出たり、入場受付が早めに終わったりすることがあります。",
-            "zh": "人多時可能需要排隊，也可能提早停止入場。",
-            "en": "When crowded, you may have to wait or entry may close early."
+            "ja": "当選連絡は12月28日15時頃にメールで届き、購入には会員登録が必要なため事前登録が推奨されています。",
+            "zh": "抽選結果將於12月28日下午3點左右以電子郵件通知，購買需加入會員，建議事先註冊。",
+            "en": "Winners will be notified by email around 15:00 on December 28, and membership registration is recommended for purchase."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "BUBBLE DOWN JACKET",
+              "zh": "泡泡羽絨外套",
+              "en": "BUBBLE DOWN JACKET"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "DOWN MINI TOTE",
+              "zh": "羽絨迷你托特包",
+              "en": "DOWN MINI TOTE"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "S/S TEE #1",
+              "zh": "短袖T恤 #1",
+              "en": "S/S TEE #1"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "S/S TEE #2",
+              "zh": "短袖T恤 #2",
+              "en": "S/S TEE #2"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "STICKER SET",
+              "zh": "貼紙組",
+              "en": "STICKER SET"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "ACRYLIC KEYHOLDER",
+              "zh": "壓克力吊飾",
+              "en": "ACRYLIC KEYHOLDER"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "LIMITED MASCOT",
+              "zh": "限定玩偶吊飾",
+              "en": "LIMITED MASCOT"
+            },
+            "price": null
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": true
+      }
+    },
+    {
+      "id": "f5ea56f206f6",
+      "brandID": "b-f22d1e20800f",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "<SNOW with MINITEEN> SEVENTEEN Official Character POP-UP",
+        "zh": "<SNOW with MINITEEN> SEVENTEEN官方角色快閃店",
+        "en": "<SNOW with MINITEEN> SEVENTEEN Official Character POP-UP"
+      },
+      "summary": {
+        "ja": "SEVENTEENの公式キャラクターMINITEENの冬がテーマの催しが渋谷で期間限定で開かれている。",
+        "zh": "SEVENTEEN官方角色MINITEEN以冬季為主題，在澀谷期間限定登場。",
+        "en": "A winter-themed showcase for SEVENTEEN's official characters MINITEEN is open in Shibuya for a limited time."
+      },
+      "price": null,
+      "startsOn": "2026-12-17",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷",
+        "en": "Tokyo / Shibuya"
+      },
+      "places": {
+        "ja": "SHIBUYA TSUTAYA B1F",
+        "zh": "SHIBUYA TSUTAYA B1F",
+        "en": "SHIBUYA TSUTAYA B1F"
+      },
+      "sourceURL": "https://shibuyatsutaya.tsite.jp/article/2967.html?utm_source=web&utm_medium=_slider&utm_campaign=2967",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "雪をイメージした冬の世界観でMINITEENに会える。",
+            "zh": "可以感受雪景般的冬季氛圍與MINITEEN見面。",
+            "en": "You can enjoy MINITEEN in a snowy winter setting."
+          },
+          {
+            "ja": "営業時間は10:00から21:00まで。",
+            "zh": "營業時間為10:00至21:00。",
+            "en": "Opening hours are 10:00 to 21:00."
+          },
+          {
+            "ja": "一部の日程は予約制で、Weverse Spotで入店予約を受け付けている。",
+            "zh": "部分日期採預約制，需透過Weverse Spot預約入店。",
+            "en": "Entry on some dates requires a reservation made via Weverse Spot."
+          },
+          {
+            "ja": "店内の様子はInstagramやTikTokで確認できる。",
+            "zh": "可透過Instagram和TikTok查看店內情況。",
+            "en": "You can preview the store interior on Instagram and TikTok."
           }
         ],
         "lineup": [],
         "hours": {
-          "ja": "11:30～20:00（最終入場は19:30ごろ）",
-          "zh": "11:30～20:00（最後入場約19:30）",
-          "en": "11:30-20:00 (last entry around 19:30)"
+          "ja": "10:00～21:00",
+          "zh": "10:00～21:00",
+          "en": "10:00-21:00"
+        },
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      }
+    },
+    {
+      "id": "5a874e153b97",
+      "brandID": "b-b881578358c8",
+      "category": "popup",
+      "art": "ticket",
+      "name": {
+        "ja": "ニデック京都タワー 元旦初のぼり2027",
+        "zh": "Nidec京都塔 元旦首登2027",
+        "en": "Nidec Kyoto Tower New Year's First Ascent 2027"
+      },
+      "summary": {
+        "ja": "地上100メートルの展望室から初日の出を眺める150名限定の元旦イベントです。",
+        "zh": "在京都塔100公尺高空觀景台迎接新年第一道日出的150名限定元旦活動。",
+        "en": "A 150-person New Year's Day event to watch the first sunrise from Kyoto Tower's 100-meter observatory."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "ニデック京都タワー展望室4階・5階",
+        "zh": "Nidec京都塔觀景台4樓・5樓",
+        "en": "Nidec Kyoto Tower Observatory 4F & 5F"
+      },
+      "sourceURL": "https://www.kyoto-tower.jp/event/newyear2027/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "地上100メートルの展望室4階・5階から、京都市街越しの初日の出を立ち見で鑑賞できます。",
+            "zh": "可在100公尺高的4樓・5樓觀景台，站著欣賞從京都市區升起的元旦日出。",
+            "en": "You can watch the first sunrise over Kyoto from the 4F and 5F observatory, 100 meters above ground, standing viewing only."
+          },
+          {
+            "ja": "定員150名の事前抽選制で、専用前売りチケットを持つ人だけが入場できます。",
+            "zh": "全場限額150名採事前抽選制，只有持有專用預售票券者才能入場。",
+            "en": "Limited to 150 people by advance lottery; only holders of the dedicated advance ticket may enter."
+          },
+          {
+            "ja": "大人チケットには卓上カレンダー、小学生・幼児チケットにはポストカードの特典が付きます。",
+            "zh": "成人票附贈桌上型月曆，國小生與幼兒票則附贈原創明信片。",
+            "en": "Adult tickets include a desktop calendar, while elementary and preschool tickets include an original postcard."
+          },
+          {
+            "ja": "当日券や現地販売はなく、抽選申込はWebチケットサイトのみでクレジットカード登録が必要です。",
+            "zh": "沒有當日票與現場售票，抽選報名僅限官方售票網站，並需登記信用卡資料。",
+            "en": "There are no same-day or on-site tickets; lottery entry is only via the web ticketing site with credit card registration required."
+          },
+          {
+            "ja": "天候で初日の出が見えない場合があり、当選後のキャンセル・返金や人数変更はできません。",
+            "zh": "可能因天氣看不到日出，中選後也無法取消、退費或變更人數，敬請留意。",
+            "en": "The sunrise may not be visible due to weather, and cancellations, refunds, or party-size changes are not allowed after winning."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "大人（中学生以上）",
+              "zh": "成人（國中生以上）",
+              "en": "Adult (junior high school and older)"
+            },
+            "price": 4000
+          },
+          {
+            "name": {
+              "ja": "小学生",
+              "zh": "國小生",
+              "en": "Elementary school student"
+            },
+            "price": 2100
+          },
+          {
+            "name": {
+              "ja": "幼児（3歳以上）",
+              "zh": "幼兒（3歲以上）",
+              "en": "Preschool child (ages 3 and older)"
+            },
+            "price": 300
+          }
+        ],
+        "hours": {
+          "ja": "2027年1月1日 6:30～7:30（受付開始 6:30）",
+          "zh": "2027年1月1日 6:30～7:30（6:30開始報到）",
+          "en": "Jan 1, 2027, 6:30-7:30 (check-in from 6:30)"
+        },
+        "fee": null,
+        "reservation": true,
+        "lottery": true
+      }
+    },
+    {
+      "id": "185ce928ece0",
+      "brandID": "b-44d8ffe68114",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "「東京、銀座5丁目4-1」アン・ヴェロニカ・ヤンセン展",
+        "zh": "「東京、銀座5丁目4-1」安・維若妮卡・詹森斯展",
+        "en": "“5 Chome 4-1 Ginza, Tokyo” by Ann Veronica Janssens"
+      },
+      "summary": {
+        "ja": "ベルギー人アーティスト、アン・ヴェロニカ・ヤンセンの日本初個展で、光や空気を使った10点余りの体験型インスタレーションを銀座メゾンエルメスの空間で紹介する。",
+        "zh": "比利時藝術家安・維若妮卡・詹森斯在日本的首次個展，在銀座愛馬仕大樓的空間中呈現十餘件運用光線與空氣的體驗型裝置作品。",
+        "en": "The first solo exhibition in Japan by Belgian artist Ann Veronica Janssens presents more than ten experiential installations using light and air inside the Ginza Maison Hermès space."
+      },
+      "price": null,
+      "startsOn": "2026-09-11",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・銀座",
+        "zh": "東京・銀座",
+        "en": "Ginza, Tokyo"
+      },
+      "places": {
+        "ja": "銀座メゾンエルメス ル・フォーラム 8・9階",
+        "zh": "銀座愛馬仕大樓 論壇 8、9樓",
+        "en": "Ginza Maison Hermès Le Forum, 8F & 9F"
+      },
+      "sourceURL": "https://www.hermes.com/jp/ja/content/401713-mgeditopagearticleforumf74/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "銀座メゾンエルメス",
+            "zh": "銀座メゾンエルメス",
+            "en": "Maison Hermès"
+          },
+          "lat": 35.671889,
+          "lon": 139.763278
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "拡散する光を物質として扱う《Rose》や青いグリッター、ブランコ型作品、声を使った新作など10点余りを展示する。",
+            "zh": "展出將擴散光線視為物質的《Rose》、藍色亮粉、鞦韆造型作品及以聲音為媒材的新作等十餘件作品。",
+            "en": "More than ten works are on view, including Rose treating diffused light as material, a blue glitter piece, swing-shaped works, and a new voice-based piece."
+          },
+          {
+            "ja": "光や人工煙霧、空気の流れによって、空間に対する身体感覚が揺らぐ体験ができる。",
+            "zh": "可透過光線、人工煙霧與氣流，體驗空間感與身體感知被輕輕搖動的感覺。",
+            "en": "Light, artificial haze, and air currents create an experience that gently unsettles bodily perception of space."
+          },
+          {
+            "ja": "担当キュレーターによるギャラリー・ツアーと会場スタッフによるガイド・ツアーを日本語で開催する。",
+            "zh": "由策展人帶領的畫廊導覽與由現場人員帶領的定時導覽皆以日語舉行。",
+            "en": "Japanese-language gallery tours by the curator and guided tours by venue staff are offered."
+          },
+          {
+            "ja": "ツアーは事前予約不要で、開始5分前までに8階の会場スタッフに声をかければ参加できる。",
+            "zh": "導覽無需事先預約，只要在開始前五分鐘到八樓向工作人員報名即可參加。",
+            "en": "Tours require no advance reservation; just tell the 8th-floor staff five minutes before the start time."
+          },
+          {
+            "ja": "入場は無料だが、混雑時は入場待ちが生じ、店舗内エレベーターではなくソニー通り側エレベーターを使う必要がある。",
+            "zh": "入場免費，但擁擠時可能需要等候，且須搭乘Sony通側電梯，無法使用店內電梯進出展場。",
+            "en": "Admission is free, but waiting may occur when crowded, and visitors must use the Sony Street side elevator rather than the store elevator."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "《Rose》拡散する光のインスタレーション",
+              "zh": "《Rose》擴散光線裝置",
+              "en": "Rose – diffused light installation"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "《Untitled (blue glitter)》青いグリッターの作品",
+              "zh": "《Untitled (blue glitter)》藍色亮粉作品",
+              "en": "Untitled (blue glitter) – blue glitter work"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "《Swings》熱反応フィルムの座面を持つブランコ",
+              "zh": "《Swings》熱感應薄膜椅面的鞦韆",
+              "en": "Swings – swings with heat-reactive film seats"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "《Donut》自身の声をメディウムとする新作",
+              "zh": "《Donut》以自身聲音為媒材的新作",
+              "en": "Donut – new work using the artist's own voice"
+            },
+            "price": null
+          }
+        ],
+        "hours": {
+          "ja": "11:00～19:00（入場は18:30まで）、休館日：水曜日（ただし11月4日、12月16日、12月23日は開館）、2026年12月30日～2027年1月2日は休館",
+          "zh": "11:00～19:00（18:30停止入場），休館日：星期三（11月4日、12月16日、12月23日照常開館），2026年12月30日～2027年1月2日休館",
+          "en": "11:00–19:00 (last entry 18:30), closed Wednesdays (open Nov 4, Dec 16 and Dec 23), closed Dec 30, 2026–Jan 2, 2027"
         },
         "fee": {
           "ja": "無料",
           "zh": "免費",
           "en": "Free"
         },
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "8e724ede55e6",
+      "brandID": "b-d7f3d986dfe3",
+      "category": "popup",
+      "art": "badge",
+      "name": {
+        "ja": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 NIJIGAKU UNIT♪POP UP STORE",
+        "zh": "Love Live! 虹咲學園學園偶像同好會 NIJIGAKU UNIT♪快閃店",
+        "en": "Love Live! Nijigasaki High School Idol Club NIJIGAKU UNIT♪ POP UP STORE"
+      },
+      "summary": {
+        "ja": "各ユニットのシングル衣装を着たメンバーの描き下ろしイラストを使ったグッズが集まる期間限定ショップが池袋に登場します。",
+        "zh": "以換上各小分隊單曲服裝的全新插畫為主題的周邊快閃店將在池袋限時登場。",
+        "en": "A limited-time shop in Ikebukuro featuring goods with newly drawn illustrations of members in their unit single outfits."
+      },
+      "price": null,
+      "startsOn": "2026-12-11",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・池袋",
+        "zh": "東京・池袋",
+        "en": "Tokyo Ikebukuro"
+      },
+      "places": {
+        "ja": "POP Culture Style IKEBUKURO（池袋スクエア2F）",
+        "zh": "POP Culture Style IKEBUKURO（池袋スクエア2F）",
+        "en": "POP Culture Style IKEBUKURO (Ikebukuro Square 2F)"
+      },
+      "sourceURL": "https://a-onstore.jp/shop/nijigaku-unit/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "各ユニットシングルの衣装姿のメンバーを描いた新規イラストを使ったオリジナルグッズが並ぶ。",
+            "zh": "現場販售換上各小分隊單曲服裝的全新繪製插畫周邊。",
+            "en": "The shop offers original goods featuring newly drawn illustrations of members in their unit single costumes."
+          },
+          {
+            "ja": "会場で3,000円（税込）購入ごとにハズレなしの抽選に1回参加でき、選べるビッグアクリルスタンドなどが当たる。",
+            "zh": "在會場單筆消費滿3,000日圓含稅即可參加保證有獎的抽獎，有機會獲得可自選成員的大壓克力立牌等。",
+            "en": "Each 3,000 yen purchase in-store includes one no-lose lottery draw for prizes such as a selectable big acrylic stand."
+          },
+          {
+            "ja": "12月11日から18日は3,000円（税込）購入で近江彼方のバースデーステッカーがもらえる。",
+            "zh": "12月11日至18日期間單筆消費滿3,000日圓含稅可獲得近江彼方的生日貼紙。",
+            "en": "From December 11 to 18, purchases over 3,000 yen include a Kanata Konoe birthday sticker."
+          },
+          {
+            "ja": "初日の12月11日と12日は先着整理券で入場し、枠終了後はフリー入場になる。",
+            "zh": "12月11日首日與12日採先到先得的整理券入場，名額結束後可自由入場。",
+            "en": "Numbered tickets are distributed on a first-come basis on December 11 and 12, with free entry after ticket slots end."
+          },
+          {
+            "ja": "12月14日から1月12日は通販でも受注し、3,000円（税込）注文でブロマイドが付き3月上旬頃に届く。",
+            "zh": "12月14日至1月12日另有網路預購，滿3,000日圓含稅贈送寫真卡，預計3月上旬出貨。",
+            "en": "Online orders run December 14 to January 12 with a bromide gift for orders over 3,000 yen, shipping in early March."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜20:00",
+          "zh": "10:00〜20:00",
+          "en": "10:00-20:00"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "3285974d9cdf",
+      "brandID": "b-941f34afd429",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "第119回日展京都展",
+        "zh": "第119屆日展京都展",
+        "en": "119th Nitten Kyoto Exhibition"
+      },
+      "summary": {
+        "ja": "日本最大規模の公募展の巡回展として、日本画から書まで5部門の約500点を京都で紹介する展覧会です。",
+        "zh": "在京都一次展出約500件涵蓋五大部門的全國巡迴作品，以及京都、滋賀在地作家作品的大型公募美展。",
+        "en": "A Kyoto edition of Japan's largest open art exhibition, showing about 500 works across five divisions including local Kyoto and Shiga artists."
+      },
+      "price": 1200,
+      "startsOn": "2026-12-19",
+      "endsOn": "2027-01-16",
+      "area": {
+        "ja": "京都府",
+        "zh": "京都府",
+        "en": "Kyoto Prefecture"
+      },
+      "places": {
+        "ja": "京都市京セラ美術館 本館 北回廊1階、北回廊2階、南回廊2階、光の広間",
+        "zh": "京都市京瓷美術館 本館 北迴廊1樓、北迴廊2樓、南迴廊2樓、光之大廳",
+        "en": "Kyoto City KYOCERA Museum of Art, Main Building 1F North Corridor, 2F North Corridor, 2F South Corridor, Hikari-no-Hiroba"
+      },
+      "sourceURL": "https://kyotocity-kyocera.museum/exhibition/20261219-20270116",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "京都市京セラ美術館",
+            "zh": "京都市美術館",
+            "en": "Kyoto Municipal Museum of Art"
+          },
+          "lat": 35.012836,
+          "lon": 135.783569
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "日本画、洋画、彫刻、工芸美術、書の5部門から、全国巡回作品と京都・滋賀の地元関係作品の計約500点を展示する。",
+            "zh": "展出日本畫、洋畫、雕刻、工藝美術、書法五部門作品，包含全國巡迴作品與京滋在地相關作品共約500件。",
+            "en": "About 500 works across Japanese painting, Western painting, sculpture, crafts, and calligraphy, combining national touring works with Kyoto and Shiga-related works."
+          },
+          {
+            "ja": "会期中に出品作家が展示会場で作品を解説するギャラリートークがあり、日展入場券で当日直接参加できる。",
+            "zh": "展期間由參展作家在展場親自解說作品的藝廊座談，持當日門票可直接前往參加。",
+            "en": "Gallery talks by exhibiting artists are held in the galleries during the run; bring a Nitten ticket and go directly to the venue."
+          },
+          {
+            "ja": "視覚障害者向けの触察プログラムや親子鑑賞会、講演室での作品解説会など関連プログラムが用意されている。",
+            "zh": "另有為視障者舉辦的觸摸鑑賞活動、親子鑑賞會，以及在演講室舉行的作品解說會等相關活動。",
+            "en": "Related programs include a tactile viewing session for visitors with visual impairments, a parent-child viewing session, and a lecture-room commentary session."
+          },
+          {
+            "ja": "中学生以下や条件を満たす京都府・滋賀県在住等の18歳以下、障害者手帳提示者等は無料で、1月11日は20歳が無料になる。",
+            "zh": "國中生以下、符合條件的京都府與滋賀縣居住或通勤通學18歲以下者、持身心障礙手冊者等免費，1月11日當天20歲者免費。",
+            "en": "Free for junior high school students and younger, eligible visitors 18 and under living or commuting in Kyoto and Shiga, and visitors with disability certificates; free for visitors aged 20 on January 11."
+          },
+          {
+            "ja": "10時から18時開館で最終入場は17時30分まで、月曜と12月28日から1月2日は休館する点に注意が必要だ。",
+            "zh": "開館時間為10點至18點，最後入場至17點30分，週一及12月28日至1月2日休館需留意。",
+            "en": "Open 10:00 to 18:00 with last entry at 17:30; closed on Mondays and from December 28 to January 2."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "一般",
+              "zh": "一般",
+              "en": "General"
+            },
+            "price": 1200
+          },
+          {
+            "name": {
+              "ja": "高大生",
+              "zh": "高中、大學生",
+              "en": "High school and university students"
+            },
+            "price": 700
+          },
+          {
+            "name": {
+              "ja": "ペアチケット（2名分） 一般",
+              "zh": "雙人票（2人份） 一般",
+              "en": "Pair ticket for 2, General"
+            },
+            "price": 2200
+          },
+          {
+            "name": {
+              "ja": "ペアチケット（2名分） 高大生",
+              "zh": "雙人票（2人份） 高中、大學生",
+              "en": "Pair ticket for 2, High school and university students"
+            },
+            "price": 1200
+          }
+        ],
+        "hours": {
+          "ja": "10:00～18:00（最終入場は17:30まで）、月曜休館（祝日の場合は開館）、12/28～1/2休館",
+          "zh": "10:00～18:00（最後入場至17:30），週一休館（如遇國定假日則開館），12/28～1/2休館",
+          "en": "10:00-18:00 (last entry 17:30), closed on Mondays (open on holidays) and Dec 28-Jan 2"
+        },
+        "fee": {
+          "ja": "一般1,200円、高大生700円、中学生以下無料、団体割引とペアチケットあり",
+          "zh": "一般1,200日圓，高中、大學生700日圓，國中生以下免費，另有團體優惠與雙人票",
+          "en": "General 1,200 yen, high school/university students 700 yen, free for junior high and younger; group discounts and pair tickets available"
+        },
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "fbe54ecd3b6d",
+      "brandID": "b-a9a9014ed4d5",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "Kanagawa Innovators Day 2027",
+        "zh": "神奈川創新者日 2027",
+        "en": "Kanagawa Innovators Day 2027"
+      },
+      "summary": {
+        "ja": "神奈川県で2日間にわたり開催されるイノベーションサミットで、ピッチや講演、展示を通じて多様な主体の交流と共創を図る。",
+        "zh": "在神奈川舉辦為期兩天的創新峰會，透過簡報、演講與展覽促進新創、企業、政府與投資人的交流合作。",
+        "en": "A two-day innovation summit in Kanagawa connecting startups, companies, governments and investors through pitches, talks and exhibitions."
+      },
+      "price": null,
+      "startsOn": "2027-01-21",
+      "endsOn": "2027-01-22",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Yokohama, Kanagawa"
+      },
+      "places": {
+        "ja": "Vlag yokohama、ビジョンセンター横浜みなとみらい",
+        "zh": "Vlag yokohama、橫濱港未來 Vision Center",
+        "en": "Vlag yokohama, Vision Center Yokohama Minatomirai"
+      },
+      "sourceURL": "https://www.pref.kanagawa.jp/osirase/0604/kid2027/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "神奈川県が掲げる13の社会課題をテーマにしたスタートアップピッチを見られる。",
+            "zh": "可以觀賞以神奈川縣提出的13項社會課題為主題的新創簡報。",
+            "en": "Watch startup pitches focused on 13 social issues set by Kanagawa."
+          },
+          {
+            "ja": "各界を牽引するゲストが登壇する基調セッションで産業と社会の未来を聞ける。",
+            "zh": "由各界代表登台的專題演講，分享產業與社會的未來方向。",
+            "en": "Hear keynote sessions from leaders across fields on the future of industry and society."
+          },
+          {
+            "ja": "大企業やベンチャー、金融機関などが集まる展示で直接交流できる。",
+            "zh": "在大企業、新創與金融機構齊聚的展覽區直接交流。",
+            "en": "Network directly with major companies, ventures and financial institutions in the exhibition area."
+          },
+          {
+            "ja": "初日夜のピッチナイトと2日目のメインサミットで会場と時間が異なるため事前確認が必要。",
+            "zh": "首日晚間簡報之夜與第二天主峰會的會場和時間不同，參加前需要先確認。",
+            "en": "The pitch night on day one and main summit on day two use different venues and times, so check in advance."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "KID Startup Pitch",
+              "zh": "KID 新創簡報",
+              "en": "KID Startup Pitch"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "Keynote session",
+              "zh": "專題演講",
+              "en": "Keynote session"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "Exhibition",
+              "zh": "展覽交流",
+              "en": "Exhibition"
+            },
+            "price": null
+          }
+        ],
+        "hours": {
+          "ja": "DAY1 17:00-19:00（予定）、DAY2 10:00-18:00",
+          "zh": "第一天 17:00-19:00（預定）、第二天 10:00-18:00",
+          "en": "Day 1 17:00-19:00 (scheduled), Day 2 10:00-18:00"
+        },
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      }
+    },
+    {
+      "id": "64c8883c96de",
+      "brandID": "b-36ed70e65ca8",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "YOXO FESTIVAL 2027",
+        "zh": "YOXO 未來節 2027",
+        "en": "YOXO FESTIVAL 2027"
+      },
+      "summary": {
+        "ja": "横浜みなとみらいの複数会場で最先端技術の展示や体験企画を無料で楽しめる2日間のフェスティバルです。",
+        "zh": "在橫濱港未來多個會場免費體驗最新科技展示與互動企劃的兩日活動。",
+        "en": "A free two-day festival across Minatomirai, Yokohama, to see and try cutting-edge technologies."
+      },
+      "price": null,
+      "startsOn": "2027-01-23",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Yokohama, Kanagawa"
+      },
+      "places": {
+        "ja": "ランドマークプラザ、クイーンズスクエア横浜ほか みなとみらい21地区各会場",
+        "zh": "LANDMARK PLAZA、皇后廣場橫濱等 港未來21地區各會場",
+        "en": "Landmark Plaza, Queens Square Yokohama and other venues in Minatomirai 21 District"
+      },
+      "sourceURL": "https://yoxo-o.jp/yoxofestival/",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "クイーンズスクエア横浜",
+            "zh": "橫濱皇后廣場",
+            "en": "Queen’s Square Yokohama"
+          },
+          "lat": 35.4565,
+          "lon": 139.634
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ガジェットやモビリティ、AIなど104件の展示やデモを見て触って体験できます。",
+            "zh": "可以親眼觀看並動手體驗包含小工具、移動載具、AI等共104項展示與示範。",
+            "en": "You can see and try 104 exhibits and demos covering gadgets, mobility, AI and more."
+          },
+          {
+            "ja": "未来をテーマにしたトークセッションやピッチイベントで仕組みや考え方を学べます。",
+            "zh": "透過以未來為主題的座談與短講活動，了解技術與社會的構想。",
+            "en": "Talk sessions and pitch events explore ideas about future society."
+          },
+          {
+            "ja": "プログラミングや科学実験など子どもも参加できるワークショップが多数あります。",
+            "zh": "現場有許多兒童也能參加的程式設計與科學實驗等工作坊。",
+            "en": "Many workshops are available, including programming and science experiments for kids."
+          },
+          {
+            "ja": "宇宙やロボット、エネルギー、宇宙など17のゾーンに分かれて回遊できます。",
+            "zh": "全場分為宇宙、機器人、能源等17個主題區域，可以逐區參觀體驗。",
+            "en": "The festival is divided into 17 zones, such as space, robots and energy, to walk through."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "463471bc3d79",
+      "brandID": "b-324414a0b834",
+      "category": "popup",
+      "art": "mic",
+      "name": {
+        "ja": "KATSEYE: THE WILDWORLD TOUR",
+        "zh": "KATSEYE：THE WILDWORLD TOUR 橫濱公演",
+        "en": "KATSEYE: THE WILDWORLD TOUR"
+      },
+      "summary": {
+        "ja": "グラミー賞ノミネートのグローバルグループKATSEYEによる横浜アリーナでの一夜限りの来日公演。",
+        "zh": "葛萊美提名的全球女團 KATSEYE 在橫濱體育館舉辦的一夜限定日本公演。",
+        "en": "A one-night arena concert in Yokohama by Grammy-nominated global girl group KATSEYE as part of its world tour."
+      },
+      "price": null,
+      "startsOn": "2027-01-27",
+      "endsOn": "2027-01-27",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Yokohama, Kanagawa"
+      },
+      "places": {
+        "ja": "横浜アリーナ",
+        "zh": "橫濱體育館",
+        "en": "Yokohama Arena"
+      },
+      "sourceURL": "https://www.livenationhip.co.jp/all-events/katseye-tickets-ae1609340",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "横浜アリーナ",
+            "zh": "橫濱體育館",
+            "en": "Yokohama Arena"
+          },
+          "lat": 35.512389,
+          "lon": 139.620056
+        }
+      ],
+      "video": "_gfnIim4Ksc",
+      "details": {
+        "points": [
+          {
+            "ja": "世界各地で完売が続くワールドツアーの一環として開催されるアリーナ規模の公演だ。",
+            "zh": "這是世界各地場場完售的世界巡迴其中一站，以競技場規模舉行。",
+            "en": "It is the Japan stop of a world tour that has sold out arenas around the world."
+          },
+          {
+            "ja": "GOLD席とSILVER席には限定グッズや専用入場レーンなどの特典が付く。",
+            "zh": "GOLD席與SILVER席附有會場領取的限定周邊與專用入場通道等特典。",
+            "en": "GOLD and SILVER tickets include exclusive goods handed over at the venue and dedicated entry lanes."
+          },
+          {
+            "ja": "開演時間は19時30分に変更されており、開場は17時30分のままである。",
+            "zh": "開演時間已更改為晚上7點半，入場時間維持下午5點半不變。",
+            "en": "The show starts at 19:30, while doors remain at 17:30."
+          },
+          {
+            "ja": "6歳未満は入場できず、入場時に本人確認書類の原本が必要になる場合がある。",
+            "zh": "未滿6歲不得入場，入場時可能需要出示身分證件正本以確認本人身分。",
+            "en": "Children under 6 are not admitted, and original photo ID may be required for entry."
+          },
+          {
+            "ja": "チケットは電子チケットのみで、再入場はできず、A席はすでに完売している。",
+            "zh": "門票僅提供電子票券，無法再次入場，其中A席已經完售。",
+            "en": "Tickets are electronic only with no re-entry, and A seats are already sold out."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "GOLD席",
+              "zh": "GOLD席",
+              "en": "GOLD Seat"
+            },
+            "price": 52800
+          },
+          {
+            "name": {
+              "ja": "SILVER席",
+              "zh": "SILVER席",
+              "en": "SILVER Seat"
+            },
+            "price": 32800
+          },
+          {
+            "name": {
+              "ja": "SS席",
+              "zh": "SS席",
+              "en": "SS Seat"
+            },
+            "price": 18800
+          },
+          {
+            "name": {
+              "ja": "S席",
+              "zh": "S席",
+              "en": "S Seat"
+            },
+            "price": 15500
+          },
+          {
+            "name": {
+              "ja": "A席",
+              "zh": "A席",
+              "en": "A Seat"
+            },
+            "price": 12800
+          }
+        ],
+        "hours": {
+          "ja": "OPEN 17:30 / START 19:30",
+          "zh": "OPEN 17:30 / START 19:30",
+          "en": "Doors 17:30 / Show 19:30"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "a2b0f616f35d",
+      "brandID": "b-79e08d46f8cf",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "〈開館60周年記念〉特別企画展Ⅲ めぐり逢うコレクション ―名品から新収蔵品まで―",
+        "zh": "〈開館60週年紀念〉特別企劃展Ⅲ 相遇典藏—從名品到新藏品—",
+        "en": "Serendipitous Encounters — the Collection from Masterpieces to New Acquisitions —"
+      },
+      "summary": {
+        "ja": "開館60周年を記念し、約2600点の所蔵品からデビュー作や代表作、屏風、新収蔵の初公開作までを集めた所蔵品展です。",
+        "zh": "為紀念開館60週年，從約2600件館藏中精選出道作、代表作、屏風及新入藏首度公開作品的館藏特展。",
+        "en": "A 60th-anniversary collection show bringing together debut works, signature pieces, screens and newly acquired works from about 2,600 holdings."
+      },
+      "price": null,
+      "startsOn": "2027-01-20",
+      "endsOn": "2027-03-22",
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "京都府立堂本印象美術館",
+        "zh": "京都府立堂本印象美術館",
+        "en": "Kyoto Prefectural Domoto Insho Museum of Art"
+      },
+      "sourceURL": "https://insho-domoto.com/exhibitions/3121/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "京都府立堂本印象美術館",
+            "zh": "京都府立堂本印象美術館",
+            "en": "Kyoto Prefectural Insho-Domoto Museum of Fine Arts"
+          },
+          "lat": 35.035139,
+          "lon": 135.726056
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "帝展デビュー作《深草》や抽象表現の記念碑的作品《交響》など代表作が並びます。",
+            "zh": "可看到帝展出道作《深草》與抽象代表作《交響曲》等代表性作品。",
+            "en": "See signature works including the debut piece Fukakusa and the landmark abstract work Symphony."
+          },
+          {
+            "ja": "卓越した画技が光る屏風作品や近年加わった新収蔵品の初公開もあります。",
+            "zh": "還有展現精湛畫技的屏風作品，以及近年新入藏作品的首度公開。",
+            "en": "Includes brilliant folding-screen works and first-time showings of recent acquisitions."
+          },
+          {
+            "ja": "2月13日と3月6日14時から学芸員によるギャラリートークがあります。",
+            "zh": "2月13日與3月6日下午2點有策展人員的展覽導覽解說。",
+            "en": "Curator gallery talks are held from 2:00 PM on Feb. 13 and Mar. 6."
+          },
+          {
+            "ja": "1月23日には巨大鉄道模型のジオラマを楽しむキッズイベントがあります。",
+            "zh": "1月23日有可欣賞大型鐵道模型景觀的兒童活動。",
+            "en": "A kids event with a large railway-model diorama is held on Jan. 23."
+          },
+          {
+            "ja": "3月6日と3月21日には国の登録有形文化財「山のアトリエ」を期間限定で公開します。",
+            "zh": "3月6日與3月21日限時開放國家登錄有形文化財「山的工作室」。",
+            "en": "The registered cultural property Yama-no-Atelier is open for a limited time on Mar. 6 and Mar. 21."
+          },
+          {
+            "ja": "ギャラリートークやイベント、山のアトリエ公開はいずれも申込不要で観覧券が必要です。",
+            "zh": "導覽、活動與山的工作室參觀皆不需預約，但須持有觀覽券。",
+            "en": "Talks, events and the atelier opening need no reservation, but a viewing ticket is required."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "堂本印象《深草》(1919年)",
+              "zh": "堂本印象《深草》(1919年)",
+              "en": "Domoto Insho, Fukakusa (1919)"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "堂本印象《交響》(1961年)",
+              "zh": "堂本印象《交響曲》(1961年)",
+              "en": "Domoto Insho, Symphony (1961)"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "堂本印象《維摩》(1923年)",
+              "zh": "堂本印象《維摩》(1923年)",
+              "en": "Domoto Insho, Yuima (1923)"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "堂本印象《蒐猟》(1928年)",
+              "zh": "堂本印象《狩獵》(1928年)",
+              "en": "Domoto Insho, Hunting (1928)"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "堂本印象《爽籟高清》(1940年)",
+              "zh": "堂本印象《爽籟高清》(1940年)",
+              "en": "Domoto Insho, Sorai Kosei (1940)"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "堂本印象《寿梅図》(大正末頃)",
+              "zh": "堂本印象《壽梅圖》(大正末期左右)",
+              "en": "Domoto Insho, Plum Tree for Celebration (late Taisho period)"
+            },
+            "price": null
+          }
+        ],
+        "hours": {
+          "ja": "午前9時30分〜午後5時(入館は30分前まで) 休館日:月曜日(ただし3月22日[月・振休]は開館)",
+          "zh": "上午9點30分至下午5點(閉館30分鐘前停止入場) 休館日:星期一(3月22日星期一・補假日開館)",
+          "en": "9:30 AM-5:00 PM (entry until 30 min before closing) Closed: Mondays (open on Mar. 22, substitute holiday)"
+        },
+        "fee": {
+          "ja": "一般600円(団体480円)、高大生450円(団体360円)、65歳以上300円(団体240円)、中学生以下無料、障害者手帳提示者(介護者1名含む)無料 ※()内は20名以上の団体料金、65歳以上は要公的証明書",
+          "zh": "一般600日圓(團體480日圓)、高中大學生450日圓(團體360日圓)、65歲以上300日圓(團體240日圓)、國中以下免費、持身心障礙手冊者(含1名陪同者)免費 ※括號內為20人以上團體票價，65歲以上需出示證件",
+          "en": "Adults ¥600 (groups ¥480), high school/college students ¥450 (groups ¥360), ages 65+ ¥300 (groups ¥240), junior high and younger free, disability certificate holders plus one caregiver free *Parentheses are 20+ group rates; official ID required for 65+"
+        },
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "0accfee37497",
+      "brandID": "b-123eba735b2d",
+      "category": "collab",
+      "art": "cake",
+      "name": {
+        "ja": "「然」かすてら 限定パッケージ",
+        "zh": "「然」半熟長崎蛋糕 限定包裝",
+        "en": "ZEN Castella Limited Package"
+      },
+      "summary": {
+        "ja": "半熟食感のかすてらに二人のイラストのカードを添えた室町本店限定品です。",
+        "zh": "半熟口感的長崎蛋糕附角色卡片，只有室町本店買得到的限定品。",
+        "en": "A Muromachi-store-only half-baked castella with a clear card of the two characters."
+      },
+      "price": 2268,
+      "startsOn": "2026-12-01",
+      "endsOn": null,
+      "area": {
+        "ja": "京都",
+        "zh": "京都",
+        "en": "Kyoto"
+      },
+      "places": {
+        "ja": "室町本店",
+        "zh": "室町本店",
+        "en": "Muromachi Main Store"
+      },
+      "sourceURL": "https://zenkashoin-shop.com/sp/kusuriya2026.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "京都産卵を使ったとろりとした紙焼きかすてらです。",
+            "zh": "使用京都產雞蛋製作、口感滑潤的紙燒長崎蛋糕。",
+            "en": "A creamy half-baked castella made with Kyoto eggs."
+          },
+          {
+            "ja": "二人のイメージカラーの装飾とクリアカードが付きます。",
+            "zh": "附有以兩人代表色裝飾的外裝與透明收藏卡。",
+            "en": "Includes decoration in their image colors and a clear card."
+          },
+          {
+            "ja": "数量限定でなくなり次第終了し、取り置きはできません。",
+            "zh": "為數量限定，售完即止且不接受預留。",
+            "en": "Limited quantity, ends when sold out, no holds."
+          },
+          {
+            "ja": "要冷蔵で賞味期限が製造日より2日と短い点に注意です。",
+            "zh": "需冷藏保存，賞味期限為製造日起2天，購買時請注意。",
+            "en": "Requires refrigeration with a short 2-day shelf life."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "「然」かすてら 限定パッケージ 1個",
+              "zh": "「然」半熟長崎蛋糕 限定包裝 1個",
+              "en": "ZEN Castella Limited Package, 1 piece"
+            },
+            "price": 2268
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "2138e31b2ddf",
+      "brandID": "b-123eba735b2d",
+      "category": "collab",
+      "art": "soda",
+      "name": {
+        "ja": "壬氏の魅惑ソーダ",
+        "zh": "壬氏魅惑蘇打",
+        "en": "Jinshi Enchanting Soda"
+      },
+      "summary": {
+        "ja": "バタフライピーのソーダにアイスや琥珀糖を添えた、色が変わるクリームソーダです。",
+        "zh": "以蝶豆花蘇打搭配冰淇淋與琥珀糖，倒入檸檬糖漿會變色的奶油蘇打。",
+        "en": "A butterfly pea cream soda with ice cream and agar candy that changes color with lemon syrup."
+      },
+      "price": 1600,
+      "startsOn": "2026-12-01",
+      "endsOn": null,
+      "area": {
+        "ja": "京都・東京",
+        "zh": "京都・東京",
+        "en": "Kyoto, Tokyo"
+      },
+      "places": {
+        "ja": "室町本店、渋谷ヒカリエ内ShinQs店",
+        "zh": "室町本店、澀谷Hikarie內ShinQs店",
+        "en": "Muromachi Main Store, Shibuya Hikarie ShinQs Store"
+      },
+      "sourceURL": "https://zenkashoin-shop.com/sp/kusuriya2026.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "kyoto",
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "花のつぼみをかたどったメレンゲを飾った見た目が特徴です。",
+            "zh": "特色是以花苞造型的蛋白霜裝飾外觀。",
+            "en": "Topped with a flower-bud-shaped meringue."
+          },
+          {
+            "ja": "レモンシロップを加えると色合いが変化します。",
+            "zh": "加入檸檬糖漿後顏色會優雅變化。",
+            "en": "The color elegantly changes when lemon syrup is added."
+          },
+          {
+            "ja": "二人が並ぶパステルカラーのカトラリーシート付きです。",
+            "zh": "附贈兩人並肩的粉彩色原創餐具墊紙。",
+            "en": "Comes with a pastel cutlery sheet showing the pair together."
+          },
+          {
+            "ja": "喫茶は予約不可で、持ち帰りには対応していません。",
+            "zh": "茶室不接受預約，飲品無法外帶。",
+            "en": "No cafe reservations, takeout not available."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "壬氏の魅惑ソーダ",
+              "zh": "壬氏魅惑蘇打",
+              "en": "Jinshi Enchanting Soda"
+            },
+            "price": 1600
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "26d43419f314",
+      "brandID": "b-123eba735b2d",
+      "category": "collab",
+      "art": "cookie",
+      "name": {
+        "ja": "畳畳（抹茶・紅芋）",
+        "zh": "疊疊燒菓子（抹茶・紅芋）",
+        "en": "Jojo Baked Sweets (Matcha & Beni-imo)"
+      },
+      "summary": {
+        "ja": "カステララスクとチョコを合わせた2種の焼菓子を、絵が浮き出る缶に入れたセットです。",
+        "zh": "將長崎蛋糕脆餅結合巧克力的兩種口味燒菓子，裝入浮雕插畫鐵盒的組合。",
+        "en": "A set of two castella rusk and chocolate baked sweets in an embossed can with the movie illustration."
+      },
+      "price": 2700,
+      "startsOn": "2026-12-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "室町本店、渋谷ヒカリエ内ShinQs店、オンラインショップ",
+        "zh": "室町本店、澀谷Hikarie內ShinQs店、官方網路商店",
+        "en": "Muromachi Main Store, Shibuya Hikarie ShinQs Store, Online Shop"
+      },
+      "sourceURL": "https://zenkashoin-shop.com/sp/kusuriya2026.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "京都産抹茶味と沖縄久米島産紅芋味が各5枚入っています。",
+            "zh": "包含京都抹茶口味與沖繩久米島紅芋口味各5片。",
+            "en": "Includes 5 matcha pieces and 5 beni-imo sweet potato pieces."
+          },
+          {
+            "ja": "二人のカラーをイメージした味とエンボス加工の缶が特徴です。",
+            "zh": "特色是以兩人代表色為意象的口味與浮雕加工鐵盒。",
+            "en": "Features flavors inspired by the two characters' colors and an embossed can."
+          },
+          {
+            "ja": "数量限定で取り置きや予約は受け付けていません。",
+            "zh": "為數量限定，不接受預留或預約。",
+            "en": "Limited quantity, with no hold or reservation service."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "畳畳 抹茶味5枚・紅芋味5枚",
+              "zh": "疊疊燒菓子 抹茶5片・紅芋5片",
+              "en": "Jojo, 5 matcha and 5 beni-imo pieces"
+            },
+            "price": 2700
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "382340439575",
+      "brandID": "b-123eba735b2d",
+      "category": "collab",
+      "art": "parfait",
+      "name": {
+        "ja": "秘宝パフェ",
+        "zh": "祕寶聖代",
+        "en": "Secret Treasure Parfait"
+      },
+      "summary": {
+        "ja": "チョコを重ねて水ゼリーや木苺で変化をつけた、寒芍薬の飾りのパフェです。",
+        "zh": "以層層堆疊的巧克力為主體，搭配水凍與覆盆子果泥轉換口感，並以寒芍藥造型的蛋白霜點綴的聖代。",
+        "en": "A chocolate parfait with water jelly and raspberry accents, topped with a winter peony meringue."
+      },
+      "price": 2100,
+      "startsOn": "2026-12-01",
+      "endsOn": null,
+      "area": {
+        "ja": "京都・東京",
+        "zh": "京都・東京",
+        "en": "Kyoto, Tokyo"
+      },
+      "places": {
+        "ja": "室町本店、渋谷ヒカリエ内ShinQs店",
+        "zh": "室町本店、澀谷Hikarie內ShinQs店",
+        "en": "Muromachi Main Store, Shibuya Hikarie ShinQs Store"
+      },
+      "sourceURL": "https://zenkashoin-shop.com/sp/kusuriya2026.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "kyoto",
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "自家製クランチや生ショコラ、アイスなど多層のチョコが味わえます。",
+            "zh": "可以吃到自製脆片、生巧克力、冰淇淋等多層巧克力。",
+            "en": "Enjoy layered chocolate including house-made crunch, raw chocolate and ice cream."
+          },
+          {
+            "ja": "金色の花模様のオリジナルカトラリーシート付きで提供されます。",
+            "zh": "隨餐附贈金色花紋的原創餐具墊紙。",
+            "en": "Served with an original cutlery sheet with gold floral pattern."
+          },
+          {
+            "ja": "シートは持ち帰りできますが絵柄は選べず数量限定です。",
+            "zh": "墊紙可以帶回，但圖案不能挑選且數量有限。",
+            "en": "The sheet can be taken home, design is fixed and limited in quantity."
+          },
+          {
+            "ja": "喫茶は予約不可で、持ち帰りには対応していません。",
+            "zh": "茶室不接受預約，餐點也無法外帶。",
+            "en": "No reservations for the cafe, and takeout is not available."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "秘宝パフェ",
+              "zh": "祕寶聖代",
+              "en": "Secret Treasure Parfait"
+            },
+            "price": 2100
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "6c5d4b6f25d2",
+      "brandID": "b-123eba735b2d",
+      "category": "collab",
+      "art": "cake",
+      "name": {
+        "ja": "ざらめカステラ",
+        "zh": "粗糖長崎蛋糕",
+        "en": "Zarame Castella"
+      },
+      "summary": {
+        "ja": "ざらめ糖の食感が残るプレーンとチョコのカステラを、特別な紙箱に入れた品です。",
+        "zh": "將帶有粗糖顆粒口感的原味與巧克力長崎蛋糕，裝入特別紙盒販售。",
+        "en": "A set of plain and chocolate castella with crunchy sugar, packed in a special paper box."
+      },
+      "price": 1944,
+      "startsOn": "2026-12-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "室町本店、オンラインショップ",
+        "zh": "室町本店、官方網路商店",
+        "en": "Muromachi Main Store, Online Shop"
+      },
+      "sourceURL": "https://zenkashoin-shop.com/sp/kusuriya2026.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "プレーン1個とチョコレート1個の2個入りです。",
+            "zh": "內含原味1個與巧克力1個，共2個。",
+            "en": "Contains one plain and one chocolate cake."
+          },
+          {
+            "ja": "ざらめチョコカステラは今回のために作られた新商品です。",
+            "zh": "粗糖巧克力蛋糕是為本次合作新開發的商品。",
+            "en": "The chocolate version is a new item created for this collaboration."
+          },
+          {
+            "ja": "猫猫と壬氏のイラスト入りの京都らしい紙箱で届きます。",
+            "zh": "以印有貓貓與壬氏、帶有京都風情的紙盒包裝。",
+            "en": "Comes in a Kyoto-style paper box with Maomao and Jinshi illustration."
+          },
+          {
+            "ja": "数量限定で取り置きや予約はできません。",
+            "zh": "為數量限定，不接受預留或預約。",
+            "en": "Limited quantity, no holds or reservations."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "ざらめカステラ プレーン1個・チョコレート1個",
+              "zh": "粗糖長崎蛋糕 原味1個・巧克力1個",
+              "en": "Zarame Castella, plain and chocolate"
+            },
+            "price": 1944
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "867a6eaf6dd3",
+      "brandID": "b-123eba735b2d",
+      "category": "collab",
+      "art": "chocolate",
+      "name": {
+        "ja": "琥珀糖ショコラ",
+        "zh": "琥珀糖巧克力",
+        "en": "Amber Sugar Chocolat"
+      },
+      "summary": {
+        "ja": "寒天菓子にチョコをかけた粒を桐箱に詰めた、劇場版衣装の猫猫と壬氏が描かれたお菓子です。",
+        "zh": "以寒天糖裹上巧克力、裝入桐木盒，是包裝上有劇場版貓貓與壬氏插畫的甜點。",
+        "en": "A boxed sweet of agar candies coated in chocolate, wrapped in packaging with Maomao and Jinshi in movie outfits."
+      },
+      "price": 3240,
+      "startsOn": "2026-12-01",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "室町本店、渋谷ヒカリエ内ShinQs店、オンラインショップ",
+        "zh": "室町本店、澀谷Hikarie內ShinQs店、官方網路商店",
+        "en": "Muromachi Main Store, Shibuya Hikarie ShinQs Store, Online Shop"
+      },
+      "sourceURL": "https://zenkashoin-shop.com/sp/kusuriya2026.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "劇場版の衣装の猫猫と壬氏のイラストを使った限定スリーブ付きです。",
+            "zh": "採用穿著劇場版服裝的貓貓與壬氏插畫的限定包裝。",
+            "en": "Comes in limited packaging featuring Maomao and Jinshi in movie outfits."
+          },
+          {
+            "ja": "5種の寒天菓子に3種のチョコを手作業でまとわせた10個入りです。",
+            "zh": "5種寒天糖搭配3種巧克力手工製作，共10顆裝。",
+            "en": "Contains 10 pieces combining 5 kinds of agar candy with 3 kinds of chocolate."
+          },
+          {
+            "ja": "百味箪笥をイメージした桐箱に箔のスリーブをかけて届きます。",
+            "zh": "以發想自百味櫃的桐木盒搭配燙金外封出貨。",
+            "en": "Served in a paulownia box inspired by the medicine cabinet with a foil sleeve."
+          },
+          {
+            "ja": "数量限定で、購入個数を制限する場合や取り置き不可の注意があります。",
+            "zh": "為數量限定，可能會限購且不接受預留。",
+            "en": "Limited quantity, purchase limits may apply and reservations are not accepted."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "琥珀糖ショコラ 10個",
+              "zh": "琥珀糖巧克力 10顆裝",
+              "en": "Amber Sugar Chocolat, 10 pieces"
+            },
+            "price": 3240
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "f4eb5fc8ae2b",
+      "brandID": "b-123eba735b2d",
+      "category": "collab",
+      "art": "drink",
+      "name": {
+        "ja": "猫猫の菊花茶膳",
+        "zh": "貓貓菊花茶膳",
+        "en": "Maomao Chrysanthemum Tea Set"
+      },
+      "summary": {
+        "ja": "菊花やなつめなどを浮かべた薬膳茶に5種のお茶請けが付く喫茶セットです。",
+        "zh": "以菊花、紅棗等沖泡的藥膳茶搭配5種茶點的內用套餐。",
+        "en": "A cafe set of chrysanthemum herbal tea with jujube and five tea snacks."
+      },
+      "price": 1800,
+      "startsOn": "2026-12-01",
+      "endsOn": null,
+      "area": {
+        "ja": "京都・東京",
+        "zh": "京都・東京",
+        "en": "Kyoto, Tokyo"
+      },
+      "places": {
+        "ja": "室町本店、渋谷ヒカリエ内ShinQs店",
+        "zh": "室町本店、澀谷Hikarie內ShinQs店",
+        "en": "Muromachi Main Store, Shibuya Hikarie ShinQs Store"
+      },
+      "sourceURL": "https://zenkashoin-shop.com/sp/kusuriya2026.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "kyoto",
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "菊花茶にナツメや龍眼、黒豆を浮かべたほんのり甘いお茶です。",
+            "zh": "在菊花茶中加入紅棗、龍眼、黑豆，帶有淡淡甜味。",
+            "en": "Lightly sweet tea with chrysanthemum, jujube, longan and black beans."
+          },
+          {
+            "ja": "勾玉型ボーロや佃煮、干し柿など5種のお茶請け付きです。",
+            "zh": "附有勾玉造型小圓餅、佃煮、柿乾等5種茶點。",
+            "en": "Comes with five snacks including magatama-shaped boro and tsukudani."
+          },
+          {
+            "ja": "ミニキャラのオリジナルカトラリーシート付きで提供されます。",
+            "zh": "隨餐附贈迷你角色圖案的原創餐具墊紙。",
+            "en": "Served with an original cutlery sheet featuring chibi characters."
+          },
+          {
+            "ja": "喫茶は予約不可で、持ち帰りには対応していません。",
+            "zh": "茶室不接受預約，餐點無法外帶。",
+            "en": "Cafe takes no reservations and takeout is unavailable."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "猫猫の菊花茶膳",
+              "zh": "貓貓菊花茶膳",
+              "en": "Maomao Chrysanthemum Tea Set"
+            },
+            "price": 1800
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      }
+    },
+    {
+      "id": "fda2d227ca59",
+      "brandID": "b-32d48b20f87b",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "CAFE OHZAN(カフェ オーザン) POP UP SHOP",
+        "zh": "CAFE OHZAN 快閃店",
+        "en": "CAFE OHZAN POP UP SHOP"
+      },
+      "summary": {
+        "ja": "宝石のように見えるジュエリースイーツを扱う人気店が、マイングに期間限定で再出店します。",
+        "zh": "以珠寶般外觀甜點聞名的人氣店家，將在博多Ming期間限定再次登場。",
+        "en": "A popular shop known for jewel-like sweets returns to Ming for a limited time."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "福岡・博多",
+        "zh": "福岡・博多",
+        "en": "Fukuoka, Hakata"
+      },
+      "places": {
+        "ja": "マイング POP UP SPACE",
+        "zh": "博多Ming購物中心 POP UP SPACE",
+        "en": "Ming Hakata POP UP SPACE"
+      },
+      "sourceURL": "https://ming.or.jp/events/popupspace.php",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "マイング POP UP SPACE",
+            "zh": "博多Ming購物中心 POP UP SPACE",
+            "en": "Ming Hakata POP UP SPACE"
+          },
+          "lat": 33.589912,
+          "lon": 130.420395
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "好評だったスイーツ店の再出店として登場します。",
+            "zh": "這是曾經大受好評的甜點店再次登場。",
+            "en": "This is a return appearance by a popular sweets shop."
+          },
+          {
+            "ja": "宝石のような見た目のジュエリースイーツが並びます。",
+            "zh": "現場販售外觀如珠寶般精緻的甜點。",
+            "en": "Jewel-like sweets with a gemstone appearance are on sale."
+          },
+          {
+            "ja": "2026年12月25日までの期間限定開催です。",
+            "zh": "活動只到2026年12月25日為止。",
+            "en": "The event runs for a limited time until December 25, 2026."
+          },
+          {
+            "ja": "JR博多駅直結のマイングで立ち寄れます。",
+            "zh": "地點在JR博多車站直結的Ming，交通方便。",
+            "en": "It is located in Ming, directly connected to JR Hakata Station."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00～21:00（マイング営業時間、店舗により異なる）",
+          "zh": "9:00～21:00（Ming營業時間，各店鋪可能不同）",
+          "en": "9:00-21:00 (Ming hours; hours vary by shop)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "1c1137a9aa07",
+      "brandID": "b-982169af8e40",
+      "category": "fashion",
+      "art": "shop",
+      "name": {
+        "ja": "ブルガリ ホリデー ポップアップ",
+        "zh": "寶格麗假日快閃店",
+        "en": "BVLGARI Holiday Pop-up"
+      },
+      "summary": {
+        "ja": "ホリデーシーズンにあわせて1階に期間限定で登場する企画です。",
+        "zh": "配合假日季在1樓推出的期間限定企劃。",
+        "en": "A limited-time holiday installation on the first floor."
+      },
+      "price": null,
+      "startsOn": "2026-12-16",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "大阪・梅田",
+        "zh": "大阪・梅田",
+        "en": "Osaka Umeda"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 1階 コトコトステージ11",
+        "zh": "阪急梅田本店 1樓 KOTOKOTO STAGE 11",
+        "en": "Hankyu Umeda Main Store, 1F Kotokoto Stage 11"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12721972_2067.html?area_topbanner",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急百貨店梅田本店",
+            "en": "Hankyu Department Store Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1階 コトコトステージ11での開催と案内されている。",
+            "zh": "公告地點為1樓 KOTOKOTO STAGE 11。",
+            "en": "The listed location is Kotokoto Stage 11 on the 1st floor."
+          },
+          {
+            "ja": "12月16日から12月25日までの期間限定である。",
+            "zh": "期間限定為12月16日至12月25日。",
+            "en": "It runs for a limited period from December 16 to December 25."
+          },
+          {
+            "ja": "ホリデーをテーマにしたポップアップとして紹介されている。",
+            "zh": "以假日為主題的快閃企劃。",
+            "en": "It is presented as a holiday-themed pop-up."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "df6ba290f87e",
+      "brandID": "b-5328b8bff4ac",
+      "category": "collab",
+      "art": "meal",
+      "name": {
+        "ja": "みなとみらいクリスマスマーケット2026 DQ×FF特別コラボメニュー",
+        "zh": "港未來聖誕市集2026 DQ×FF特別聯名餐飲",
+        "en": "Minatomirai Christmas Market 2026 DQ x FF Special Menu"
+      },
+      "summary": {
+        "ja": "グランモール公園のマーケットでここだけのドリンクやフードが楽しめる限定企画です。",
+        "zh": "在Grand Mall公園市集中品嚐只有這裡才有的飲品與餐點的限定企劃。",
+        "en": "Limited drinks and foods available only at the market in Grand Mall Park."
+      },
+      "price": null,
+      "startsOn": "2026-11-13",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "神奈川・横浜・みなとみらい",
+        "zh": "神奈川・橫濱・港未來",
+        "en": "Kanagawa, Yokohama, Minatomirai"
+      },
+      "places": {
+        "ja": "グランモール公園 美術の広場周辺",
+        "zh": "GRAND MALL公園 美術廣場周邊",
+        "en": "Grand Mall Park, Art Square area"
+      },
+      "sourceURL": "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "グランモール公園",
+            "zh": "グランモール公園",
+            "en": "Grand Mall Park"
+          },
+          "lat": 35.457167,
+          "lon": 139.631167
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "DQとFFの特別コラボメニューが登場し、限定ドリンクやフードを味わえる。",
+            "zh": "推出DQ與FF特別聯名菜單，可品嚐限定飲品與餐點。",
+            "en": "Special collaboration drinks and foods are offered for this event only."
+          },
+          {
+            "ja": "マーケットは11時から21時半まで営業し、ラストオーダーは21時になる。",
+            "zh": "市集營業時間為11點至21點半，最後點餐為21點。",
+            "en": "Market hours are 11:00-21:30 with last orders at 21:00."
+          },
+          {
+            "ja": "初日のみ16時スタートとなるため、時間に注意が必要。",
+            "zh": "只有首日為16點開始，需注意時間。",
+            "en": "Note the first day opens at 16:00 only."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:00～21:30（L.O.21:00）※初日のみ16:00スタート",
+          "zh": "11:00～21:30（最後點餐21:00）※首日僅16:00開始",
+          "en": "11:00-21:30 (L.O. 21:00), first day from 16:00 only"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      }
+    },
+    {
+      "id": "8b5dd40fb997",
+      "brandID": "b-cc3110c3e2e3",
+      "category": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "みなとみらい Christmas Market 2026",
+        "zh": "港未來聖誕市集2026",
+        "en": "Minatomirai Christmas Market 2026"
+      },
+      "summary": {
+        "ja": "グランモール公園に木製の露店が並び、クリスマスらしい飲食を楽しめる期間限定マーケットです。",
+        "zh": "在格蘭摩爾公園設置木屋攤位，可以品嚐聖誕風味餐飲的期間限定市集。",
+        "en": "A seasonal market with wooden huts around Grand Mall Park offering Christmas food and drinks."
+      },
+      "price": null,
+      "startsOn": "2026-11-13",
+      "endsOn": "2026-12-25",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Kanagawa, Yokohama"
+      },
+      "places": {
+        "ja": "グランモール公園「美術の広場」周辺",
+        "zh": "格蘭摩爾公園「美術廣場」周邊",
+        "en": "Around Museum Plaza, Grand Mall Park"
+      },
+      "sourceURL": "https://ymm21-illumination.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "グランモール公園",
+            "zh": "グランモール公園",
+            "en": "Grand Mall Park"
+          },
+          "lat": 35.457167,
+          "lon": 139.631167
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "クリスマスの装飾を施した多数のヒュッテが並びます。",
+            "zh": "現場設有多間帶有聖誕裝飾的木屋攤位。",
+            "en": "Numerous wooden huts decorated for Christmas line the venue."
+          },
+          {
+            "ja": "クリスマスならではのフードやドリンクなどが販売されます。",
+            "zh": "販售聖誕節限定的餐點與飲品等。",
+            "en": "Christmas-style food, drinks and related items are sold."
+          },
+          {
+            "ja": "ヨコハマミライトのイルミネーションと合わせて夜の散策を楽しめます。",
+            "zh": "可以搭配橫濱未來之光燈飾一起欣賞夜景散步。",
+            "en": "It can be enjoyed together with the YOKOHAMA MIRIGHT illuminations."
+          },
+          {
+            "ja": "初日の11月13日は16:00開始で、通常は11:00〜21:30営業です。",
+            "zh": "首日11月13日從16:00開始，平常營業時間為11:00至21:30。",
+            "en": "It opens at 16:00 on November 13, and normally operates 11:00-21:30."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:00〜21:30（ラストオーダー21:00） ※11月13日のみ16:00〜21:30",
+          "zh": "11:00〜21:30（最後點餐21:00） ※11月13日僅16:00〜21:30",
+          "en": "11:00-21:30 (last order 21:00); only 16:00-21:30 on Nov. 13"
+        },
+        "fee": null,
         "reservation": null,
         "lottery": null
       }
