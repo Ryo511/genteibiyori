@@ -521,6 +521,16 @@
       "mapQuery": null
     },
     {
+      "id": "b-c411c94a4696",
+      "name": "ポケモン",
+      "about": {
+        "ja": "ゲーム・アニメ",
+        "zh": "遊戲・動畫",
+        "en": "Game & Anime"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-32d48b20f87b",
       "name": "CAFE OHZAN",
       "about": {
@@ -6213,6 +6223,73 @@
         "lottery": null
       },
       "photo": "f4eb5fc8ae2b-8c040b.webp",
+      "booking": null
+    },
+    {
+      "id": "080e3138c2e6",
+      "brandID": "b-c411c94a4696",
+      "category": "collab",
+      "kind": "popup",
+      "art": "goods",
+      "name": {
+        "ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
+        "zh": "一番賞 寶可夢 30週年 vol.2（再販）",
+        "en": "Ichiban Kuji Pokemon 30th ANNIVERSARY vol.2"
+      },
+      "summary": {
+        "ja": "30周年記念くじの再販売で、店頭とオンラインで同じ日に登場します。",
+        "zh": "30週年紀念一番賞再販，實體店鋪與線上同一天開賣。",
+        "en": "A re-release of the 30th anniversary lottery, available in stores and online on the same day."
+      },
+      "price": null,
+      "startsOn": "2026-12-24",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "一番くじ取扱店、一番くじONLINE",
+        "zh": "一番賞販售店、一番賞ONLINE",
+        "en": "Ichiban Kuji stores, Ichiban Kuji ONLINE"
+      },
+      "sourceURL": "https://1kuji.com",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "店頭では2026年12月24日から順次発売される。",
+            "zh": "實體店鋪從2026年12月24日起陸續開賣。",
+            "en": "In-store sales start sequentially from December 24, 2026."
+          },
+          {
+            "ja": "オンラインでは2026年12月24日17時から販売開始予定。",
+            "zh": "線上預計從2026年12月24日17點開始販售。",
+            "en": "Online sales are scheduled to start from 17:00 on December 24, 2026."
+          },
+          {
+            "ja": "30周年記念のvol.2の再販売として登場する。",
+            "zh": "作為30週年紀念vol.2的再販登場。",
+            "en": "This is a re-release of the 30th anniversary vol.2."
+          },
+          {
+            "ja": "ハズレなしでオリジナルグッズのいずれかが当たる。",
+            "zh": "不會落空，一定會抽中原創周邊其中之一。",
+            "en": "Every ticket wins one of the original goods."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
       "booking": null
     },
     {
