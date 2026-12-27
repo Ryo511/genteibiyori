@@ -1636,6 +1636,7 @@
       "id": "9db6b784003c",
       "brandID": "b-cec11f954e07",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "CHANEL 雪境假期クリスマスイベント（台北）",
@@ -1708,6 +1709,7 @@
       "id": "e8faa69eaf02",
       "brandID": "b-5f17388bb546",
       "category": "collab",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026新北歡樂耶誕城",
@@ -1771,6 +1773,7 @@
       "id": "50ec656ecd06",
       "brandID": "b-7d130bbaa0f7",
       "category": "fashion",
+      "kind": "style",
       "art": "tree",
       "name": {
         "ja": "Cartier パンテール非凡之旅（台中）",
@@ -1843,6 +1846,7 @@
       "id": "4e9694ec02cf",
       "brandID": "b-5c2a9d7054b2",
       "category": "beauty",
+      "kind": "gourmet",
       "art": "cake",
       "name": {
         "ja": "Penhaligon's 英倫爵旅コラボ クリスマスアフタヌーンティー",
@@ -1915,6 +1919,7 @@
       "id": "92883611e3e7",
       "brandID": "b-0b4903316a6e",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "L'Artisan Parfumeur クリスマス限定クロワッサン店",
@@ -1978,6 +1983,7 @@
       "id": "c336a557848a",
       "brandID": "b-101d267c6fc3",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026 公館クリスマスシーズン",
@@ -2032,6 +2038,7 @@
       "id": "e829a2cf2b35",
       "brandID": "b-5f17388bb546",
       "category": "popup",
+      "kind": "festival",
       "art": "tree",
       "name": {
         "ja": "2027閃耀新北1314跨河花火",
@@ -2104,6 +2111,7 @@
       "id": "fd22609aa6fe",
       "brandID": "b-3862b7ad5320",
       "category": "sweets",
+      "kind": "gourmet",
       "art": "cake",
       "name": {
         "ja": "ロブション Le Petit Comptoir de Noël ポップアップ",
@@ -2167,6 +2175,7 @@
       "id": "13f26656bc1b",
       "brandID": "b-60d37200fc45",
       "category": "popup",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2027台中最強カウントダウン",
@@ -2239,6 +2248,7 @@
       "id": "248543521518",
       "brandID": "b-6a1e3a770194",
       "category": "collab",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "LOEWE『ナイトメアー・ビフォア・クリスマス』クリスマスインスタレーション",
@@ -2311,6 +2321,7 @@
       "id": "43b4348326d0",
       "brandID": "b-7b808f2ba696",
       "category": "popup",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2027璀璨蘭城・幸福宜市 宜蘭市カウントダウン",
@@ -2393,6 +2404,7 @@
       "id": "4468ccb5a900",
       "brandID": "b-00f1f8fae5fb",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026台北クリスマス 愛無限",
@@ -2466,6 +2478,7 @@
       "id": "44ac8f1f3b1a",
       "brandID": "b-b7d8fde12c51",
       "category": "popup",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2027桃園カウントダウン SMART ON 未来へ出航",
@@ -2538,6 +2551,7 @@
       "id": "692ec3ef26e4",
       "brandID": "b-68d2096f6e8e",
       "category": "popup",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2026-2027花蓮太平洋観光節カウントダウンコンサート",
@@ -2610,6 +2624,7 @@
       "id": "85167bf02f9d",
       "brandID": "b-13746ddd9300",
       "category": "collab",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2027羅東年越しライブ NEW LOOK",
@@ -2692,6 +2707,7 @@
       "id": "8faa6bd93640",
       "brandID": "b-abf7d533400f",
       "category": "fashion",
+      "kind": "style",
       "art": "goods",
       "name": {
         "ja": "A. Lange & Söhne 巨大ZEITWERK DATEクリスマス装置",
@@ -2764,6 +2780,7 @@
       "id": "a18f3971ec5e",
       "brandID": "b-19255c8713a2",
       "category": "popup",
+      "kind": "exhibition",
       "art": "ticket",
       "name": {
         "ja": "国立自然科学博物館41周年 元旦無料入館",
@@ -2836,6 +2853,7 @@
       "id": "a727fd3c699e",
       "brandID": "b-a3fe4363c24a",
       "category": "collab",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "台南好Young 年越しライブ",
@@ -2908,6 +2926,7 @@
       "id": "b8ebcd4a5d14",
       "brandID": "b-8b6674065dcb",
       "category": "popup",
+      "kind": "festival",
       "art": "shop",
       "name": {
         "ja": "2027高雄年越し青年創業マーケット「今晚不關燈」",
@@ -2980,6 +2999,7 @@
       "id": "bc8916438fc2",
       "brandID": "b-dd65276951ae",
       "category": "popup",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2027雄嗨趴高雄カウントダウン",
@@ -3062,6 +3082,7 @@
       "id": "e92421e99d39",
       "brandID": "b-39b3a72cb675",
       "category": "popup",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "台北最High新年城-2027カウントダウン",
@@ -3125,6 +3146,7 @@
       "id": "ed7778e233ad",
       "brandID": "b-9942188bd6a6",
       "category": "popup",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2027台東年越しライブ「東漂去旅行」",
@@ -3197,6 +3219,7 @@
       "id": "2d5f27046e45",
       "brandID": "b-f27f3da49555",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "NCT 127 5TH TOUR 'NEO CITY : TAIPEI - THE REDLINE'",
@@ -3269,6 +3292,7 @@
       "id": "c1d686686a2e",
       "brandID": "b-34f81187b1d8",
       "category": "beauty",
+      "kind": "style",
       "art": "goods",
       "name": {
         "ja": "MIRAE未来美 Future Glow クリスマスギフトイベント",
@@ -3332,6 +3356,7 @@
       "id": "0a1a6fbf5081",
       "brandID": "b-7664d0faf672",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026屏東クリスマス",
@@ -3414,6 +3439,7 @@
       "id": "1261390ffd17",
       "brandID": "b-868d1f73910d",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "JOGUMAN POP-UP STORE in TAIPEI",
@@ -3477,6 +3503,7 @@
       "id": "25ebc5ea51d1",
       "brandID": "b-48a9b3a039ea",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "王雅慧：旅行者",
@@ -3540,6 +3567,7 @@
       "id": "2c7b2f3f7700",
       "brandID": "b-023ff603348f",
       "category": "popup",
+      "kind": "festival",
       "art": "goods",
       "name": {
         "ja": "2026 松菸ギフトフェスティバル",
@@ -3594,6 +3622,7 @@
       "id": "322478223a2b",
       "brandID": "b-90b009b2a3f9",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "Santa’s Magical Atelier クリスマス魔法工房",
@@ -3657,6 +3686,7 @@
       "id": "423a45434b27",
       "brandID": "b-e55726d214bf",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "物華再現：文化財の保存修復",
@@ -3729,6 +3759,7 @@
       "id": "487d6f8acc2f",
       "brandID": "b-19255c8713a2",
       "category": "popup",
+      "kind": "festival",
       "art": "tree",
       "name": {
         "ja": "科博館「クリスマス・紅妝花展」",
@@ -3801,6 +3832,7 @@
       "id": "4fde21a97046",
       "brandID": "b-c67a62784f28",
       "category": "food",
+      "kind": "festival",
       "art": "cake",
       "name": {
         "ja": "南紡 冬のクリスマス遊園地",
@@ -3873,6 +3905,7 @@
       "id": "5fad958c980b",
       "brandID": "b-216511cf0b2f",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "藤本壮介建築展：原初・未来・森",
@@ -3955,6 +3988,7 @@
       "id": "6154feae2f57",
       "brandID": "b-03c065bae9f5",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "Knock台湾初ポップアップストア",
@@ -4009,6 +4043,7 @@
       "id": "691671486faa",
       "brandID": "b-e43181d3d3e2",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "新光三越 星動耶誕 星願萬象クリスマスツリー",
@@ -4081,6 +4116,7 @@
       "id": "6fabc0fc77b1",
       "brandID": "b-60d37200fc45",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026台中クリスマスカーニバル「夢幻童話」",
@@ -4153,6 +4189,7 @@
       "id": "76e68f2fa603",
       "brandID": "b-8e30a8a5fe63",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "SK-II「晶透奇緣雪人奇境」ポップアップ（信義A11）",
@@ -4207,6 +4244,7 @@
       "id": "775c08c277b4",
       "brandID": "b-0c39f8cecdb9",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "『ポケモン』30周年テーマポップアップストア",
@@ -4261,6 +4299,7 @@
       "id": "7b20ea02654f",
       "brandID": "b-e43181d3d3e2",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "新光三越台南小北門店「小北門新年美麗提案」",
@@ -4324,6 +4363,7 @@
       "id": "8af45b35c1b1",
       "brandID": "b-e43181d3d3e2",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "新光三越南西 星願奇幻クリスマスツリー",
@@ -4387,6 +4427,7 @@
       "id": "8e2109a5d670",
       "brandID": "b-332524878471",
       "category": "fashion",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "Harry Winston 冬の幻境クリスマス装置",
@@ -4459,6 +4500,7 @@
       "id": "900fd83edb99",
       "brandID": "b-0418314a4d61",
       "category": "popup",
+      "kind": "festival",
       "art": "tree",
       "name": {
         "ja": "2026華山クリスマス村：好事再發生",
@@ -4532,6 +4574,7 @@
       "id": "96f99fb7fef0",
       "brandID": "b-8d2d1224b28e",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026高雄クリスマス生活節",
@@ -4614,6 +4657,7 @@
       "id": "9c339a728f0b",
       "brandID": "b-15e90858844a",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "方寸福田—謝碧蓮女士寄贈吉祥玉飾特展",
@@ -4696,6 +4740,7 @@
       "id": "9ec4712a4268",
       "brandID": "b-317a7a18ab4c",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026台南クリスマスライトフェスティバル",
@@ -4768,6 +4813,7 @@
       "id": "a91d4acc6267",
       "brandID": "b-e3a087a4ba99",
       "category": "beauty",
+      "kind": "style",
       "art": "goods",
       "name": {
         "ja": "遠東SOGO百貨新竹店「冬季韓国展」",
@@ -4840,6 +4886,7 @@
       "id": "b41200b000c4",
       "brandID": "b-feef989c4816",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "くまのプーさん 友你相繪100周年限定ポップアップ 台中站",
@@ -4922,6 +4969,7 @@
       "id": "b83a6ddb9aba",
       "brandID": "b-e2c55692585c",
       "category": "fashion",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "Louis Vuitton × 台北晶華 3階建てクリスマスツリーとLe Café V限定セット",
@@ -5004,6 +5052,7 @@
       "id": "b8b65c8964a9",
       "brandID": "b-c63c8ec7f6e2",
       "category": "fashion",
+      "kind": "style",
       "art": "handbag",
       "name": {
         "ja": "COACH PLAY 赤峰街「A Place to Sparkle」クリスマス限定イベント",
@@ -5076,6 +5125,7 @@
       "id": "bc67d2ee2c3f",
       "brandID": "b-e43181d3d3e2",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "新光三越桃園駅前店「閃耀派對 美力綻放」",
@@ -5139,6 +5189,7 @@
       "id": "dca01816ea08",
       "brandID": "b-e678ef2ee51a",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026 カラフルクリスマス in 台北",
@@ -5203,6 +5254,7 @@
       "id": "f8dd741d1ccd",
       "brandID": "b-9b7e7c95bf63",
       "category": "fashion",
+      "kind": "style",
       "art": "tree",
       "name": {
         "ja": "Van Cleef & Arpels 奇幻冬日花園",
@@ -5275,6 +5327,7 @@
       "id": "fb5ee29aced0",
       "brandID": "b-e43181d3d3e2",
       "category": "fashion",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "新光三越 星願之境",
@@ -5338,6 +5391,7 @@
       "id": "4de5175cfbf6",
       "brandID": "b-9cfc4bbf0625",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "零零特賣 台北美妝特賣会（南港LaLaport）",
@@ -5401,6 +5455,7 @@
       "id": "75e126dbf59e",
       "brandID": "b-3e1ee0f1cf1c",
       "category": "fashion",
+      "kind": "style",
       "art": "goods",
       "name": {
         "ja": "Pandoraクリスマス願い事の本",
@@ -5464,6 +5519,7 @@
       "id": "76f5d5187d22",
       "brandID": "b-d526b0037ba6",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "微風南山 星願奇遇・クリスマス出航 The Christmas Wish Voyage",
@@ -5527,6 +5583,7 @@
       "id": "88fca8c26025",
       "brandID": "b-dcf97b1f707c",
       "category": "fashion",
+      "kind": "style",
       "art": "handbag",
       "name": {
         "ja": "Longchamp Green Pop-Up グリーンコンセプトポップアップ",
@@ -5599,6 +5656,7 @@
       "id": "a8662cee55a1",
       "brandID": "b-d526b0037ba6",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "微風南山 星光綺想 STARLIT WISHES",
@@ -5662,6 +5720,7 @@
       "id": "c95ac6873a11",
       "brandID": "b-023ff603348f",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "2026誠品ギフトフェスティバル（フレグランスアドベントカレンダー特集）",
@@ -5716,6 +5775,7 @@
       "id": "fabbfbef3591",
       "brandID": "b-d37f5e06cd46",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "@cosme 一起玩美bar! 期間限定ビューティー体験店",
@@ -5779,6 +5839,7 @@
       "id": "31d67426f9f6",
       "brandID": "b-6fa7215344bc",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "韓国GRANDELINE POP UP STORE",
@@ -5851,6 +5912,7 @@
       "id": "e824a29fda56",
       "brandID": "b-6a86b6d9f562",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "TATRAS 期間限定ポップアップストア",
@@ -5905,6 +5967,7 @@
       "id": "0a582311dddc",
       "brandID": "b-1108f1a87e9c",
       "category": "collab",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 IN TAIPEI",
@@ -5987,6 +6050,7 @@
       "id": "2f85f61c9713",
       "brandID": "b-5481c6a3eec2",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "2027アジア香水祭 Asia Fragrance Festival｜聚",
@@ -6059,6 +6123,7 @@
       "id": "4ee24055d2b6",
       "brandID": "b-eb25ab35ee4e",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "台湾スペクトラム",
@@ -6141,6 +6206,7 @@
       "id": "64896e687c9e",
       "brandID": "b-2af348b4dfac",
       "category": "popup",
+      "kind": "festival",
       "art": "shoes",
       "name": {
         "ja": "2027渣打台北公益マラソン",
@@ -6213,6 +6279,7 @@
       "id": "6c6c9dc09ee7",
       "brandID": "b-ab019cd8ad2b",
       "category": "popup",
+      "kind": "stage",
       "art": "ticket",
       "name": {
         "ja": "ミュージカル『老男孩』（台中公演）",
@@ -6285,6 +6352,7 @@
       "id": "c0dc6c36ecb8",
       "brandID": "b-c1777d8e8486",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - TAIPEI",
@@ -6357,6 +6425,7 @@
       "id": "e3b2b9ecb7ee",
       "brandID": "b-4dab2f22fb72",
       "category": "popup",
+      "kind": "festival",
       "art": "shoes",
       "name": {
         "ja": "2027富邦生命 高雄マラソン",
@@ -6429,6 +6498,7 @@
       "id": "fc7fb077c1d8",
       "brandID": "b-f19d04088250",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "「Chiikawa Clinic」華山ポップアップストア",
@@ -6502,6 +6572,7 @@
       "id": "4cb5797fa489",
       "brandID": "b-6d489c6ff8db",
       "category": "beauty",
+      "kind": "style",
       "art": "goods",
       "name": {
         "ja": "ROSY ROSA 台隆京站 メイクツールポップアップ",
@@ -6565,6 +6636,7 @@
       "id": "7f718c8d63cb",
       "brandID": "b-8e30a8a5fe63",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "SK-II「晶透奇緣 雪人奇境」ポップアップ（板橋大遠百）",
@@ -6619,6 +6691,7 @@
       "id": "7676afe83cb5",
       "brandID": "b-09779bb73cae",
       "category": "collab",
+      "kind": "popup",
       "art": "meal",
       "name": {
         "ja": "『桜蘭高校ホスト部』20周年 FANFANS CAFÉ コラボカフェ",
@@ -6673,6 +6746,7 @@
       "id": "1dbc602e1dea",
       "brandID": "b-43ff49022a10",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "TOM FORD BEAUTY Soleil Neige 冬の光 雪山ロッジ",
@@ -6727,6 +6801,7 @@
       "id": "c9f706429557",
       "brandID": "b-122fc1502071",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "AHRES 勤美誠品緑園道 期間限定ポップアップ",
@@ -6799,6 +6874,7 @@
       "id": "51661808fb2b",
       "brandID": "b-0346a1d8daae",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "「未止之生／未盡之痕」王裔婷個展",
@@ -6863,6 +6939,7 @@
       "id": "5588c0be9c45",
       "brandID": "b-b36dff8da8ce",
       "category": "popup",
+      "kind": "festival",
       "art": "badge",
       "name": {
         "ja": "2027金門マラソン（第20回）",
@@ -6935,6 +7012,7 @@
       "id": "5eb13affb971",
       "brandID": "b-023ff603348f",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "誠品生活南紡店「クリスマス外販 品玩生活」",
@@ -6998,6 +7076,7 @@
       "id": "9cd65d9b8349",
       "brandID": "b-538512c4c6bc",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "草蜢 THREE IN LOVE コンサート2027－台北站",
@@ -7070,6 +7149,7 @@
       "id": "a751f6984e3b",
       "brandID": "b-c179bb394c9d",
       "category": "collab",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "AKMU ASIA TOUR 2027 IN TAIPEI",
@@ -7152,6 +7232,7 @@
       "id": "d8c7a4761cea",
       "brandID": "b-96da499e36d9",
       "category": "collab",
+      "kind": "popup",
       "art": "goods",
       "name": {
         "ja": "超アニメ研究社ポップアップ 高雄夢時代",
@@ -7224,6 +7305,7 @@
       "id": "e2e0927ecdde",
       "brandID": "b-9e78f71f3c5a",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "2027 FTISLAND CONCERT 'FTSODE' IN TAIPEI",
@@ -7306,6 +7388,7 @@
       "id": "3bc1e6bd0f93",
       "brandID": "b-082db13d5e39",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "アンパンマン Happy Happy Holiday POP-UP STORE 台中",
@@ -7378,6 +7461,7 @@
       "id": "8569221b1287",
       "brandID": "b-5e65a4d49455",
       "category": "food",
+      "kind": "festival",
       "art": "meal",
       "name": {
         "ja": "2027世貿年貨大展・ギフト展",
@@ -7441,6 +7525,7 @@
       "id": "002305fd2309",
       "brandID": "b-6ac1afc9e38d",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "遠東百貨新竹店「〔誕生日慶〕2027美麗煥新」",
@@ -7504,6 +7589,7 @@
       "id": "dba8d74980b2",
       "brandID": "b-abe492c69e08",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "CUMAR 年越し限定",
@@ -7586,6 +7672,7 @@
       "id": "d00fafbe326d",
       "brandID": "b-21d391e3d78d",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "THE HYUNDAI POP-UP：OHIR 花萃スキンケアポップアップ",
@@ -7640,6 +7727,7 @@
       "id": "04d66156fc4a",
       "brandID": "b-e2d79db38ecc",
       "category": "popup",
+      "kind": "festival",
       "art": "capsule",
       "name": {
         "ja": "2027台北ゲームショウ Taipei Game Show",
@@ -7712,6 +7800,7 @@
       "id": "304495e07f4a",
       "brandID": "b-d9e1d85ffefe",
       "category": "popup",
+      "kind": "festival",
       "art": "shoes",
       "name": {
         "ja": "2027尖石郷鎮西堡 王者の道 光明（火）ウルトラマラソン",
@@ -7784,6 +7873,7 @@
       "id": "841592804648",
       "brandID": "b-dd64f2e6021d",
       "category": "popup",
+      "kind": "festival",
       "art": "shoes",
       "name": {
         "ja": "2027第9回台中資訊盃チャリティーマラソン",
@@ -7856,6 +7946,7 @@
       "id": "bfcc6600b6a5",
       "brandID": "b-f96bf753b094",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "MAQuillAGE × ELIXIR 香氛魔法樂園フォトスタジオ",
@@ -7910,6 +8001,7 @@
       "id": "715262cc7ff0",
       "brandID": "b-817eb4e272d8",
       "category": "fashion",
+      "kind": "style",
       "art": "shoes",
       "name": {
         "ja": "奈森思 Naissance 高雄巡回ポップアップ",
@@ -7982,6 +8074,7 @@
       "id": "140f97e38330",
       "brandID": "b-b951051bc375",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "copenn.『INTO RESONANCE 振鳴撼動』台北ポップアップ展",
@@ -8054,6 +8147,7 @@
       "id": "0019cb73e699",
       "brandID": "b-9e59d1009269",
       "category": "collab",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "Cath Kidston × 台北漢來大飯店 コラボクリスマスツリー",
@@ -8126,6 +8220,7 @@
       "id": "22beb8f90ad6",
       "brandID": "b-01fc329e7ca3",
       "category": "fashion",
+      "kind": "style",
       "art": "goods",
       "name": {
         "ja": "ブルガリ LABORATORIO BVLGARI テーマフェア",
@@ -8198,6 +8293,7 @@
       "id": "3aa75be513bc",
       "brandID": "b-786f95eb5473",
       "category": "fashion",
+      "kind": "style",
       "art": "handbag",
       "name": {
         "ja": "Chaumet 夢幻詩境 Joséphineテーマフェア",
@@ -8270,6 +8366,7 @@
       "id": "5243f6210a5f",
       "brandID": "b-2601098e5440",
       "category": "popup",
+      "kind": "festival",
       "art": "goods",
       "name": {
         "ja": "水水冬季漫市",
@@ -8342,6 +8439,7 @@
       "id": "5ed96c8c2084",
       "brandID": "b-c5fe05d7eea2",
       "category": "popup",
+      "kind": "stage",
       "art": "ticket",
       "name": {
         "ja": "『烏秋 ― 黒羽の断翼者』アニメ式武打ミュージカル",
@@ -8414,6 +8512,7 @@
       "id": "903b1dd71d99",
       "brandID": "b-77fd725ed654",
       "category": "collab",
+      "kind": "popup",
       "art": "capsule",
       "name": {
         "ja": "ブランチブラザーズ BRUNCH CAFÉ リラックス所",
@@ -8486,6 +8585,7 @@
       "id": "bb6de57d3993",
       "brandID": "b-7baa2d271cb5",
       "category": "collab",
+      "kind": "stage",
       "art": "ticket",
       "name": {
         "ja": "舞台『千と千尋の神隠し』",
@@ -8568,6 +8668,7 @@
       "id": "c17c09b5a31a",
       "brandID": "b-adc822e13065",
       "category": "fashion",
+      "kind": "style",
       "art": "badge",
       "name": {
         "ja": "積家（Jaeger-LeCoultre）1931年への礼讃",
@@ -8640,6 +8741,7 @@
       "id": "f91583efa1bf",
       "brandID": "b-506d6e994417",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "凱基銀行 JOLIN 蔡依林 PLEASURE ワールドツアー TAIPEI 2027",
@@ -8722,6 +8824,7 @@
       "id": "973bcac911de",
       "brandID": "b-6d7aa3296622",
       "category": "popup",
+      "kind": "festival",
       "art": "ticket",
       "name": {
         "ja": "2027台北国際アニメフェスティバル Passionate World",
@@ -8785,6 +8888,7 @@
       "id": "4e47dd742edf",
       "brandID": "b-f48d84a59a2d",
       "category": "food",
+      "kind": "festival",
       "art": "meal",
       "name": {
         "ja": "2027台湾年味in台北",
@@ -8839,6 +8943,7 @@
       "id": "542d5f3cf492",
       "brandID": "b-ad1b5a8ca1ce",
       "category": "food",
+      "kind": "festival",
       "art": "meal",
       "name": {
         "ja": "2027新化年貨大街",
@@ -8911,6 +9016,7 @@
       "id": "e193c80d77c2",
       "brandID": "b-cace8341137b",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "The Barnnet 台湾初ポップアップ（韓国現代百貨リレー）",
@@ -8983,6 +9089,7 @@
       "id": "ffde1268558b",
       "brandID": "b-786f95eb5473",
       "category": "fashion",
+      "kind": "style",
       "art": "badge",
       "name": {
         "ja": "CHAUMET × 田曦薇 ジュエリーイメージ企画",
@@ -9055,6 +9162,7 @@
       "id": "6ef1bb612e9a",
       "brandID": "b-64b44613b31d",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "TAEMIN WORLD TOUR LiMiNaL in TAIPEI",
@@ -9127,6 +9235,7 @@
       "id": "2d0d4076b2d1",
       "brandID": "b-a0e6c17119c0",
       "category": "collab",
+      "kind": "festival",
       "art": "mic",
       "name": {
         "ja": "2027十鼓節",
@@ -9199,6 +9308,7 @@
       "id": "6c2a279b3d22",
       "brandID": "b-ed3f5afbb08b",
       "category": "popup",
+      "kind": "festival",
       "art": "shoes",
       "name": {
         "ja": "2027真武山翡翠水庫スーパーマラソン",
@@ -9271,6 +9381,7 @@
       "id": "1201d463b954",
       "brandID": "b-2601098e5440",
       "category": "popup",
+      "kind": "festival",
       "art": "goods",
       "name": {
         "ja": "華山水水新春市集",
@@ -9343,6 +9454,7 @@
       "id": "155317a78ecc",
       "brandID": "b-d00b70c68545",
       "category": "collab",
+      "kind": "festival",
       "art": "badge",
       "name": {
         "ja": "CWT-75 台湾同人誌即売会（台北）",
@@ -9425,6 +9537,7 @@
       "id": "48a4ec1ba873",
       "brandID": "b-52a678e6e6d0",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "スヌーピー兄弟姉妹ポップアップストア",
@@ -9497,6 +9610,7 @@
       "id": "4f59fc1641e8",
       "brandID": "b-77b0b69d27b3",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027龍崎光節：空山祭「山息共鳴」",
@@ -9569,6 +9683,7 @@
       "id": "7338c5410b7a",
       "brandID": "b-7d6e45e92869",
       "category": "popup",
+      "kind": "festival",
       "art": "plush",
       "name": {
         "ja": "2027 Kaohsiung Wonderland 冬日遊楽園（ミニオン）",
@@ -9641,6 +9756,7 @@
       "id": "740bbef76b8f",
       "brandID": "b-08eba942dd37",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "聲築幻影．台湾：眼で聴き、耳で見つめる",
@@ -9723,6 +9839,7 @@
       "id": "7d66468f818c",
       "brandID": "b-48a9b3a039ea",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "2026台北美術賞",
@@ -9786,6 +9903,7 @@
       "id": "9345f43925dc",
       "brandID": "b-0b2743c35070",
       "category": "popup",
+      "kind": "festival",
       "art": "badge",
       "name": {
         "ja": "2027台南保生盃全国マラソン",
@@ -9858,6 +9976,7 @@
       "id": "9bff7ca1977c",
       "brandID": "b-0de9a639d9aa",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 in TAIPEI",
@@ -9930,6 +10049,7 @@
       "id": "edc3c54f6e55",
       "brandID": "b-199672ebb1db",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "BEIDELLI ポップアップ（韓国現代百貨リレー）",
@@ -10002,6 +10122,7 @@
       "id": "8981090b2437",
       "brandID": "b-e89802f83367",
       "category": "popup",
+      "kind": "festival",
       "art": "badge",
       "name": {
         "ja": "2027台湾元宵 ― 塩水蜂炮",
@@ -10074,6 +10195,7 @@
       "id": "b068c094e0d2",
       "brandID": "b-5f17388bb546",
       "category": "popup",
+      "kind": "lights",
       "art": "ticket",
       "name": {
         "ja": "2027新北市平渓天燈節（十分会場）",
@@ -10146,6 +10268,7 @@
       "id": "bbfbca7a83c1",
       "brandID": "b-8df70f859674",
       "category": "collab",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "5566「NEVER DIE」ツアー台北公演",
@@ -10218,6 +10341,7 @@
       "id": "0ffb37d9ef65",
       "brandID": "b-1a162fd1a588",
       "category": "popup",
+      "kind": "festival",
       "art": "goods",
       "name": {
         "ja": "2027台北国際ブックフェア",
@@ -10290,6 +10414,7 @@
       "id": "180ee8f7022a",
       "brandID": "b-370a8139b438",
       "category": "collab",
+      "kind": "exhibition",
       "art": "plush",
       "name": {
         "ja": "San-X 90周年記念展 in 台湾 高雄",
@@ -10372,6 +10497,7 @@
       "id": "323847603ce8",
       "brandID": "b-7f0314205d01",
       "category": "fashion",
+      "kind": "festival",
       "art": "shoes",
       "name": {
         "ja": "2027 ASICS RUN アシックスランニングレース",
@@ -10454,6 +10580,7 @@
       "id": "5887ef473ec2",
       "brandID": "b-bd76116600b3",
       "category": "popup",
+      "kind": "festival",
       "art": "goods",
       "name": {
         "ja": "Fancy Frontier開拓動漫祭 FF48",
@@ -10526,6 +10653,7 @@
       "id": "5b31239350ac",
       "brandID": "b-082db13d5e39",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "アンパンマン Happy Happy Holiday POP-UP STORE 高雄",
@@ -10598,6 +10726,7 @@
       "id": "608cc3526e9a",
       "brandID": "b-e55726d214bf",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "梯航星集 ― 大清国の対外関係",
@@ -10670,6 +10799,7 @@
       "id": "62518f44325c",
       "brandID": "b-83ed460ad4bf",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "HYUKOH [33] TOUR TAIPEI",
@@ -10752,6 +10882,7 @@
       "id": "915ae35b0dbc",
       "brandID": "b-b7d8fde12c51",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027桃園ランタンフェスティバル",
@@ -10824,6 +10955,7 @@
       "id": "9266b059be32",
       "brandID": "b-76a5ed8abb71",
       "category": "popup",
+      "kind": "festival",
       "art": "shoes",
       "name": {
         "ja": "2027晨曦麦香マラソン",
@@ -10896,6 +11028,7 @@
       "id": "b7475d2f105c",
       "brandID": "b-d00b70c68545",
       "category": "popup",
+      "kind": "festival",
       "art": "goods",
       "name": {
         "ja": "CWT-K52 台湾同人誌販売会（高雄）",
@@ -10968,6 +11101,7 @@
       "id": "c386223a1d49",
       "brandID": "b-54115b08098b",
       "category": "collab",
+      "kind": "stage",
       "art": "ticket",
       "name": {
         "ja": "ミュージカル「臣妾做不到」リーディング公演",
@@ -11040,6 +11174,7 @@
       "id": "d6e80001f3b3",
       "brandID": "b-15e90858844a",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "時代のシグナル：通信技術と民主主義の攪拌",
@@ -11122,6 +11257,7 @@
       "id": "e54dfaef3255",
       "brandID": "b-dec2486c4567",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2026冬恋蘭陽温泉季 光影展",
@@ -11194,6 +11330,7 @@
       "id": "fb06c9837ef7",
       "brandID": "b-3e5325327df3",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027南投燈会",
@@ -11266,6 +11403,7 @@
       "id": "fda049b0e6e4",
       "brandID": "b-cf3472525f92",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027中台湾ランタンフェスティバル",
@@ -11338,6 +11476,7 @@
       "id": "e169ddcad931",
       "brandID": "b-082db13d5e39",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "アンパンマン Happy Happy Holiday POP-UP STORE 台南",
@@ -11410,6 +11549,7 @@
       "id": "9d5a8202d6a7",
       "brandID": "b-493d9b84ccf3",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "Tnunan 循物而返，相繫共生",
@@ -11482,6 +11622,7 @@
       "id": "04d8844d33aa",
       "brandID": "b-7c6d8b36174d",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "黄小琥 2027巡回コンサート「現在那邊是幾点」",
@@ -11556,6 +11697,7 @@
       "id": "e0445b79ac3f",
       "brandID": "b-193c3c231453",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027新北市平溪天燈節（平溪会場）",
@@ -11638,6 +11780,7 @@
       "id": "0a4acd950499",
       "brandID": "b-96ba414d7c32",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "Masmarulez ポップアップストア",
@@ -11720,6 +11863,7 @@
       "id": "39d317d00b7d",
       "brandID": "b-564e6f194763",
       "category": "beauty",
+      "kind": "style",
       "art": "goods",
       "name": {
         "ja": "遠東百貨桃園店 AVEDA「馥養秀髮」新思維",
@@ -11783,6 +11927,7 @@
       "id": "4aca3c79085c",
       "brandID": "b-f658da59c3ca",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "Daniel's Friends ポップアップストア",
@@ -11865,6 +12010,7 @@
       "id": "4cae3cf6c198",
       "brandID": "b-fca16bfe5866",
       "category": "collab",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027彰化月影ランタンフェスティバル",
@@ -11947,6 +12093,7 @@
       "id": "5aab3fd67004",
       "brandID": "b-e55726d214bf",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "数理乾坤：故宮古籍の中の数学（I）",
@@ -12019,6 +12166,7 @@
       "id": "602947c6d839",
       "brandID": "b-5f9b7eeb7736",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "BEAMS JAPAN TAIPEI POP UP 大稲埕期間限定店",
@@ -12091,6 +12239,7 @@
       "id": "b9271dc6dcd1",
       "brandID": "b-9df7bf374cf9",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027年第15回府城普濟燈会",
@@ -12163,6 +12312,7 @@
       "id": "ea97f811565c",
       "brandID": "b-9e90f0eac322",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "2026アジアアートビエンナーレ：共織",
@@ -12245,6 +12395,7 @@
       "id": "11298e2dcece",
       "brandID": "b-01cafd2d7962",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027月津港燈節",
@@ -12327,6 +12478,7 @@
       "id": "1a88f020f3e4",
       "brandID": "b-39b3a72cb675",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027台北ランタンフェスティバル",
@@ -12399,6 +12551,7 @@
       "id": "36d19e833aed",
       "brandID": "b-01cafd2d7962",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "漫月美行動「花現，啥代誌？」",
@@ -12471,6 +12624,7 @@
       "id": "59770f997fb0",
       "brandID": "b-4debf558b54b",
       "category": "popup",
+      "kind": "popup",
       "art": "goods",
       "name": {
         "ja": "『進撃の巨人 The Final Season』ポップアップストア",
@@ -12543,6 +12697,7 @@
       "id": "6dce75933085",
       "brandID": "b-7b07743d4e6e",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "迴圈・超展開：第1回台南芸術ビエンナーレ",
@@ -12615,6 +12770,7 @@
       "id": "860dec5cbce6",
       "brandID": "b-b7eb84367489",
       "category": "beauty",
+      "kind": "style",
       "art": "capsule",
       "name": {
         "ja": "APERIRE 2027新年ポップアップ（LaLaport台中）",
@@ -12678,6 +12834,7 @@
       "id": "930455dc3a1c",
       "brandID": "b-a2fcb5406e99",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "大英博物館「エジプトの王：ファラオ」",
@@ -12750,6 +12907,7 @@
       "id": "c8fbbee8fc1c",
       "brandID": "b-7664d0faf672",
       "category": "popup",
+      "kind": "festival",
       "art": "tree",
       "name": {
         "ja": "2026–2027屏東四重溪温泉季",
@@ -12822,6 +12980,7 @@
       "id": "ddc8ea54d90c",
       "brandID": "b-08bd22d642aa",
       "category": "popup",
+      "kind": "festival",
       "art": "tree",
       "name": {
         "ja": "武陵農場 桜シーズン",
@@ -12894,6 +13053,7 @@
       "id": "e3545e7090f1",
       "brandID": "b-6518834d2de8",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "サンリオ 閨蜜好時光ポップアップストア",
@@ -12958,6 +13118,7 @@
       "id": "e4762518ee65",
       "brandID": "b-b0ff9b04cbec",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "ポムポムプリン30周年 POP-UP STORE",
@@ -13030,6 +13191,7 @@
       "id": "26a9210d0ef4",
       "brandID": "b-567181447d1f",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "URAGO ポップアップストア（韓国現代百貨リレー）",
@@ -13102,6 +13264,7 @@
       "id": "b7239c8c1c0a",
       "brandID": "b-7ec03fe450e3",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "INESS一寧香氛 FRAGRANCE X CRYSTAL ポップアップ（漢神巨蛋）",
@@ -13165,6 +13328,7 @@
       "id": "92e85381de72",
       "brandID": "b-ee502d5a2eec",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "アネット・メサジェ：心計／心悸",
@@ -13247,6 +13411,7 @@
       "id": "e0507d90eda3",
       "brandID": "b-09517dc67527",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "マイケル・クレイグ＝マーティン特展 World in Color",
@@ -13319,6 +13484,7 @@
       "id": "e4af84fd1ff9",
       "brandID": "b-3eb6bd6576aa",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027台湾ランタンフェスティバル",
@@ -13391,6 +13557,7 @@
       "id": "f40f1275ea85",
       "brandID": "b-e7bdb2e696c0",
       "category": "popup",
+      "kind": "exhibition",
       "art": "goods",
       "name": {
         "ja": "動物王国大探検 ― ピサ大学自然史博物館特別展",
@@ -13473,6 +13640,7 @@
       "id": "88d4ed2c54d9",
       "brandID": "b-ccd94bcde987",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "2027新北ランタンフェスティバル",
@@ -13555,6 +13723,7 @@
       "id": "21ae822b9c17",
       "brandID": "b-ef07eea09768",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "MOOMIN 冬の星空ポップアップストア",
@@ -13627,6 +13796,7 @@
       "id": "e1f14c4a8e9e",
       "brandID": "b-96b44f6aec64",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "Miffy 夢想返航ポップアップストア",
@@ -13699,6 +13869,7 @@
       "id": "d9c55771239f",
       "brandID": "b-39266792cf50",
       "category": "popup",
+      "kind": "festival",
       "art": "tree",
       "name": {
         "ja": "司馬庫斯桜シーズン",
@@ -13771,6 +13942,7 @@
       "id": "e512931470db",
       "brandID": "b-48a9b3a039ea",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "坂本龍一｜観音・聴時",
@@ -13843,6 +14015,7 @@
       "id": "ef83b18b8cd3",
       "brandID": "b-5075ce11d566",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "紙上征途：ドン・キホーテの文学冒険",
@@ -13915,6 +14088,7 @@
       "id": "658d7f731761",
       "brandID": "b-f829c156fb76",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "High Street Italia Taipei 巧有義思",
@@ -13987,6 +14161,7 @@
       "id": "34fb66249b7f",
       "brandID": "b-e55726d214bf",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "故宮の最",
@@ -14059,6 +14234,7 @@
       "id": "e2e5f336417e",
       "brandID": "b-debde0062542",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "ハイキュー!! アニメ10周年記念展",
@@ -14152,6 +14328,7 @@
       "id": "fa72acdee713",
       "brandID": "b-abc596f3c1cc",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "雱 PĀNG 誠品松菸ポップアップストア",
@@ -14206,6 +14383,7 @@
       "id": "31661be44d67",
       "brandID": "b-f25a835e8040",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "静かな現代性：林勝雄",
@@ -14278,6 +14456,7 @@
       "id": "0a195ba9ee1c",
       "brandID": "b-5b7c4bda7577",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "スヌーピーの英国漫時光ポップアップストア",
@@ -14342,6 +14521,7 @@
       "id": "1b87d3fcb70f",
       "brandID": "b-370a8139b438",
       "category": "popup",
+      "kind": "exhibition",
       "art": "plush",
       "name": {
         "ja": "San-X Universe Happiness to You",
@@ -14406,6 +14586,7 @@
       "id": "7c607e5704af",
       "brandID": "b-8e1c8fa41e7f",
       "category": "collab",
+      "kind": "exhibition",
       "art": "ticket",
       "name": {
         "ja": "薬屋のひとりごと【宮廷の試練】没入体験展",
@@ -14469,6 +14650,7 @@
       "id": "8268d5984c56",
       "brandID": "b-62e23749c00b",
       "category": "collab",
+      "kind": "exhibition",
       "art": "goods",
       "name": {
         "ja": "ダンダダン Animation Works展",
@@ -14532,6 +14714,7 @@
       "id": "aed970a1409f",
       "brandID": "b-b63583b0a2cd",
       "category": "collab",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "ぴちぴちピッチ POP-UP SHOP",
@@ -14605,6 +14788,7 @@
       "id": "bbb5cfe978d6",
       "brandID": "b-6c94acad7989",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "ナショナル ジオグラフィック 写真の箱舟20周年特別展",
@@ -14677,6 +14861,7 @@
       "id": "be0a23250dba",
       "brandID": "b-a45ed8a11cef",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "ヒマラヤを越えて：ガンジスから雪域への芸術の旅",
@@ -14759,6 +14944,7 @@
       "id": "037b27546bbd",
       "brandID": "b-e55726d214bf",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "国宝聚焦2027-I 明・沈周「化鬚疏」",
@@ -14831,6 +15017,7 @@
       "id": "b1dafffff564",
       "brandID": "b-2b841646274a",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "視線轉位",
@@ -14913,6 +15100,7 @@
       "id": "c3e778e723de",
       "brandID": "b-e6bb5c14a338",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "現代アート100年：モネからマティスへ ― トレド美術館所蔵品展 II",
@@ -14985,6 +15173,7 @@
       "id": "7f7ec26060b2",
       "brandID": "b-59a7fc5267e5",
       "category": "collab",
+      "kind": "exhibition",
       "art": "ticket",
       "name": {
         "ja": "MUNDO PIXAR ピクサーの世界巡回展 台湾",
@@ -15057,6 +15246,7 @@
       "id": "c988e236e537",
       "brandID": "b-ebb364086ed5",
       "category": "popup",
+      "kind": "exhibition",
       "art": "goods",
       "name": {
         "ja": "2027 親密の土・多孔の境界 ― 台日韓現代陶芸展",
@@ -15121,6 +15311,7 @@
       "id": "f7e67e8069f7",
       "brandID": "b-e55726d214bf",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "物常聚於所好 ― 寄贈文物精粋",
@@ -15193,6 +15384,7 @@
       "id": "5c8972ca10aa",
       "brandID": "b-15e90858844a",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "風落之地．眾聲成光：カトリック来台400年特展",
@@ -15265,6 +15457,7 @@
       "id": "7f5398f36c58",
       "brandID": "b-fc1365890798",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "萬相天后：台湾媽祖信仰文化特別展",
@@ -15337,6 +15530,7 @@
       "id": "2eecbb3360ef",
       "brandID": "b-a9ae0bdadd0c",
       "category": "fashion",
+      "kind": "style",
       "art": "handbag",
       "name": {
         "ja": "Cafuné 台北ポップアップストア",

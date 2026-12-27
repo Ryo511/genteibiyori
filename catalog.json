@@ -556,6 +556,7 @@
       "id": "000ceef9e91e",
       "brandID": "b-1152142d6157",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "表参道 ディオール イルミネーション 2026",
@@ -628,6 +629,7 @@
       "id": "0bc8b1ce6df4",
       "brandID": "b-b75ea69f7566",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "chami × FIRST DOWN USA｜2026 WINTER COLLECTION & POP UP",
@@ -758,6 +760,7 @@
       "id": "1d935a5eea14",
       "brandID": "b-d9e8f618383b",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "ムーミンマーケット2027",
@@ -830,6 +833,7 @@
       "id": "377d3c88e6b8",
       "brandID": "b-f9b1cd1ec91a",
       "category": "popup",
+      "kind": "popup",
       "art": "goods",
       "name": {
         "ja": "Blend POP UP SHOP -Winter Gift Celebration-",
@@ -902,6 +906,7 @@
       "id": "921465ec97f9",
       "brandID": "b-a3e41269e0c1",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "青の洞窟 SHIBUYA",
@@ -979,6 +984,7 @@
       "id": "96b6efe0a2a3",
       "brandID": "b-5328b8bff4ac",
       "category": "collab",
+      "kind": "popup",
       "art": "ticket",
       "name": {
         "ja": "DQ×FFスタンプラリー",
@@ -1066,6 +1072,7 @@
       "id": "f147acb899c3",
       "brandID": "b-6f74be2cc5af",
       "category": "popup",
+      "kind": "popup",
       "art": "shop",
       "name": {
         "ja": "Meet your Muse",
@@ -1147,6 +1154,7 @@
       "id": "f5ea56f206f6",
       "brandID": "b-f22d1e20800f",
       "category": "popup",
+      "kind": "popup",
       "art": "shop",
       "name": {
         "ja": "SNOW with MINITEEN SEVENTEEN Official Character POP-UP",
@@ -1219,6 +1227,7 @@
       "id": "06de73d79a63",
       "brandID": "b-eda9fc32ac72",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "ヨルノヨ2026",
@@ -1319,6 +1328,7 @@
       "id": "6b35f7d55c31",
       "brandID": "b-f85b58f4b2e3",
       "category": "fashion",
+      "kind": "style",
       "art": "shop",
       "name": {
         "ja": "プラダ メンズポップアップストア",
@@ -1396,6 +1406,7 @@
       "id": "9c8b2ed592f9",
       "brandID": "b-2203d96199c4",
       "category": "drink",
+      "kind": "gourmet",
       "art": "matcha",
       "name": {
         "ja": "大福茶",
@@ -1469,6 +1480,7 @@
       "id": "20e962736546",
       "brandID": "b-2203d96199c4",
       "category": "drink",
+      "kind": "gourmet",
       "art": "beer",
       "name": {
         "ja": "振る舞い酒",
@@ -1550,6 +1562,7 @@
       "id": "5a874e153b97",
       "brandID": "b-b881578358c8",
       "category": "popup",
+      "kind": "festival",
       "art": "ticket",
       "name": {
         "ja": "ニデック京都タワー 元旦初のぼり2027",
@@ -1652,6 +1665,7 @@
       "id": "16986b1acdfa",
       "brandID": "b-2203d96199c4",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "三味線コンサート",
@@ -1733,6 +1747,7 @@
       "id": "2d869dc9a7bf",
       "brandID": "b-2203d96199c4",
       "category": "food",
+      "kind": "gourmet",
       "art": "bento",
       "name": {
         "ja": "年末年始特別会席",
@@ -1856,6 +1871,7 @@
       "id": "7ecb0424c3ca",
       "brandID": "b-613d62c4c46b",
       "category": "popup",
+      "kind": "festival",
       "art": "kagamimochi",
       "name": {
         "ja": "長崎スタジアムシティ 新春祭2027",
@@ -1933,6 +1949,7 @@
       "id": "9efdac85b359",
       "brandID": "b-2734225656b2",
       "category": "fashion",
+      "kind": "style",
       "art": "handbag",
       "name": {
         "ja": "STAND OIL",
@@ -2006,6 +2023,7 @@
       "id": "e688296b5ac5",
       "brandID": "b-89b926b0826f",
       "category": "popup",
+      "kind": "festival",
       "art": "kagamimochi",
       "name": {
         "ja": "新春高輪福めぐり",
@@ -2077,6 +2095,7 @@
       "id": "e7b971adbd24",
       "brandID": "b-a8429b011292",
       "category": "popup",
+      "kind": "festival",
       "art": "kagamimochi",
       "name": {
         "ja": "六本木ヒルズのお正月 2027",
@@ -2154,6 +2173,7 @@
       "id": "f8b42e19c73f",
       "brandID": "b-2203d96199c4",
       "category": "popup",
+      "kind": "festival",
       "art": "frame",
       "name": {
         "ja": "千の大絵馬",
@@ -2236,6 +2256,7 @@
       "id": "0322056e43cc",
       "brandID": "b-02f8c62da81b",
       "category": "popup",
+      "kind": "festival",
       "art": "luckybag",
       "name": {
         "ja": "阪急の福袋",
@@ -2309,6 +2330,7 @@
       "id": "e1f279f97d10",
       "brandID": "b-2203d96199c4",
       "category": "food",
+      "kind": "gourmet",
       "art": "meal",
       "name": {
         "ja": "年末年始限定イタリアンランチ＆ディナー",
@@ -2424,6 +2446,7 @@
       "id": "37bf3b1191a7",
       "brandID": "b-a17d08e97e1a",
       "category": "fashion",
+      "kind": "style",
       "art": "shoes",
       "name": {
         "ja": "日本発フットウェアブランド ワンサードリサーチ、ハイベックス 紹介｜EDIT by ISETAN MEN'S",
@@ -2501,6 +2524,7 @@
       "id": "ccf5c93c0514",
       "brandID": "b-6208a3eeaa23",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "シンヤコヅカ ポップアップストア",
@@ -2583,6 +2607,7 @@
       "id": "e867e47d1a94",
       "brandID": "b-04e08f0d2dba",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "モモタロウジーンズ ポップアップショップ「Contemporary」",
@@ -2660,6 +2685,7 @@
       "id": "ea20b608a02e",
       "brandID": "b-0ed3f3de422d",
       "category": "popup",
+      "kind": "festival",
       "art": "plush",
       "name": {
         "ja": "Forever ever DARUMARKET 2027",
@@ -2737,6 +2763,7 @@
       "id": "871724c22ecd",
       "brandID": "b-8aa3fc2308d3",
       "category": "collab",
+      "kind": "popup",
       "art": "goods",
       "name": {
         "ja": "伊藤潤二×サンリオキャラクターズ POP UP STORE",
@@ -2814,6 +2841,7 @@
       "id": "898c3be4c53c",
       "brandID": "b-2203d96199c4",
       "category": "sweets",
+      "kind": "gourmet",
       "art": "cake",
       "name": {
         "ja": "5種の御重スイーツセット",
@@ -2913,6 +2941,7 @@
       "id": "0871ac94bc7d",
       "brandID": "b-04446ce71fa0",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "東京メガイルミ2026-2027",
@@ -2990,6 +3019,7 @@
       "id": "60cbcad1c735",
       "brandID": "b-0b605f90328b",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "鋼の錬金術師×黄泉のツガイ展",
@@ -3063,6 +3093,7 @@
       "id": "185ce928ece0",
       "brandID": "b-44d8ffe68114",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "「東京、銀座5丁目4-1」アン・ヴェロニカ・ヤンセン展",
@@ -3187,6 +3218,7 @@
       "id": "3b81081a9e7e",
       "brandID": "b-5328b8bff4ac",
       "category": "collab",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "横浜・みなとみらい Winter Holiday 2026 ホリデーツリー＆オブジェ・トピアリー",
@@ -3283,6 +3315,7 @@
       "id": "60ec18c08a3d",
       "brandID": "b-9cd2dcbc49a5",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "Baccarat ETERNAL LIGHTS",
@@ -3364,6 +3397,7 @@
       "id": "82c200305c69",
       "brandID": "b-2c19bcb86120",
       "category": "popup",
+      "kind": "popup",
       "art": "shop",
       "name": {
         "ja": "シュタインズ・ゲート 15th ANNIVERSARY POP UP STORE",
@@ -3442,6 +3476,7 @@
       "id": "8e724ede55e6",
       "brandID": "b-d7f3d986dfe3",
       "category": "popup",
+      "kind": "popup",
       "art": "badge",
       "name": {
         "ja": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 NIJIGAKU UNIT♪POP UP STORE",
@@ -3519,6 +3554,7 @@
       "id": "145cfc8b09fd",
       "brandID": "b-041911f7282a",
       "category": "popup",
+      "kind": "exhibition",
       "art": "capsule",
       "name": {
         "ja": "ガチャガチャ展 in 大阪",
@@ -3600,6 +3636,7 @@
       "id": "c07a724e9f15",
       "brandID": "b-33369f88d199",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "ムーレー ポップアップ",
@@ -3682,6 +3719,7 @@
       "id": "c9e3fc2fa11d",
       "brandID": "b-703f93506f45",
       "category": "beauty",
+      "kind": "style",
       "art": "perfume",
       "name": {
         "ja": "アーレス フレグランスと冬のケアアイテム紹介",
@@ -3764,6 +3802,7 @@
       "id": "e03e0475c091",
       "brandID": "b-af54de4f7df0",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "バトナー プロモーション",
@@ -3846,6 +3885,7 @@
       "id": "a44646fbc9d5",
       "brandID": "b-73f606647a3b",
       "category": "popup",
+      "kind": "gourmet",
       "art": "shop",
       "name": {
         "ja": "Maison de 博多の森 / Pretty Fukuoka POP UP SHOP",
@@ -3928,6 +3968,7 @@
       "id": "3285974d9cdf",
       "brandID": "b-941f34afd429",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "第119回日展京都展",
@@ -4052,6 +4093,7 @@
       "id": "d59d20c5120a",
       "brandID": "b-7934c90d8182",
       "category": "popup",
+      "kind": "popup",
       "art": "plush",
       "name": {
         "ja": "たべっ子どうぶつLAND POP UP STORE",
@@ -4128,6 +4170,7 @@
       "id": "5b55857bc915",
       "brandID": "b-59ffe604e62f",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "バーバリー アウターウェア ポップアップストア",
@@ -4215,6 +4258,7 @@
       "id": "948371012f33",
       "brandID": "b-9e1e430add16",
       "category": "popup",
+      "kind": "exhibition",
       "art": "mic",
       "name": {
         "ja": "純烈展 〜ウソを真にした20年 包み隠さず〜",
@@ -4296,6 +4340,7 @@
       "id": "d4859952d09d",
       "brandID": "b-feb06a3a4df4",
       "category": "collab",
+      "kind": "popup",
       "art": "shop",
       "name": {
         "ja": "TVアニメ「しろたん」放送記念 コラボカフェ",
@@ -4422,6 +4467,7 @@
       "id": "81f53824b55b",
       "brandID": "b-b6ab90d366ac",
       "category": "popup",
+      "kind": "festival",
       "art": "shop",
       "name": {
         "ja": "FunFenFant 大阪",
@@ -4513,6 +4559,7 @@
       "id": "a6c3ed7363ec",
       "brandID": "b-443372f505dd",
       "category": "popup",
+      "kind": "popup",
       "art": "badge",
       "name": {
         "ja": "文豪ストレイドッグス “出張” POP UP SHOP ～黒の時代篇～",
@@ -4600,6 +4647,7 @@
       "id": "fbe54ecd3b6d",
       "brandID": "b-a9a9014ed4d5",
       "category": "popup",
+      "kind": "festival",
       "art": "frame",
       "name": {
         "ja": "Kanagawa Innovators Day 2027",
@@ -4697,6 +4745,7 @@
       "id": "64c8883c96de",
       "brandID": "b-36ed70e65ca8",
       "category": "popup",
+      "kind": "festival",
       "art": "shop",
       "name": {
         "ja": "YOXO FESTIVAL 2027",
@@ -4779,6 +4828,7 @@
       "id": "463471bc3d79",
       "brandID": "b-324414a0b834",
       "category": "popup",
+      "kind": "stage",
       "art": "mic",
       "name": {
         "ja": "KATSEYE: THE WILDWORLD TOUR",
@@ -4907,6 +4957,7 @@
       "id": "881b21c24fea",
       "brandID": "b-cd809b7021ca",
       "category": "popup",
+      "kind": "gourmet",
       "art": "shop",
       "name": {
         "ja": "ITOSHIMA MASAKI POP UP SHOP",
@@ -4989,6 +5040,7 @@
       "id": "a2b0f616f35d",
       "brandID": "b-79e08d46f8cf",
       "category": "popup",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
         "ja": "開館60周年記念 特別企画展Ⅲ めぐり逢うコレクション ―名品から新収蔵品まで―",
@@ -5134,6 +5186,7 @@
       "id": "8fb061b13945",
       "brandID": "b-d8cb65342e76",
       "category": "popup",
+      "kind": "lights",
       "art": "tree",
       "name": {
         "ja": "ヨコハマミライト〜みらいを照らす、光のまち〜",
@@ -5206,6 +5259,7 @@
       "id": "05242d43f5af",
       "brandID": "b-6b8fae73b0ca",
       "category": "sweets",
+      "kind": "gourmet",
       "art": "cake",
       "name": {
         "ja": "テリーヌ ショコラベリー",
@@ -5311,6 +5365,7 @@
       "id": "0accfee37497",
       "brandID": "b-123eba735b2d",
       "category": "collab",
+      "kind": "popup",
       "art": "cake",
       "name": {
         "ja": "「然」かすてら 限定パッケージ",
@@ -5388,6 +5443,7 @@
       "id": "2138e31b2ddf",
       "brandID": "b-123eba735b2d",
       "category": "collab",
+      "kind": "popup",
       "art": "soda",
       "name": {
         "ja": "壬氏の魅惑ソーダ",
@@ -5466,6 +5522,7 @@
       "id": "26d43419f314",
       "brandID": "b-123eba735b2d",
       "category": "collab",
+      "kind": "popup",
       "art": "cookie",
       "name": {
         "ja": "畳畳（抹茶・紅芋）",
@@ -5536,6 +5593,7 @@
       "id": "2ca5d79f9466",
       "brandID": "b-bac6bcb8dddf",
       "category": "collab",
+      "kind": "popup",
       "art": "goods",
       "name": {
         "ja": "一番くじ ブルーアーカイブ vol.4",
@@ -5602,6 +5660,7 @@
       "id": "382340439575",
       "brandID": "b-123eba735b2d",
       "category": "collab",
+      "kind": "popup",
       "art": "parfait",
       "name": {
         "ja": "秘宝パフェ",
@@ -5680,6 +5739,7 @@
       "id": "6c5d4b6f25d2",
       "brandID": "b-123eba735b2d",
       "category": "collab",
+      "kind": "popup",
       "art": "cake",
       "name": {
         "ja": "ざらめカステラ",
@@ -5755,6 +5815,7 @@
       "id": "84d2297fd357",
       "brandID": "b-5f2d920310a5",
       "category": "drink",
+      "kind": "gourmet",
       "art": "matcha",
       "name": {
         "ja": "招福茶",
@@ -5854,6 +5915,7 @@
       "id": "867a6eaf6dd3",
       "brandID": "b-123eba735b2d",
       "category": "collab",
+      "kind": "popup",
       "art": "chocolate",
       "name": {
         "ja": "琥珀糖ショコラ",
@@ -5929,6 +5991,7 @@
       "id": "956772ef74cc",
       "brandID": "b-283522ceb70a",
       "category": "fashion",
+      "kind": "style",
       "art": "tshirt",
       "name": {
         "ja": "サンローラン レザーブルゾン",
@@ -6015,6 +6078,7 @@
       "id": "f2a76c2b7a49",
       "brandID": "b-74ab30c3d85e",
       "category": "collab",
+      "kind": "popup",
       "art": "goods",
       "name": {
         "ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
@@ -6076,6 +6140,7 @@
       "id": "f4eb5fc8ae2b",
       "brandID": "b-123eba735b2d",
       "category": "collab",
+      "kind": "popup",
       "art": "drink",
       "name": {
         "ja": "猫猫の菊花茶膳",
@@ -6154,6 +6219,7 @@
       "id": "fda2d227ca59",
       "brandID": "b-32d48b20f87b",
       "category": "popup",
+      "kind": "gourmet",
       "art": "shop",
       "name": {
         "ja": "CAFE OHZAN(カフェ オーザン) POP UP SHOP",
@@ -6236,6 +6302,7 @@
       "id": "1c1137a9aa07",
       "brandID": "b-982169af8e40",
       "category": "fashion",
+      "kind": "style",
       "art": "shop",
       "name": {
         "ja": "ブルガリ ホリデー ポップアップ",
@@ -6309,6 +6376,7 @@
       "id": "df6ba290f87e",
       "brandID": "b-5328b8bff4ac",
       "category": "collab",
+      "kind": "popup",
       "art": "meal",
       "name": {
         "ja": "みなとみらいクリスマスマーケット2026 DQ×FF特別コラボメニュー",
@@ -6386,6 +6454,7 @@
       "id": "8b5dd40fb997",
       "brandID": "b-cc3110c3e2e3",
       "category": "popup",
+      "kind": "festival",
       "art": "shop",
       "name": {
         "ja": "みなとみらい Christmas Market 2026",
