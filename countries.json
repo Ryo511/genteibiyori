@@ -530,7 +530,10 @@
             "en": "Taipei"
           },
           "lat": 25.04,
-          "lon": 121.55
+          "lon": 121.55,
+          "includes": [
+            "new-taipei"
+          ]
         },
         {
           "id": "new-taipei",

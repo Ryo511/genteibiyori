@@ -2056,7 +2056,7 @@
         "zh": "淡水金色水岸廣場",
         "en": "Tamsui Golden Coast Plaza"
       },
-      "sourceURL": "https://www.cna.com.tw/news/aloc/202612260076.aspx",
+      "sourceURL": "https://newtaipei.travel/zh-tw/calendar/detail/4147",
       "featured": true,
       "event": true,
       "prefectures": [
@@ -2335,13 +2335,23 @@
         "zh": "宜蘭運動公園",
         "en": "Yilan Sports Park"
       },
-      "sourceURL": "https://news.tvbs.com.tw/life/4065996",
+      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/385/",
       "featured": false,
       "event": true,
       "prefectures": [
         "yilan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "宜蘭運動公園",
+            "zh": "宜蘭運動公園",
+            "en": "Ilan Sports Park"
+          },
+          "lat": 24.738056,
+          "lon": 121.7525
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2413,7 +2423,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "大安森林公園",
+            "zh": "大安森林公園",
+            "en": "Daan Forest Park"
+          },
+          "lat": 25.030178,
+          "lon": 121.535692
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2542,7 +2562,7 @@
         "zh": "東大門廣場",
         "en": "Dongdamen Plaza"
       },
-      "sourceURL": "https://news.tvbs.com.tw/entertainment/music/4066216",
+      "sourceURL": "https://east.taiwan.net.tw/zh-tw/event/6992",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -2614,13 +2634,23 @@
         "zh": "羅東中山公園",
         "en": "Luodong Zhongshan Park"
       },
-      "sourceURL": "https://www.businessweekly.com.tw/style/blog/3023712",
+      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/384/",
       "featured": false,
       "event": true,
       "prefectures": [
         "yilan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "羅東中山公園",
+            "zh": "羅東中山公園",
+            "en": "Zhongshan Park (Luodong, Taiwan)"
+          },
+          "lat": 24.676667,
+          "lon": 121.768611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2758,7 +2788,7 @@
         "zh": "國立自然科學博物館全館與3園區",
         "en": "National Museum of Natural Science and its three parks"
       },
-      "sourceURL": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=652951",
+      "sourceURL": "https://www.nmns.edu.tw/ch/information/news/News-002806/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -2980,7 +3010,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "時代大道",
+            "zh": "時代大道",
+            "en": "Shihdai Boulevard"
+          },
+          "lat": 22.596865,
+          "lon": 120.30926
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3316,13 +3356,23 @@
         "zh": "屏東公園",
         "en": "Pingtung Park"
       },
-      "sourceURL": "https://www.businessweekly.com.tw/style/blog/3023535",
+      "sourceURL": "https://www.pthg.gov.tw/plantou/News_Content.aspx?n=3D7FE3A6F999D6C2&s=E0E5C471C83F55AF",
       "featured": false,
       "event": true,
       "prefectures": [
         "pingtung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "屏東公園",
+            "zh": "屏東公園",
+            "en": "Pingtung Park"
+          },
+          "lat": 22.675833,
+          "lon": 120.492778
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3853,7 +3903,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "忠泰美術館",
+            "zh": "泰美術館",
+            "en": "Jut Art Museum"
+          },
+          "lat": 25.044306,
+          "lon": 121.537306
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4429,7 +4489,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4486,13 +4556,23 @@
         "zh": "中央公園",
         "en": "Central Park"
       },
-      "sourceURL": "https://www.businesstoday.com.tw/article/category/183031/post/202611240037/",
+      "sourceURL": "https://www.kaohsiung-christmas-party.tw/light.html",
       "featured": false,
       "event": true,
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "中央公園",
+            "zh": "中央公園",
+            "en": "Central Park"
+          },
+          "lat": 22.6249,
+          "lon": 120.299
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4564,7 +4644,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾博物館",
+            "zh": "國立臺灣博物館",
+            "en": "National Taiwan Museum"
+          },
+          "lat": 25.042753,
+          "lon": 121.515039
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4780,7 +4870,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "大魯閣新時代モール",
+            "zh": "iFG遠雄廣場台中店",
+            "en": "iFG Taichung"
+          },
+          "lat": 24.136572,
+          "lon": 120.687539
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4846,13 +4946,23 @@
         "zh": "台北晶華酒店1F中庭／azie中庭餐廳",
         "en": "Regent Taipei 1F Atrium / azie"
       },
-      "sourceURL": "https://woman.tvbs.com.tw/fashion/68767",
+      "sourceURL": "https://www.regenttaiwan.com/news/2026_regent_merry_christmas",
       "featured": false,
       "event": true,
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "グランドフォルモサリージェント",
+            "zh": "台北晶華酒店",
+            "en": "Regent Taipei"
+          },
+          "lat": 25.05411,
+          "lon": 121.52421
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5059,7 +5169,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "信義計畫区",
+            "zh": "信義計畫區",
+            "en": "Xinyi Planning District"
+          },
+          "lat": 25.036111,
+          "lon": 121.570833
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5815,7 +5935,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北ドーム",
+            "zh": "臺北文化體育園區",
+            "en": "Taipei Dome"
+          },
+          "lat": 25.042327,
+          "lon": 121.5601
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5959,7 +6089,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "臺南國家美術館",
+            "zh": "臺南國家美術館",
+            "en": "MOMA Tainan"
+          },
+          "lat": 22.9904,
+          "lon": 120.2015
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6319,7 +6459,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6679,7 +6829,17 @@
       "prefectures": [
         "new-taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "新北市立鶯歌陶瓷博物館",
+            "zh": "新北市立鶯歌陶瓷博物館",
+            "en": "New Taipei City Yingge Ceramics Museum"
+          },
+          "lat": 24.94959,
+          "lon": 121.35241
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6727,7 +6887,7 @@
         "zh": "1/16金城田徑場；1/17金馬聯合服務中心前廣場",
         "en": "Jan 16 Jincheng Stadium; Jan 17 Kinmen-Matsu Service Center plaza"
       },
-      "sourceURL": "https://www.myswiss.life/blogs/pernaton-joint-health/2027-taiwan-marathon-calendar",
+      "sourceURL": "https://www.sportsnet.org.tw/20270117_web/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -6934,13 +7094,23 @@
         "zh": "台北流行音樂中心表演廳",
         "en": "Taipei Music Center Concert Hall"
       },
-      "sourceURL": "http://www.businessweekly.com.tw/style/blog/3023592",
+      "sourceURL": "https://www.tmc.taipei/tw/blog/show/AKMU2027",
       "featured": false,
       "event": true,
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "北部流行音楽中心",
+            "zh": "臺北流行音樂中心",
+            "en": "Taipei Music Center"
+          },
+          "lat": 25.051634,
+          "lon": 121.599389
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7078,13 +7248,23 @@
         "zh": "台北國際會議中心（TICC）",
         "en": "Taipei International Convention Center (TICC)"
       },
-      "sourceURL": "http://www.businessweekly.com.tw/style/blog/3023592",
+      "sourceURL": "https://ticket.ibon.com.tw/ActivityInfo/Details/40049",
       "featured": false,
       "event": true,
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北国際会議センター",
+            "zh": "台北國際會議中心",
+            "en": "Taipei International Convention Center"
+          },
+          "lat": 25.033333,
+          "lon": 121.560556
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7354,7 +7534,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "アリーナショッピングプラザ",
+            "zh": "漢神巨蛋購物廣場",
+            "en": "Hanshin Arena Shopping Plaza"
+          },
+          "lat": 22.66981,
+          "lon": 120.302297
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8326,7 +8516,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国家戯劇院",
+            "zh": "國家戲劇院",
+            "en": "National Theater"
+          },
+          "lat": 25.035272,
+          "lon": 121.518122
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8470,7 +8670,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北ドーム",
+            "zh": "臺北文化體育園區",
+            "en": "Taipei Dome"
+          },
+          "lat": 25.042327,
+          "lon": 121.5601
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8725,7 +8935,7 @@
         "zh": "Mitsui Shopping Park LaLaport 南港1F西二門（經貿二路131號1樓）",
         "en": "West Entrance 2, 1F, Mitsui Shopping Park LaLaport Nangang (No. 131, Jingmao 2nd Rd.)"
       },
-      "sourceURL": "https://style.udn.com/style/story/11350/9958524",
+      "sourceURL": "https://taiwan.tradebook.im/pages/the-hyundai-pop-up",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -9013,7 +9223,7 @@
         "zh": "真武山受玄宮",
         "en": "Zhenwu Mountain Shouxuan Temple"
       },
-      "sourceURL": "https://www.myswiss.life/blogs/pernaton-joint-health/2027-spring-marathon-registration",
+      "sourceURL": "https://www.focusline.com.tw/270210JS",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -9163,7 +9373,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾大学総合体育館",
+            "zh": "國立臺灣大學綜合體育館",
+            "en": "National Taiwan University Sports Center"
+          },
+          "lat": 25.021609,
+          "lon": 121.535176
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9301,7 +9521,7 @@
         "zh": "虎形山公園",
         "en": "Huxingshan Park"
       },
-      "sourceURL": "https://travel.udn.com/travel/story/7208/9962315",
+      "sourceURL": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852247",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -9373,7 +9593,7 @@
         "zh": "愛河灣、高雄港16–18號碼頭",
         "en": "Love River Bay, Kaohsiung Port Piers 16–18"
       },
-      "sourceURL": "https://picnicstory.tw/kaohsiung-winter-wonderland-2027/",
+      "sourceURL": "https://khh.travel/zh-tw/event/news/8183/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -9445,13 +9665,23 @@
         "zh": "國立臺灣美術館 U108 SPACE",
         "en": "National Taiwan Museum of Fine Arts, U108 SPACE"
       },
-      "sourceURL": "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E5%9C%8B%E7%BE%8E%E9%A4%A8%E5%B9%B4%E6%9C%AB%E6%94%BE%E5%A4%A7%E6%8B%9B-6%E6%AA%94%E7%89%B9%E5%B1%95%E8%A6%96%E8%A6%BA%E5%BC%B5%E5%8A%9B%E5%8D%81%E8%B6%B3-%E6%B7%B1%E5%BA%A6%E8%B3%9E%E6%9E%90%E6%94%BB%E7%95%A5-3235614",
+      "sourceURL": "https://www.ntmofa.gov.tw/news_content.aspx?n=1383&sms=11440&s=265212",
       "featured": false,
       "event": true,
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾美術館",
+            "zh": "國立臺灣美術館",
+            "en": "National Taiwan Museum of Fine Arts"
+          },
+          "lat": 24.141389,
+          "lon": 120.663611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9580,7 +9810,7 @@
         "zh": "歸仁區大武路一段",
         "en": "Dawu Rd Sec.1, Guiren"
       },
-      "sourceURL": "https://www.myswiss.life/blogs/pernaton-joint-health/2027-taiwan-marathon-calendar",
+      "sourceURL": "https://irunner.biji.co/BaoSheng2027",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -9724,7 +9954,7 @@
         "zh": "Mitsui Shopping Park LaLaport 南港1F西二門（經貿二路131號1樓）",
         "en": "LaLaport Nangang 1F West Gate 2"
       },
-      "sourceURL": "https://style.udn.com/style/story/11350/9958524",
+      "sourceURL": "https://taiwan.tradebook.im/pages/the-hyundai-pop-up",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -10090,7 +10320,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "統一夢時代",
+            "zh": "統一夢時代購物中心",
+            "en": "Dream Mall"
+          },
+          "lat": 22.595,
+          "lon": 120.306944
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10162,7 +10402,17 @@
       "prefectures": [
         "yilan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "宜蘭運動公園",
+            "zh": "宜蘭運動公園",
+            "en": "Ilan Sports Park"
+          },
+          "lat": 24.738056,
+          "lon": 121.7525
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10450,7 +10700,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "北部流行音楽中心",
+            "zh": "臺北流行音樂中心",
+            "en": "Taipei Music Center"
+          },
+          "lat": 25.051634,
+          "lon": 121.599389
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10588,7 +10848,7 @@
         "zh": "大雅國小操場",
         "en": "Daya Elementary School field"
       },
-      "sourceURL": "https://www.myswiss.life/blogs/pernaton-joint-health/2027-taiwan-marathon-calendar",
+      "sourceURL": "https://lohasnet.tw/MaiXiang2027/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -10810,7 +11070,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "國立臺灣博物館鐵道部園區",
+            "zh": "原鐵路管理委員會",
+            "en": "國立臺灣博物館鐵道部園區"
+          },
+          "lat": 25.048817,
+          "lon": 121.510935
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10876,7 +11146,7 @@
         "zh": "湯圍溝溫泉公園周邊",
         "en": "Around Tangweigou Hot Spring Park"
       },
-      "sourceURL": "https://city.gvm.com.tw/article/134991",
+      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/383/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -11316,7 +11586,17 @@
       "prefectures": [
         "new-taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "平溪國中",
+            "zh": "新北市立平溪國民中學",
+            "en": "New Taipei Municipal Pingxi Junior High School"
+          },
+          "lat": 25.02352,
+          "lon": 121.73297
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11388,7 +11668,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "アリーナショッピングプラザ",
+            "zh": "漢神巨蛋購物廣場",
+            "en": "Hanshin Arena Shopping Plaza"
+          },
+          "lat": 22.66981,
+          "lon": 120.302297
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11523,7 +11813,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "アリーナショッピングプラザ",
+            "zh": "漢神巨蛋購物廣場",
+            "en": "Hanshin Arena Shopping Plaza"
+          },
+          "lat": 22.66981,
+          "lon": 120.302297
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11595,7 +11895,17 @@
       "prefectures": [
         "changhua"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "八卦山風景区",
+            "zh": "八卦山大佛風景區",
+            "en": "Baguashan Great Buddha Scenic Area"
+          },
+          "lat": 24.078514,
+          "lon": 120.549233
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11733,7 +12043,7 @@
         "zh": "大稻埕拾久駅（迪化街一段32巷17號1樓）",
         "en": "Dadaocheng Shijiu Station, 1F No.17 Ln32 Sec1 Dihua St"
       },
-      "sourceURL": "https://today.line.me/tw/v3/article/7NGkKqk",
+      "sourceURL": "https://www.beams.tw/news/261107/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -11883,7 +12193,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾美術館",
+            "zh": "國立臺灣美術館",
+            "en": "National Taiwan Museum of Fine Arts"
+          },
+          "lat": 24.141389,
+          "lon": 120.663611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11955,7 +12275,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "月津港親水公園",
+            "zh": "月津港親水公園",
+            "en": "Yuejin Harbor Water Park"
+          },
+          "lat": 23.318,
+          "lon": 120.2685
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -12372,14 +12702,14 @@
         "zh": "奇美博物館一樓特展廳",
         "en": "Chimei Museum, 1F special exhibition hall"
       },
-      "sourceURL": "https://www.nownews.com/news/6900923",
+      "sourceURL": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6",
       "featured": false,
       "event": true,
       "prefectures": [
         "tainan"
       ],
       "spots": null,
-      "video": null,
+      "video": "mdp88hcMCHo",
       "details": {
         "points": [
           {
@@ -12444,7 +12774,7 @@
         "zh": "四重溪溫泉公園及周邊",
         "en": "Sichongxi Hot Spring Park and surroundings"
       },
-      "sourceURL": "https://city.gvm.com.tw/article/134991",
+      "sourceURL": "https://www.i-pingtung.com/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -12516,7 +12846,7 @@
         "zh": "武陵農場",
         "en": "Wuling Farm"
       },
-      "sourceURL": "https://www.travelislife.cc/taiwan-cherry-blossom-2027-guide",
+      "sourceURL": "https://www.wuling-farm.com.tw/tw/news/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -12594,7 +12924,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -12714,7 +13054,7 @@
         "zh": "Mitsui Shopping Park LaLaport 南港1F西二門（經貿二路131號1樓）",
         "en": "Mitsui Shopping Park LaLaport Nangang, 1F West Gate 2"
       },
-      "sourceURL": "https://style.udn.com/style/story/11350/9958524",
+      "sourceURL": "https://taiwan.tradebook.im/pages/the-hyundai-pop-up",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -12849,13 +13189,23 @@
         "zh": "國立臺灣美術館",
         "en": "National Taiwan Museum of Fine Arts"
       },
-      "sourceURL": "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E5%9C%8B%E7%BE%8E%E9%A4%A8%E5%B9%B4%E6%9C%AB%E6%94%BE%E5%A4%A7%E6%8B%9B-6%E6%AA%94%E7%89%B9%E5%B1%95%E8%A6%96%E8%A6%BA%E5%BC%B5%E5%8A%9B%E5%8D%81%E8%B6%B3-%E6%B7%B1%E5%BA%A6%E8%B3%9E%E6%9E%90%E6%94%BB%E7%95%A5-3235614",
+      "sourceURL": "https://www.ntmofa.gov.tw/News_Actives_photo.aspx?n=1462&sms=11893",
       "featured": false,
       "event": true,
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾美術館",
+            "zh": "國立臺灣美術館",
+            "en": "National Taiwan Museum of Fine Arts"
+          },
+          "lat": 24.141389,
+          "lon": 120.663611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13071,7 +13421,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "科工館",
+            "zh": "國立科學工藝博物館",
+            "en": "National Science and Technology Museum"
+          },
+          "lat": 22.6417,
+          "lon": 120.3227
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13143,7 +13503,17 @@
       "prefectures": [
         "new-taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "大台北都会公園",
+            "zh": "新北大都會公園",
+            "en": "New Taipei Metropolitan Park"
+          },
+          "lat": 25.055673,
+          "lon": 121.481521
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13209,7 +13579,7 @@
         "zh": "駁二藝術特區大勇區P3倉庫",
         "en": "Pier-2 Art Center, Dayong Area P3 Warehouse"
       },
-      "sourceURL": "https://khh.tainanoutlook.com/events/0488452a5c8f",
+      "sourceURL": "https://pier2.khcc.gov.tw/exhibition/info/2034/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -13281,7 +13651,7 @@
         "zh": "駁二藝術特區大勇區P3倉庫",
         "en": "Pier-2 Art Center, Dayong P3 Warehouse"
       },
-      "sourceURL": "https://khh.tainanoutlook.com/events/e7e0b0f84d60",
+      "sourceURL": "https://pier2.khcc.gov.tw/exhibition/info/2033/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -13353,7 +13723,7 @@
         "zh": "司馬庫斯部落",
         "en": "Smangus Tribe"
       },
-      "sourceURL": "https://www.travelislife.cc/taiwan-cherry-blossom-2027-guide",
+      "sourceURL": "https://smangus.org/news.php",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -13938,7 +14308,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13992,7 +14372,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14172,7 +14562,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14307,7 +14707,17 @@
       "prefectures": [
         "chiayi"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院南部院区",
+            "zh": "國立故宮博物院南部院區",
+            "en": "Southern Branch of the National Palace Museum"
+          },
+          "lat": 23.472778,
+          "lon": 120.292778
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14451,7 +14861,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "高雄市立美術館",
+            "zh": "高雄市立美術館",
+            "en": "Kaohsiung Museum of Fine Arts"
+          },
+          "lat": 22.6565,
+          "lon": 120.2863
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14589,7 +15009,7 @@
         "zh": "海邊路與成功二路交會處（輕軌高雄展覽館站C8旁）",
         "en": "Corner of Haibian Rd & Chenggong 2nd Rd (by LRT Kaohsiung Exhibition Center C8)"
       },
-      "sourceURL": "https://reading.udn.com/read/story/122858/9943941",
+      "sourceURL": "https://mundopixar.com/zh-tw",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -14667,7 +15087,17 @@
       "prefectures": [
         "new-taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "新北市立鶯歌陶瓷博物館",
+            "zh": "新北市立鶯歌陶瓷博物館",
+            "en": "New Taipei City Yingge Ceramics Museum"
+          },
+          "lat": 24.94959,
+          "lon": 121.35241
+        }
+      ],
       "video": null,
       "details": {
         "points": [

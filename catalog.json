@@ -1886,7 +1886,17 @@
       "prefectures": [
         "nagasaki"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "長崎スタジアムシティ",
+            "zh": "長崎スタジアムシティ",
+            "en": "Nagasaki Stadium City"
+          },
+          "lat": 32.759083,
+          "lon": 129.864653
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2757,7 +2767,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "渋谷スクランブルスクエア",
+            "zh": "澀谷Scramble Square",
+            "en": "Shibuya Scramble Square"
+          },
+          "lat": 35.658278,
+          "lon": 139.701611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2923,7 +2943,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "立会川駅",
+            "zh": "立會川站",
+            "en": "Tachiaigawa Station"
+          },
+          "lat": 35.5983,
+          "lon": 139.739
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3283,7 +3313,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "恵比寿ガーデンプレイス",
+            "zh": "惠比壽花園廣場",
+            "en": "Yebisu Garden Place"
+          },
+          "lat": 35.642222,
+          "lon": 139.714167
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4205,7 +4245,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "大丸東京店",
+            "zh": "大丸東京店",
+            "en": "大丸東京店"
+          },
+          "lat": 35.681472,
+          "lon": 139.768917
+        }
+      ],
       "video": null,
       "details": {
         "points": [
