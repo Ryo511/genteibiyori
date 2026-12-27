@@ -471,6 +471,16 @@
       "mapQuery": "GODIVA café"
     },
     {
+      "id": "b-c411c94a4696",
+      "name": "ポケモン",
+      "about": {
+        "ja": "ゲーム・アニメ",
+        "zh": "遊戲・動畫",
+        "en": "Game & Anime"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-123eba735b2d",
       "name": "然花抄院",
       "about": {
@@ -521,12 +531,12 @@
       "mapQuery": null
     },
     {
-      "id": "b-c411c94a4696",
-      "name": "ポケモン",
+      "id": "b-34077416780b",
+      "name": "KANEBO",
       "about": {
-        "ja": "ゲーム・アニメ",
-        "zh": "遊戲・動畫",
-        "en": "Game & Anime"
+        "ja": "化粧品ブランド",
+        "zh": "化妝品品牌",
+        "en": "Cosmetics brand"
       },
       "mapQuery": null
     },
@@ -5372,6 +5382,73 @@
       "booking": null
     },
     {
+      "id": "080e3138c2e6",
+      "brandID": "b-c411c94a4696",
+      "category": "collab",
+      "kind": "popup",
+      "art": "goods",
+      "name": {
+        "ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
+        "zh": "一番賞 寶可夢 30週年 vol.2（再販）",
+        "en": "Ichiban Kuji Pokemon 30th ANNIVERSARY vol.2"
+      },
+      "summary": {
+        "ja": "30周年記念くじの再販売で、店頭とオンラインで同じ日に登場します。",
+        "zh": "30週年紀念一番賞再販，實體店鋪與線上同一天開賣。",
+        "en": "A re-release of the 30th anniversary lottery, available in stores and online on the same day."
+      },
+      "price": null,
+      "startsOn": "2026-12-24",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "一番くじ取扱店、一番くじONLINE",
+        "zh": "一番賞販售店、一番賞ONLINE",
+        "en": "Ichiban Kuji stores, Ichiban Kuji ONLINE"
+      },
+      "sourceURL": "https://1kuji.com",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "店頭では2026年12月24日から順次発売される。",
+            "zh": "實體店鋪從2026年12月24日起陸續開賣。",
+            "en": "In-store sales start sequentially from December 24, 2026."
+          },
+          {
+            "ja": "オンラインでは2026年12月24日17時から販売開始予定。",
+            "zh": "線上預計從2026年12月24日17點開始販售。",
+            "en": "Online sales are scheduled to start from 17:00 on December 24, 2026."
+          },
+          {
+            "ja": "30周年記念のvol.2の再販売として登場する。",
+            "zh": "作為30週年紀念vol.2的再販登場。",
+            "en": "This is a re-release of the 30th anniversary vol.2."
+          },
+          {
+            "ja": "ハズレなしでオリジナルグッズのいずれかが当たる。",
+            "zh": "不會落空，一定會抽中原創周邊其中之一。",
+            "en": "Every ticket wins one of the original goods."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
       "id": "0accfee37497",
       "brandID": "b-123eba735b2d",
       "category": "collab",
@@ -6226,23 +6303,23 @@
       "booking": null
     },
     {
-      "id": "080e3138c2e6",
-      "brandID": "b-c411c94a4696",
-      "category": "collab",
-      "kind": "popup",
-      "art": "goods",
+      "id": "0307d77166b5",
+      "brandID": "b-34077416780b",
+      "category": "beauty",
+      "kind": "style",
+      "art": "skincare",
       "name": {
-        "ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
-        "zh": "一番賞 寶可夢 30週年 vol.2（再販）",
-        "en": "Ichiban Kuji Pokemon 30th ANNIVERSARY vol.2"
+        "ja": "クリーム イン デイⅡ キット リミテッド エディション a",
+        "zh": "KANEBO日間乳霜限定套組",
+        "en": "KANEBO Cream In Day II Kit Limited Edition a"
       },
       "summary": {
-        "ja": "30周年記念くじの再販売で、店頭とオンラインで同じ日に登場します。",
-        "zh": "30週年紀念一番賞再販，實體店鋪與線上同一天開賣。",
-        "en": "A re-release of the 30th anniversary lottery, available in stores and online on the same day."
+        "ja": "朝用クリームの現品にシートマスクと夜用クリームのミニサイズを組み合わせたホリデー限定セットです。",
+        "zh": "結合日霜正品、片狀面膜與晚霜迷你版的假期限定保養組合。",
+        "en": "A holiday limited set with a full-size day cream, a sheet mask, and a mini night cream."
       },
-      "price": null,
-      "startsOn": "2026-12-24",
+      "price": 9350,
+      "startsOn": "2026-11-06",
       "endsOn": null,
       "area": {
         "ja": "全国",
@@ -6250,11 +6327,11 @@
         "en": "Nationwide"
       },
       "places": {
-        "ja": "一番くじ取扱店、一番くじONLINE",
-        "zh": "一番賞販售店、一番賞ONLINE",
-        "en": "Ichiban Kuji stores, Ichiban Kuji ONLINE"
+        "ja": "全国KANEBOコーナー、KANEBO公式オンラインショップ",
+        "zh": "全國KANEBO專櫃、KANEBO官方線上商店",
+        "en": "KANEBO counters nationwide, KANEBO official online shop"
       },
-      "sourceURL": "https://1kuji.com",
+      "sourceURL": "https://global.kanebo.com/ja/p/4973167081785",
       "featured": false,
       "event": false,
       "prefectures": [],
@@ -6263,27 +6340,57 @@
       "details": {
         "points": [
           {
-            "ja": "店頭では2026年12月24日から順次発売される。",
-            "zh": "實體店鋪從2026年12月24日起陸續開賣。",
-            "en": "In-store sales start sequentially from December 24, 2026."
+            "ja": "朝用クリームの現品に、シートマスクと夜用クリームのミニサイズが付きます。",
+            "zh": "內含日霜正品，另附片狀面膜與晚霜迷你版。",
+            "en": "Includes a full-size day cream with a sheet mask and a mini night cream."
           },
           {
-            "ja": "オンラインでは2026年12月24日17時から販売開始予定。",
-            "zh": "線上預計從2026年12月24日17點開始販售。",
-            "en": "Online sales are scheduled to start from 17:00 on December 24, 2026."
+            "ja": "乾燥から肌を守る保湿ケアで、日中のうるおいとメイクのりを意識した内容です。",
+            "zh": "主打保濕修護，在意日間乾燥與後續上妝的服貼度。",
+            "en": "Focused on moisturizing care to protect skin from dryness during the day."
           },
           {
-            "ja": "30周年記念のvol.2の再販売として登場する。",
-            "zh": "作為30週年紀念vol.2的再販登場。",
-            "en": "This is a re-release of the 30th anniversary vol.2."
+            "ja": "対象クリームと化粧水ジェネレイティング エッセンシャルズを一緒に買うと、ミニポーチ付きのホリデーデザインポシェットがもらえます。",
+            "zh": "同時購買指定乳霜與化妝水，能獲贈附可拆式小包的假期限定小包。",
+            "en": "Buying a qualifying cream together with the lotion gets a holiday pochette with a detachable mini pouch."
           },
           {
-            "ja": "ハズレなしでオリジナルグッズのいずれかが当たる。",
-            "zh": "不會落空，一定會抽中原創周邊其中之一。",
-            "en": "Every ticket wins one of the original goods."
+            "ja": "特典は1回の購入につき1つで、なくなり次第終了します。",
+            "zh": "特典每筆訂單限贈一個，送完為止。",
+            "en": "One gift per purchase, available while supplies last."
+          },
+          {
+            "ja": "公式オンラインショップでは完売と案内されています。",
+            "zh": "官方線上商店已公告售完。",
+            "en": "The official online shop lists this kit as sold out."
           }
         ],
-        "lineup": [],
+        "lineup": [
+          {
+            "name": {
+              "ja": "クリーム イン デイⅡ",
+              "zh": "日間乳霜",
+              "en": "Cream In Day II"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "シートマスク",
+              "zh": "片狀面膜",
+              "en": "Sheet mask"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "クリーム イン ナイトⅡ ミニサイズ",
+              "zh": "晚間乳霜迷你版",
+              "en": "Cream In Night II mini size"
+            },
+            "price": null
+          }
+        ],
         "hours": null,
         "fee": null,
         "reservation": null,
