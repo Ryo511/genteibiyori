@@ -461,6 +461,16 @@
       "mapQuery": null
     },
     {
+      "id": "b-34077416780b",
+      "name": "KANEBO",
+      "about": {
+        "ja": "化粧品ブランド",
+        "zh": "化妝品品牌",
+        "en": "Cosmetics brand"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-6b8fae73b0ca",
       "name": "GODIVA café",
       "about": {
@@ -527,16 +537,6 @@
         "ja": "映画",
         "zh": "電影",
         "en": "Film"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-34077416780b",
-      "name": "KANEBO",
-      "about": {
-        "ja": "化粧品ブランド",
-        "zh": "化妝品品牌",
-        "en": "Cosmetics brand"
       },
       "mapQuery": null
     },
@@ -5276,6 +5276,103 @@
       "booking": null
     },
     {
+      "id": "0307d77166b5",
+      "brandID": "b-34077416780b",
+      "category": "beauty",
+      "kind": "style",
+      "art": "skincare",
+      "name": {
+        "ja": "クリーム イン デイⅡ キット リミテッド エディション a",
+        "zh": "KANEBO日間乳霜限定套組",
+        "en": "KANEBO Cream In Day II Kit Limited Edition a"
+      },
+      "summary": {
+        "ja": "朝用クリームの現品にシートマスクと夜用クリームのミニサイズを組み合わせたホリデー限定セットです。",
+        "zh": "結合日霜正品、片狀面膜與晚霜迷你版的假期限定保養組合。",
+        "en": "A holiday limited set with a full-size day cream, a sheet mask, and a mini night cream."
+      },
+      "price": 9350,
+      "startsOn": "2026-11-06",
+      "endsOn": null,
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国KANEBOコーナー、KANEBO公式オンラインショップ",
+        "zh": "全國KANEBO專櫃、KANEBO官方線上商店",
+        "en": "KANEBO counters nationwide, KANEBO official online shop"
+      },
+      "sourceURL": "https://global.kanebo.com/ja/p/4973167081785",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "朝用クリームの現品に、シートマスクと夜用クリームのミニサイズが付きます。",
+            "zh": "內含日霜正品，另附片狀面膜與晚霜迷你版。",
+            "en": "Includes a full-size day cream with a sheet mask and a mini night cream."
+          },
+          {
+            "ja": "乾燥から肌を守る保湿ケアで、日中のうるおいとメイクのりを意識した内容です。",
+            "zh": "主打保濕修護，在意日間乾燥與後續上妝的服貼度。",
+            "en": "Focused on moisturizing care to protect skin from dryness during the day."
+          },
+          {
+            "ja": "対象クリームと化粧水ジェネレイティング エッセンシャルズを一緒に買うと、ミニポーチ付きのホリデーデザインポシェットがもらえます。",
+            "zh": "同時購買指定乳霜與化妝水，能獲贈附可拆式小包的假期限定小包。",
+            "en": "Buying a qualifying cream together with the lotion gets a holiday pochette with a detachable mini pouch."
+          },
+          {
+            "ja": "特典は1回の購入につき1つで、なくなり次第終了します。",
+            "zh": "特典每筆訂單限贈一個，送完為止。",
+            "en": "One gift per purchase, available while supplies last."
+          },
+          {
+            "ja": "公式オンラインショップでは完売と案内されています。",
+            "zh": "官方線上商店已公告售完。",
+            "en": "The official online shop lists this kit as sold out."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "クリーム イン デイⅡ",
+              "zh": "日間乳霜",
+              "en": "Cream In Day II"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "シートマスク",
+              "zh": "片狀面膜",
+              "en": "Sheet mask"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "クリーム イン ナイトⅡ ミニサイズ",
+              "zh": "晚間乳霜迷你版",
+              "en": "Cream In Night II mini size"
+            },
+            "price": null
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
       "id": "05242d43f5af",
       "brandID": "b-6b8fae73b0ca",
       "category": "sweets",
@@ -6303,22 +6400,22 @@
       "booking": null
     },
     {
-      "id": "0307d77166b5",
+      "id": "154cc60384c7",
       "brandID": "b-34077416780b",
       "category": "beauty",
       "kind": "style",
       "art": "skincare",
       "name": {
-        "ja": "クリーム イン デイⅡ キット リミテッド エディション a",
-        "zh": "KANEBO日間乳霜限定套組",
-        "en": "KANEBO Cream In Day II Kit Limited Edition a"
+        "ja": "クリーム イン デイⅡ リミテッド サイズ a",
+        "zh": "KANEBO日間乳霜限定隨身版",
+        "en": "KANEBO Cream In Day II Limited Size a"
       },
       "summary": {
-        "ja": "朝用クリームの現品にシートマスクと夜用クリームのミニサイズを組み合わせたホリデー限定セットです。",
-        "zh": "結合日霜正品、片狀面膜與晚霜迷你版的假期限定保養組合。",
-        "en": "A holiday limited set with a full-size day cream, a sheet mask, and a mini night cream."
+        "ja": "持ち運びやすいチューブタイプの朝用クリームを限定デザインで用意した商品です。",
+        "zh": "將方便攜帶的軟管裝日霜換上限定包裝推出的商品。",
+        "en": "A travel-friendly tube version of the day cream in a limited holiday design."
       },
-      "price": 9350,
+      "price": 4950,
       "startsOn": "2026-11-06",
       "endsOn": null,
       "area": {
@@ -6331,7 +6428,7 @@
         "zh": "全國KANEBO專櫃、KANEBO官方線上商店",
         "en": "KANEBO counters nationwide, KANEBO official online shop"
       },
-      "sourceURL": "https://global.kanebo.com/ja/p/4973167081785",
+      "sourceURL": "https://global.kanebo.com/ja/lp/limited_edition_2611",
       "featured": false,
       "event": false,
       "prefectures": [],
@@ -6340,55 +6437,29 @@
       "details": {
         "points": [
           {
-            "ja": "朝用クリームの現品に、シートマスクと夜用クリームのミニサイズが付きます。",
-            "zh": "內含日霜正品，另附片狀面膜與晚霜迷你版。",
-            "en": "Includes a full-size day cream with a sheet mask and a mini night cream."
+            "ja": "ポーチに入れやすいチューブタイプで、限定デザインになっています。",
+            "zh": "採用好放進化妝包的軟管包裝，並換上限定設計。",
+            "en": "Comes in a portable tube with a limited-edition design."
           },
           {
-            "ja": "乾燥から肌を守る保湿ケアで、日中のうるおいとメイクのりを意識した内容です。",
-            "zh": "主打保濕修護，在意日間乾燥與後續上妝的服貼度。",
-            "en": "Focused on moisturizing care to protect skin from dryness during the day."
+            "ja": "日中のスキンケアやメイク直しの前にも使える位置づけです。",
+            "zh": "適合白天補保養，或在補妝前使用。",
+            "en": "Designed for daytime skincare use, including before makeup touch-ups."
           },
           {
-            "ja": "対象クリームと化粧水ジェネレイティング エッセンシャルズを一緒に買うと、ミニポーチ付きのホリデーデザインポシェットがもらえます。",
-            "zh": "同時購買指定乳霜與化妝水，能獲贈附可拆式小包的假期限定小包。",
-            "en": "Buying a qualifying cream together with the lotion gets a holiday pochette with a detachable mini pouch."
-          },
-          {
-            "ja": "特典は1回の購入につき1つで、なくなり次第終了します。",
-            "zh": "特典每筆訂單限贈一個，送完為止。",
-            "en": "One gift per purchase, available while supplies last."
-          },
-          {
-            "ja": "公式オンラインショップでは完売と案内されています。",
-            "zh": "官方線上商店已公告售完。",
-            "en": "The official online shop lists this kit as sold out."
+            "ja": "旅行など特別な日の持ち運び用としても案内されています。",
+            "zh": "官方也推薦作為旅行等特別日子的隨身保養使用。",
+            "en": "Also presented as a portable option for trips and special occasions."
           }
         ],
         "lineup": [
           {
             "name": {
-              "ja": "クリーム イン デイⅡ",
-              "zh": "日間乳霜",
-              "en": "Cream In Day II"
+              "ja": "クリーム イン デイⅡ リミテッド サイズ a",
+              "zh": "日間乳霜限定隨身版",
+              "en": "Cream In Day II Limited Size a"
             },
-            "price": null
-          },
-          {
-            "name": {
-              "ja": "シートマスク",
-              "zh": "片狀面膜",
-              "en": "Sheet mask"
-            },
-            "price": null
-          },
-          {
-            "name": {
-              "ja": "クリーム イン ナイトⅡ ミニサイズ",
-              "zh": "晚間乳霜迷你版",
-              "en": "Cream In Night II mini size"
-            },
-            "price": null
+            "price": 4950
           }
         ],
         "hours": null,
@@ -6396,7 +6467,7 @@
         "reservation": null,
         "lottery": null
       },
-      "photo": null,
+      "photo": "154cc60384c7-c3fd9e.webp",
       "booking": null
     },
     {
