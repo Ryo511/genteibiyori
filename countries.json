@@ -1,0 +1,728 @@
+{
+  "countries": [
+    {
+      "id": "jp",
+      "name": {
+        "ja": "日本",
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "catalog": "catalog.json",
+      "currency": "¥",
+      "timeZone": "Asia/Tokyo",
+      "native": "ja",
+      "bounds": [
+        20,
+        46,
+        122.9,
+        154
+      ],
+      "main": [
+        "tokyo",
+        "kanagawa",
+        "kyoto",
+        "osaka",
+        "fukuoka"
+      ],
+      "regions": [
+        {
+          "id": "hokkaido",
+          "name": {
+            "ja": "北海道",
+            "zh": "北海道",
+            "en": "Hokkaido"
+          },
+          "lat": 43.06,
+          "lon": 141.35
+        },
+        {
+          "id": "aomori",
+          "name": {
+            "ja": "青森",
+            "zh": "青森",
+            "en": "Aomori"
+          },
+          "lat": 40.82,
+          "lon": 140.74
+        },
+        {
+          "id": "iwate",
+          "name": {
+            "ja": "岩手",
+            "zh": "岩手",
+            "en": "Iwate"
+          },
+          "lat": 39.7,
+          "lon": 141.15
+        },
+        {
+          "id": "miyagi",
+          "name": {
+            "ja": "宮城",
+            "zh": "宮城",
+            "en": "Miyagi"
+          },
+          "lat": 38.27,
+          "lon": 140.87
+        },
+        {
+          "id": "akita",
+          "name": {
+            "ja": "秋田",
+            "zh": "秋田",
+            "en": "Akita"
+          },
+          "lat": 39.72,
+          "lon": 140.1
+        },
+        {
+          "id": "yamagata",
+          "name": {
+            "ja": "山形",
+            "zh": "山形",
+            "en": "Yamagata"
+          },
+          "lat": 38.24,
+          "lon": 140.36
+        },
+        {
+          "id": "fukushima",
+          "name": {
+            "ja": "福島",
+            "zh": "福島",
+            "en": "Fukushima"
+          },
+          "lat": 37.75,
+          "lon": 140.47
+        },
+        {
+          "id": "ibaraki",
+          "name": {
+            "ja": "茨城",
+            "zh": "茨城",
+            "en": "Ibaraki"
+          },
+          "lat": 36.34,
+          "lon": 140.45
+        },
+        {
+          "id": "tochigi",
+          "name": {
+            "ja": "栃木",
+            "zh": "栃木",
+            "en": "Tochigi"
+          },
+          "lat": 36.57,
+          "lon": 139.88
+        },
+        {
+          "id": "gunma",
+          "name": {
+            "ja": "群馬",
+            "zh": "群馬",
+            "en": "Gunma"
+          },
+          "lat": 36.39,
+          "lon": 139.06
+        },
+        {
+          "id": "saitama",
+          "name": {
+            "ja": "埼玉",
+            "zh": "埼玉",
+            "en": "Saitama"
+          },
+          "lat": 35.86,
+          "lon": 139.65
+        },
+        {
+          "id": "chiba",
+          "name": {
+            "ja": "千葉",
+            "zh": "千葉",
+            "en": "Chiba"
+          },
+          "lat": 35.61,
+          "lon": 140.12
+        },
+        {
+          "id": "tokyo",
+          "name": {
+            "ja": "東京",
+            "zh": "東京",
+            "en": "Tokyo"
+          },
+          "lat": 35.69,
+          "lon": 139.69
+        },
+        {
+          "id": "kanagawa",
+          "name": {
+            "ja": "神奈川",
+            "zh": "神奈川",
+            "en": "Kanagawa"
+          },
+          "lat": 35.45,
+          "lon": 139.64
+        },
+        {
+          "id": "niigata",
+          "name": {
+            "ja": "新潟",
+            "zh": "新潟",
+            "en": "Niigata"
+          },
+          "lat": 37.9,
+          "lon": 139.02
+        },
+        {
+          "id": "toyama",
+          "name": {
+            "ja": "富山",
+            "zh": "富山",
+            "en": "Toyama"
+          },
+          "lat": 36.7,
+          "lon": 137.21
+        },
+        {
+          "id": "ishikawa",
+          "name": {
+            "ja": "石川",
+            "zh": "石川",
+            "en": "Ishikawa"
+          },
+          "lat": 36.59,
+          "lon": 136.63
+        },
+        {
+          "id": "fukui",
+          "name": {
+            "ja": "福井",
+            "zh": "福井",
+            "en": "Fukui"
+          },
+          "lat": 36.07,
+          "lon": 136.22
+        },
+        {
+          "id": "yamanashi",
+          "name": {
+            "ja": "山梨",
+            "zh": "山梨",
+            "en": "Yamanashi"
+          },
+          "lat": 35.66,
+          "lon": 138.57
+        },
+        {
+          "id": "nagano",
+          "name": {
+            "ja": "長野",
+            "zh": "長野",
+            "en": "Nagano"
+          },
+          "lat": 36.65,
+          "lon": 138.18
+        },
+        {
+          "id": "gifu",
+          "name": {
+            "ja": "岐阜",
+            "zh": "岐阜",
+            "en": "Gifu"
+          },
+          "lat": 35.39,
+          "lon": 136.72
+        },
+        {
+          "id": "shizuoka",
+          "name": {
+            "ja": "静岡",
+            "zh": "靜岡",
+            "en": "Shizuoka"
+          },
+          "lat": 34.98,
+          "lon": 138.38
+        },
+        {
+          "id": "aichi",
+          "name": {
+            "ja": "愛知",
+            "zh": "愛知",
+            "en": "Aichi"
+          },
+          "lat": 35.18,
+          "lon": 136.91
+        },
+        {
+          "id": "mie",
+          "name": {
+            "ja": "三重",
+            "zh": "三重",
+            "en": "Mie"
+          },
+          "lat": 34.73,
+          "lon": 136.51
+        },
+        {
+          "id": "shiga",
+          "name": {
+            "ja": "滋賀",
+            "zh": "滋賀",
+            "en": "Shiga"
+          },
+          "lat": 35.0,
+          "lon": 135.87
+        },
+        {
+          "id": "kyoto",
+          "name": {
+            "ja": "京都",
+            "zh": "京都",
+            "en": "Kyoto"
+          },
+          "lat": 35.02,
+          "lon": 135.76
+        },
+        {
+          "id": "osaka",
+          "name": {
+            "ja": "大阪",
+            "zh": "大阪",
+            "en": "Osaka"
+          },
+          "lat": 34.69,
+          "lon": 135.52
+        },
+        {
+          "id": "hyogo",
+          "name": {
+            "ja": "兵庫",
+            "zh": "兵庫",
+            "en": "Hyogo"
+          },
+          "lat": 34.69,
+          "lon": 135.18
+        },
+        {
+          "id": "nara",
+          "name": {
+            "ja": "奈良",
+            "zh": "奈良",
+            "en": "Nara"
+          },
+          "lat": 34.69,
+          "lon": 135.83
+        },
+        {
+          "id": "wakayama",
+          "name": {
+            "ja": "和歌山",
+            "zh": "和歌山",
+            "en": "Wakayama"
+          },
+          "lat": 34.23,
+          "lon": 135.17
+        },
+        {
+          "id": "tottori",
+          "name": {
+            "ja": "鳥取",
+            "zh": "鳥取",
+            "en": "Tottori"
+          },
+          "lat": 35.5,
+          "lon": 134.24
+        },
+        {
+          "id": "shimane",
+          "name": {
+            "ja": "島根",
+            "zh": "島根",
+            "en": "Shimane"
+          },
+          "lat": 35.47,
+          "lon": 133.05
+        },
+        {
+          "id": "okayama",
+          "name": {
+            "ja": "岡山",
+            "zh": "岡山",
+            "en": "Okayama"
+          },
+          "lat": 34.66,
+          "lon": 133.93
+        },
+        {
+          "id": "hiroshima",
+          "name": {
+            "ja": "広島",
+            "zh": "廣島",
+            "en": "Hiroshima"
+          },
+          "lat": 34.4,
+          "lon": 132.46
+        },
+        {
+          "id": "yamaguchi",
+          "name": {
+            "ja": "山口",
+            "zh": "山口",
+            "en": "Yamaguchi"
+          },
+          "lat": 34.19,
+          "lon": 131.47
+        },
+        {
+          "id": "tokushima",
+          "name": {
+            "ja": "徳島",
+            "zh": "德島",
+            "en": "Tokushima"
+          },
+          "lat": 34.07,
+          "lon": 134.56
+        },
+        {
+          "id": "kagawa",
+          "name": {
+            "ja": "香川",
+            "zh": "香川",
+            "en": "Kagawa"
+          },
+          "lat": 34.34,
+          "lon": 134.04
+        },
+        {
+          "id": "ehime",
+          "name": {
+            "ja": "愛媛",
+            "zh": "愛媛",
+            "en": "Ehime"
+          },
+          "lat": 33.84,
+          "lon": 132.77
+        },
+        {
+          "id": "kochi",
+          "name": {
+            "ja": "高知",
+            "zh": "高知",
+            "en": "Kochi"
+          },
+          "lat": 33.56,
+          "lon": 133.53
+        },
+        {
+          "id": "fukuoka",
+          "name": {
+            "ja": "福岡",
+            "zh": "福岡",
+            "en": "Fukuoka"
+          },
+          "lat": 33.61,
+          "lon": 130.42
+        },
+        {
+          "id": "saga",
+          "name": {
+            "ja": "佐賀",
+            "zh": "佐賀",
+            "en": "Saga"
+          },
+          "lat": 33.25,
+          "lon": 130.3
+        },
+        {
+          "id": "nagasaki",
+          "name": {
+            "ja": "長崎",
+            "zh": "長崎",
+            "en": "Nagasaki"
+          },
+          "lat": 32.74,
+          "lon": 129.87
+        },
+        {
+          "id": "kumamoto",
+          "name": {
+            "ja": "熊本",
+            "zh": "熊本",
+            "en": "Kumamoto"
+          },
+          "lat": 32.79,
+          "lon": 130.74
+        },
+        {
+          "id": "oita",
+          "name": {
+            "ja": "大分",
+            "zh": "大分",
+            "en": "Oita"
+          },
+          "lat": 33.24,
+          "lon": 131.61
+        },
+        {
+          "id": "miyazaki",
+          "name": {
+            "ja": "宮崎",
+            "zh": "宮崎",
+            "en": "Miyazaki"
+          },
+          "lat": 31.91,
+          "lon": 131.42
+        },
+        {
+          "id": "kagoshima",
+          "name": {
+            "ja": "鹿児島",
+            "zh": "鹿兒島",
+            "en": "Kagoshima"
+          },
+          "lat": 31.56,
+          "lon": 130.56
+        },
+        {
+          "id": "okinawa",
+          "name": {
+            "ja": "沖縄",
+            "zh": "沖繩",
+            "en": "Okinawa"
+          },
+          "lat": 26.21,
+          "lon": 127.68
+        }
+      ]
+    },
+    {
+      "id": "tw",
+      "name": {
+        "ja": "台湾",
+        "zh": "台灣",
+        "en": "Taiwan"
+      },
+      "catalog": "catalog-tw.json",
+      "currency": "NT$",
+      "timeZone": "Asia/Taipei",
+      "native": "zh",
+      "bounds": [
+        21.5,
+        26.6,
+        118,
+        122.3
+      ],
+      "main": [
+        "taipei",
+        "new-taipei",
+        "taichung",
+        "tainan",
+        "kaohsiung"
+      ],
+      "regions": [
+        {
+          "id": "taipei",
+          "name": {
+            "ja": "台北",
+            "zh": "台北",
+            "en": "Taipei"
+          },
+          "lat": 25.04,
+          "lon": 121.55
+        },
+        {
+          "id": "new-taipei",
+          "name": {
+            "ja": "新北",
+            "zh": "新北",
+            "en": "New Taipei"
+          },
+          "lat": 25.01,
+          "lon": 121.46
+        },
+        {
+          "id": "keelung",
+          "name": {
+            "ja": "基隆",
+            "zh": "基隆",
+            "en": "Keelung"
+          },
+          "lat": 25.13,
+          "lon": 121.74
+        },
+        {
+          "id": "taoyuan",
+          "name": {
+            "ja": "桃園",
+            "zh": "桃園",
+            "en": "Taoyuan"
+          },
+          "lat": 24.99,
+          "lon": 121.3
+        },
+        {
+          "id": "hsinchu",
+          "name": {
+            "ja": "新竹",
+            "zh": "新竹",
+            "en": "Hsinchu"
+          },
+          "lat": 24.81,
+          "lon": 120.97
+        },
+        {
+          "id": "miaoli",
+          "name": {
+            "ja": "苗栗",
+            "zh": "苗栗",
+            "en": "Miaoli"
+          },
+          "lat": 24.56,
+          "lon": 120.82
+        },
+        {
+          "id": "taichung",
+          "name": {
+            "ja": "台中",
+            "zh": "台中",
+            "en": "Taichung"
+          },
+          "lat": 24.15,
+          "lon": 120.66
+        },
+        {
+          "id": "changhua",
+          "name": {
+            "ja": "彰化",
+            "zh": "彰化",
+            "en": "Changhua"
+          },
+          "lat": 24.08,
+          "lon": 120.54
+        },
+        {
+          "id": "nantou",
+          "name": {
+            "ja": "南投",
+            "zh": "南投",
+            "en": "Nantou"
+          },
+          "lat": 23.91,
+          "lon": 120.69
+        },
+        {
+          "id": "yunlin",
+          "name": {
+            "ja": "雲林",
+            "zh": "雲林",
+            "en": "Yunlin"
+          },
+          "lat": 23.71,
+          "lon": 120.54
+        },
+        {
+          "id": "chiayi",
+          "name": {
+            "ja": "嘉義",
+            "zh": "嘉義",
+            "en": "Chiayi"
+          },
+          "lat": 23.48,
+          "lon": 120.45
+        },
+        {
+          "id": "tainan",
+          "name": {
+            "ja": "台南",
+            "zh": "台南",
+            "en": "Tainan"
+          },
+          "lat": 22.99,
+          "lon": 120.2
+        },
+        {
+          "id": "kaohsiung",
+          "name": {
+            "ja": "高雄",
+            "zh": "高雄",
+            "en": "Kaohsiung"
+          },
+          "lat": 22.63,
+          "lon": 120.3
+        },
+        {
+          "id": "pingtung",
+          "name": {
+            "ja": "屏東",
+            "zh": "屏東",
+            "en": "Pingtung"
+          },
+          "lat": 22.67,
+          "lon": 120.49
+        },
+        {
+          "id": "yilan",
+          "name": {
+            "ja": "宜蘭",
+            "zh": "宜蘭",
+            "en": "Yilan"
+          },
+          "lat": 24.75,
+          "lon": 121.75
+        },
+        {
+          "id": "hualien",
+          "name": {
+            "ja": "花蓮",
+            "zh": "花蓮",
+            "en": "Hualien"
+          },
+          "lat": 23.99,
+          "lon": 121.6
+        },
+        {
+          "id": "taitung",
+          "name": {
+            "ja": "台東",
+            "zh": "台東",
+            "en": "Taitung"
+          },
+          "lat": 22.76,
+          "lon": 121.14
+        },
+        {
+          "id": "penghu",
+          "name": {
+            "ja": "澎湖",
+            "zh": "澎湖",
+            "en": "Penghu"
+          },
+          "lat": 23.57,
+          "lon": 119.58
+        },
+        {
+          "id": "kinmen",
+          "name": {
+            "ja": "金門",
+            "zh": "金門",
+            "en": "Kinmen"
+          },
+          "lat": 24.44,
+          "lon": 118.32
+        },
+        {
+          "id": "matsu",
+          "name": {
+            "ja": "馬祖",
+            "zh": "馬祖",
+            "en": "Matsu"
+          },
+          "lat": 26.15,
+          "lon": 119.95
+        }
+      ]
+    }
+  ]
+}

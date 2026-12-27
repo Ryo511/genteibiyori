@@ -1,0 +1,193 @@
+{
+  "brands": [
+    {
+      "id": "b-7c6d8b36174d",
+      "name": "黃小琥",
+      "about": {
+        "ja": "歌手",
+        "zh": "歌手",
+        "en": "Singer"
+      },
+      "mapQuery": "臺北流行音樂中心"
+    },
+    {
+      "id": "b-debde0062542",
+      "name": "排球少年!!",
+      "about": {
+        "ja": "アニメ",
+        "zh": "動畫",
+        "en": "Anime"
+      },
+      "mapQuery": null
+    }
+  ],
+  "items": [
+    {
+      "id": "04d8844d33aa",
+      "brandID": "b-7c6d8b36174d",
+      "category": "popup",
+      "art": "mic",
+      "name": {
+        "ja": "黄小琥 2027巡回コンサート「現在那邊是幾点」",
+        "zh": "現在那邊是幾點黃小琥2027巡迴演唱會",
+        "en": "Huang Xiaohu 2027 Tour Concert in Taipei"
+      },
+      "summary": {
+        "ja": "黄小琥による2027年の巡回コンサートの台北公演で、北流の表演庁で開かれます。",
+        "zh": "黃小琥2027年巡迴演唱會的台北場，在北流表演廳舉行。",
+        "en": "A Taipei date of Huang Xiaohu's 2027 tour concert at TMC's Performance Hall."
+      },
+      "price": null,
+      "startsOn": "2027-02-27",
+      "endsOn": "2027-02-27",
+      "area": {
+        "ja": "台北",
+        "zh": "台北",
+        "en": "Taipei"
+      },
+      "places": {
+        "ja": "台北流行音楽センター パフォーマンスホール",
+        "zh": "臺北流行音樂中心 表演廳",
+        "en": "Taipei Music Center, Performance Hall"
+      },
+      "sourceURL": "https://www.tmc.taipei/tw/blog/show/tiger2027",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "北部流行音楽中心",
+            "zh": "臺北流行音樂中心",
+            "en": "Taipei Music Center"
+          },
+          "lat": 25.051634,
+          "lon": 121.599389
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "黄小琥の2027年巡回コンサートとして開催される。",
+            "zh": "作為黃小琥2027年巡迴演唱會的一站舉行。",
+            "en": "Held as part of Huang Xiaohu's 2027 tour."
+          },
+          {
+            "ja": "会場は台北流行音楽センターの表演庁である。",
+            "zh": "會場是臺北流行音樂中心表演廳。",
+            "en": "The venue is the Performance Hall at Taipei Music Center."
+          },
+          {
+            "ja": "開催日は2027年2月27日土曜日に案内されている。",
+            "zh": "演出日期公告為2027年2月27日星期六。",
+            "en": "The announced date is Saturday, February 27, 2027."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "04d8844d33aa-31e93d.webp",
+      "booking": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
+      "country": "tw"
+    },
+    {
+      "id": "e2e5f336417e",
+      "brandID": "b-debde0062542",
+      "category": "popup",
+      "art": "frame",
+      "name": {
+        "ja": "ハイキュー!! アニメ10周年記念展",
+        "zh": "排球少年!!動畫10週年紀念展",
+        "en": "Haikyu!! 10th Anniversary Immersive Exhibition"
+      },
+      "summary": {
+        "ja": "バレーボールアニメの放送10周年を記念し、大画面映像や角色展示、原画で10年を振り返る体験型の展覧会。",
+        "zh": "為紀念排球動畫開播十週年，用大型影像、角色展示與原畫回顧十年歷程的沉浸式展覽。",
+        "en": "An immersive exhibition marking 10 years of the volleyball anime, looking back with large-screen footage, character displays and original drawings."
+      },
+      "price": 450,
+      "startsOn": "2026-12-25",
+      "endsOn": "2027-03-28",
+      "area": {
+        "ja": "台北・信義",
+        "zh": "台北・信義",
+        "en": "Taipei, Xinyi"
+      },
+      "places": {
+        "ja": "松山文創園區 2F多功能展演廳",
+        "zh": "松山文創園區 2F多功能展演廳",
+        "en": "Songshan Cultural and Creative Park, 2F Multifunction Exhibition Hall"
+      },
+      "sourceURL": "https://uevent.udnfunlife.com/haikyu-anime-10th-exhibition-tw",
+      "featured": true,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "台湾総督府専売局松山煙草工場",
+            "zh": "松山文化創意園區",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "lat": 25.043611,
+          "lon": 121.5625
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "日向と影山の転機となった試合を、巨型スクリーンと音響で再現する影音劇場がある。",
+            "zh": "有影音劇場，以巨型螢幕和環繞音效重現日向與影山迎來轉折的關鍵比賽。",
+            "en": "An audiovisual theater recreates Hinata and Kageyama's pivotal match with a giant screen and surround sound."
+          },
+          {
+            "ja": "角色專區や各校專區で、仲間やライバル校との名場面や振り返り映像を紹介する。",
+            "zh": "角色專區與各校專區介紹個性鮮明的角色、對手與夥伴，以及熱血比賽回顧影片。",
+            "en": "Character and school zones highlight rivals, teammates, classic scenes and match recap videos."
+          },
+          {
+            "ja": "10年分の原創繪圖を集めた展示があり、歴代アニメの原画を初めてまとめて公開する。",
+            "zh": "有集結十年份原創繪圖的展區，首度完整公開歷年動畫的珍貴原畫。",
+            "en": "An original-artwork zone gathers 10 years of drawings, shown together for the first time."
+          },
+          {
+            "ja": "会場では展覧会ビジュアルを使った限定グッズを販売し、物販は有料入場者のみ利用できる。",
+            "zh": "現場販售使用本次展覽視覺的限定周邊，商售區只開放持展覽門票的觀眾進入。",
+            "en": "Limited goods using the exhibition visuals are sold on site, with the shop open only to ticket holders."
+          },
+          {
+            "ja": "持票入場で特典ステッカーを1枚もらえ、全10種からランダムで渡される。",
+            "zh": "持票看展可在入口驗票後領取入場特典，共十款隨機發送一張。",
+            "en": "Each ticket holder gets one random entry bonus sticker, with 10 designs in total."
+          },
+          {
+            "ja": "携帯撮影のみ可能で一部は撮影不可、全區で録画不可、2027年2月5日は休館で最終入場は17時30分。",
+            "zh": "全展區只能用手機拍照、部分展區禁拍照且全面禁錄影，2027/02/05除夕休館、17:30停止入場。",
+            "en": "Only mobile-phone photos are allowed, some areas prohibit photos and video is prohibited throughout; closed Feb 5, 2027, with last entry at 17:30."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日10:00-18:00（17:30最終入場）、2027年2月5日は休館",
+          "zh": "每日10:00-18:00（17:30停止售票及入場），2027/02/05除夕休館",
+          "en": "Daily 10:00-18:00 (last entry 17:30), closed Feb 5, 2027"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "e2e5f336417e-705717.webp",
+      "booking": "https://tickets.udnfunlife.com/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GKHOF9&utm_source=uEVENTm_2026Haikyu&utm_medium=uevent&utm_campaign=",
+      "country": "tw"
+    }
+  ]
+}
