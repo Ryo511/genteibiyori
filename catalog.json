@@ -681,6 +681,16 @@
       "mapQuery": null
     },
     {
+      "id": "b-59f5bf7c11ca",
+      "name": "光の街・博多",
+      "about": {
+        "ja": "イルミネーションイベント",
+        "zh": "燈飾活動",
+        "en": "Illumination event"
+      },
+      "mapQuery": "JR博多駅前広場"
+    },
+    {
       "id": "b-f9b1cd1ec91a",
       "name": "Blend",
       "about": {
@@ -7690,6 +7700,69 @@
         "lottery": null
       },
       "photo": "f4eb5fc8ae2b-8c040b.webp",
+      "booking": null
+    },
+    {
+      "id": "04194b6d2e30",
+      "brandID": "b-59f5bf7c11ca",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "光の街・博多",
+        "zh": "光之街・博多",
+        "en": "Hikari no Machi Hakata"
+      },
+      "summary": {
+        "ja": "JR博多駅前広場が約80万球の光に包まれる、福岡の冬の風物詩です。15周年の今年は新しいシンボルが登場しました。",
+        "zh": "JR博多站前廣場被約80萬顆燈泡包圍，是福岡冬天的代表景色。15週年的今年還有新地標登場。",
+        "en": "JR Hakata Station plaza glows with about 800,000 lights, with a new symbol object for its 15th year."
+      },
+      "price": null,
+      "startsOn": "2026-11-03",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "福岡・博多",
+        "zh": "福岡・博多",
+        "en": "Fukuoka, Hakata"
+      },
+      "places": {
+        "ja": "JR博多駅前広場",
+        "zh": "JR博多站前廣場",
+        "en": "JR Hakata Station plaza"
+      },
+      "sourceURL": "https://www.jrhakatacity.com/uploads/pdfs/jrhakatacity/000002/000002/e365bd46.pdf",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "新しいシンボルオブジェ「Hakatarium」の中心部では、15分に一度ショータイムが開催されます。",
+            "zh": "新地標「Hakatarium」中央每15分鐘會有一場燈光秀。",
+            "en": "The new Hakatarium symbol object runs a light show every 15 minutes."
+          },
+          {
+            "ja": "駅前なので、博多駅に着いたその足で立ち寄れます。",
+            "zh": "就在車站前，抵達博多站就能順路欣賞。",
+            "en": "Right outside the station, easy to see on arrival in Hakata."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "17:00〜23:00",
+          "zh": "17:00〜23:00",
+          "en": "17:00-23:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "04194b6d2e30-7971c8.webp",
       "booking": null
     },
     {
