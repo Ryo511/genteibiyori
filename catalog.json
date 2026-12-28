@@ -3239,7 +3239,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "東京ドーム",
+            "zh": "東京巨蛋",
+            "en": "Tokyo Dome"
+          },
+          "lat": 35.705556,
+          "lon": 139.751944
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4367,7 +4377,7 @@
         "reservation": true,
         "lottery": null
       },
-      "photo": null,
+      "photo": "88d33d62237e-870048.webp",
       "booking": null
     },
     {
@@ -4566,7 +4576,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "代々木公園",
+            "zh": "代代木公園",
+            "en": "Yoyogi Park"
+          },
+          "lat": 35.671975,
+          "lon": 139.697685
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4669,7 +4689,7 @@
         "reservation": null,
         "lottery": null
       },
-      "photo": null,
+      "photo": "cb49a5d926ec-2e5bc7.webp",
       "booking": null
     },
     {
@@ -5451,7 +5471,7 @@
         "reservation": null,
         "lottery": null
       },
-      "photo": null,
+      "photo": "0bff5ff83404-98760a.webp",
       "booking": null
     },
     {
@@ -5691,7 +5711,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "三越日本橋本店",
+            "zh": "三越日本橋本店",
+            "en": "Nihombashi Mitsukoshi Main Store"
+          },
+          "lat": 35.685528,
+          "lon": 139.773417
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6906,7 +6936,7 @@
         "reservation": null,
         "lottery": null
       },
-      "photo": null,
+      "photo": "569d5eeeee9c-b74a66.webp",
       "booking": null
     },
     {
@@ -7171,7 +7201,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "杉並区立郷土博物館",
+            "zh": "杉並區立鄉土博物館",
+            "en": "Suginami Historical Museum"
+          },
+          "lat": 35.685917,
+          "lon": 139.645447
+        }
+      ],
       "video": null,
       "details": {
         "points": [

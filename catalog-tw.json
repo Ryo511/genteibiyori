@@ -3349,7 +3349,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台湾総督府専売局松山煙草工場",
+            "zh": "松山文化創意園區",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "lat": 25.043611,
+          "lon": 121.5625
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6697,7 +6707,17 @@
       "prefectures": [
         "new-taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "板橋大遠百Mega City",
+            "zh": "板橋大遠百",
+            "en": "Mega City"
+          },
+          "lat": 25.012972,
+          "lon": 121.467028
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7794,7 +7814,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北南港展覧館1館",
+            "zh": "台北南港展覽館1館",
+            "en": "Taipei Nangang Exhibition Center, Hall 1"
+          },
+          "lat": 25.0557,
+          "lon": 121.617
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9016,7 +9046,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "新化老街",
+            "zh": "新化老街",
+            "en": "Xinhua Old Street"
+          },
+          "lat": 23.035458,
+          "lon": 120.308121
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13355,7 +13395,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "アリーナショッピングプラザ",
+            "zh": "漢神巨蛋購物廣場",
+            "en": "Hanshin Arena Shopping Plaza"
+          },
+          "lat": 22.66981,
+          "lon": 120.302297
+        }
+      ],
       "video": null,
       "details": {
         "points": [
