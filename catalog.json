@@ -181,6 +181,16 @@
       "mapQuery": "伊勢丹新宿店"
     },
     {
+      "id": "b-c5b16f4aca54",
+      "name": "サーティワン",
+      "about": {
+        "ja": "アイスクリームショップ",
+        "zh": "冰淇淋店",
+        "en": "Ice cream shop"
+      },
+      "mapQuery": "サーティワン"
+    },
+    {
       "id": "b-8aa3fc2308d3",
       "name": "伊藤潤二×サンリオキャラクターズ",
       "about": {
@@ -359,6 +369,16 @@
         "en": "Anime series"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-5516f83557a8",
+      "name": "グロウアップショウ ～ひまわりのサーカス団～",
+      "about": {
+        "ja": "アニメ",
+        "zh": "動畫",
+        "en": "Anime"
+      },
+      "mapQuery": "キュアメイドカフェ"
     },
     {
       "id": "b-7877bfe3fae7",
@@ -861,26 +881,6 @@
       "mapQuery": null
     },
     {
-      "id": "b-c5b16f4aca54",
-      "name": "サーティワン",
-      "about": {
-        "ja": "アイスクリームショップ",
-        "zh": "冰淇淋店",
-        "en": "Ice cream shop"
-      },
-      "mapQuery": "サーティワン"
-    },
-    {
-      "id": "b-5516f83557a8",
-      "name": "グロウアップショウ ～ひまわりのサーカス団～",
-      "about": {
-        "ja": "アニメ",
-        "zh": "動畫",
-        "en": "Anime"
-      },
-      "mapQuery": "キュアメイドカフェ"
-    },
-    {
       "id": "b-f9b1cd1ec91a",
       "name": "Blend",
       "about": {
@@ -1081,7 +1081,18 @@
         "lottery": null
       },
       "photo": "06de73d79a63-3b1e80.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14104",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市中区",
+            "zh": "橫濱市中區",
+            "en": "Naka, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "6b35f7d55c31",
@@ -1159,7 +1170,18 @@
         "lottery": null
       },
       "photo": "6b35f7d55c31-45c29f.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "3f62e58af792",
@@ -1227,7 +1249,27 @@
         "lottery": null
       },
       "photo": "3f62e58af792-75715e.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          }
+        },
+        {
+          "id": "jp27128",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市中央区",
+            "zh": "大阪市中央區",
+            "en": "Chuo, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "8448b4905af1",
@@ -1321,7 +1363,18 @@
         "lottery": null
       },
       "photo": "8448b4905af1-0dc7de.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "9c8b2ed592f9",
@@ -1395,7 +1448,18 @@
         "lottery": null
       },
       "photo": "9c8b2ed592f9-62fe12.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "d3245ac59901",
@@ -1477,7 +1541,18 @@
         "lottery": null
       },
       "photo": "d3245ac59901-f9e786.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14109",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市港北区",
+            "zh": "橫濱市港北區",
+            "en": "Kohoku, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "20e962736546",
@@ -1559,7 +1634,18 @@
         "lottery": null
       },
       "photo": "20e962736546-134005.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "5a874e153b97",
@@ -1662,7 +1748,18 @@
         "lottery": true
       },
       "photo": "5a874e153b97-d459ee.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "77abf5b91c60",
@@ -1758,7 +1855,18 @@
         "lottery": null
       },
       "photo": "77abf5b91c60-9faa01.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14204",
+          "region": "kanagawa",
+          "name": {
+            "ja": "鎌倉市",
+            "zh": "鎌倉市",
+            "en": "Kamakura"
+          }
+        }
+      ]
     },
     {
       "id": "16986b1acdfa",
@@ -1840,7 +1948,18 @@
         "lottery": null
       },
       "photo": "16986b1acdfa-c85fd2.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "2d869dc9a7bf",
@@ -1964,7 +2083,18 @@
         "lottery": null
       },
       "photo": "2d869dc9a7bf-e00bc8.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "396370ff0072",
@@ -2035,7 +2165,8 @@
         "lottery": null
       },
       "photo": "396370ff0072-1c4316.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "7ecb0424c3ca",
@@ -2113,7 +2244,18 @@
         "lottery": null
       },
       "photo": "7ecb0424c3ca-d8050f.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp42201",
+          "region": "nagasaki",
+          "name": {
+            "ja": "長崎市",
+            "zh": "長崎市",
+            "en": "Nagasaki"
+          }
+        }
+      ]
     },
     {
       "id": "8abd0fd2b488",
@@ -2159,7 +2301,8 @@
         "lottery": null
       },
       "photo": "8abd0fd2b488-a2f882.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "9efdac85b359",
@@ -2233,7 +2376,18 @@
         "lottery": null
       },
       "photo": "9efdac85b359-ab54a7.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40133",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市中央区",
+            "zh": "福岡市中央區",
+            "en": "Chuo, Fukuoka"
+          }
+        }
+      ]
     },
     {
       "id": "d56bccbeeb68",
@@ -2304,7 +2458,8 @@
         "lottery": null
       },
       "photo": "d56bccbeeb68-7c6707.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "e688296b5ac5",
@@ -2376,7 +2531,18 @@
         "lottery": null
       },
       "photo": "e688296b5ac5-0630e5.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13103",
+          "region": "tokyo",
+          "name": {
+            "ja": "港区",
+            "zh": "港區",
+            "en": "Minato"
+          }
+        }
+      ]
     },
     {
       "id": "e7b971adbd24",
@@ -2454,7 +2620,18 @@
         "lottery": null
       },
       "photo": "e7b971adbd24-2d1a16.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13103",
+          "region": "tokyo",
+          "name": {
+            "ja": "港区",
+            "zh": "港區",
+            "en": "Minato"
+          }
+        }
+      ]
     },
     {
       "id": "f8b42e19c73f",
@@ -2537,7 +2714,18 @@
         "lottery": null
       },
       "photo": "f8b42e19c73f-3c4026.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "0322056e43cc",
@@ -2611,7 +2799,18 @@
         "lottery": null
       },
       "photo": "0322056e43cc-109e51.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "e1f279f97d10",
@@ -2727,7 +2926,18 @@
         "lottery": null
       },
       "photo": "e1f279f97d10-ea6f20.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "37bf3b1191a7",
@@ -2805,7 +3015,18 @@
         "lottery": null
       },
       "photo": "37bf3b1191a7-34525d.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "ccf5c93c0514",
@@ -2888,7 +3109,18 @@
         "lottery": null
       },
       "photo": "ccf5c93c0514-ed08d2.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "e867e47d1a94",
@@ -2966,7 +3198,18 @@
         "lottery": null
       },
       "photo": "e867e47d1a94-010101.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "ea20b608a02e",
@@ -3044,7 +3287,65 @@
         "lottery": null
       },
       "photo": "ea20b608a02e-476c01.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
+    },
+    {
+      "id": "284d9b6c22da",
+      "brandID": "b-c5b16f4aca54",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "softcream",
+      "name": {
+        "ja": "お正月スペシャルセット",
+        "zh": "31冰淇淋 新年特別組合",
+        "en": "New Year Special Set"
+      },
+      "summary": {
+        "ja": "かるた付きのお正月向けセット。1月1日から6日までの数量限定で、事前予約を受け付けています。",
+        "zh": "附有原創歌牌的新年組合，1月1日至6日數量限定販售，現正接受事先預約。",
+        "en": "A New Year set with original karuta cards, sold in limited quantities from January 1 to 6. Advance reservations are open."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-06",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国のサーティワン アイスクリーム",
+        "zh": "全國 31 冰淇淋門市",
+        "en": "Baskin-Robbins stores across Japan"
+      },
+      "sourceURL": "https://www.br31.jp/contents/topics/261228_02.html#spset",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null,
+      "districts": null
     },
     {
       "id": "871724c22ecd",
@@ -3122,7 +3423,18 @@
         "lottery": null
       },
       "photo": "871724c22ecd-158a57.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "898c3be4c53c",
@@ -3222,7 +3534,18 @@
         "lottery": null
       },
       "photo": "898c3be4c53c-80d485.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26106",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市下京区",
+            "zh": "京都市下京區",
+            "en": "Shimogyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "d0ca52989949",
@@ -3304,7 +3627,18 @@
         "lottery": null
       },
       "photo": "d0ca52989949-428c6a.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13105",
+          "region": "tokyo",
+          "name": {
+            "ja": "文京区",
+            "zh": "文京區",
+            "en": "Bunkyo"
+          }
+        }
+      ]
     },
     {
       "id": "0871ac94bc7d",
@@ -3382,7 +3716,18 @@
         "lottery": null
       },
       "photo": "0871ac94bc7d-2de1cd.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13109",
+          "region": "tokyo",
+          "name": {
+            "ja": "品川区",
+            "zh": "品川區",
+            "en": "Shinagawa"
+          }
+        }
+      ]
     },
     {
       "id": "20bfeddb95d3",
@@ -3445,7 +3790,18 @@
         "lottery": null
       },
       "photo": "20bfeddb95d3-4c6841.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13112",
+          "region": "tokyo",
+          "name": {
+            "ja": "世田谷区",
+            "zh": "世田谷區",
+            "en": "Setagaya"
+          }
+        }
+      ]
     },
     {
       "id": "60cbcad1c735",
@@ -3519,7 +3875,18 @@
         "lottery": null
       },
       "photo": "60cbcad1c735-18f178.webp",
-      "booking": "https://evt.asoview.com/hagaren_yomi_ten_osaka"
+      "booking": "https://evt.asoview.com/hagaren_yomi_ten_osaka",
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "04194b6d2e30",
@@ -3582,7 +3949,18 @@
         "lottery": null
       },
       "photo": "04194b6d2e30-7971c8.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40132",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市博多区",
+            "zh": "福岡市博多區",
+            "en": "Hakata, Fukuoka"
+          }
+        }
+      ]
     },
     {
       "id": "0c3a494e20d8",
@@ -3650,7 +4028,18 @@
         "lottery": null
       },
       "photo": "0c3a494e20d8-0b2615.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "0d32f53c5194",
@@ -3714,7 +4103,18 @@
         "lottery": null
       },
       "photo": "0d32f53c5194-807959.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "0f39b84b772d",
@@ -3782,7 +4182,18 @@
         "lottery": null
       },
       "photo": "0f39b84b772d-0f611c.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "185ce928ece0",
@@ -3907,7 +4318,18 @@
         "lottery": null
       },
       "photo": "185ce928ece0-07b081.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13102",
+          "region": "tokyo",
+          "name": {
+            "ja": "中央区",
+            "zh": "中央區",
+            "en": "Chuo"
+          }
+        }
+      ]
     },
     {
       "id": "1c3d6b420cd6",
@@ -3980,7 +4402,18 @@
         "lottery": null
       },
       "photo": "1c3d6b420cd6-06d9a6.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp23106",
+          "region": "aichi",
+          "name": {
+            "ja": "名古屋市中区",
+            "zh": "名古屋市中區",
+            "en": "Naka, Nagoya"
+          }
+        }
+      ]
     },
     {
       "id": "3b81081a9e7e",
@@ -4077,7 +4510,18 @@
         "lottery": null
       },
       "photo": "3b81081a9e7e-bfaf98.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "593a913965f7",
@@ -4155,7 +4599,18 @@
         "lottery": null
       },
       "photo": "593a913965f7-c81230.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13103",
+          "region": "tokyo",
+          "name": {
+            "ja": "港区",
+            "zh": "港區",
+            "en": "Minato"
+          }
+        }
+      ]
     },
     {
       "id": "60ec18c08a3d",
@@ -4237,7 +4692,27 @@
         "lottery": null
       },
       "photo": "60ec18c08a3d-5bf8e6.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13110",
+          "region": "tokyo",
+          "name": {
+            "ja": "目黒区",
+            "zh": "目黑區",
+            "en": "Meguro"
+          }
+        },
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "82c200305c69",
@@ -4316,7 +4791,18 @@
         "lottery": null
       },
       "photo": "82c200305c69-6d3e78.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40132",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市博多区",
+            "zh": "福岡市博多區",
+            "en": "Hakata, Fukuoka"
+          }
+        }
+      ]
     },
     {
       "id": "88d33d62237e",
@@ -4398,7 +4884,18 @@
         "lottery": null
       },
       "photo": "88d33d62237e-3bb114.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13108",
+          "region": "tokyo",
+          "name": {
+            "ja": "江東区",
+            "zh": "江東區",
+            "en": "Koto"
+          }
+        }
+      ]
     },
     {
       "id": "8a15d286e836",
@@ -4481,7 +4978,27 @@
         "lottery": null
       },
       "photo": "8a15d286e836-b407db.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp01105",
+          "region": "hokkaido",
+          "name": {
+            "ja": "札幌市豊平区",
+            "zh": "札幌市豐平區",
+            "en": "Toyohira, Sapporo"
+          }
+        },
+        {
+          "id": "jp23102",
+          "region": "aichi",
+          "name": {
+            "ja": "名古屋市東区",
+            "zh": "名古屋市東區",
+            "en": "Higashi, Nagoya"
+          }
+        }
+      ]
     },
     {
       "id": "8e724ede55e6",
@@ -4559,7 +5076,103 @@
         "lottery": null
       },
       "photo": "8e724ede55e6-f670ca.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13116",
+          "region": "tokyo",
+          "name": {
+            "ja": "豊島区",
+            "zh": "豐島區",
+            "en": "Toshima"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c6431a7165bb",
+      "brandID": "b-5516f83557a8",
+      "category": "collab",
+      "kind": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "アニメ「グロウアップショウ ～ひまわりのサーカス団～」×キュアメイドカフェ",
+        "zh": "動畫「Grow Up Show～向日葵馬戲團～」×Cure Maid Cafe",
+        "en": "Anime \"Grow Up Show: Sunflower Circus\" x Cure Maid Cafe"
+      },
+      "summary": {
+        "ja": "ひまわりサーカスをテーマにしたフードやキャラクターをイメージしたドリンクが楽しめるコラボカフェで、描き下ろしイラストのグッズ販売もある。",
+        "zh": "以向日葵馬戲團為主題推出聯名餐點與角色形象飲品，並同步販售全新繪製插圖周邊的合作咖啡廳。",
+        "en": "A collaboration cafe serving sunflower-circus-themed food and character-inspired drinks alongside newly illustrated merchandise."
+      },
+      "price": null,
+      "startsOn": "2026-12-25",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・秋葉原",
+        "zh": "東京・秋葉原",
+        "en": "Akihabara, Tokyo"
+      },
+      "places": {
+        "ja": "キュアメイドカフェ（オノデンビル4F ジーストア・アキバ内）",
+        "zh": "Cure Maid Cafe（Onoden大樓4樓 GeeStore秋葉原店內）",
+        "en": "Cure Maid Cafe (GeeStore Akiba, Onoden Building 4F)"
+      },
+      "sourceURL": "https://www.curemaid.jp/collab_cafe/growupshow2026/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ひまわりをかたどったオムライスやじゃがいものプレート、パフェ、アップルパイなどサーカスの世界観のメニューがそろう。",
+            "zh": "有向日葵造型蛋包飯、馬鈴薯拼盤、聖代和蘋果派等，呈現馬戲團世界觀的餐點。",
+            "en": "The menu features circus-themed dishes such as sunflower-style omelet rice, a potato plate, a parfait and apple pie."
+          },
+          {
+            "ja": "瑞佳や桜翔など10人をイメージしたコラボドリンクがあり、テイクアウトやドリンクチケットでの交換もできる。",
+            "zh": "共有10款以瑞佳、櫻翔等角色為靈感的聯名飲品，可外帶，也能使用飲品兌換券兌換。",
+            "en": "There are ten character-inspired collaboration drinks, available for takeout or redeemable with a drink ticket."
+          },
+          {
+            "ja": "コラボメニュー1品注文ごとに限定カードが1枚もらえ、グッズ購入・予約2,200円ごとにもランダムでもらえる。",
+            "zh": "每點一份聯名餐點可獲得一張限定收藏卡，在店內購買或預購周邊滿2,200日圓也能隨機獲得一張。",
+            "en": "You get one exclusive card per collaboration menu item ordered, and one random card for every 2,200 yen of related merchandise purchased or reserved."
+          },
+          {
+            "ja": "描き下ろしイラストのジャケットやTシャツ、アクスタ、缶バッジのほか、トートやパスケース、ステッカーなども販売される。",
+            "zh": "除了全新繪製插圖的外套、T恤、壓克力立牌和徽章，還有托特包、票卡套和貼紙等周邊販售。",
+            "en": "Merchandise includes newly illustrated jackets, T-shirts, acrylic stands and badges, plus tote bags, pass cases and stickers."
+          },
+          {
+            "ja": "物販のみの入店やオンライン販売、テラスでの展示もあり、メニューや特典は数量限定で整理券対応になる場合がある。",
+            "zh": "可只為購買周邊入店，也有線上販售與露台展示，餐點與特典數量有限，視擁擠狀況可能發放整理券。",
+            "en": "Goods-only visits, online sales and a terrace display are available, while menu items and bonuses are limited and numbered tickets may be used when crowded."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13101",
+          "region": "tokyo",
+          "name": {
+            "ja": "千代田区",
+            "zh": "千代田區",
+            "en": "Chiyoda"
+          }
+        }
+      ]
     },
     {
       "id": "c8e1bc56e69d",
@@ -4636,7 +5249,18 @@
         "lottery": null
       },
       "photo": "c8e1bc56e69d-47668c.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "cb49a5d926ec",
@@ -4710,7 +5334,18 @@
         "lottery": null
       },
       "photo": "cb49a5d926ec-229211.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "d99af882ae5c",
@@ -4792,7 +5427,18 @@
         "lottery": null
       },
       "photo": "d99af882ae5c-9cf4c4.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp23102",
+          "region": "aichi",
+          "name": {
+            "ja": "名古屋市東区",
+            "zh": "名古屋市東區",
+            "en": "Higashi, Nagoya"
+          }
+        }
+      ]
     },
     {
       "id": "f7aa32891c6f",
@@ -4870,7 +5516,18 @@
         "lottery": null
       },
       "photo": "f7aa32891c6f-520eea.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp28204",
+          "region": "hyogo",
+          "name": {
+            "ja": "西宮市",
+            "zh": "西宮市",
+            "en": "Nishinomiya"
+          }
+        }
+      ]
     },
     {
       "id": "145cfc8b09fd",
@@ -4952,7 +5609,18 @@
         "lottery": null
       },
       "photo": "145cfc8b09fd-ac5815.webp",
-      "booking": "https://experiences.travel.rakuten.co.jp/experiences/63343?scid=we_txp_gacha-osaka-officialsite"
+      "booking": "https://experiences.travel.rakuten.co.jp/experiences/63343?scid=we_txp_gacha-osaka-officialsite",
+      "districts": [
+        {
+          "id": "jp27128",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市中央区",
+            "zh": "大阪市中央區",
+            "en": "Chuo, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "c07a724e9f15",
@@ -5035,7 +5703,18 @@
         "lottery": null
       },
       "photo": "c07a724e9f15-2cfd8b.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "c9e3fc2fa11d",
@@ -5118,7 +5797,18 @@
         "lottery": null
       },
       "photo": "c9e3fc2fa11d-c1e6f0.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "d5ffe8db7486",
@@ -5200,7 +5890,18 @@
         "lottery": null
       },
       "photo": "d5ffe8db7486-d88685.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13105",
+          "region": "tokyo",
+          "name": {
+            "ja": "文京区",
+            "zh": "文京區",
+            "en": "Bunkyo"
+          }
+        }
+      ]
     },
     {
       "id": "e03e0475c091",
@@ -5283,7 +5984,18 @@
         "lottery": null
       },
       "photo": "e03e0475c091-b68c44.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "654bc2dc617d",
@@ -5341,7 +6053,18 @@
         "lottery": null
       },
       "photo": "654bc2dc617d-46e684.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "a44646fbc9d5",
@@ -5424,7 +6147,18 @@
         "lottery": null
       },
       "photo": "a44646fbc9d5-e58771.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40132",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市博多区",
+            "zh": "福岡市博多區",
+            "en": "Hakata, Fukuoka"
+          }
+        }
+      ]
     },
     {
       "id": "0bff5ff83404",
@@ -5492,7 +6226,18 @@
         "lottery": null
       },
       "photo": "0bff5ff83404-c9e282.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13112",
+          "region": "tokyo",
+          "name": {
+            "ja": "世田谷区",
+            "zh": "世田谷區",
+            "en": "Setagaya"
+          }
+        }
+      ]
     },
     {
       "id": "3285974d9cdf",
@@ -5617,7 +6362,18 @@
         "lottery": null
       },
       "photo": "3285974d9cdf-e9433a.webp",
-      "booking": "https://art-ap.passes.jp/user/e/nitten119/?utm_source=museum-official&utm_medium=web-site"
+      "booking": "https://art-ap.passes.jp/user/e/nitten119/?utm_source=museum-official&utm_medium=web-site",
+      "districts": [
+        {
+          "id": "jp26103",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市左京区",
+            "zh": "京都市左京區",
+            "en": "Sakyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "d59d20c5120a",
@@ -5694,7 +6450,18 @@
         "lottery": null
       },
       "photo": "d59d20c5120a-62c814.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13102",
+          "region": "tokyo",
+          "name": {
+            "ja": "中央区",
+            "zh": "中央區",
+            "en": "Chuo"
+          }
+        }
+      ]
     },
     {
       "id": "e3886d1e0c10",
@@ -5772,7 +6539,18 @@
         "lottery": null
       },
       "photo": "e3886d1e0c10-c1e7b8.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13102",
+          "region": "tokyo",
+          "name": {
+            "ja": "中央区",
+            "zh": "中央區",
+            "en": "Chuo"
+          }
+        }
+      ]
     },
     {
       "id": "5b55857bc915",
@@ -5860,7 +6638,18 @@
         "lottery": null
       },
       "photo": "5b55857bc915-6c14d8.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "948371012f33",
@@ -5942,7 +6731,18 @@
         "lottery": null
       },
       "photo": "948371012f33-8a682b.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13101",
+          "region": "tokyo",
+          "name": {
+            "ja": "千代田区",
+            "zh": "千代田區",
+            "en": "Chiyoda"
+          }
+        }
+      ]
     },
     {
       "id": "d4859952d09d",
@@ -6069,7 +6869,18 @@
         "lottery": null
       },
       "photo": "d4859952d09d-918b9a.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13107",
+          "region": "tokyo",
+          "name": {
+            "ja": "墨田区",
+            "zh": "墨田區",
+            "en": "Sumida"
+          }
+        }
+      ]
     },
     {
       "id": "fc01b0f2f5a5",
@@ -6123,7 +6934,18 @@
         "lottery": null
       },
       "photo": "fc01b0f2f5a5-66b6be.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "81f53824b55b",
@@ -6215,7 +7037,18 @@
         "lottery": null
       },
       "photo": "81f53824b55b-930b1e.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27128",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市中央区",
+            "zh": "大阪市中央區",
+            "en": "Chuo, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "a6c3ed7363ec",
@@ -6303,7 +7136,18 @@
         "lottery": true
       },
       "photo": "a6c3ed7363ec-2c4bfd.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13101",
+          "region": "tokyo",
+          "name": {
+            "ja": "千代田区",
+            "zh": "千代田區",
+            "en": "Chiyoda"
+          }
+        }
+      ]
     },
     {
       "id": "fbe54ecd3b6d",
@@ -6401,7 +7245,18 @@
         "lottery": null
       },
       "photo": "fbe54ecd3b6d-bb2543.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "29dd4d295794",
@@ -6479,7 +7334,18 @@
         "lottery": true
       },
       "photo": "29dd4d295794-e2cf5e.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13101",
+          "region": "tokyo",
+          "name": {
+            "ja": "千代田区",
+            "zh": "千代田區",
+            "en": "Chiyoda"
+          }
+        }
+      ]
     },
     {
       "id": "33b7dea5d7dc",
@@ -6537,7 +7403,18 @@
         "lottery": null
       },
       "photo": "33b7dea5d7dc-b6cf2f.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "64c8883c96de",
@@ -6620,7 +7497,18 @@
         "lottery": null
       },
       "photo": "64c8883c96de-dc5895.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "fdc3572b435f",
@@ -6684,7 +7572,18 @@
         "lottery": null
       },
       "photo": "fdc3572b435f-488a95.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "463471bc3d79",
@@ -6813,7 +7712,81 @@
         "lottery": null
       },
       "photo": "463471bc3d79-4f0bb0.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14109",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市港北区",
+            "zh": "橫濱市港北區",
+            "en": "Kohoku, Yokohama"
+          }
+        }
+      ]
+    },
+    {
+      "id": "27becea719d0",
+      "brandID": "b-c5b16f4aca54",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "softcream",
+      "name": {
+        "ja": "31 ウィンタースイーツコレクション",
+        "zh": "31冬季甜點系列",
+        "en": "31 Winter Sweets Collection"
+      },
+      "summary": {
+        "ja": "1月1日から始まる、冬のスイーツをテーマにしたフレーバーの企画です。",
+        "zh": "自1月1日起開賣，以冬季甜點為主題的多款風味企劃。",
+        "en": "A winter-themed sweets flavor lineup starting on January 1."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国のサーティワン アイスクリーム",
+        "zh": "全國 31 冰淇淋門市",
+        "en": "Baskin-Robbins stores across Japan"
+      },
+      "sourceURL": "https://www.br31.jp/contents/topics/261228_02.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1月1日からスタートすると案内されている。",
+            "zh": "公告指出自1月1日起開賣。",
+            "en": "Announced to start on January 1."
+          },
+          {
+            "ja": "スイーツをイメージしたフレーバーが勢ぞろいする。",
+            "zh": "多款以甜點為靈感的風味一齊登場。",
+            "en": "Features multiple flavors inspired by sweets."
+          },
+          {
+            "ja": "ウィンタースイーツコレクションと題された企画である。",
+            "zh": "是名為冬季甜點系列的企劃。",
+            "en": "Presented under the title Winter Sweets Collection."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null,
+      "districts": null
     },
     {
       "id": "3ec71254a190",
@@ -6890,7 +7863,18 @@
         "lottery": null
       },
       "photo": "3ec71254a190-49bbf2.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13112",
+          "region": "tokyo",
+          "name": {
+            "ja": "世田谷区",
+            "zh": "世田谷區",
+            "en": "Setagaya"
+          }
+        }
+      ]
     },
     {
       "id": "569d5eeeee9c",
@@ -6957,7 +7941,18 @@
         "lottery": null
       },
       "photo": "569d5eeeee9c-e2b5c3.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13115",
+          "region": "tokyo",
+          "name": {
+            "ja": "杉並区",
+            "zh": "杉並區",
+            "en": "Suginami"
+          }
+        }
+      ]
     },
     {
       "id": "6227d2013612",
@@ -7039,7 +8034,18 @@
         "lottery": null
       },
       "photo": "6227d2013612-8ff4bc.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13106",
+          "region": "tokyo",
+          "name": {
+            "ja": "台東区",
+            "zh": "台東區",
+            "en": "Taito"
+          }
+        }
+      ]
     },
     {
       "id": "7cd9bf56e124",
@@ -7101,7 +8107,8 @@
         "lottery": null
       },
       "photo": "7cd9bf56e124-4a6d8c.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "881b21c24fea",
@@ -7184,7 +8191,18 @@
         "lottery": null
       },
       "photo": "881b21c24fea-454443.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40132",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市博多区",
+            "zh": "福岡市博多區",
+            "en": "Hakata, Fukuoka"
+          }
+        }
+      ]
     },
     {
       "id": "047c424f7e22",
@@ -7261,7 +8279,18 @@
         "lottery": null
       },
       "photo": "047c424f7e22-ace041.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13115",
+          "region": "tokyo",
+          "name": {
+            "ja": "杉並区",
+            "zh": "杉並區",
+            "en": "Suginami"
+          }
+        }
+      ]
     },
     {
       "id": "721b5e3fd80f",
@@ -7330,7 +8359,18 @@
         "lottery": null
       },
       "photo": "721b5e3fd80f-8da99c.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13114",
+          "region": "tokyo",
+          "name": {
+            "ja": "中野区",
+            "zh": "中野區",
+            "en": "Nakano"
+          }
+        }
+      ]
     },
     {
       "id": "df427a6aa390",
@@ -7398,7 +8438,18 @@
         "lottery": null
       },
       "photo": "df427a6aa390-97067f.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13115",
+          "region": "tokyo",
+          "name": {
+            "ja": "杉並区",
+            "zh": "杉並區",
+            "en": "Suginami"
+          }
+        }
+      ]
     },
     {
       "id": "e42b2478c9b4",
@@ -7452,7 +8503,18 @@
         "lottery": null
       },
       "photo": "e42b2478c9b4-540423.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13112",
+          "region": "tokyo",
+          "name": {
+            "ja": "世田谷区",
+            "zh": "世田谷區",
+            "en": "Setagaya"
+          }
+        }
+      ]
     },
     {
       "id": "a2b0f616f35d",
@@ -7598,7 +8660,18 @@
         "lottery": null
       },
       "photo": "a2b0f616f35d-919351.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26101",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市北区",
+            "zh": "京都市北區",
+            "en": "Kita, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "6c508f5eb5a4",
@@ -7652,7 +8725,18 @@
         "lottery": null
       },
       "photo": "6c508f5eb5a4-7ffd48.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13114",
+          "region": "tokyo",
+          "name": {
+            "ja": "中野区",
+            "zh": "中野區",
+            "en": "Nakano"
+          }
+        }
+      ]
     },
     {
       "id": "8fb061b13945",
@@ -7725,7 +8809,18 @@
         "lottery": null
       },
       "photo": "8fb061b13945-2391c3.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "f5b8bdbed327",
@@ -7802,7 +8897,18 @@
         "lottery": null
       },
       "photo": "f5b8bdbed327-e8d375.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13115",
+          "region": "tokyo",
+          "name": {
+            "ja": "杉並区",
+            "zh": "杉並區",
+            "en": "Suginami"
+          }
+        }
+      ]
     },
     {
       "id": "306ef045bfea",
@@ -7869,7 +8975,8 @@
         "lottery": null
       },
       "photo": "306ef045bfea-fa02ef.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "0307d77166b5",
@@ -7966,7 +9073,8 @@
         "lottery": null
       },
       "photo": "0307d77166b5-3ed5d0.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "05242d43f5af",
@@ -8072,7 +9180,45 @@
         "lottery": null
       },
       "photo": "05242d43f5af-a144c4.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp11103",
+          "region": "saitama",
+          "name": {
+            "ja": "さいたま市大宮区",
+            "zh": "埼玉市大宮區",
+            "en": "Omiya, Saitama"
+          }
+        },
+        {
+          "id": "jp13101",
+          "region": "tokyo",
+          "name": {
+            "ja": "千代田区",
+            "zh": "千代田區",
+            "en": "Chiyoda"
+          }
+        },
+        {
+          "id": "jp13112",
+          "region": "tokyo",
+          "name": {
+            "ja": "世田谷区",
+            "zh": "世田谷區",
+            "en": "Setagaya"
+          }
+        },
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "080e3138c2e6",
@@ -8139,7 +9285,8 @@
         "lottery": null
       },
       "photo": "080e3138c2e6-afeffe.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "0accfee37497",
@@ -8217,7 +9364,18 @@
         "lottery": null
       },
       "photo": "0accfee37497-ed686a.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26104",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市中京区",
+            "zh": "京都市中京區",
+            "en": "Nakagyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "154cc60384c7",
@@ -8288,7 +9446,8 @@
         "lottery": null
       },
       "photo": "154cc60384c7-c3fd9e.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "2138e31b2ddf",
@@ -8367,7 +9526,27 @@
         "lottery": null
       },
       "photo": "2138e31b2ddf-1853fc.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        },
+        {
+          "id": "jp26104",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市中京区",
+            "zh": "京都市中京區",
+            "en": "Nakagyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "26d43419f314",
@@ -8438,7 +9617,8 @@
         "lottery": null
       },
       "photo": "26d43419f314-2e77f7.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "2ca5d79f9466",
@@ -8505,7 +9685,8 @@
         "lottery": null
       },
       "photo": "2ca5d79f9466-fcd3fa.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "382340439575",
@@ -8584,7 +9765,27 @@
         "lottery": null
       },
       "photo": "382340439575-aa3b5f.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        },
+        {
+          "id": "jp26104",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市中京区",
+            "zh": "京都市中京區",
+            "en": "Nakagyo, Kyoto"
+          }
+        }
+      ]
     },
     {
       "id": "6c5d4b6f25d2",
@@ -8660,7 +9861,8 @@
         "lottery": null
       },
       "photo": "6c5d4b6f25d2-fa1914.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "84d2297fd357",
@@ -8760,7 +9962,18 @@
         "lottery": null
       },
       "photo": "84d2297fd357-da2736.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "867a6eaf6dd3",
@@ -8836,7 +10049,8 @@
         "lottery": null
       },
       "photo": "867a6eaf6dd3-4c31b0.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "8bc1833522a4",
@@ -8906,7 +10120,8 @@
         "lottery": null
       },
       "photo": "8bc1833522a4-03dc72.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "956772ef74cc",
@@ -8993,7 +10208,18 @@
         "lottery": null
       },
       "photo": "956772ef74cc-168f26.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "9e2446add08f",
@@ -9063,7 +10289,18 @@
         "lottery": null
       },
       "photo": "9e2446add08f-84807f.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
     },
     {
       "id": "f2a76c2b7a49",
@@ -9125,7 +10362,8 @@
         "lottery": null
       },
       "photo": "f2a76c2b7a49-9e6c6e.webp",
-      "booking": null
+      "booking": null,
+      "districts": null
     },
     {
       "id": "f4eb5fc8ae2b",
@@ -9204,189 +10442,27 @@
         "lottery": null
       },
       "photo": "f4eb5fc8ae2b-8c040b.webp",
-      "booking": null
-    },
-    {
-      "id": "284d9b6c22da",
-      "brandID": "b-c5b16f4aca54",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "softcream",
-      "name": {
-        "ja": "お正月スペシャルセット",
-        "zh": "31冰淇淋 新年特別組合",
-        "en": "New Year Special Set"
-      },
-      "summary": {
-        "ja": "かるた付きのお正月向けセット。1月1日から6日までの数量限定で、事前予約を受け付けています。",
-        "zh": "附有原創歌牌的新年組合，1月1日至6日數量限定販售，現正接受事先預約。",
-        "en": "A New Year set with original karuta cards, sold in limited quantities from January 1 to 6. Advance reservations are open."
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-06",
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "全国のサーティワン アイスクリーム",
-        "zh": "全國 31 冰淇淋門市",
-        "en": "Baskin-Robbins stores across Japan"
-      },
-      "sourceURL": "https://www.br31.jp/contents/topics/261228_02.html#spset",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "c6431a7165bb",
-      "brandID": "b-5516f83557a8",
-      "category": "collab",
-      "kind": "popup",
-      "art": "shop",
-      "name": {
-        "ja": "アニメ「グロウアップショウ ～ひまわりのサーカス団～」×キュアメイドカフェ",
-        "zh": "動畫「Grow Up Show～向日葵馬戲團～」×Cure Maid Cafe",
-        "en": "Anime \"Grow Up Show: Sunflower Circus\" x Cure Maid Cafe"
-      },
-      "summary": {
-        "ja": "ひまわりサーカスをテーマにしたフードやキャラクターをイメージしたドリンクが楽しめるコラボカフェで、描き下ろしイラストのグッズ販売もある。",
-        "zh": "以向日葵馬戲團為主題推出聯名餐點與角色形象飲品，並同步販售全新繪製插圖周邊的合作咖啡廳。",
-        "en": "A collaboration cafe serving sunflower-circus-themed food and character-inspired drinks alongside newly illustrated merchandise."
-      },
-      "price": null,
-      "startsOn": "2026-12-25",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・秋葉原",
-        "zh": "東京・秋葉原",
-        "en": "Akihabara, Tokyo"
-      },
-      "places": {
-        "ja": "キュアメイドカフェ（オノデンビル4F ジーストア・アキバ内）",
-        "zh": "Cure Maid Cafe（Onoden大樓4樓 GeeStore秋葉原店內）",
-        "en": "Cure Maid Cafe (GeeStore Akiba, Onoden Building 4F)"
-      },
-      "sourceURL": "https://www.curemaid.jp/collab_cafe/growupshow2026/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "ひまわりをかたどったオムライスやじゃがいものプレート、パフェ、アップルパイなどサーカスの世界観のメニューがそろう。",
-            "zh": "有向日葵造型蛋包飯、馬鈴薯拼盤、聖代和蘋果派等，呈現馬戲團世界觀的餐點。",
-            "en": "The menu features circus-themed dishes such as sunflower-style omelet rice, a potato plate, a parfait and apple pie."
-          },
-          {
-            "ja": "瑞佳や桜翔など10人をイメージしたコラボドリンクがあり、テイクアウトやドリンクチケットでの交換もできる。",
-            "zh": "共有10款以瑞佳、櫻翔等角色為靈感的聯名飲品，可外帶，也能使用飲品兌換券兌換。",
-            "en": "There are ten character-inspired collaboration drinks, available for takeout or redeemable with a drink ticket."
-          },
-          {
-            "ja": "コラボメニュー1品注文ごとに限定カードが1枚もらえ、グッズ購入・予約2,200円ごとにもランダムでもらえる。",
-            "zh": "每點一份聯名餐點可獲得一張限定收藏卡，在店內購買或預購周邊滿2,200日圓也能隨機獲得一張。",
-            "en": "You get one exclusive card per collaboration menu item ordered, and one random card for every 2,200 yen of related merchandise purchased or reserved."
-          },
-          {
-            "ja": "描き下ろしイラストのジャケットやTシャツ、アクスタ、缶バッジのほか、トートやパスケース、ステッカーなども販売される。",
-            "zh": "除了全新繪製插圖的外套、T恤、壓克力立牌和徽章，還有托特包、票卡套和貼紙等周邊販售。",
-            "en": "Merchandise includes newly illustrated jackets, T-shirts, acrylic stands and badges, plus tote bags, pass cases and stickers."
-          },
-          {
-            "ja": "物販のみの入店やオンライン販売、テラスでの展示もあり、メニューや特典は数量限定で整理券対応になる場合がある。",
-            "zh": "可只為購買周邊入店，也有線上販售與露台展示，餐點與特典數量有限，視擁擠狀況可能發放整理券。",
-            "en": "Goods-only visits, online sales and a terrace display are available, while menu items and bonuses are limited and numbered tickets may be used when crowded."
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
           }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "27becea719d0",
-      "brandID": "b-c5b16f4aca54",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "softcream",
-      "name": {
-        "ja": "31 ウィンタースイーツコレクション",
-        "zh": "31冬季甜點系列",
-        "en": "31 Winter Sweets Collection"
-      },
-      "summary": {
-        "ja": "1月1日から始まる、冬のスイーツをテーマにしたフレーバーの企画です。",
-        "zh": "自1月1日起開賣，以冬季甜點為主題的多款風味企劃。",
-        "en": "A winter-themed sweets flavor lineup starting on January 1."
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "全国のサーティワン アイスクリーム",
-        "zh": "全國 31 冰淇淋門市",
-        "en": "Baskin-Robbins stores across Japan"
-      },
-      "sourceURL": "https://www.br31.jp/contents/topics/261228_02.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1月1日からスタートすると案内されている。",
-            "zh": "公告指出自1月1日起開賣。",
-            "en": "Announced to start on January 1."
-          },
-          {
-            "ja": "スイーツをイメージしたフレーバーが勢ぞろいする。",
-            "zh": "多款以甜點為靈感的風味一齊登場。",
-            "en": "Features multiple flavors inspired by sweets."
-          },
-          {
-            "ja": "ウィンタースイーツコレクションと題された企画である。",
-            "zh": "是名為冬季甜點系列的企劃。",
-            "en": "Presented under the title Winter Sweets Collection."
+        },
+        {
+          "id": "jp26104",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市中京区",
+            "zh": "京都市中京區",
+            "en": "Nakagyo, Kyoto"
           }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
+        }
+      ]
     },
     {
       "id": "377d3c88e6b8",
@@ -9459,7 +10535,27 @@
         "lottery": null
       },
       "photo": "377d3c88e6b8-7d3b6a.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        },
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "1d935a5eea14",
@@ -9532,7 +10628,18 @@
         "lottery": null
       },
       "photo": "1d935a5eea14-d79c14.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13102",
+          "region": "tokyo",
+          "name": {
+            "ja": "中央区",
+            "zh": "中央區",
+            "en": "Chuo"
+          }
+        }
+      ]
     },
     {
       "id": "000ceef9e91e",
@@ -9605,7 +10712,27 @@
         "lottery": null
       },
       "photo": "000ceef9e91e-157849.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13103",
+          "region": "tokyo",
+          "name": {
+            "ja": "港区",
+            "zh": "港區",
+            "en": "Minato"
+          }
+        },
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "921465ec97f9",
@@ -9683,7 +10810,18 @@
         "lottery": null
       },
       "photo": "921465ec97f9-818dae.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "f5ea56f206f6",
@@ -9756,7 +10894,18 @@
         "lottery": null
       },
       "photo": "f5ea56f206f6-d94463.webp",
-      "booking": "https://spot.weverse.io/event/snowwith-miniteen-popup-tokyo"
+      "booking": "https://spot.weverse.io/event/snowwith-miniteen-popup-tokyo",
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
+          }
+        }
+      ]
     },
     {
       "id": "0bc8b1ce6df4",
@@ -9887,7 +11036,18 @@
         "lottery": true
       },
       "photo": "0bc8b1ce6df4-def851.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13203",
+          "region": "tokyo",
+          "name": {
+            "ja": "武蔵野市",
+            "zh": "武藏野市",
+            "en": "Musashino"
+          }
+        }
+      ]
     },
     {
       "id": "f147acb899c3",
@@ -9969,7 +11129,18 @@
         "lottery": null
       },
       "photo": "f147acb899c3-fdde5d.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13103",
+          "region": "tokyo",
+          "name": {
+            "ja": "港区",
+            "zh": "港區",
+            "en": "Minato"
+          }
+        }
+      ]
     },
     {
       "id": "fda2d227ca59",
@@ -10052,7 +11223,18 @@
         "lottery": null
       },
       "photo": null,
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40132",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市博多区",
+            "zh": "福岡市博多區",
+            "en": "Hakata, Fukuoka"
+          }
+        }
+      ]
     },
     {
       "id": "1c1137a9aa07",
@@ -10126,7 +11308,18 @@
         "lottery": null
       },
       "photo": null,
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          }
+        }
+      ]
     },
     {
       "id": "df6ba290f87e",
@@ -10204,7 +11397,18 @@
         "lottery": null
       },
       "photo": null,
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "96b6efe0a2a3",
@@ -10292,7 +11496,18 @@
         "lottery": null
       },
       "photo": "96b6efe0a2a3-3db7b2.webp",
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "8b5dd40fb997",
@@ -10375,7 +11590,18 @@
         "lottery": null
       },
       "photo": null,
-      "booking": null
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14103",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
+          }
+        }
+      ]
     }
   ]
 }

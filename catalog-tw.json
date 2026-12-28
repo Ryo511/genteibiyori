@@ -1713,6 +1713,17 @@
       },
       "photo": "50ec656ecd06-c91ef4.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -1786,6 +1797,17 @@
       },
       "photo": "4e9694ec02cf-4997a5.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -1851,6 +1873,17 @@
       },
       "photo": "92883611e3e7-e584dd.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -1907,6 +1940,17 @@
       },
       "photo": "c336a557848a-e94036.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -1980,6 +2024,17 @@
       },
       "photo": "e829a2cf2b35-0be879.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000100",
+          "region": "new-taipei",
+          "name": {
+            "ja": "淡水区",
+            "zh": "淡水區",
+            "en": "Tamsui"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2044,6 +2099,17 @@
       },
       "photo": "fd22609aa6fe-ea06f0.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -2118,6 +2184,17 @@
       },
       "photo": "13f26656bc1b-d2d587.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2191,6 +2268,17 @@
       },
       "photo": "248543521518-0399b3.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000030",
+          "region": "taipei",
+          "name": {
+            "ja": "大安区",
+            "zh": "大安區",
+            "en": "Daan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -2275,6 +2363,17 @@
       },
       "photo": "43b4348326d0-1d83cf.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10002010",
+          "region": "yilan",
+          "name": {
+            "ja": "宜蘭市",
+            "zh": "宜蘭市",
+            "en": "Yilan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2349,6 +2448,17 @@
       },
       "photo": "4468ccb5a900-15beba.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000030",
+          "region": "taipei",
+          "name": {
+            "ja": "大安区",
+            "zh": "大安區",
+            "en": "Daan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2422,6 +2532,17 @@
       },
       "photo": "44ac8f1f3b1a-1f9145.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw68000060",
+          "region": "taoyuan",
+          "name": {
+            "ja": "大園区",
+            "zh": "大園區",
+            "en": "Dayuan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2495,6 +2616,17 @@
       },
       "photo": "692ec3ef26e4-cb626f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2578,6 +2710,17 @@
       },
       "photo": "85167bf02f9d-d8ff9f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10002020",
+          "region": "yilan",
+          "name": {
+            "ja": "羅東鎮",
+            "zh": "羅東鎮",
+            "en": "Luodong"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2651,6 +2794,17 @@
       },
       "photo": "8faa6bd93640-fe1651.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -2725,6 +2879,17 @@
       },
       "photo": "a18f3971ec5e-20fde3.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000050",
+          "region": "taichung",
+          "name": {
+            "ja": "北区",
+            "zh": "北區",
+            "en": "North"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2798,6 +2963,17 @@
       },
       "photo": "a727fd3c699e-b98873.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000360",
+          "region": "tainan",
+          "name": {
+            "ja": "安平区",
+            "zh": "安平區",
+            "en": "Anping"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2871,6 +3047,17 @@
       },
       "photo": "b8ebcd4a5d14-2447fb.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -2954,6 +3141,17 @@
       },
       "photo": "bc8916438fc2-94a16c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3018,6 +3216,17 @@
       },
       "photo": "e92421e99d39-90f9ae.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3091,6 +3300,17 @@
       },
       "photo": "ed7778e233ad-076907.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10014010",
+          "region": "taitung",
+          "name": {
+            "ja": "台東市",
+            "zh": "台東市",
+            "en": "Taitung"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3164,6 +3384,17 @@
       },
       "photo": "2d5f27046e45-9cd50c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3228,6 +3459,17 @@
       },
       "photo": "c1d686686a2e-898e89.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -3312,6 +3554,17 @@
       },
       "photo": "0a1a6fbf5081-0aefcb.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10013010",
+          "region": "pingtung",
+          "name": {
+            "ja": "屏東市",
+            "zh": "屏東市",
+            "en": "Pingtung"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3386,6 +3639,17 @@
       },
       "photo": "1261390ffd17-9042f5.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -3451,6 +3715,17 @@
       },
       "photo": "25ebc5ea51d1-30d51f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3506,6 +3781,17 @@
       },
       "photo": "2c7b2f3f7700-3e19c6.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3570,6 +3856,17 @@
       },
       "photo": "322478223a2b-c35271.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3643,6 +3940,17 @@
       },
       "photo": "423a45434b27-a4376b.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3716,6 +4024,17 @@
       },
       "photo": "487d6f8acc2f-a9e034.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000050",
+          "region": "taichung",
+          "name": {
+            "ja": "北区",
+            "zh": "北區",
+            "en": "North"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3789,6 +4108,17 @@
       },
       "photo": "4fde21a97046-ee1916.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000320",
+          "region": "tainan",
+          "name": {
+            "ja": "東区",
+            "zh": "東區",
+            "en": "East"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -3873,6 +4203,26 @@
       },
       "photo": "5fad958c980b-332c76.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000030",
+          "region": "taipei",
+          "name": {
+            "ja": "大安区",
+            "zh": "大安區",
+            "en": "Daan"
+          }
+        },
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -3928,6 +4278,17 @@
       },
       "photo": "6154feae2f57-fb4c6d.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4001,6 +4362,17 @@
       },
       "photo": "691671486faa-746d5a.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4074,6 +4446,17 @@
       },
       "photo": "6fabc0fc77b1-3a69cc.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000010",
+          "region": "taichung",
+          "name": {
+            "ja": "中区",
+            "zh": "中區",
+            "en": "Central"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4129,6 +4512,17 @@
       },
       "photo": "76e68f2fa603-20365a.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -4185,6 +4579,17 @@
       },
       "photo": "775c08c277b4-480696.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000010",
+          "region": "new-taipei",
+          "name": {
+            "ja": "板橋区",
+            "zh": "板橋區",
+            "en": "Banqiao"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -4250,6 +4655,17 @@
       },
       "photo": "7b20ea02654f-b5b767.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000340",
+          "region": "tainan",
+          "name": {
+            "ja": "北区",
+            "zh": "北區",
+            "en": "North"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4314,6 +4730,17 @@
       },
       "photo": "8af45b35c1b1-3e8069.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4387,6 +4814,17 @@
       },
       "photo": "8e2109a5d670-442bde.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -4462,6 +4900,17 @@
       },
       "photo": "900fd83edb99-99c0ee.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4545,6 +4994,17 @@
       },
       "photo": "96f99fb7fef0-f0d45d.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000070",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前金区",
+            "zh": "前金區",
+            "en": "Qianjin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4628,6 +5088,17 @@
       },
       "photo": "9c339a728f0b-3f6278.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4701,6 +5172,17 @@
       },
       "photo": "9ec4712a4268-e153af.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000010",
+          "region": "tainan",
+          "name": {
+            "ja": "新營区",
+            "zh": "新營區",
+            "en": "Xinying"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -4774,6 +5256,7 @@
       },
       "photo": "a91d4acc6267-49bdf8.webp",
       "booking": null,
+      "districts": null,
       "country": "tw"
     },
     {
@@ -4857,6 +5340,17 @@
       },
       "photo": "b41200b000c4-a1ee29.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000020",
+          "region": "taichung",
+          "name": {
+            "ja": "東区",
+            "zh": "東區",
+            "en": "East"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -4941,6 +5435,17 @@
       },
       "photo": "b83a6ddb9aba-81e946.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5014,6 +5519,17 @@
       },
       "photo": "b8b65c8964a9-594afe.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -5079,6 +5595,17 @@
       },
       "photo": "bc67d2ee2c3f-590b14.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw68000010",
+          "region": "taoyuan",
+          "name": {
+            "ja": "桃園区",
+            "zh": "桃園區",
+            "en": "Taoyuan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5144,6 +5671,17 @@
       },
       "photo": "dca01816ea08-0371d8.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5217,6 +5755,17 @@
       },
       "photo": "f8dd741d1ccd-5ed230.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -5282,6 +5831,17 @@
       },
       "photo": "fb5ee29aced0-064885.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5346,6 +5906,17 @@
       },
       "photo": "4de5175cfbf6-0c8e78.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -5411,6 +5982,17 @@
       },
       "photo": "75e126dbf59e-cfb363.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -5476,6 +6058,17 @@
       },
       "photo": "76f5d5187d22-b4e016.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5549,6 +6142,17 @@
       },
       "photo": "88fca8c26025-daff5e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -5614,6 +6218,17 @@
       },
       "photo": "a8662cee55a1-5bf3ba.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5669,6 +6284,17 @@
       },
       "photo": "c95ac6873a11-1d123a.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5733,6 +6359,17 @@
       },
       "photo": "fabbfbef3591-23834c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -5807,6 +6444,17 @@
       },
       "photo": "31d67426f9f6-67cdde.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5862,6 +6510,17 @@
       },
       "photo": "e824a29fda56-83b3a3.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5998,6 +6657,17 @@
       },
       "photo": "ed263f7acc0b-c590bf.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -6082,6 +6752,17 @@
       },
       "photo": "0a582311dddc-69ebe4.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6155,6 +6836,17 @@
       },
       "photo": "2f85f61c9713-22281c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000310",
+          "region": "tainan",
+          "name": {
+            "ja": "永康区",
+            "zh": "永康區",
+            "en": "Yongkang"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -6239,6 +6931,17 @@
       },
       "photo": "4ee24055d2b6-9c4205.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000370",
+          "region": "tainan",
+          "name": {
+            "ja": "中西区",
+            "zh": "中西區",
+            "en": "West Central"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6312,6 +7015,17 @@
       },
       "photo": "64896e687c9e-5f6e07.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6385,6 +7099,17 @@
       },
       "photo": "6c6c9dc09ee7-e719df.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6458,6 +7183,17 @@
       },
       "photo": "c0dc6c36ecb8-dbd9e2.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6531,6 +7267,26 @@
       },
       "photo": "e3b2b9ecb7ee-12fb7e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000030",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "左營区",
+            "zh": "左營區",
+            "en": "Zuoying"
+          }
+        },
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6605,6 +7361,17 @@
       },
       "photo": "fc7fb077c1d8-61e07f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6669,6 +7436,17 @@
       },
       "photo": "4cb5797fa489-479510.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000060",
+          "region": "taipei",
+          "name": {
+            "ja": "大同区",
+            "zh": "大同區",
+            "en": "Datong"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -6735,6 +7513,17 @@
       },
       "photo": "7f718c8d63cb-93e1b9.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000010",
+          "region": "new-taipei",
+          "name": {
+            "ja": "板橋区",
+            "zh": "板橋區",
+            "en": "Banqiao"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -6791,6 +7580,17 @@
       },
       "photo": "7676afe83cb5-f3f2e2.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000070",
+          "region": "taipei",
+          "name": {
+            "ja": "萬華区",
+            "zh": "萬華區",
+            "en": "Wanhua"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -6847,6 +7647,17 @@
       },
       "photo": "1dbc602e1dea-1c630c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -6921,6 +7732,17 @@
       },
       "photo": "c9f706429557-15ba41.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000040",
+          "region": "taichung",
+          "name": {
+            "ja": "西区",
+            "zh": "西區",
+            "en": "West"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -6986,6 +7808,17 @@
       },
       "photo": "51661808fb2b-39e435.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000080",
+          "region": "new-taipei",
+          "name": {
+            "ja": "鶯歌区",
+            "zh": "鶯歌區",
+            "en": "Yingge"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7059,6 +7892,17 @@
       },
       "photo": "5588c0be9c45-626877.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw09020010",
+          "region": "kinmen",
+          "name": {
+            "ja": "金城鎮",
+            "zh": "金城鎮",
+            "en": "Jincheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7123,6 +7967,17 @@
       },
       "photo": "5eb13affb971-99ba7c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000320",
+          "region": "tainan",
+          "name": {
+            "ja": "東区",
+            "zh": "東區",
+            "en": "East"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7196,6 +8051,17 @@
       },
       "photo": "9cd65d9b8349-94115c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -7280,6 +8146,17 @@
       },
       "photo": "a751f6984e3b-ba69b5.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7353,6 +8230,17 @@
       },
       "photo": "d8c7a4761cea-6eecef.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -7437,6 +8325,17 @@
       },
       "photo": "e2e0927ecdde-77f443.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7510,6 +8409,17 @@
       },
       "photo": "3bc1e6bd0f93-89326c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000050",
+          "region": "taichung",
+          "name": {
+            "ja": "北区",
+            "zh": "北區",
+            "en": "North"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -7575,6 +8485,17 @@
       },
       "photo": "8569221b1287-b1c729.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7639,6 +8560,7 @@
       },
       "photo": "002305fd2309-73585f.webp",
       "booking": null,
+      "districts": null,
       "country": "tw"
     },
     {
@@ -7722,6 +8644,17 @@
       },
       "photo": "dba8d74980b2-2d68b1.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000030",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "左營区",
+            "zh": "左營區",
+            "en": "Zuoying"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7777,6 +8710,17 @@
       },
       "photo": "d00fafbe326d-365e08.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7860,6 +8804,17 @@
       },
       "photo": "04d66156fc4a-321517.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -7933,6 +8888,17 @@
       },
       "photo": "304495e07f4a-079429.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10004120",
+          "region": "hsinchu",
+          "name": {
+            "ja": "尖石郷",
+            "zh": "尖石鄉",
+            "en": "Jianshi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -8007,6 +8973,17 @@
       },
       "photo": "841592804648-907a37.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000230",
+          "region": "taichung",
+          "name": {
+            "ja": "烏日区",
+            "zh": "烏日區",
+            "en": "Wuri"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -8063,6 +9040,17 @@
       },
       "photo": "bfcc6600b6a5-927fff.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000030",
+          "region": "taipei",
+          "name": {
+            "ja": "大安区",
+            "zh": "大安區",
+            "en": "Daan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -8137,6 +9125,17 @@
       },
       "photo": "715262cc7ff0-f10e0e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -8211,6 +9210,17 @@
       },
       "photo": "140f97e38330-1befa7.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -8285,6 +9295,17 @@
       },
       "photo": "0019cb73e699-f15fc8.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -8359,6 +9380,17 @@
       },
       "photo": "22beb8f90ad6-b60c66.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8432,6 +9464,17 @@
       },
       "photo": "3aa75be513bc-dde938.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8505,6 +9548,17 @@
       },
       "photo": "5243f6210a5f-654504.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8578,6 +9632,17 @@
       },
       "photo": "5ed96c8c2084-1a92ca.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8651,6 +9716,17 @@
       },
       "photo": "903b1dd71d99-80ed1d.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8734,6 +9810,17 @@
       },
       "photo": "bb6de57d3993-6bcac2.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8807,6 +9894,17 @@
       },
       "photo": "c17c09b5a31a-63acb3.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8890,6 +9988,17 @@
       },
       "photo": "f91583efa1bf-97d69e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8954,6 +10063,17 @@
       },
       "photo": "973bcac911de-6ae3b5.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9009,6 +10129,17 @@
       },
       "photo": "4e47dd742edf-211b50.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000060",
+          "region": "taipei",
+          "name": {
+            "ja": "大同区",
+            "zh": "大同區",
+            "en": "Datong"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9092,6 +10223,17 @@
       },
       "photo": "542d5f3cf492-73b624.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000180",
+          "region": "tainan",
+          "name": {
+            "ja": "新化区",
+            "zh": "新化區",
+            "en": "Xinhua"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9165,6 +10307,17 @@
       },
       "photo": "e193c80d77c2-157700.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9238,6 +10391,17 @@
       },
       "photo": "ffde1268558b-5cdd79.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9311,6 +10475,17 @@
       },
       "photo": "6ef1bb612e9a-40111b.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9384,6 +10559,17 @@
       },
       "photo": "2d0d4076b2d1-64c6ec.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000270",
+          "region": "tainan",
+          "name": {
+            "ja": "仁德区",
+            "zh": "仁德區",
+            "en": "Rende"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9457,6 +10643,17 @@
       },
       "photo": "6c2a279b3d22-3898f5.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000060",
+          "region": "new-taipei",
+          "name": {
+            "ja": "新店区",
+            "zh": "新店區",
+            "en": "Xindian"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9530,6 +10727,17 @@
       },
       "photo": "1201d463b954-d5f488.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9613,6 +10821,17 @@
       },
       "photo": "155317a78ecc-eda7e8.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000030",
+          "region": "taipei",
+          "name": {
+            "ja": "大安区",
+            "zh": "大安區",
+            "en": "Daan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9686,6 +10905,17 @@
       },
       "photo": "48a4ec1ba873-7770c3.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000010",
+          "region": "taichung",
+          "name": {
+            "ja": "中区",
+            "zh": "中區",
+            "en": "Central"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -9760,6 +10990,17 @@
       },
       "photo": "4f59fc1641e8-83b5ba.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000300",
+          "region": "tainan",
+          "name": {
+            "ja": "龍崎区",
+            "zh": "龍崎區",
+            "en": "Longqi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9833,6 +11074,17 @@
       },
       "photo": "7338c5410b7a-1d5ac0.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000010",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鹽埕区",
+            "zh": "鹽埕區",
+            "en": "Yancheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9916,6 +11168,17 @@
       },
       "photo": "740bbef76b8f-be5017.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000040",
+          "region": "taichung",
+          "name": {
+            "ja": "西区",
+            "zh": "西區",
+            "en": "West"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -9980,6 +11243,17 @@
       },
       "photo": "7d66468f818c-3120c2.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10053,6 +11327,17 @@
       },
       "photo": "9345f43925dc-df2c5d.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000280",
+          "region": "tainan",
+          "name": {
+            "ja": "歸仁区",
+            "zh": "歸仁區",
+            "en": "Guiren"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10126,6 +11411,17 @@
       },
       "photo": "9bff7ca1977c-668291.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10199,6 +11495,17 @@
       },
       "photo": "edc3c54f6e55-c1922e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10272,6 +11579,17 @@
       },
       "photo": "8981090b2437-3ccdaf.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000020",
+          "region": "tainan",
+          "name": {
+            "ja": "鹽水区",
+            "zh": "鹽水區",
+            "en": "Yanshui"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10345,6 +11663,17 @@
       },
       "photo": "b068c094e0d2-cb211c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000240",
+          "region": "new-taipei",
+          "name": {
+            "ja": "平溪区",
+            "zh": "平溪區",
+            "en": "Pingxi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10418,6 +11747,17 @@
       },
       "photo": "bbfbca7a83c1-9a8995.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10491,6 +11831,17 @@
       },
       "photo": "0ffb37d9ef65-22ad3d.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10574,6 +11925,17 @@
       },
       "photo": "180ee8f7022a-12ba62.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10657,6 +12019,17 @@
       },
       "photo": "323847603ce8-4f3c7e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10002010",
+          "region": "yilan",
+          "name": {
+            "ja": "宜蘭市",
+            "zh": "宜蘭市",
+            "en": "Yilan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10730,6 +12103,17 @@
       },
       "photo": "5887ef473ec2-2a2264.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10803,6 +12187,17 @@
       },
       "photo": "5b31239350ac-0bcd89.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -10877,6 +12272,17 @@
       },
       "photo": "608cc3526e9a-12a02c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -10960,6 +12366,17 @@
       },
       "photo": "62518f44325c-2fec7c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -11034,6 +12451,17 @@
       },
       "photo": "915ae35b0dbc-92e85f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw68000020",
+          "region": "taoyuan",
+          "name": {
+            "ja": "中壢区",
+            "zh": "中壢區",
+            "en": "Zhongli"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11107,6 +12535,17 @@
       },
       "photo": "9266b059be32-1cf6e4.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000180",
+          "region": "taichung",
+          "name": {
+            "ja": "大雅区",
+            "zh": "大雅區",
+            "en": "Daya"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11180,6 +12619,17 @@
       },
       "photo": "b7475d2f105c-942b7c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11253,6 +12703,17 @@
       },
       "photo": "c386223a1d49-b9c915.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11336,6 +12797,17 @@
       },
       "photo": "d6e80001f3b3-e0aad3.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000060",
+          "region": "taipei",
+          "name": {
+            "ja": "大同区",
+            "zh": "大同區",
+            "en": "Datong"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11409,6 +12881,17 @@
       },
       "photo": "e54dfaef3255-8eb2a2.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10002050",
+          "region": "yilan",
+          "name": {
+            "ja": "礁溪郷",
+            "zh": "礁溪鄉",
+            "en": "Jiaoxi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11482,6 +12965,17 @@
       },
       "photo": "fb06c9837ef7-599cc6.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10008010",
+          "region": "nantou",
+          "name": {
+            "ja": "南投市",
+            "zh": "南投市",
+            "en": "Nantou"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11555,6 +13049,17 @@
       },
       "photo": "fda049b0e6e4-27bb46.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11628,6 +13133,17 @@
       },
       "photo": "e169ddcad931-c5f251.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000370",
+          "region": "tainan",
+          "name": {
+            "ja": "中西区",
+            "zh": "中西區",
+            "en": "West Central"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -11702,6 +13218,17 @@
       },
       "photo": "9d5a8202d6a7-e5d843.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10002120",
+          "region": "yilan",
+          "name": {
+            "ja": "南澳郷",
+            "zh": "南澳鄉",
+            "en": "Nanao"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11777,6 +13304,17 @@
       },
       "photo": "04d8844d33aa-31e93d.webp",
       "booking": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11860,6 +13398,17 @@
       },
       "photo": "e0445b79ac3f-6f817c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000240",
+          "region": "new-taipei",
+          "name": {
+            "ja": "平溪区",
+            "zh": "平溪區",
+            "en": "Pingxi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -11943,6 +13492,17 @@
       },
       "photo": "0a4acd950499-f80556.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000030",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "左營区",
+            "zh": "左營區",
+            "en": "Zuoying"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12007,6 +13567,17 @@
       },
       "photo": "39d317d00b7d-9d3608.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw68000010",
+          "region": "taoyuan",
+          "name": {
+            "ja": "桃園区",
+            "zh": "桃園區",
+            "en": "Taoyuan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12090,6 +13661,17 @@
       },
       "photo": "4aca3c79085c-1c8dbc.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000030",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "左營区",
+            "zh": "左營區",
+            "en": "Zuoying"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -12174,6 +13756,17 @@
       },
       "photo": "4cae3cf6c198-638da6.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10007010",
+          "region": "changhua",
+          "name": {
+            "ja": "彰化市",
+            "zh": "彰化市",
+            "en": "Changhua"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12247,6 +13840,17 @@
       },
       "photo": "5aab3fd67004-97fe7e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12320,6 +13924,17 @@
       },
       "photo": "602947c6d839-da19ec.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000060",
+          "region": "taipei",
+          "name": {
+            "ja": "大同区",
+            "zh": "大同區",
+            "en": "Datong"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12393,6 +14008,17 @@
       },
       "photo": "b9271dc6dcd1-55d68c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000370",
+          "region": "tainan",
+          "name": {
+            "ja": "中西区",
+            "zh": "中西區",
+            "en": "West Central"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -12477,6 +14103,17 @@
       },
       "photo": "ea97f811565c-2c4c8e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000040",
+          "region": "taichung",
+          "name": {
+            "ja": "西区",
+            "zh": "西區",
+            "en": "West"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12560,6 +14197,17 @@
       },
       "photo": "11298e2dcece-0c0696.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000020",
+          "region": "tainan",
+          "name": {
+            "ja": "鹽水区",
+            "zh": "鹽水區",
+            "en": "Yanshui"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12633,6 +14281,17 @@
       },
       "photo": "1a88f020f3e4-975714.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000070",
+          "region": "taipei",
+          "name": {
+            "ja": "萬華区",
+            "zh": "萬華區",
+            "en": "Wanhua"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12706,6 +14365,17 @@
       },
       "photo": "36d19e833aed-22d1f2.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000020",
+          "region": "tainan",
+          "name": {
+            "ja": "鹽水区",
+            "zh": "鹽水區",
+            "en": "Yanshui"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12779,6 +14449,17 @@
       },
       "photo": "59770f997fb0-09cd74.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12852,6 +14533,17 @@
       },
       "photo": "6dce75933085-050819.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000370",
+          "region": "tainan",
+          "name": {
+            "ja": "中西区",
+            "zh": "中西區",
+            "en": "West Central"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -12916,6 +14608,17 @@
       },
       "photo": "860dec5cbce6-9491dc.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000020",
+          "region": "taichung",
+          "name": {
+            "ja": "東区",
+            "zh": "東區",
+            "en": "East"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -12990,6 +14693,17 @@
       },
       "photo": "930455dc3a1c-efb55c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000270",
+          "region": "tainan",
+          "name": {
+            "ja": "仁德区",
+            "zh": "仁德區",
+            "en": "Rende"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13063,6 +14777,17 @@
       },
       "photo": "c8fbbee8fc1c-6444dc.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10013230",
+          "region": "pingtung",
+          "name": {
+            "ja": "車城郷",
+            "zh": "車城鄉",
+            "en": "Checheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13136,6 +14861,17 @@
       },
       "photo": "ddc8ea54d90c-1f5a5e.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000290",
+          "region": "taichung",
+          "name": {
+            "ja": "和平区",
+            "zh": "和平區",
+            "en": "Heping"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13201,6 +14937,17 @@
       },
       "photo": "e3545e7090f1-818aa8.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13284,6 +15031,17 @@
       },
       "photo": "e4762518ee65-a480ed.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -13358,6 +15116,17 @@
       },
       "photo": "26a9210d0ef4-3cfc5a.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13432,6 +15201,17 @@
       },
       "photo": "b7239c8c1c0a-ed4785.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000030",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "左營区",
+            "zh": "左營區",
+            "en": "Zuoying"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -13516,6 +15296,17 @@
       },
       "photo": "92e85381de72-e53527.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw66000040",
+          "region": "taichung",
+          "name": {
+            "ja": "西区",
+            "zh": "西區",
+            "en": "West"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13589,6 +15380,17 @@
       },
       "photo": "e0507d90eda3-e74496.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000020",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鼓山区",
+            "zh": "鼓山區",
+            "en": "Gushan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13662,6 +15464,17 @@
       },
       "photo": "e4af84fd1ff9-fb1cac.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10005060",
+          "region": "miaoli",
+          "name": {
+            "ja": "後龍鎮",
+            "zh": "後龍鎮",
+            "en": "Houlong"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13745,6 +15558,17 @@
       },
       "photo": "f40f1275ea85-cb6d13.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000050",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "三民区",
+            "zh": "三民區",
+            "en": "Sanmin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13828,6 +15652,17 @@
       },
       "photo": "88d4ed2c54d9-c8887b.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000020",
+          "region": "new-taipei",
+          "name": {
+            "ja": "三重区",
+            "zh": "三重區",
+            "en": "Sanchong"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13901,6 +15736,17 @@
       },
       "photo": "21ae822b9c17-7a25e3.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000010",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鹽埕区",
+            "zh": "鹽埕區",
+            "en": "Yancheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -13974,6 +15820,17 @@
       },
       "photo": "e1f14c4a8e9e-8b805f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000010",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鹽埕区",
+            "zh": "鹽埕區",
+            "en": "Yancheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14047,6 +15904,17 @@
       },
       "photo": "d9c55771239f-b908cd.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10004120",
+          "region": "hsinchu",
+          "name": {
+            "ja": "尖石郷",
+            "zh": "尖石鄉",
+            "en": "Jianshi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14120,6 +15988,17 @@
       },
       "photo": "e512931470db-fe4e1f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14193,6 +16072,17 @@
       },
       "photo": "ef83b18b8cd3-1b0dbe.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000370",
+          "region": "tainan",
+          "name": {
+            "ja": "中西区",
+            "zh": "中西區",
+            "en": "West Central"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14266,6 +16156,17 @@
       },
       "photo": "658d7f731761-4d3dac.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14341,6 +16242,17 @@
       },
       "photo": "03436ad1867c-4504c6.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000090",
+          "region": "taipei",
+          "name": {
+            "ja": "南港区",
+            "zh": "南港區",
+            "en": "Nangang"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14414,6 +16326,17 @@
       },
       "photo": "34fb66249b7f-38854f.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14508,6 +16431,17 @@
       },
       "photo": "e2e5f336417e-705717.webp",
       "booking": "https://tickets.udnfunlife.com/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GKHOF9&utm_source=uEVENTm_2026Haikyu&utm_medium=uevent&utm_campaign=",
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14563,6 +16497,17 @@
       },
       "photo": "fa72acdee713-b7e9c5.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -14637,6 +16582,17 @@
       },
       "photo": "31661be44d67-b4e025.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000020",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鼓山区",
+            "zh": "鼓山區",
+            "en": "Gushan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14702,6 +16658,17 @@
       },
       "photo": "0a195ba9ee1c-cf2737.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14767,6 +16734,17 @@
       },
       "photo": "1b87d3fcb70f-101407.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14831,6 +16809,17 @@
       },
       "photo": "7c607e5704af-96d60d.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14895,6 +16884,17 @@
       },
       "photo": "8268d5984c56-c867a4.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -14969,6 +16969,17 @@
       },
       "photo": "aed970a1409f-11b948.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15042,6 +17053,17 @@
       },
       "photo": "bbb5cfe978d6-ce2f85.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15125,6 +17147,17 @@
       },
       "photo": "be0a23250dba-ca2ca0.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw10010010",
+          "region": "chiayi",
+          "name": {
+            "ja": "太保市",
+            "zh": "太保市",
+            "en": "Taibao"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15198,6 +17231,17 @@
       },
       "photo": "037b27546bbd-af8388.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15281,6 +17325,17 @@
       },
       "photo": "b1dafffff564-e8a48c.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000020",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鼓山区",
+            "zh": "鼓山區",
+            "en": "Gushan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15354,6 +17409,17 @@
       },
       "photo": "c3e778e723de-d7d903.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15427,6 +17493,17 @@
       },
       "photo": "7f7ec26060b2-4395e8.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw64000080",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "苓雅区",
+            "zh": "苓雅區",
+            "en": "Lingya"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15492,6 +17569,17 @@
       },
       "photo": "c988e236e537-cf36d6.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000080",
+          "region": "new-taipei",
+          "name": {
+            "ja": "鶯歌区",
+            "zh": "鶯歌區",
+            "en": "Yingge"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15565,6 +17653,17 @@
       },
       "photo": "f7e67e8069f7-3de007.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15638,6 +17737,17 @@
       },
       "photo": "5c8972ca10aa-f5b09d.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15711,6 +17821,17 @@
       },
       "photo": "7f5398f36c58-b90216.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw67000350",
+          "region": "tainan",
+          "name": {
+            "ja": "安南区",
+            "zh": "安南區",
+            "en": "Annan"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15784,6 +17905,17 @@
       },
       "photo": "2eecbb3360ef-331c51.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw",
       "official": false
     },
@@ -15849,6 +17981,17 @@
       },
       "photo": "e8faa69eaf02-3e6c14.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw65000010",
+          "region": "new-taipei",
+          "name": {
+            "ja": "板橋区",
+            "zh": "板橋區",
+            "en": "Banqiao"
+          }
+        }
+      ],
       "country": "tw"
     },
     {
@@ -15922,6 +18065,17 @@
       },
       "photo": "9db6b784003c-868593.webp",
       "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
       "country": "tw"
     }
   ]
