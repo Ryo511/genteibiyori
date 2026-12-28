@@ -211,6 +211,16 @@
       "mapQuery": "大井競馬場"
     },
     {
+      "id": "b-a08336f0ad17",
+      "name": "世田谷区",
+      "about": {
+        "ja": "区の新年イベント",
+        "zh": "區的新年活動",
+        "en": "Ward New Year event"
+      },
+      "mapQuery": "せたがやイーグレットホール"
+    },
+    {
       "id": "b-0b605f90328b",
       "name": "鋼の錬金術師×黄泉のツガイ",
       "about": {
@@ -321,6 +331,16 @@
       "mapQuery": "ハンズ博多店"
     },
     {
+      "id": "b-8625edf98728",
+      "name": "Ado",
+      "about": {
+        "ja": "歌手",
+        "zh": "歌手",
+        "en": "Singer"
+      },
+      "mapQuery": "有明アリーナ"
+    },
+    {
       "id": "b-c0f35a91d13a",
       "name": "ブルーノ・マーズ",
       "about": {
@@ -339,6 +359,26 @@
         "en": "Anime series"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-7877bfe3fae7",
+      "name": "代々木フォレスト・オブ・ライツ",
+      "about": {
+        "ja": "イルミネーション",
+        "zh": "燈飾活動",
+        "en": "Illumination event"
+      },
+      "mapQuery": "代々木公園"
+    },
+    {
+      "id": "b-e89bf2e56214",
+      "name": "小田急百貨店",
+      "about": {
+        "ja": "百貨店",
+        "zh": "百貨公司",
+        "en": "Department store"
+      },
+      "mapQuery": "小田急百貨店新宿店"
     },
     {
       "id": "b-06d23b94f34d",
@@ -411,6 +451,16 @@
       "mapQuery": "伊勢丹新宿店メンズ館"
     },
     {
+      "id": "b-ef474988d19e",
+      "name": "MEDICOM TOY",
+      "about": {
+        "ja": "フィギュアメーカー",
+        "zh": "公仔品牌",
+        "en": "Figure maker"
+      },
+      "mapQuery": "SHIBUYA TSUTAYA"
+    },
+    {
       "id": "b-73f606647a3b",
       "name": "Maison de 博多の森 / Pretty Fukuoka",
       "about": {
@@ -419,6 +469,16 @@
         "en": "Sweets brands"
       },
       "mapQuery": "マイング"
+    },
+    {
+      "id": "b-75d2af2cecfc",
+      "name": "世田谷のボロ市",
+      "about": {
+        "ja": "伝統の市",
+        "zh": "傳統市集",
+        "en": "Traditional market fair"
+      },
+      "mapQuery": "ボロ市通り"
     },
     {
       "id": "b-941f34afd429",
@@ -481,6 +541,16 @@
       "mapQuery": "LOOK UP CAFE TOKYO SKYTREE"
     },
     {
+      "id": "b-6f50e1992595",
+      "name": "ディオール",
+      "about": {
+        "ja": "ラグジュアリーブランド",
+        "zh": "精品品牌",
+        "en": "Luxury brand"
+      },
+      "mapQuery": "伊勢丹新宿店"
+    },
+    {
       "id": "b-b6ab90d366ac",
       "name": "FunFenFant",
       "about": {
@@ -521,6 +591,16 @@
       "mapQuery": "有楽町マルイ"
     },
     {
+      "id": "b-33c2bcf1af4c",
+      "name": "京王百貨店",
+      "about": {
+        "ja": "百貨店",
+        "zh": "百貨公司",
+        "en": "Department store"
+      },
+      "mapQuery": "京王百貨店新宿店"
+    },
+    {
       "id": "b-36ed70e65ca8",
       "name": "YOXO FESTIVAL",
       "about": {
@@ -531,6 +611,16 @@
       "mapQuery": null
     },
     {
+      "id": "b-fb2a664ab977",
+      "name": "Stray Kids",
+      "about": {
+        "ja": "K-POPボーイズグループ",
+        "zh": "K-POP男團",
+        "en": "K-pop boy group"
+      },
+      "mapQuery": "SHIBUYA109渋谷店"
+    },
+    {
       "id": "b-324414a0b834",
       "name": "KATSEYE",
       "about": {
@@ -539,6 +629,26 @@
         "en": "Global girl group"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-9a83c88e132c",
+      "name": "Tokyo 米粉マルシェ",
+      "about": {
+        "ja": "米粉のマルシェ",
+        "zh": "米粉市集",
+        "en": "Rice-flour market"
+      },
+      "mapQuery": "二子玉川ライズ ガレリア"
+    },
+    {
+      "id": "b-f460db02822e",
+      "name": "阿佐谷イルミネーション連合会",
+      "about": {
+        "ja": "商店街のイルミネーション",
+        "zh": "商店街燈飾",
+        "en": "Shopping-street illumination"
+      },
+      "mapQuery": "JR阿佐ケ谷駅南口噴水広場"
     },
     {
       "id": "b-a03d9233f729",
@@ -561,6 +671,46 @@
       "mapQuery": "マイング"
     },
     {
+      "id": "b-d939c4383429",
+      "name": "杉並区立郷土博物館",
+      "about": {
+        "ja": "郷土博物館",
+        "zh": "鄉土博物館",
+        "en": "Local history museum"
+      },
+      "mapQuery": "杉並区立郷土博物館"
+    },
+    {
+      "id": "b-8c46a1a589bf",
+      "name": "中野区立歴史民俗資料館",
+      "about": {
+        "ja": "資料館",
+        "zh": "資料館",
+        "en": "Local history museum"
+      },
+      "mapQuery": "中野区立歴史民俗資料館"
+    },
+    {
+      "id": "b-445d76cf4f4b",
+      "name": "杉並区",
+      "about": {
+        "ja": "区のまち歩きイベント",
+        "zh": "區的散步活動",
+        "en": "Ward walking event"
+      },
+      "mapQuery": "阿佐ケ谷駅南口駅前広場"
+    },
+    {
+      "id": "b-e95a940031eb",
+      "name": "下北沢演劇祭",
+      "about": {
+        "ja": "演劇祭",
+        "zh": "戲劇祭",
+        "en": "Theatre festival"
+      },
+      "mapQuery": "本多劇場"
+    },
+    {
       "id": "b-79e08d46f8cf",
       "name": "堂本印象美術館",
       "about": {
@@ -571,6 +721,16 @@
       "mapQuery": "京都府立堂本印象美術館"
     },
     {
+      "id": "b-a00777cbf329",
+      "name": "中野東図書館",
+      "about": {
+        "ja": "区立図書館",
+        "zh": "區立圖書館",
+        "en": "Ward library"
+      },
+      "mapQuery": "中野東図書館"
+    },
+    {
       "id": "b-d8cb65342e76",
       "name": "ヨコハマミライト",
       "about": {
@@ -579,6 +739,16 @@
         "en": "Illumination event"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-7a993c801756",
+      "name": "杉並アニメーションミュージアム",
+      "about": {
+        "ja": "アニメーションミュージアム",
+        "zh": "動畫博物館",
+        "en": "Animation museum"
+      },
+      "mapQuery": "杉並アニメーションミュージアム"
     },
     {
       "id": "b-d053591186ec",
@@ -691,96 +861,6 @@
       "mapQuery": null
     },
     {
-      "id": "b-8625edf98728",
-      "name": "Ado",
-      "about": {
-        "ja": "歌手",
-        "zh": "歌手",
-        "en": "Singer"
-      },
-      "mapQuery": "有明アリーナ"
-    },
-    {
-      "id": "b-e89bf2e56214",
-      "name": "小田急百貨店",
-      "about": {
-        "ja": "百貨店",
-        "zh": "百貨公司",
-        "en": "Department store"
-      },
-      "mapQuery": "小田急百貨店新宿店"
-    },
-    {
-      "id": "b-75d2af2cecfc",
-      "name": "世田谷のボロ市",
-      "about": {
-        "ja": "伝統の市",
-        "zh": "傳統市集",
-        "en": "Traditional market fair"
-      },
-      "mapQuery": "ボロ市通り"
-    },
-    {
-      "id": "b-fb2a664ab977",
-      "name": "Stray Kids",
-      "about": {
-        "ja": "K-POPボーイズグループ",
-        "zh": "K-POP男團",
-        "en": "K-pop boy group"
-      },
-      "mapQuery": "SHIBUYA109渋谷店"
-    },
-    {
-      "id": "b-9a83c88e132c",
-      "name": "Tokyo 米粉マルシェ",
-      "about": {
-        "ja": "米粉のマルシェ",
-        "zh": "米粉市集",
-        "en": "Rice-flour market"
-      },
-      "mapQuery": "二子玉川ライズ ガレリア"
-    },
-    {
-      "id": "b-f460db02822e",
-      "name": "阿佐谷イルミネーション連合会",
-      "about": {
-        "ja": "商店街のイルミネーション",
-        "zh": "商店街燈飾",
-        "en": "Shopping-street illumination"
-      },
-      "mapQuery": "JR阿佐ケ谷駅南口噴水広場"
-    },
-    {
-      "id": "b-8c46a1a589bf",
-      "name": "中野区立歴史民俗資料館",
-      "about": {
-        "ja": "資料館",
-        "zh": "資料館",
-        "en": "Local history museum"
-      },
-      "mapQuery": "中野区立歴史民俗資料館"
-    },
-    {
-      "id": "b-445d76cf4f4b",
-      "name": "杉並区",
-      "about": {
-        "ja": "区のまち歩きイベント",
-        "zh": "區的散步活動",
-        "en": "Ward walking event"
-      },
-      "mapQuery": "阿佐ケ谷駅南口駅前広場"
-    },
-    {
-      "id": "b-7a993c801756",
-      "name": "杉並アニメーションミュージアム",
-      "about": {
-        "ja": "アニメーションミュージアム",
-        "zh": "動畫博物館",
-        "en": "Animation museum"
-      },
-      "mapQuery": "杉並アニメーションミュージアム"
-    },
-    {
       "id": "b-f9b1cd1ec91a",
       "name": "Blend",
       "about": {
@@ -879,86 +959,6 @@
         "en": "Christmas market"
       },
       "mapQuery": null
-    },
-    {
-      "id": "b-33c2bcf1af4c",
-      "name": "京王百貨店",
-      "about": {
-        "ja": "百貨店",
-        "zh": "百貨公司",
-        "en": "Department store"
-      },
-      "mapQuery": "京王百貨店新宿店"
-    },
-    {
-      "id": "b-ef474988d19e",
-      "name": "MEDICOM TOY",
-      "about": {
-        "ja": "フィギュアメーカー",
-        "zh": "公仔品牌",
-        "en": "Figure maker"
-      },
-      "mapQuery": "SHIBUYA TSUTAYA"
-    },
-    {
-      "id": "b-6f50e1992595",
-      "name": "ディオール",
-      "about": {
-        "ja": "ラグジュアリーブランド",
-        "zh": "精品品牌",
-        "en": "Luxury brand"
-      },
-      "mapQuery": "伊勢丹新宿店"
-    },
-    {
-      "id": "b-7877bfe3fae7",
-      "name": "代々木フォレスト・オブ・ライツ",
-      "about": {
-        "ja": "イルミネーション",
-        "zh": "燈飾活動",
-        "en": "Illumination event"
-      },
-      "mapQuery": "代々木公園"
-    },
-    {
-      "id": "b-a00777cbf329",
-      "name": "中野東図書館",
-      "about": {
-        "ja": "区立図書館",
-        "zh": "區立圖書館",
-        "en": "Ward library"
-      },
-      "mapQuery": "中野東図書館"
-    },
-    {
-      "id": "b-d939c4383429",
-      "name": "杉並区立郷土博物館",
-      "about": {
-        "ja": "郷土博物館",
-        "zh": "鄉土博物館",
-        "en": "Local history museum"
-      },
-      "mapQuery": "杉並区立郷土博物館"
-    },
-    {
-      "id": "b-a08336f0ad17",
-      "name": "世田谷区",
-      "about": {
-        "ja": "区の新年イベント",
-        "zh": "區的新年活動",
-        "en": "Ward New Year event"
-      },
-      "mapQuery": "せたがやイーグレットホール"
-    },
-    {
-      "id": "b-e95a940031eb",
-      "name": "下北沢演劇祭",
-      "about": {
-        "ja": "演劇祭",
-        "zh": "戲劇祭",
-        "en": "Theatre festival"
-      },
-      "mapQuery": "本多劇場"
     }
   ],
   "items": [
@@ -3345,6 +3345,69 @@
       "booking": null
     },
     {
+      "id": "20bfeddb95d3",
+      "brandID": "b-a08336f0ad17",
+      "category": "popup",
+      "kind": "festival",
+      "art": "kagamimochi",
+      "name": {
+        "ja": "世田谷区制95周年 新年のつどい・新年子どもまつり",
+        "zh": "世田谷區制95週年 新年聚會・新年兒童祭",
+        "en": "Setagaya 95th Anniversary New Year Gathering & Children's Festival"
+      },
+      "summary": {
+        "ja": "区役所一帯で7年ぶりに同時開催される新年イベント。式典や音楽コンサート、もちつき、雪遊び、模擬店などが並びます。",
+        "zh": "在區役所一帶睽違7年同時舉辦的新年活動，有典禮、音樂會、搗麻糬、雪遊び與模擬店等。",
+        "en": "A New Year event held around the ward office for the first time in seven years, with a ceremony, concert, mochi pounding, snow play and stalls."
+      },
+      "price": null,
+      "startsOn": "2027-01-10",
+      "endsOn": "2027-01-10",
+      "area": {
+        "ja": "東京・世田谷",
+        "zh": "東京・世田谷區",
+        "en": "Tokyo, Setagaya Ward"
+      },
+      "places": {
+        "ja": "せたがやイーグレットホール（世田谷区民会館）ほか区役所周辺",
+        "zh": "せたがやイーグレットホール（世田谷區民會館）等區役所周邊",
+        "en": "Setagaya Egret Hall (Ward Citizens' Hall) and around the ward office"
+      },
+      "sourceURL": "https://www.city.setagaya.lg.jp/02006/36337.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "新年のつどいは10:00〜13:00、新年子どもまつりは10:00〜15:00です。",
+            "zh": "新年聚會10:00〜13:00、新年兒童祭10:00〜15:00。",
+            "en": "The gathering runs 10:00-13:00 and the children's festival 10:00-15:00."
+          },
+          {
+            "ja": "駐車場はないので公共交通機関がおすすめです。",
+            "zh": "沒有停車場，建議搭大眾運輸。",
+            "en": "No parking; public transport is recommended."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜15:00",
+          "zh": "10:00〜15:00",
+          "en": "10:00-15:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "20bfeddb95d3-4c6841.webp",
+      "booking": null
+    },
+    {
       "id": "60cbcad1c735",
       "brandID": "b-0b605f90328b",
       "category": "popup",
@@ -4196,6 +4259,78 @@
       "booking": null
     },
     {
+      "id": "88d33d62237e",
+      "brandID": "b-8625edf98728",
+      "category": "popup",
+      "kind": "stage",
+      "art": "mic",
+      "name": {
+        "ja": "Adoの歌ってみたツアー2027 東京公演",
+        "zh": "Ado翻唱巡演2027 東京公演",
+        "en": "Ado Utattemita Tour 2027, Tokyo"
+      },
+      "summary": {
+        "ja": "Adoの翻唱ツアーが有明アリーナで2日間。東京公演のチケットは公式で完売と案内されています。",
+        "zh": "Ado翻唱巡演在有明Arena舉行2天，官方公告東京場門票已完售。",
+        "en": "Ado's cover-song tour plays Ariake Arena for two days; Tokyo tickets are announced as sold out."
+      },
+      "price": 10000,
+      "startsOn": "2027-01-10",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・有明",
+        "zh": "東京・有明",
+        "en": "Tokyo, Ariake"
+      },
+      "places": {
+        "ja": "有明アリーナ",
+        "zh": "有明Arena",
+        "en": "Ariake Arena"
+      },
+      "sourceURL": "https://cloud9pro.co.jp/news/p/17477/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1月10日は17:00、11日は16:00開演です。",
+            "zh": "1月10日17:00、11日16:00開演。",
+            "en": "Shows start 17:00 on Jan 10 and 16:00 on Jan 11."
+          },
+          {
+            "ja": "入場は顔写真登録が必要な電子チケット制です。",
+            "zh": "入場採需要登錄臉部照片的電子票制。",
+            "en": "Entry uses e-tickets with face-photo registration."
+          },
+          {
+            "ja": "その後、大阪と愛知公演が続きます。",
+            "zh": "之後還有大阪與愛知場次。",
+            "en": "Osaka and Aichi dates follow."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "1月10日17:00開演、11日16:00開演",
+          "zh": "1月10日17:00開演、11日16:00開演",
+          "en": "Jan 10 from 17:00; Jan 11 from 16:00"
+        },
+        "fee": {
+          "ja": "A席10,000円、S席15,000円、VIP席20,000円（税込）",
+          "zh": "A席10,000日圓、S席15,000日圓、VIP席20,000日圓（含稅）",
+          "en": "A seats 10,000 yen; S seats 15,000 yen; VIP 20,000 yen (tax incl.)"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
       "id": "8a15d286e836",
       "brandID": "b-c0f35a91d13a",
       "category": "popup",
@@ -4344,6 +4479,137 @@
         "lottery": null
       },
       "photo": "8e724ede55e6-f670ca.webp",
+      "booking": null
+    },
+    {
+      "id": "c8e1bc56e69d",
+      "brandID": "b-7877bfe3fae7",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "代々木フォレスト・オブ・ライツ～光の森～",
+        "zh": "代代木光之森",
+        "en": "Yoyogi Forest of Lights"
+      },
+      "summary": {
+        "ja": "代々木公園の夜の小道に光と音の17ゾーンが並ぶ、有料のイルミネーションです。約1.8kmのコースを歩きます。",
+        "zh": "代代木公園夜間小徑上排列17個光與聲音區域的付費燈飾活動，步行約1.8公里。",
+        "en": "A ticketed illumination with 17 light-and-sound zones along a roughly 1.8 km night path in Yoyogi Park."
+      },
+      "price": 3200,
+      "startsOn": "2026-11-13",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷",
+        "en": "Tokyo, Shibuya"
+      },
+      "places": {
+        "ja": "代々木公園（サイクリングコースエリア）",
+        "zh": "代代木公園（自行車道區域）",
+        "en": "Yoyogi Park (cycling course area)"
+      },
+      "sourceURL": "https://www.yoyogiforestoflights.tokyo/en/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "チケットは指定日用で、事前に購入が必要です。",
+            "zh": "門票為指定日期使用，需事前購買。",
+            "en": "Tickets are date-specific and must be bought in advance."
+          },
+          {
+            "ja": "大人料金は平日3,200円、週末・祝日3,800円です。",
+            "zh": "大人票價平日3,200日圓、週末假日3,800日圓。",
+            "en": "Adults pay 3,200 yen on weekdays and 3,800 yen on weekends/holidays."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "17:30〜最終入場21:00",
+          "zh": "17:30〜最後入場21:00",
+          "en": "17:30, last entry 21:00"
+        },
+        "fee": {
+          "ja": "大人 平日3,200円、週末・祝日3,800円",
+          "zh": "大人 平日3,200日圓、週末假日3,800日圓",
+          "en": "Adults 3,200 yen weekdays, 3,800 yen weekends/holidays"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "c8e1bc56e69d-47668c.webp",
+      "booking": null
+    },
+    {
+      "id": "cb49a5d926ec",
+      "brandID": "b-e89bf2e56214",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cookie",
+      "name": {
+        "ja": "小田急スイーツジャーニー クッキーワンダーランド",
+        "zh": "小田急甜點之旅 Cookie Wonderland",
+        "en": "Odakyu Sweets Journey: Cookie Wonderland"
+      },
+      "summary": {
+        "ja": "新宿店7階に80ブランド以上のクッキーが集まる6日間の催事です。新年の干支・羊を描いた限定缶もあります。",
+        "zh": "新宿店7樓集結80個以上餅乾品牌的6天催事，也有描繪新年生肖羊的限定餅乾罐。",
+        "en": "A six-day cookie fair on the Shinjuku store's 7F with over 80 brands, including New Year sheep tins."
+      },
+      "price": null,
+      "startsOn": "2027-01-06",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿",
+        "en": "Tokyo, Shinjuku"
+      },
+      "places": {
+        "ja": "小田急百貨店新宿店 7階イベントスペース",
+        "zh": "小田急百貨店新宿店 7樓活動空間",
+        "en": "Odakyu Department Store Shinjuku 7F event space"
+      },
+      "sourceURL": "https://www.odakyu-dept.co.jp/shinjuku/event/cookies.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2027年は会場を拡張しての開催です。",
+            "zh": "2027年擴大會場舉辦。",
+            "en": "The venue is expanded for 2027."
+          },
+          {
+            "ja": "一部ブランドは1月9日からの出店など、期間が分かれています。",
+            "zh": "部分品牌1月9日才登場，出店期間各有不同。",
+            "en": "Some brands only appear from Jan 9, so dates vary by brand."
+          },
+          {
+            "ja": "数量限定の缶が多いので、目当てのものは早めが安心です。",
+            "zh": "許多餅乾罐數量限定，想買的建議早點去。",
+            "en": "Many tins are limited in quantity, so go early for favourites."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
       "booking": null
     },
     {
@@ -4890,6 +5156,64 @@
       "booking": null
     },
     {
+      "id": "654bc2dc617d",
+      "brandID": "b-ef474988d19e",
+      "category": "collab",
+      "kind": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "BE@RBRICK TV",
+        "zh": "BE@RBRICK TV",
+        "en": "BE@RBRICK TV"
+      },
+      "summary": {
+        "ja": "渋谷のSHIBUYA TSUTAYA 1階で年末年始に開く、BE@RBRICKの期間限定ストアです。",
+        "zh": "年末年始在澀谷SHIBUYA TSUTAYA 1樓開設的BE@RBRICK期間限定店。",
+        "en": "A BE@RBRICK limited-time store over the New Year holidays on SHIBUYA TSUTAYA 1F."
+      },
+      "price": null,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-01-13",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷",
+        "en": "Tokyo, Shibuya"
+      },
+      "places": {
+        "ja": "SHIBUYA TSUTAYA 1F SHIBUYA IP SQUARE A",
+        "zh": "SHIBUYA TSUTAYA 1樓 SHIBUYA IP SQUARE A",
+        "en": "SHIBUYA TSUTAYA 1F SHIBUYA IP SQUARE A"
+      },
+      "sourceURL": "https://store.medicomtoy.co.jp/pages/store/bearbrick-tv",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会期中無休で、12月31日と1月1日は営業時間が短くなります。",
+            "zh": "會期中無休，12月31日與1月1日營業時間較短。",
+            "en": "Open every day; shorter hours on Dec 31 and Jan 1."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜21:00（12/31は19:00まで、1/1は11:00〜19:00）",
+          "zh": "10:00〜21:00（12/31到19:00、1/1 11:00〜19:00）",
+          "en": "10:00-21:00 (Dec 31 to 19:00; Jan 1 11:00-19:00)"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "654bc2dc617d-46e684.webp",
+      "booking": null
+    },
+    {
       "id": "a44646fbc9d5",
       "brandID": "b-73f606647a3b",
       "category": "popup",
@@ -4970,6 +5294,74 @@
         "lottery": null
       },
       "photo": "a44646fbc9d5-e58771.webp",
+      "booking": null
+    },
+    {
+      "id": "0bff5ff83404",
+      "brandID": "b-75d2af2cecfc",
+      "category": "popup",
+      "kind": "festival",
+      "art": "goods",
+      "name": {
+        "ja": "世田谷のボロ市（1月）",
+        "zh": "世田谷跳蚤市（1月）",
+        "en": "Setagaya Boroichi Market (January)"
+      },
+      "summary": {
+        "ja": "代官屋敷を中心にしたボロ市通りに数多くの露店が並ぶ、世田谷の冬の名物市です。同時開催のふるさと物産展もあります。",
+        "zh": "以代官屋敷為中心的ボロ市通りに眾多攤位林立，是世田谷冬季代表市集，同期還有故鄉物產展。",
+        "en": "Rows of stalls line Boroichi-dori around the Daikan residence at Setagaya's famous winter market, with a regional products fair alongside."
+      },
+      "price": null,
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-16",
+      "area": {
+        "ja": "東京・世田谷",
+        "zh": "東京・世田谷區",
+        "en": "Tokyo, Setagaya Ward"
+      },
+      "places": {
+        "ja": "ボロ市通りとその周辺（世田谷1丁目）",
+        "zh": "ボロ市通り及其周邊（世田谷1丁目）",
+        "en": "Boroichi-dori and surroundings (Setagaya 1-chome)"
+      },
+      "sourceURL": "https://www.city.setagaya.lg.jp/02072/10108.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1日に約20万人の人出で賑わいます。",
+            "zh": "一天約有20萬人到訪，十分熱鬧。",
+            "en": "About 200,000 people visit in a day."
+          },
+          {
+            "ja": "周辺道路は7:00〜22:00交通規制で、駐車場はありません。",
+            "zh": "周邊道路7:00〜22:00交通管制，沒有停車場。",
+            "en": "Nearby roads close 07:00-22:00 and there is no parking."
+          },
+          {
+            "ja": "最寄りは世田谷線・世田谷駅または上町駅から徒歩3分です。",
+            "zh": "最近車站是世田谷線世田谷站或上町站，步行3分鐘。",
+            "en": "Setagaya or Kamimachi station on the Setagaya Line is a 3-minute walk."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00〜20:00",
+          "zh": "9:00〜20:00",
+          "en": "09:00-20:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
       "booking": null
     },
     {
@@ -5540,6 +5932,60 @@
       "booking": null
     },
     {
+      "id": "fc01b0f2f5a5",
+      "brandID": "b-6f50e1992595",
+      "category": "fashion",
+      "kind": "popup",
+      "art": "handbag",
+      "name": {
+        "ja": "ディオール 2027年クルーズ コレクション ポップアップ",
+        "zh": "Dior 2027 Cruise系列快閃店",
+        "en": "Dior 2027 Cruise Collection Pop-up"
+      },
+      "summary": {
+        "ja": "伊勢丹新宿店 本館1階ザ・ステージで開く、ディオールの2027年クルーズ コレクションのポップアップです。",
+        "zh": "在伊勢丹新宿店本館1樓The Stage開設的Dior 2027 Cruise系列快閃店。",
+        "en": "A pop-up for Dior's 2027 Cruise collection at Isetan Shinjuku Main Building 1F The Stage."
+      },
+      "price": null,
+      "startsOn": "2027-01-10",
+      "endsOn": "2027-01-19",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿",
+        "en": "Tokyo, Shinjuku"
+      },
+      "places": {
+        "ja": "伊勢丹新宿店 本館1階 ザ・ステージ",
+        "zh": "伊勢丹新宿店 本館1樓 The Stage",
+        "en": "Isetan Shinjuku Main Building 1F The Stage"
+      },
+      "sourceURL": "https://www.isetan.mistore.jp/shinjuku/shops/luxury/luxury/shopnews_list/shopnews0116.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "先行販売アイテムや新作が紹介されます。",
+            "zh": "會介紹先行販售商品與新作。",
+            "en": "Early-release items and new pieces are featured."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "fc01b0f2f5a5-66b6be.webp",
+      "booking": null
+    },
+    {
       "id": "81f53824b55b",
       "brandID": "b-b6ab90d366ac",
       "category": "popup",
@@ -5886,6 +6332,64 @@
       "booking": null
     },
     {
+      "id": "33b7dea5d7dc",
+      "brandID": "b-33c2bcf1af4c",
+      "category": "food",
+      "kind": "gourmet",
+      "art": "bento",
+      "name": {
+        "ja": "第62回 元祖有名駅弁と全国うまいもの大会",
+        "zh": "第62回 元祖有名駅弁與全國美味大會",
+        "en": "62nd Famous Ekiben & Regional Foods Fair"
+      },
+      "summary": {
+        "ja": "新宿店7階に全国の有名駅弁とご当地グルメが集まる、新春恒例の催事です。",
+        "zh": "新宿店7樓集結全國有名車站便當與地方美食，是新春例行催事。",
+        "en": "A New Year fair on the Shinjuku store's 7F gathering famous station bentos and regional foods from across Japan."
+      },
+      "price": null,
+      "startsOn": "2027-01-06",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿",
+        "en": "Tokyo, Shinjuku"
+      },
+      "places": {
+        "ja": "京王百貨店 新宿店 7階 大催場",
+        "zh": "京王百貨店新宿店 7樓大催場",
+        "en": "Keio Department Store Shinjuku 7F event hall"
+      },
+      "sourceURL": "https://www.keionet.com/info/shinjuku/ekiben2027/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1月17日と最終日1月24日は17:00閉場です。",
+            "zh": "1月17日與最後一天1月24日17:00閉場。",
+            "en": "Closes 17:00 on Jan 17 and on the final day, Jan 24."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜20:00",
+          "zh": "10:00〜20:00",
+          "en": "10:00-20:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "33b7dea5d7dc-b6cf2f.webp",
+      "booking": null
+    },
+    {
       "id": "64c8883c96de",
       "brandID": "b-36ed70e65ca8",
       "category": "popup",
@@ -5966,6 +6470,70 @@
         "lottery": null
       },
       "photo": "64c8883c96de-dc5895.webp",
+      "booking": null
+    },
+    {
+      "id": "fdc3572b435f",
+      "brandID": "b-fb2a664ab977",
+      "category": "collab",
+      "kind": "popup",
+      "art": "goods",
+      "name": {
+        "ja": "Stray Kids WINTER POPUP STORE 2027 東京会場",
+        "zh": "Stray Kids WINTER POPUP STORE 2027 東京會場",
+        "en": "Stray Kids WINTER POPUP STORE 2027, Tokyo"
+      },
+      "summary": {
+        "ja": "SHIBUYA109との冬コラボで開く期間限定ストア。東京会場は渋谷店8階で、商品エリアは事前予約制です。",
+        "zh": "與SHIBUYA109冬季聯名的期間限定店，東京會場在澀谷店8樓，商品區採事前預約制。",
+        "en": "A limited-time store for the SHIBUYA109 winter collaboration; the Tokyo venue is on Shibuya 8F and the goods area needs a reservation."
+      },
+      "price": null,
+      "startsOn": "2027-01-02",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷",
+        "en": "Tokyo, Shibuya"
+      },
+      "places": {
+        "ja": "SHIBUYA109渋谷店 8階 DISP!!!",
+        "zh": "SHIBUYA109澀谷店 8樓 DISP!!!",
+        "en": "SHIBUYA109 Shibuya 8F DISP!!!"
+      },
+      "sourceURL": "https://shibuya109.jp/topics/disp-stray-kids-winter2027/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "OFFICIAL GOODSエリアは全日程事前予約制で、一般先着予約は12月29日13:00からです。",
+            "zh": "OFFICIAL GOODS商品區全期間事前預約制，一般先到先得預約12月29日13:00開始。",
+            "en": "The OFFICIAL GOODS area is reservation-only throughout; general first-come booking opens Dec 29 at 13:00."
+          },
+          {
+            "ja": "同じ8階ではコラボカフェも1月24日まで開きます。",
+            "zh": "同在8樓的聯名咖啡也開到1月24日。",
+            "en": "A collaboration cafe also runs on 8F until Jan 24."
+          },
+          {
+            "ja": "大阪・愛知・福岡会場もあり、期間は会場ごとに異なります。",
+            "zh": "大阪、愛知、福岡也有會場，期間各不相同。",
+            "en": "Osaka, Aichi and Fukuoka venues run on different dates."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": null,
       "booking": null
     },
     {
@@ -6095,6 +6663,140 @@
         "lottery": null
       },
       "photo": "463471bc3d79-4f0bb0.webp",
+      "booking": null
+    },
+    {
+      "id": "3ec71254a190",
+      "brandID": "b-9a83c88e132c",
+      "category": "food",
+      "kind": "gourmet",
+      "art": "croissant",
+      "name": {
+        "ja": "Tokyo 米粉マルシェ",
+        "zh": "Tokyo 米粉市集",
+        "en": "Tokyo Rice Flour Marche"
+      },
+      "summary": {
+        "ja": "国産米粉のパンやスイーツが買えるマルシェとキッチンカー、ステージイベントが集まる2日間です。",
+        "zh": "可買到國產米粉麵包與甜點的市集，加上餐車與舞台活動的2天活動。",
+        "en": "Two days of rice-flour bread and sweets stalls, kitchen cars and stage events."
+      },
+      "price": null,
+      "startsOn": "2027-01-30",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "東京・世田谷",
+        "zh": "東京・世田谷區",
+        "en": "Tokyo, Setagaya Ward"
+      },
+      "places": {
+        "ja": "二子玉川ライズ ガレリア",
+        "zh": "二子玉川RISE Galleria",
+        "en": "Futako-Tamagawa Rise Galleria"
+      },
+      "sourceURL": "https://tokyojapan.metro.tokyo.lg.jp/topics/topics-5110/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "入場は無料で、雨天でも開催されます。",
+            "zh": "免費入場，雨天照常舉行。",
+            "en": "Free entry and held rain or shine."
+          },
+          {
+            "ja": "米粉料理のキッチンカーも出店します。",
+            "zh": "也有米粉料理餐車出店。",
+            "en": "Kitchen cars serve rice-flour dishes too."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜17:00",
+          "zh": "10:00〜17:00",
+          "en": "10:00-17:00"
+        },
+        "fee": {
+          "ja": "入場無料",
+          "zh": "免費入場",
+          "en": "Free entry"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "569d5eeeee9c",
+      "brandID": "b-f460db02822e",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "阿佐谷イルミネーション",
+        "zh": "阿佐谷燈飾",
+        "en": "Asagaya Illumination"
+      },
+      "summary": {
+        "ja": "阿佐ケ谷駅南口の噴水広場と周辺商店街が日没後から光に包まれます。噴水広場は深夜1時まで点灯します。",
+        "zh": "阿佐谷站南口噴水廣場與周邊商店街日落後點燈，噴水廣場亮到凌晨1點。",
+        "en": "The station south-exit fountain plaza and nearby shopping streets light up after sunset, the plaza until 1 a.m."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "東京・杉並",
+        "zh": "東京・杉並區",
+        "en": "Tokyo, Suginami Ward"
+      },
+      "places": {
+        "ja": "JR阿佐ケ谷駅南口噴水広場ほか阿佐谷の商店街",
+        "zh": "JR阿佐谷站南口噴水廣場等阿佐谷商店街",
+        "en": "JR Asagaya Station south-exit fountain plaza and Asagaya shopping streets"
+      },
+      "sourceURL": "https://www.city.suginami.tokyo.jp/s033/event/29004.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "川端新興会やすずらん商店街など、複数の商店街が一緒に点灯しています。",
+            "zh": "川端新興會、鈴蘭商店街等多條商店街一起點燈。",
+            "en": "Several shopping streets join in, including Kawabata and Suzuran arcades."
+          },
+          {
+            "ja": "観覧は無料です。",
+            "zh": "觀賞免費。",
+            "en": "Viewing is free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "日没後から点灯（噴水広場は17:00〜翌1:00）",
+          "zh": "日落後點燈（噴水廣場17:00〜翌日1:00）",
+          "en": "From sunset (fountain plaza 17:00-01:00)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
       "booking": null
     },
     {
@@ -6315,6 +7017,254 @@
       "booking": null
     },
     {
+      "id": "047c424f7e22",
+      "brandID": "b-d939c4383429",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "収蔵資料展「渡邉錠太郎と杉並」",
+        "zh": "館藏資料展「渡邉錠太郎與杉並」",
+        "en": "Collection Exhibition: Jotaro Watanabe and Suginami"
+      },
+      "summary": {
+        "ja": "荻窪に住んだ陸軍大将・渡邉錠太郎と、その邸宅設計に関わった柳井平八を、区指定文化財の収蔵資料で紹介します。",
+        "zh": "透過區指定文化財館藏，介紹住在荻窪的陸軍大將渡邉錠太郎與參與其宅邸設計的柳井平八。",
+        "en": "Ward-designated cultural-property materials introduce General Jotaro Watanabe of Ogikubo and Heihachi Yanai, who helped design his house."
+      },
+      "price": 100,
+      "startsOn": "2026-12-12",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "東京・杉並",
+        "zh": "東京・杉並區",
+        "en": "Tokyo, Suginami Ward"
+      },
+      "places": {
+        "ja": "杉並区立郷土博物館 特別展示室",
+        "zh": "杉並區立鄉土博物館 特別展示室",
+        "en": "Suginami Ward Local History Museum, special exhibition room"
+      },
+      "sourceURL": "https://www.city.suginami.tokyo.jp/s113/event/28906.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "観覧料は100円で、中学生以下などは無料です。",
+            "zh": "觀覽費100日圓，中學生以下等免費。",
+            "en": "Admission is 100 yen, free for junior-high students and under, among others."
+          },
+          {
+            "ja": "毎週月曜日と毎月第3木曜日は休館です。",
+            "zh": "每週一與每月第3個週四休館。",
+            "en": "Closed Mondays and the third Thursday each month."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00〜17:00",
+          "zh": "9:00〜17:00",
+          "en": "09:00-17:00"
+        },
+        "fee": {
+          "ja": "観覧料100円",
+          "zh": "觀覽費100日圓",
+          "en": "Admission 100 yen"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "047c424f7e22-ace041.webp",
+      "booking": null
+    },
+    {
+      "id": "721b5e3fd80f",
+      "brandID": "b-8c46a1a589bf",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "館蔵品展「暮らしの中に藁（わら）」",
+        "zh": "館藏展「生活中的稻草」",
+        "en": "Collection Exhibition: Straw in Everyday Life"
+      },
+      "summary": {
+        "ja": "かつて田畑が広がった中野で、藁が肥料から草履や布団までどう使われたかを館蔵品でたどる展示です。",
+        "zh": "透過館藏回顧昔日田野遍布的中野，稻草如何用於肥料、草鞋甚至被褥等生活用品。",
+        "en": "Collection pieces trace how straw was used in old farming Nakano, from fertilizer to sandals and bedding."
+      },
+      "price": null,
+      "startsOn": "2026-12-22",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "東京・中野",
+        "zh": "東京・中野區",
+        "en": "Tokyo, Nakano Ward"
+      },
+      "places": {
+        "ja": "中野区立歴史民俗資料館",
+        "zh": "中野區立歷史民俗資料館",
+        "en": "Nakano Ward Museum of History and Folklore"
+      },
+      "sourceURL": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/rekishiminzoku/kikakutenji/rekimin_kanzou1222-0214.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "お櫃入れや釡敷、草履など、手作りの藁製品が残されています。",
+            "zh": "留有飯桶套、鍋墊、草鞋等手工稻草製品。",
+            "en": "Handmade straw goods survive, from rice-tub covers to pot mats and sandals."
+          },
+          {
+            "ja": "1月31日には藁で鳥の飾りを作るワークショップもあります（事前申込み制）。",
+            "zh": "1月31日還有用稻草做鳥飾品的工作坊（需事前報名）。",
+            "en": "A straw bird-ornament workshop runs Jan 31 by advance application."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "df427a6aa390",
+      "brandID": "b-445d76cf4f4b",
+      "category": "collab",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "ひらやすみデジタルスタンプラリー",
+        "zh": "平屋慢生活數位集章活動",
+        "en": "Hirayasumi Digital Stamp Rally"
+      },
+      "summary": {
+        "ja": "漫画「ひらやすみ」の舞台・杉並区のゆかりスポット約60か所を巡る1か月限定のスタンプラリーです。",
+        "zh": "巡訪漫畫「平屋慢生活」舞台杉並區約60處相關景點的1個月限定集章活動。",
+        "en": "A one-month stamp rally around about 60 Suginami spots linked to the manga Hirayasumi."
+      },
+      "price": null,
+      "startsOn": "2027-01-31",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "東京・杉並",
+        "zh": "東京・杉並區",
+        "en": "Tokyo, Suginami Ward"
+      },
+      "places": {
+        "ja": "阿佐ケ谷駅南口駅前広場ほか杉並区内約60か所",
+        "zh": "阿佐谷站南口站前廣場等杉並區內約60處",
+        "en": "Asagaya Station south-exit plaza and about 60 spots across Suginami Ward"
+      },
+      "sourceURL": "https://www.orangepage.net/event/cotolab/339368",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "参加は無料で、アプリのダウンロードも個人情報の登録も不要です。",
+            "zh": "免費參加，不需下載app也不需登錄個人資料。",
+            "en": "Free to join, with no app download or personal-data registration."
+          },
+          {
+            "ja": "20ポイント集めてアンケートに答えると、先着1,500名にオリジナルステッカーがもらえます。",
+            "zh": "集滿20點並填問卷，前1,500名可獲得原創貼紙。",
+            "en": "Collect 20 points and answer a survey for an original sticker, first 1,500 people."
+          },
+          {
+            "ja": "1月31日〜2月7日は紙MAPと手押しスタンプも登場します。",
+            "zh": "1月31日〜2月7日還有紙本地圖與手蓋印章。",
+            "en": "A paper map and hand stamps also appear Jan 31-Feb 7."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "参加無料",
+          "zh": "免費參加",
+          "en": "Free to join"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "e42b2478c9b4",
+      "brandID": "b-e95a940031eb",
+      "category": "popup",
+      "kind": "stage",
+      "art": "ticket",
+      "name": {
+        "ja": "第37回下北沢演劇祭",
+        "zh": "第37屆下北澤戲劇祭",
+        "en": "37th Shimokitazawa Theatre Festival"
+      },
+      "summary": {
+        "ja": "下北沢の複数の小劇場で1か月にわたり開かれる演劇祭。プロからアマチュア、公募プログラムまで幅広い舞台が並びます。",
+        "zh": "在下北澤多個小劇場舉行一個月的戲劇祭，從專業、業餘到公開招募節目都有。",
+        "en": "A month-long theatre festival across Shimokitazawa's small theatres, from professional and amateur troupes to open-call programmes."
+      },
+      "price": null,
+      "startsOn": "2027-02-01",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "東京・世田谷",
+        "zh": "東京・世田谷區",
+        "en": "Tokyo, Setagaya Ward"
+      },
+      "places": {
+        "ja": "本多劇場、ザ・スズナリほか下北沢の劇場",
+        "zh": "本多劇場、ザ・スズナリ等下北澤劇場",
+        "en": "Honda Theatre, The Suzunari and other Shimokitazawa theatres"
+      },
+      "sourceURL": "https://www.city.setagaya.lg.jp/kitazawachiiki/20615.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "公演ごとにチケットが必要で、申込み方法は演劇祭ホームページで案内されます。",
+            "zh": "各公演需購票，報名方式在戲劇祭官網公告。",
+            "en": "Each performance needs a ticket; booking details are on the festival site."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "e42b2478c9b4-540423.webp",
+      "booking": null
+    },
+    {
       "id": "a2b0f616f35d",
       "brandID": "b-79e08d46f8cf",
       "category": "popup",
@@ -6461,6 +7411,60 @@
       "booking": null
     },
     {
+      "id": "6c508f5eb5a4",
+      "brandID": "b-a00777cbf329",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "企画展示「奥原しんこ・コラージュワークス展」",
+        "zh": "企劃展「奥原しんこ・拼貼作品展」",
+        "en": "Shinko Okuhara Collage Works Exhibition"
+      },
+      "summary": {
+        "ja": "イラストレーター奥原しんこさんのコラージュ作品を、冬から春の風景を感じられる形で展示します。",
+        "zh": "展出插畫家奥原しんこ的拼貼作品，可感受冬到春的風景。",
+        "en": "Collage works by illustrator Shinko Okuhara, evoking scenes from winter into spring."
+      },
+      "price": null,
+      "startsOn": "2026-12-26",
+      "endsOn": "2027-03-25",
+      "area": {
+        "ja": "東京・中野",
+        "zh": "東京・中野區",
+        "en": "Tokyo, Nakano Ward"
+      },
+      "places": {
+        "ja": "中野東図書館 8階 特別展示室",
+        "zh": "中野東圖書館 8樓特別展示室",
+        "en": "Nakano Higashi Library 8F special exhibition room"
+      },
+      "sourceURL": "https://library.city.tokyo-nakano.lg.jp/kids/event/?id=774",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "対象はどなたでもで、休館日を除いて見られます。",
+            "zh": "任何人皆可參觀，休館日除外。",
+            "en": "Open to everyone, except on library closing days."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "6c508f5eb5a4-7ffd48.webp",
+      "booking": null
+    },
+    {
       "id": "8fb061b13945",
       "brandID": "b-d8cb65342e76",
       "category": "popup",
@@ -6531,6 +7535,73 @@
         "lottery": null
       },
       "photo": "8fb061b13945-2391c3.webp",
+      "booking": null
+    },
+    {
+      "id": "f5b8bdbed327",
+      "brandID": "b-7a993c801756",
+      "category": "collab",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "TVアニメ「負けヒロインが多すぎる！」展",
+        "zh": "TV動畫「敗北女角太多了！」展",
+        "en": "Too Many Losing Heroines! Exhibition"
+      },
+      "summary": {
+        "ja": "杉並区のA-1 Pictures制作アニメの企画展。フォトスポットや文芸部の再現コーナーがあります。",
+        "zh": "杉並區A-1 Pictures製作動畫的企劃展，有拍照景點與文藝部重現角落。",
+        "en": "An exhibition for the A-1 Pictures anime made in Suginami, with photo spots and a recreated literature-club corner."
+      },
+      "price": null,
+      "startsOn": "2026-12-05",
+      "endsOn": "2027-04-04",
+      "area": {
+        "ja": "東京・杉並",
+        "zh": "東京・杉並區",
+        "en": "Tokyo, Suginami Ward"
+      },
+      "places": {
+        "ja": "東京工芸大学 杉並アニメーションミュージアム（杉並会館3・4階）",
+        "zh": "東京工藝大學 杉並動畫博物館（杉並會館3・4樓）",
+        "en": "Tokyo Polytechnic University Suginami Animation Museum (Suginami Kaikan 3-4F)"
+      },
+      "sourceURL": "https://www.city.suginami.tokyo.jp/s033/event/29596.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "入館は無料で、当日直接会場へ行けます。",
+            "zh": "免費入館，當天直接前往會場即可。",
+            "en": "Admission is free and no booking is needed."
+          },
+          {
+            "ja": "月曜日は休館です（祝日の場合は開館し翌平日休館）。",
+            "zh": "週一休館（遇假日則開館、隔天平日休館）。",
+            "en": "Closed Mondays, or the next weekday when Monday is a holiday."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜18:00（入館は17:30まで）",
+          "zh": "10:00〜18:00（最後入館17:30）",
+          "en": "10:00-18:00 (last entry 17:30)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
       "booking": null
     },
     {
@@ -7936,602 +9007,6 @@
       "booking": null
     },
     {
-      "id": "88d33d62237e",
-      "brandID": "b-8625edf98728",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "Adoの歌ってみたツアー2027 東京公演",
-        "zh": "Ado翻唱巡演2027 東京公演",
-        "en": "Ado Utattemita Tour 2027, Tokyo"
-      },
-      "summary": {
-        "ja": "Adoの翻唱ツアーが有明アリーナで2日間。東京公演のチケットは公式で完売と案内されています。",
-        "zh": "Ado翻唱巡演在有明Arena舉行2天，官方公告東京場門票已完售。",
-        "en": "Ado's cover-song tour plays Ariake Arena for two days; Tokyo tickets are announced as sold out."
-      },
-      "price": 10000,
-      "startsOn": "2027-01-10",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・有明",
-        "zh": "東京・有明",
-        "en": "Tokyo, Ariake"
-      },
-      "places": {
-        "ja": "有明アリーナ",
-        "zh": "有明Arena",
-        "en": "Ariake Arena"
-      },
-      "sourceURL": "https://cloud9pro.co.jp/news/p/17477/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1月10日は17:00、11日は16:00開演です。",
-            "zh": "1月10日17:00、11日16:00開演。",
-            "en": "Shows start 17:00 on Jan 10 and 16:00 on Jan 11."
-          },
-          {
-            "ja": "入場は顔写真登録が必要な電子チケット制です。",
-            "zh": "入場採需要登錄臉部照片的電子票制。",
-            "en": "Entry uses e-tickets with face-photo registration."
-          },
-          {
-            "ja": "その後、大阪と愛知公演が続きます。",
-            "zh": "之後還有大阪與愛知場次。",
-            "en": "Osaka and Aichi dates follow."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "1月10日17:00開演、11日16:00開演",
-          "zh": "1月10日17:00開演、11日16:00開演",
-          "en": "Jan 10 from 17:00; Jan 11 from 16:00"
-        },
-        "fee": {
-          "ja": "A席10,000円、S席15,000円、VIP席20,000円（税込）",
-          "zh": "A席10,000日圓、S席15,000日圓、VIP席20,000日圓（含稅）",
-          "en": "A seats 10,000 yen; S seats 15,000 yen; VIP 20,000 yen (tax incl.)"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "cb49a5d926ec",
-      "brandID": "b-e89bf2e56214",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cookie",
-      "name": {
-        "ja": "小田急スイーツジャーニー クッキーワンダーランド",
-        "zh": "小田急甜點之旅 Cookie Wonderland",
-        "en": "Odakyu Sweets Journey: Cookie Wonderland"
-      },
-      "summary": {
-        "ja": "新宿店7階に80ブランド以上のクッキーが集まる6日間の催事です。新年の干支・羊を描いた限定缶もあります。",
-        "zh": "新宿店7樓集結80個以上餅乾品牌的6天催事，也有描繪新年生肖羊的限定餅乾罐。",
-        "en": "A six-day cookie fair on the Shinjuku store's 7F with over 80 brands, including New Year sheep tins."
-      },
-      "price": null,
-      "startsOn": "2027-01-06",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・新宿",
-        "zh": "東京・新宿",
-        "en": "Tokyo, Shinjuku"
-      },
-      "places": {
-        "ja": "小田急百貨店新宿店 7階イベントスペース",
-        "zh": "小田急百貨店新宿店 7樓活動空間",
-        "en": "Odakyu Department Store Shinjuku 7F event space"
-      },
-      "sourceURL": "https://www.odakyu-dept.co.jp/shinjuku/event/cookies.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "2027年は会場を拡張しての開催です。",
-            "zh": "2027年擴大會場舉辦。",
-            "en": "The venue is expanded for 2027."
-          },
-          {
-            "ja": "一部ブランドは1月9日からの出店など、期間が分かれています。",
-            "zh": "部分品牌1月9日才登場，出店期間各有不同。",
-            "en": "Some brands only appear from Jan 9, so dates vary by brand."
-          },
-          {
-            "ja": "数量限定の缶が多いので、目当てのものは早めが安心です。",
-            "zh": "許多餅乾罐數量限定，想買的建議早點去。",
-            "en": "Many tins are limited in quantity, so go early for favourites."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "0bff5ff83404",
-      "brandID": "b-75d2af2cecfc",
-      "category": "popup",
-      "kind": "festival",
-      "art": "goods",
-      "name": {
-        "ja": "世田谷のボロ市（1月）",
-        "zh": "世田谷跳蚤市（1月）",
-        "en": "Setagaya Boroichi Market (January)"
-      },
-      "summary": {
-        "ja": "代官屋敷を中心にしたボロ市通りに数多くの露店が並ぶ、世田谷の冬の名物市です。同時開催のふるさと物産展もあります。",
-        "zh": "以代官屋敷為中心的ボロ市通りに眾多攤位林立，是世田谷冬季代表市集，同期還有故鄉物產展。",
-        "en": "Rows of stalls line Boroichi-dori around the Daikan residence at Setagaya's famous winter market, with a regional products fair alongside."
-      },
-      "price": null,
-      "startsOn": "2027-01-15",
-      "endsOn": "2027-01-16",
-      "area": {
-        "ja": "東京・世田谷",
-        "zh": "東京・世田谷區",
-        "en": "Tokyo, Setagaya Ward"
-      },
-      "places": {
-        "ja": "ボロ市通りとその周辺（世田谷1丁目）",
-        "zh": "ボロ市通り及其周邊（世田谷1丁目）",
-        "en": "Boroichi-dori and surroundings (Setagaya 1-chome)"
-      },
-      "sourceURL": "https://www.city.setagaya.lg.jp/02072/10108.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1日に約20万人の人出で賑わいます。",
-            "zh": "一天約有20萬人到訪，十分熱鬧。",
-            "en": "About 200,000 people visit in a day."
-          },
-          {
-            "ja": "周辺道路は7:00〜22:00交通規制で、駐車場はありません。",
-            "zh": "周邊道路7:00〜22:00交通管制，沒有停車場。",
-            "en": "Nearby roads close 07:00-22:00 and there is no parking."
-          },
-          {
-            "ja": "最寄りは世田谷線・世田谷駅または上町駅から徒歩3分です。",
-            "zh": "最近車站是世田谷線世田谷站或上町站，步行3分鐘。",
-            "en": "Setagaya or Kamimachi station on the Setagaya Line is a 3-minute walk."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00〜20:00",
-          "zh": "9:00〜20:00",
-          "en": "09:00-20:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "fdc3572b435f",
-      "brandID": "b-fb2a664ab977",
-      "category": "collab",
-      "kind": "popup",
-      "art": "goods",
-      "name": {
-        "ja": "Stray Kids WINTER POPUP STORE 2027 東京会場",
-        "zh": "Stray Kids WINTER POPUP STORE 2027 東京會場",
-        "en": "Stray Kids WINTER POPUP STORE 2027, Tokyo"
-      },
-      "summary": {
-        "ja": "SHIBUYA109との冬コラボで開く期間限定ストア。東京会場は渋谷店8階で、商品エリアは事前予約制です。",
-        "zh": "與SHIBUYA109冬季聯名的期間限定店，東京會場在澀谷店8樓，商品區採事前預約制。",
-        "en": "A limited-time store for the SHIBUYA109 winter collaboration; the Tokyo venue is on Shibuya 8F and the goods area needs a reservation."
-      },
-      "price": null,
-      "startsOn": "2027-01-02",
-      "endsOn": "2027-01-24",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷",
-        "en": "Tokyo, Shibuya"
-      },
-      "places": {
-        "ja": "SHIBUYA109渋谷店 8階 DISP!!!",
-        "zh": "SHIBUYA109澀谷店 8樓 DISP!!!",
-        "en": "SHIBUYA109 Shibuya 8F DISP!!!"
-      },
-      "sourceURL": "https://shibuya109.jp/topics/disp-stray-kids-winter2027/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "OFFICIAL GOODSエリアは全日程事前予約制で、一般先着予約は12月29日13:00からです。",
-            "zh": "OFFICIAL GOODS商品區全期間事前預約制，一般先到先得預約12月29日13:00開始。",
-            "en": "The OFFICIAL GOODS area is reservation-only throughout; general first-come booking opens Dec 29 at 13:00."
-          },
-          {
-            "ja": "同じ8階ではコラボカフェも1月24日まで開きます。",
-            "zh": "同在8樓的聯名咖啡也開到1月24日。",
-            "en": "A collaboration cafe also runs on 8F until Jan 24."
-          },
-          {
-            "ja": "大阪・愛知・福岡会場もあり、期間は会場ごとに異なります。",
-            "zh": "大阪、愛知、福岡也有會場，期間各不相同。",
-            "en": "Osaka, Aichi and Fukuoka venues run on different dates."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "3ec71254a190",
-      "brandID": "b-9a83c88e132c",
-      "category": "food",
-      "kind": "gourmet",
-      "art": "croissant",
-      "name": {
-        "ja": "Tokyo 米粉マルシェ",
-        "zh": "Tokyo 米粉市集",
-        "en": "Tokyo Rice Flour Marche"
-      },
-      "summary": {
-        "ja": "国産米粉のパンやスイーツが買えるマルシェとキッチンカー、ステージイベントが集まる2日間です。",
-        "zh": "可買到國產米粉麵包與甜點的市集，加上餐車與舞台活動的2天活動。",
-        "en": "Two days of rice-flour bread and sweets stalls, kitchen cars and stage events."
-      },
-      "price": null,
-      "startsOn": "2027-01-30",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "東京・世田谷",
-        "zh": "東京・世田谷區",
-        "en": "Tokyo, Setagaya Ward"
-      },
-      "places": {
-        "ja": "二子玉川ライズ ガレリア",
-        "zh": "二子玉川RISE Galleria",
-        "en": "Futako-Tamagawa Rise Galleria"
-      },
-      "sourceURL": "https://tokyojapan.metro.tokyo.lg.jp/topics/topics-5110/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "入場は無料で、雨天でも開催されます。",
-            "zh": "免費入場，雨天照常舉行。",
-            "en": "Free entry and held rain or shine."
-          },
-          {
-            "ja": "米粉料理のキッチンカーも出店します。",
-            "zh": "也有米粉料理餐車出店。",
-            "en": "Kitchen cars serve rice-flour dishes too."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜17:00",
-          "zh": "10:00〜17:00",
-          "en": "10:00-17:00"
-        },
-        "fee": {
-          "ja": "入場無料",
-          "zh": "免費入場",
-          "en": "Free entry"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "569d5eeeee9c",
-      "brandID": "b-f460db02822e",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "阿佐谷イルミネーション",
-        "zh": "阿佐谷燈飾",
-        "en": "Asagaya Illumination"
-      },
-      "summary": {
-        "ja": "阿佐ケ谷駅南口の噴水広場と周辺商店街が日没後から光に包まれます。噴水広場は深夜1時まで点灯します。",
-        "zh": "阿佐谷站南口噴水廣場與周邊商店街日落後點燈，噴水廣場亮到凌晨1點。",
-        "en": "The station south-exit fountain plaza and nearby shopping streets light up after sunset, the plaza until 1 a.m."
-      },
-      "price": null,
-      "startsOn": "2026-12-01",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "東京・杉並",
-        "zh": "東京・杉並區",
-        "en": "Tokyo, Suginami Ward"
-      },
-      "places": {
-        "ja": "JR阿佐ケ谷駅南口噴水広場ほか阿佐谷の商店街",
-        "zh": "JR阿佐谷站南口噴水廣場等阿佐谷商店街",
-        "en": "JR Asagaya Station south-exit fountain plaza and Asagaya shopping streets"
-      },
-      "sourceURL": "https://www.city.suginami.tokyo.jp/s033/event/29004.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "川端新興会やすずらん商店街など、複数の商店街が一緒に点灯しています。",
-            "zh": "川端新興會、鈴蘭商店街等多條商店街一起點燈。",
-            "en": "Several shopping streets join in, including Kawabata and Suzuran arcades."
-          },
-          {
-            "ja": "観覧は無料です。",
-            "zh": "觀賞免費。",
-            "en": "Viewing is free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "日没後から点灯（噴水広場は17:00〜翌1:00）",
-          "zh": "日落後點燈（噴水廣場17:00〜翌日1:00）",
-          "en": "From sunset (fountain plaza 17:00-01:00)"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "721b5e3fd80f",
-      "brandID": "b-8c46a1a589bf",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "館蔵品展「暮らしの中に藁（わら）」",
-        "zh": "館藏展「生活中的稻草」",
-        "en": "Collection Exhibition: Straw in Everyday Life"
-      },
-      "summary": {
-        "ja": "かつて田畑が広がった中野で、藁が肥料から草履や布団までどう使われたかを館蔵品でたどる展示です。",
-        "zh": "透過館藏回顧昔日田野遍布的中野，稻草如何用於肥料、草鞋甚至被褥等生活用品。",
-        "en": "Collection pieces trace how straw was used in old farming Nakano, from fertilizer to sandals and bedding."
-      },
-      "price": null,
-      "startsOn": "2026-12-22",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "東京・中野",
-        "zh": "東京・中野區",
-        "en": "Tokyo, Nakano Ward"
-      },
-      "places": {
-        "ja": "中野区立歴史民俗資料館",
-        "zh": "中野區立歷史民俗資料館",
-        "en": "Nakano Ward Museum of History and Folklore"
-      },
-      "sourceURL": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/rekishiminzoku/kikakutenji/rekimin_kanzou1222-0214.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "お櫃入れや釡敷、草履など、手作りの藁製品が残されています。",
-            "zh": "留有飯桶套、鍋墊、草鞋等手工稻草製品。",
-            "en": "Handmade straw goods survive, from rice-tub covers to pot mats and sandals."
-          },
-          {
-            "ja": "1月31日には藁で鳥の飾りを作るワークショップもあります（事前申込み制）。",
-            "zh": "1月31日還有用稻草做鳥飾品的工作坊（需事前報名）。",
-            "en": "A straw bird-ornament workshop runs Jan 31 by advance application."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "df427a6aa390",
-      "brandID": "b-445d76cf4f4b",
-      "category": "collab",
-      "kind": "festival",
-      "art": "ticket",
-      "name": {
-        "ja": "ひらやすみデジタルスタンプラリー",
-        "zh": "平屋慢生活數位集章活動",
-        "en": "Hirayasumi Digital Stamp Rally"
-      },
-      "summary": {
-        "ja": "漫画「ひらやすみ」の舞台・杉並区のゆかりスポット約60か所を巡る1か月限定のスタンプラリーです。",
-        "zh": "巡訪漫畫「平屋慢生活」舞台杉並區約60處相關景點的1個月限定集章活動。",
-        "en": "A one-month stamp rally around about 60 Suginami spots linked to the manga Hirayasumi."
-      },
-      "price": null,
-      "startsOn": "2027-01-31",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "東京・杉並",
-        "zh": "東京・杉並區",
-        "en": "Tokyo, Suginami Ward"
-      },
-      "places": {
-        "ja": "阿佐ケ谷駅南口駅前広場ほか杉並区内約60か所",
-        "zh": "阿佐谷站南口站前廣場等杉並區內約60處",
-        "en": "Asagaya Station south-exit plaza and about 60 spots across Suginami Ward"
-      },
-      "sourceURL": "https://www.orangepage.net/event/cotolab/339368",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "参加は無料で、アプリのダウンロードも個人情報の登録も不要です。",
-            "zh": "免費參加，不需下載app也不需登錄個人資料。",
-            "en": "Free to join, with no app download or personal-data registration."
-          },
-          {
-            "ja": "20ポイント集めてアンケートに答えると、先着1,500名にオリジナルステッカーがもらえます。",
-            "zh": "集滿20點並填問卷，前1,500名可獲得原創貼紙。",
-            "en": "Collect 20 points and answer a survey for an original sticker, first 1,500 people."
-          },
-          {
-            "ja": "1月31日〜2月7日は紙MAPと手押しスタンプも登場します。",
-            "zh": "1月31日〜2月7日還有紙本地圖與手蓋印章。",
-            "en": "A paper map and hand stamps also appear Jan 31-Feb 7."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "参加無料",
-          "zh": "免費參加",
-          "en": "Free to join"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "f5b8bdbed327",
-      "brandID": "b-7a993c801756",
-      "category": "collab",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "TVアニメ「負けヒロインが多すぎる！」展",
-        "zh": "TV動畫「敗北女角太多了！」展",
-        "en": "Too Many Losing Heroines! Exhibition"
-      },
-      "summary": {
-        "ja": "杉並区のA-1 Pictures制作アニメの企画展。フォトスポットや文芸部の再現コーナーがあります。",
-        "zh": "杉並區A-1 Pictures製作動畫的企劃展，有拍照景點與文藝部重現角落。",
-        "en": "An exhibition for the A-1 Pictures anime made in Suginami, with photo spots and a recreated literature-club corner."
-      },
-      "price": null,
-      "startsOn": "2026-12-05",
-      "endsOn": "2027-04-04",
-      "area": {
-        "ja": "東京・杉並",
-        "zh": "東京・杉並區",
-        "en": "Tokyo, Suginami Ward"
-      },
-      "places": {
-        "ja": "東京工芸大学 杉並アニメーションミュージアム（杉並会館3・4階）",
-        "zh": "東京工藝大學 杉並動畫博物館（杉並會館3・4樓）",
-        "en": "Tokyo Polytechnic University Suginami Animation Museum (Suginami Kaikan 3-4F)"
-      },
-      "sourceURL": "https://www.city.suginami.tokyo.jp/s033/event/29596.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "入館は無料で、当日直接会場へ行けます。",
-            "zh": "免費入館，當天直接前往會場即可。",
-            "en": "Admission is free and no booking is needed."
-          },
-          {
-            "ja": "月曜日は休館です（祝日の場合は開館し翌平日休館）。",
-            "zh": "週一休館（遇假日則開館、隔天平日休館）。",
-            "en": "Closed Mondays, or the next weekday when Monday is a holiday."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜18:00（入館は17:30まで）",
-          "zh": "10:00〜18:00（最後入館17:30）",
-          "en": "10:00-18:00 (last entry 17:30)"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
       "id": "377d3c88e6b8",
       "brandID": "b-f9b1cd1ec91a",
       "category": "popup",
@@ -9515,481 +9990,6 @@
         },
         "fee": null,
         "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "33b7dea5d7dc",
-      "brandID": "b-33c2bcf1af4c",
-      "category": "food",
-      "kind": "gourmet",
-      "art": "bento",
-      "name": {
-        "ja": "第62回 元祖有名駅弁と全国うまいもの大会",
-        "zh": "第62回 元祖有名駅弁與全國美味大會",
-        "en": "62nd Famous Ekiben & Regional Foods Fair"
-      },
-      "summary": {
-        "ja": "新宿店7階に全国の有名駅弁とご当地グルメが集まる、新春恒例の催事です。",
-        "zh": "新宿店7樓集結全國有名車站便當與地方美食，是新春例行催事。",
-        "en": "A New Year fair on the Shinjuku store's 7F gathering famous station bentos and regional foods from across Japan."
-      },
-      "price": null,
-      "startsOn": "2027-01-06",
-      "endsOn": "2027-01-24",
-      "area": {
-        "ja": "東京・新宿",
-        "zh": "東京・新宿",
-        "en": "Tokyo, Shinjuku"
-      },
-      "places": {
-        "ja": "京王百貨店 新宿店 7階 大催場",
-        "zh": "京王百貨店新宿店 7樓大催場",
-        "en": "Keio Department Store Shinjuku 7F event hall"
-      },
-      "sourceURL": "https://www.keionet.com/info/shinjuku/ekiben2027/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1月17日と最終日1月24日は17:00閉場です。",
-            "zh": "1月17日與最後一天1月24日17:00閉場。",
-            "en": "Closes 17:00 on Jan 17 and on the final day, Jan 24."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜20:00",
-          "zh": "10:00〜20:00",
-          "en": "10:00-20:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "654bc2dc617d",
-      "brandID": "b-ef474988d19e",
-      "category": "collab",
-      "kind": "popup",
-      "art": "plush",
-      "name": {
-        "ja": "BE@RBRICK TV",
-        "zh": "BE@RBRICK TV",
-        "en": "BE@RBRICK TV"
-      },
-      "summary": {
-        "ja": "渋谷のSHIBUYA TSUTAYA 1階で年末年始に開く、BE@RBRICKの期間限定ストアです。",
-        "zh": "年末年始在澀谷SHIBUYA TSUTAYA 1樓開設的BE@RBRICK期間限定店。",
-        "en": "A BE@RBRICK limited-time store over the New Year holidays on SHIBUYA TSUTAYA 1F."
-      },
-      "price": null,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-01-13",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷",
-        "en": "Tokyo, Shibuya"
-      },
-      "places": {
-        "ja": "SHIBUYA TSUTAYA 1F SHIBUYA IP SQUARE A",
-        "zh": "SHIBUYA TSUTAYA 1樓 SHIBUYA IP SQUARE A",
-        "en": "SHIBUYA TSUTAYA 1F SHIBUYA IP SQUARE A"
-      },
-      "sourceURL": "https://store.medicomtoy.co.jp/pages/store/bearbrick-tv",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会期中無休で、12月31日と1月1日は営業時間が短くなります。",
-            "zh": "會期中無休，12月31日與1月1日營業時間較短。",
-            "en": "Open every day; shorter hours on Dec 31 and Jan 1."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜21:00（12/31は19:00まで、1/1は11:00〜19:00）",
-          "zh": "10:00〜21:00（12/31到19:00、1/1 11:00〜19:00）",
-          "en": "10:00-21:00 (Dec 31 to 19:00; Jan 1 11:00-19:00)"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "fc01b0f2f5a5",
-      "brandID": "b-6f50e1992595",
-      "category": "fashion",
-      "kind": "popup",
-      "art": "handbag",
-      "name": {
-        "ja": "ディオール 2027年クルーズ コレクション ポップアップ",
-        "zh": "Dior 2027 Cruise系列快閃店",
-        "en": "Dior 2027 Cruise Collection Pop-up"
-      },
-      "summary": {
-        "ja": "伊勢丹新宿店 本館1階ザ・ステージで開く、ディオールの2027年クルーズ コレクションのポップアップです。",
-        "zh": "在伊勢丹新宿店本館1樓The Stage開設的Dior 2027 Cruise系列快閃店。",
-        "en": "A pop-up for Dior's 2027 Cruise collection at Isetan Shinjuku Main Building 1F The Stage."
-      },
-      "price": null,
-      "startsOn": "2027-01-10",
-      "endsOn": "2027-01-19",
-      "area": {
-        "ja": "東京・新宿",
-        "zh": "東京・新宿",
-        "en": "Tokyo, Shinjuku"
-      },
-      "places": {
-        "ja": "伊勢丹新宿店 本館1階 ザ・ステージ",
-        "zh": "伊勢丹新宿店 本館1樓 The Stage",
-        "en": "Isetan Shinjuku Main Building 1F The Stage"
-      },
-      "sourceURL": "https://www.isetan.mistore.jp/shinjuku/shops/luxury/luxury/shopnews_list/shopnews0116.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "先行販売アイテムや新作が紹介されます。",
-            "zh": "會介紹先行販售商品與新作。",
-            "en": "Early-release items and new pieces are featured."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "c8e1bc56e69d",
-      "brandID": "b-7877bfe3fae7",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "代々木フォレスト・オブ・ライツ～光の森～",
-        "zh": "代代木光之森",
-        "en": "Yoyogi Forest of Lights"
-      },
-      "summary": {
-        "ja": "代々木公園の夜の小道に光と音の17ゾーンが並ぶ、有料のイルミネーションです。約1.8kmのコースを歩きます。",
-        "zh": "代代木公園夜間小徑上排列17個光與聲音區域的付費燈飾活動，步行約1.8公里。",
-        "en": "A ticketed illumination with 17 light-and-sound zones along a roughly 1.8 km night path in Yoyogi Park."
-      },
-      "price": 3200,
-      "startsOn": "2026-11-13",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷",
-        "en": "Tokyo, Shibuya"
-      },
-      "places": {
-        "ja": "代々木公園（サイクリングコースエリア）",
-        "zh": "代代木公園（自行車道區域）",
-        "en": "Yoyogi Park (cycling course area)"
-      },
-      "sourceURL": "https://www.yoyogiforestoflights.tokyo/en/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "チケットは指定日用で、事前に購入が必要です。",
-            "zh": "門票為指定日期使用，需事前購買。",
-            "en": "Tickets are date-specific and must be bought in advance."
-          },
-          {
-            "ja": "大人料金は平日3,200円、週末・祝日3,800円です。",
-            "zh": "大人票價平日3,200日圓、週末假日3,800日圓。",
-            "en": "Adults pay 3,200 yen on weekdays and 3,800 yen on weekends/holidays."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "17:30〜最終入場21:00",
-          "zh": "17:30〜最後入場21:00",
-          "en": "17:30, last entry 21:00"
-        },
-        "fee": {
-          "ja": "大人 平日3,200円、週末・祝日3,800円",
-          "zh": "大人 平日3,200日圓、週末假日3,800日圓",
-          "en": "Adults 3,200 yen weekdays, 3,800 yen weekends/holidays"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "6c508f5eb5a4",
-      "brandID": "b-a00777cbf329",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "企画展示「奥原しんこ・コラージュワークス展」",
-        "zh": "企劃展「奥原しんこ・拼貼作品展」",
-        "en": "Shinko Okuhara Collage Works Exhibition"
-      },
-      "summary": {
-        "ja": "イラストレーター奥原しんこさんのコラージュ作品を、冬から春の風景を感じられる形で展示します。",
-        "zh": "展出插畫家奥原しんこ的拼貼作品，可感受冬到春的風景。",
-        "en": "Collage works by illustrator Shinko Okuhara, evoking scenes from winter into spring."
-      },
-      "price": null,
-      "startsOn": "2026-12-26",
-      "endsOn": "2027-03-25",
-      "area": {
-        "ja": "東京・中野",
-        "zh": "東京・中野區",
-        "en": "Tokyo, Nakano Ward"
-      },
-      "places": {
-        "ja": "中野東図書館 8階 特別展示室",
-        "zh": "中野東圖書館 8樓特別展示室",
-        "en": "Nakano Higashi Library 8F special exhibition room"
-      },
-      "sourceURL": "https://library.city.tokyo-nakano.lg.jp/kids/event/?id=774",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "対象はどなたでもで、休館日を除いて見られます。",
-            "zh": "任何人皆可參觀，休館日除外。",
-            "en": "Open to everyone, except on library closing days."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "047c424f7e22",
-      "brandID": "b-d939c4383429",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "収蔵資料展「渡邉錠太郎と杉並」",
-        "zh": "館藏資料展「渡邉錠太郎與杉並」",
-        "en": "Collection Exhibition: Jotaro Watanabe and Suginami"
-      },
-      "summary": {
-        "ja": "荻窪に住んだ陸軍大将・渡邉錠太郎と、その邸宅設計に関わった柳井平八を、区指定文化財の収蔵資料で紹介します。",
-        "zh": "透過區指定文化財館藏，介紹住在荻窪的陸軍大將渡邉錠太郎與參與其宅邸設計的柳井平八。",
-        "en": "Ward-designated cultural-property materials introduce General Jotaro Watanabe of Ogikubo and Heihachi Yanai, who helped design his house."
-      },
-      "price": 100,
-      "startsOn": "2026-12-12",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "東京・杉並",
-        "zh": "東京・杉並區",
-        "en": "Tokyo, Suginami Ward"
-      },
-      "places": {
-        "ja": "杉並区立郷土博物館 特別展示室",
-        "zh": "杉並區立鄉土博物館 特別展示室",
-        "en": "Suginami Ward Local History Museum, special exhibition room"
-      },
-      "sourceURL": "https://www.city.suginami.tokyo.jp/s113/event/28906.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "観覧料は100円で、中学生以下などは無料です。",
-            "zh": "觀覽費100日圓，中學生以下等免費。",
-            "en": "Admission is 100 yen, free for junior-high students and under, among others."
-          },
-          {
-            "ja": "毎週月曜日と毎月第3木曜日は休館です。",
-            "zh": "每週一與每月第3個週四休館。",
-            "en": "Closed Mondays and the third Thursday each month."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00〜17:00",
-          "zh": "9:00〜17:00",
-          "en": "09:00-17:00"
-        },
-        "fee": {
-          "ja": "観覧料100円",
-          "zh": "觀覽費100日圓",
-          "en": "Admission 100 yen"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "20bfeddb95d3",
-      "brandID": "b-a08336f0ad17",
-      "category": "popup",
-      "kind": "festival",
-      "art": "kagamimochi",
-      "name": {
-        "ja": "世田谷区制95周年 新年のつどい・新年子どもまつり",
-        "zh": "世田谷區制95週年 新年聚會・新年兒童祭",
-        "en": "Setagaya 95th Anniversary New Year Gathering & Children's Festival"
-      },
-      "summary": {
-        "ja": "区役所一帯で7年ぶりに同時開催される新年イベント。式典や音楽コンサート、もちつき、雪遊び、模擬店などが並びます。",
-        "zh": "在區役所一帶睽違7年同時舉辦的新年活動，有典禮、音樂會、搗麻糬、雪遊び與模擬店等。",
-        "en": "A New Year event held around the ward office for the first time in seven years, with a ceremony, concert, mochi pounding, snow play and stalls."
-      },
-      "price": null,
-      "startsOn": "2027-01-10",
-      "endsOn": "2027-01-10",
-      "area": {
-        "ja": "東京・世田谷",
-        "zh": "東京・世田谷區",
-        "en": "Tokyo, Setagaya Ward"
-      },
-      "places": {
-        "ja": "せたがやイーグレットホール（世田谷区民会館）ほか区役所周辺",
-        "zh": "せたがやイーグレットホール（世田谷區民會館）等區役所周邊",
-        "en": "Setagaya Egret Hall (Ward Citizens' Hall) and around the ward office"
-      },
-      "sourceURL": "https://www.city.setagaya.lg.jp/02006/36337.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "新年のつどいは10:00〜13:00、新年子どもまつりは10:00〜15:00です。",
-            "zh": "新年聚會10:00〜13:00、新年兒童祭10:00〜15:00。",
-            "en": "The gathering runs 10:00-13:00 and the children's festival 10:00-15:00."
-          },
-          {
-            "ja": "駐車場はないので公共交通機関がおすすめです。",
-            "zh": "沒有停車場，建議搭大眾運輸。",
-            "en": "No parking; public transport is recommended."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜15:00",
-          "zh": "10:00〜15:00",
-          "en": "10:00-15:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": null,
-      "booking": null
-    },
-    {
-      "id": "e42b2478c9b4",
-      "brandID": "b-e95a940031eb",
-      "category": "popup",
-      "kind": "stage",
-      "art": "ticket",
-      "name": {
-        "ja": "第37回下北沢演劇祭",
-        "zh": "第37屆下北澤戲劇祭",
-        "en": "37th Shimokitazawa Theatre Festival"
-      },
-      "summary": {
-        "ja": "下北沢の複数の小劇場で1か月にわたり開かれる演劇祭。プロからアマチュア、公募プログラムまで幅広い舞台が並びます。",
-        "zh": "在下北澤多個小劇場舉行一個月的戲劇祭，從專業、業餘到公開招募節目都有。",
-        "en": "A month-long theatre festival across Shimokitazawa's small theatres, from professional and amateur troupes to open-call programmes."
-      },
-      "price": null,
-      "startsOn": "2027-02-01",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "東京・世田谷",
-        "zh": "東京・世田谷區",
-        "en": "Tokyo, Setagaya Ward"
-      },
-      "places": {
-        "ja": "本多劇場、ザ・スズナリほか下北沢の劇場",
-        "zh": "本多劇場、ザ・スズナリ等下北澤劇場",
-        "en": "Honda Theatre, The Suzunari and other Shimokitazawa theatres"
-      },
-      "sourceURL": "https://www.city.setagaya.lg.jp/kitazawachiiki/20615.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "公演ごとにチケットが必要で、申込み方法は演劇祭ホームページで案内されます。",
-            "zh": "各公演需購票，報名方式在戲劇祭官網公告。",
-            "en": "Each performance needs a ticket; booking details are on the festival site."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": true,
         "lottery": null
       },
       "photo": null,
