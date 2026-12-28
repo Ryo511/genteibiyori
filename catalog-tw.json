@@ -1,26 +1,6 @@
 {
   "brands": [
     {
-      "id": "b-cec11f954e07",
-      "name": "CHANEL",
-      "about": {
-        "ja": "フランスのラグジュアリー・ビューティーブランド。",
-        "zh": "法國奢侈美妝品牌。",
-        "en": "French luxury and beauty house."
-      },
-      "mapQuery": "新光三越信義A8北大門"
-    },
-    {
-      "id": "b-5f17388bb546",
-      "name": "新北市政府",
-      "about": {
-        "ja": "自治体イベント",
-        "zh": "市政府活動",
-        "en": "City event"
-      },
-      "mapQuery": "新北市民廣場、站前廣場、府中廣場、萬坪公園"
-    },
-    {
       "id": "b-7d130bbaa0f7",
       "name": "Cartier",
       "about": {
@@ -59,6 +39,16 @@
         "en": "Water-themed park in Gongguan."
       },
       "mapQuery": "臺北自來水園區"
+    },
+    {
+      "id": "b-5f17388bb546",
+      "name": "新北市政府",
+      "about": {
+        "ja": "自治体イベント",
+        "zh": "市政府活動",
+        "en": "City event"
+      },
+      "mapQuery": "新北市民廣場、站前廣場、府中廣場、萬坪公園"
     },
     {
       "id": "b-3862b7ad5320",
@@ -1629,146 +1619,29 @@
         "en": "Hong Kong designer bag brand."
       },
       "mapQuery": "台北SOGO大巨蛋遠東Garden City 2樓"
+    },
+    {
+      "id": "b-7ea1a845e652",
+      "name": "溫蒂漫步 Wendy Wander",
+      "about": {
+        "ja": "バンド",
+        "zh": "樂團",
+        "en": "Band"
+      },
+      "mapQuery": "臺北流行音樂中心"
+    },
+    {
+      "id": "b-cec11f954e07",
+      "name": "CHANEL",
+      "about": {
+        "ja": "フランスのラグジュアリー・ビューティーブランド。",
+        "zh": "法國奢侈美妝品牌。",
+        "en": "French luxury and beauty house."
+      },
+      "mapQuery": "新光三越信義A8北大門"
     }
   ],
   "items": [
-    {
-      "id": "9db6b784003c",
-      "brandID": "b-cec11f954e07",
-      "category": "beauty",
-      "kind": "style",
-      "art": "perfume",
-      "name": {
-        "ja": "CHANEL 雪境假期クリスマスイベント（台北）",
-        "zh": "CHANEL 香奈兒雪境假期聖誕活動（台北場）",
-        "en": "CHANEL Snowy Holiday Christmas Event (Taipei)"
-      },
-      "summary": {
-        "ja": "雪の小屋、スキー体験、暖炉のセット。体験後にQRで限定ギフト交換。",
-        "zh": "白雪小木屋、滑雪體驗與壁爐造景，完成體驗掃QR碼可兌換限定體驗禮。",
-        "en": "Snow cabin, ski experience and fireplace set; scan QR after activities for a limited gift."
-      },
-      "price": null,
-      "startsOn": "2026-11-27",
-      "endsOn": "2026-12-27",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "新光三越信義A8北大門",
-        "zh": "新光三越信義A8北大門",
-        "en": "Shin Kong Mitsukoshi Xinyi A8 North Gate"
-      },
-      "sourceURL": "https://www.chanel.com/tw/fragrance-beauty/events/rccgpopup/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は新光三越信義A8北大門です。",
-            "zh": "會場在新光三越信義A8北大門。",
-            "en": "Held at Shin Kong Mitsukoshi Xinyi A8 North Gate."
-          },
-          {
-            "ja": "時間は11:00–21:30です。",
-            "zh": "時間：11:00–21:30。",
-            "en": "Hours: 11:00–21:30."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "11:00–21:30",
-          "zh": "11:00–21:30",
-          "en": "11:00–21:30"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "9db6b784003c-868593.webp",
-      "booking": null,
-      "country": "tw"
-    },
-    {
-      "id": "e8faa69eaf02",
-      "brandID": "b-5f17388bb546",
-      "category": "collab",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "2026新北歡樂耶誕城",
-        "zh": "2026新北歡樂耶誕城",
-        "en": "2026 New Taipei Christmasland"
-      },
-      "summary": {
-        "ja": "「萌幻旅行」をテーマにカナヘイの小動物とコラボし、4つのテーマイルミネーションとメインショーを展開。",
-        "zh": "以「萌幻旅行」為主題，攜手卡娜赫拉的小動物打造四大主題燈區與主燈秀。",
-        "en": "Themed 'Whimsical Journey' with Kanahei's Small Animals, featuring four illuminated zones and a main light show."
-      },
-      "price": null,
-      "startsOn": "2026-11-13",
-      "endsOn": "2026-12-27",
-      "area": {
-        "ja": "新北市板橋区",
-        "zh": "新北市板橋區",
-        "en": "Banqiao District, New Taipei"
-      },
-      "places": {
-        "ja": "新北市民広場・駅前広場・府中広場・萬坪公園",
-        "zh": "新北市民廣場、站前廣場、府中廣場、萬坪公園",
-        "en": "New Taipei Civic Plaza, Station Front Plaza, Fuzhong Plaza, Wanping Park"
-      },
-      "sourceURL": "https://christmasland.ntpc.gov.tw/special-detail.php?i=109",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "new-taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は新北市民広場・駅前広場・府中広場・萬坪公園です。",
-            "zh": "會場在新北市民廣場、站前廣場、府中廣場、萬坪公園。",
-            "en": "Held at New Taipei Civic Plaza, Station Front Plaza, Fuzhong Plaza, Wanping Park."
-          },
-          {
-            "ja": "時間は毎晩17:30–23:00点灯です。",
-            "zh": "時間：每晚17:30-23:00亮燈。",
-            "en": "Hours: Lights nightly 17:30–23:00."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "毎晩17:30–23:00点灯",
-          "zh": "每晚17:30-23:00亮燈",
-          "en": "Lights nightly 17:30–23:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "e8faa69eaf02-3e6c14.webp",
-      "booking": null,
-      "country": "tw"
-    },
     {
       "id": "50ec656ecd06",
       "brandID": "b-7d130bbaa0f7",
@@ -8799,7 +8672,7 @@
         "en": "Taipei Dome"
       },
       "sourceURL": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
-      "featured": false,
+      "featured": true,
       "event": true,
       "prefectures": [
         "taipei"
@@ -15641,6 +15514,355 @@
       "booking": null,
       "country": "tw",
       "official": false
+    },
+    {
+      "id": "ed263f7acc0b",
+      "brandID": "b-6a86b6d9f562",
+      "category": "fashion",
+      "kind": "style",
+      "art": "tshirt",
+      "name": {
+        "ja": "TATRAS 信義A9ポップアップストア",
+        "zh": "TATRAS信義A9快閃店",
+        "en": "TATRAS Xinyi A9 Pop-up Store"
+      },
+      "summary": {
+        "ja": "台北・信義の百貨店にTATRASの期間限定ショップが出店し、2026年秋冬のダウンを中心に50型以上が並ぶ。",
+        "zh": "TATRAS在信義A9開期間限定店，集結2026秋冬系列超過50款服飾配件，可現場試穿選購。",
+        "en": "TATRAS opened a limited-time store at Xinyi A9 featuring more than 50 pieces from the 2026 fall-winter collection."
+      },
+      "price": null,
+      "startsOn": "2026-12-18",
+      "endsOn": "2027-01-06",
+      "area": {
+        "ja": "台北・信義",
+        "zh": "台北・信義",
+        "en": "Taipei, Xinyi"
+      },
+      "places": {
+        "ja": "新光三越台北信義新天地A9館 3階 SKM MEN'S",
+        "zh": "新光三越台北信義新天地A9館3樓 SKM MEN’S",
+        "en": "SKM MEN'S, 3F, Shin Kong Mitsukoshi Taipei Xinyi Place A9"
+      },
+      "sourceURL": "https://www.cool-style.com.tw/wd2/archives/1376360-tatras-taipei-a9-kentaro-sakaguchi-alice-ko",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2026年秋冬のダウンや小物など50型以上が店頭に並び、実際に試着できる。",
+            "zh": "現場帶來超過50款服飾與配件，可以實際試穿比較版型與穿搭。",
+            "en": "More than 50 apparel and accessory styles are on display and available to try on."
+          },
+          {
+            "ja": "京都・西陣織のHOSOOの生地を使った台湾初の限定シリーズも展示販売される。",
+            "zh": "採用京都西陣織HOSOO面料製作的限定系列首次在台展售。",
+            "en": "A limited series made with original fabric from Kyoto Nishijin-ori maker HOSOO is shown in Taiwan for the first time."
+          },
+          {
+            "ja": "同フロアのCHLIVでは冬季限定ドリンクや撮影用明信片ウォール、プリクラが楽しめる。",
+            "zh": "同樓層CHLIV有冬季限定特調、品牌攝影明信片牆可索取，還能拍拍貼。",
+            "en": "The CHLIV space on the same floor offers winter drinks, free photo postcards, and a photo booth."
+          },
+          {
+            "ja": "公式Instagramをフォローして店内を投稿すると、ドリンクやスイーツの引換券と無料プリクラがもらえる。",
+            "zh": "追蹤官方IG並分享店內貼文，經確認可兌換飲品或甜點，還能免費拍一次拍貼。",
+            "en": "Follow the official Instagram and share a store post to receive a drink or dessert voucher plus one free photo-booth session."
+          },
+          {
+            "ja": "CHLIVの引換とプリクラは12月27日までで、快閃店本体より早く終わるため数量制限にも注意。",
+            "zh": "CHLIV兌換與拍貼只到12月27日，比快閃店更早結束，且每帳號每日限兌一次、數量有限。",
+            "en": "CHLIV redemptions and photo-booth perks end on Dec 27, earlier than the pop-up, and are limited to once per account per day while supplies last."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "ダウンジャケット AIN 浅灰",
+              "zh": "AIN羽絨外套 淺灰色",
+              "en": "AIN Down Jacket, Light Gray"
+            },
+            "price": 43050
+          },
+          {
+            "name": {
+              "ja": "ダウンジャケット AVECI ブラック",
+              "zh": "AVECI羽絨外套 黑色",
+              "en": "AVECI Down Jacket, Black"
+            },
+            "price": 42000
+          },
+          {
+            "name": {
+              "ja": "ダウンロングコート TURIA カーキ",
+              "zh": "TURIA羽絨大衣 卡其色",
+              "en": "TURIA Down Long Coat, Khaki"
+            },
+            "price": 43050
+          },
+          {
+            "name": {
+              "ja": "ダウンベスト DURANCE ブラック",
+              "zh": "DURANCE羽絨背心 黑色",
+              "en": "DURANCE Down Vest, Black"
+            },
+            "price": 40950
+          },
+          {
+            "name": {
+              "ja": "ダウンジャケット AVARUA ミントグリーン",
+              "zh": "AVARUA外套 薄荷綠",
+              "en": "AVARUA Jacket, Mint Green"
+            },
+            "price": 35700
+          },
+          {
+            "name": {
+              "ja": "冬日莓果 ホットラテ",
+              "zh": "冬日莓果 熱拿鐵",
+              "en": "Winter Berry Hot Latte"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "冬日可可",
+              "zh": "冬日可可",
+              "en": "Winter Cocoa"
+            },
+            "price": null
+          }
+        ],
+        "hours": {
+          "ja": "日〜木 11:00–21:30、金・土・祝前日 11:00–22:00",
+          "zh": "週日至週四11:00–21:30，週五、週六及國定假日前夕11:00–22:00",
+          "en": "Sun-Thu 11:00-21:30, Fri-Sat and eve of national holidays 11:00-22:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "ed263f7acc0b-c590bf.webp",
+      "booking": null,
+      "country": "tw",
+      "official": false
+    },
+    {
+      "id": "03436ad1867c",
+      "brandID": "b-7ea1a845e652",
+      "category": "popup",
+      "kind": "stage",
+      "art": "mic",
+      "name": {
+        "ja": "ウェンディ・ワンダー アジアツアー台北公演「THE HOUSE OF」",
+        "zh": "THE HOUSE OF 溫蒂漫步 Wendy Wander 2026-2027 ASIA TOUR IN TAIPEI",
+        "en": "THE HOUSE OF Wendy Wander 2026-2027 Asia Tour in Taipei"
+      },
+      "summary": {
+        "ja": "温蒂漫步のアジアツアーの台北公演として、北流の表演庁で開かれるコンサートです。",
+        "zh": "溫蒂漫步亞洲巡迴的台北站演唱會，在北流表演廳舉行。",
+        "en": "A Taipei concert of Wendy Wander's Asia tour held at TMC's Performance Hall."
+      },
+      "price": null,
+      "startsOn": "2027-03-27",
+      "endsOn": "2027-03-27",
+      "area": {
+        "ja": "台北",
+        "zh": "台北",
+        "en": "Taipei"
+      },
+      "places": {
+        "ja": "台北流行音楽センター パフォーマンスホール",
+        "zh": "臺北流行音樂中心 表演廳",
+        "en": "Taipei Music Center, Performance Hall"
+      },
+      "sourceURL": "https://tmc.taipei",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "北部流行音楽中心",
+            "zh": "臺北流行音樂中心",
+            "en": "Taipei Music Center"
+          },
+          "lat": 25.051634,
+          "lon": 121.599389
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2026-2027年のアジアツアーの台北公演として開催される。",
+            "zh": "作為2026-2027亞洲巡迴的台北站舉行。",
+            "en": "Held as the Taipei stop of the 2026-2027 Asia tour."
+          },
+          {
+            "ja": "会場は台北流行音楽センターの表演庁である。",
+            "zh": "會場是臺北流行音樂中心表演廳。",
+            "en": "The venue is the Performance Hall at Taipei Music Center."
+          },
+          {
+            "ja": "開催日は2027年3月27日土曜日に案内されている。",
+            "zh": "演出日期公告為2027年3月27日星期六。",
+            "en": "The announced date is Saturday, March 27, 2027."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "03436ad1867c-4504c6.webp",
+      "booking": null,
+      "country": "tw"
+    },
+    {
+      "id": "e8faa69eaf02",
+      "brandID": "b-5f17388bb546",
+      "category": "collab",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2026新北歡樂耶誕城",
+        "zh": "2026新北歡樂耶誕城",
+        "en": "2026 New Taipei Christmasland"
+      },
+      "summary": {
+        "ja": "「萌幻旅行」をテーマにカナヘイの小動物とコラボし、4つのテーマイルミネーションとメインショーを展開。",
+        "zh": "以「萌幻旅行」為主題，攜手卡娜赫拉的小動物打造四大主題燈區與主燈秀。",
+        "en": "Themed 'Whimsical Journey' with Kanahei's Small Animals, featuring four illuminated zones and a main light show."
+      },
+      "price": null,
+      "startsOn": "2026-11-13",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "新北市板橋区",
+        "zh": "新北市板橋區",
+        "en": "Banqiao District, New Taipei"
+      },
+      "places": {
+        "ja": "新北市民広場・駅前広場・府中広場・萬坪公園",
+        "zh": "新北市民廣場、站前廣場、府中廣場、萬坪公園",
+        "en": "New Taipei Civic Plaza, Station Front Plaza, Fuzhong Plaza, Wanping Park"
+      },
+      "sourceURL": "https://christmasland.ntpc.gov.tw/special-detail.php?i=109",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "new-taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は新北市民広場・駅前広場・府中広場・萬坪公園です。",
+            "zh": "會場在新北市民廣場、站前廣場、府中廣場、萬坪公園。",
+            "en": "Held at New Taipei Civic Plaza, Station Front Plaza, Fuzhong Plaza, Wanping Park."
+          },
+          {
+            "ja": "時間は毎晩17:30–23:00点灯です。",
+            "zh": "時間：每晚17:30-23:00亮燈。",
+            "en": "Hours: Lights nightly 17:30–23:00."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎晩17:30–23:00点灯",
+          "zh": "每晚17:30-23:00亮燈",
+          "en": "Lights nightly 17:30–23:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "e8faa69eaf02-3e6c14.webp",
+      "booking": null,
+      "country": "tw"
+    },
+    {
+      "id": "9db6b784003c",
+      "brandID": "b-cec11f954e07",
+      "category": "beauty",
+      "kind": "style",
+      "art": "perfume",
+      "name": {
+        "ja": "CHANEL 雪境假期クリスマスイベント（台北）",
+        "zh": "CHANEL 香奈兒雪境假期聖誕活動（台北場）",
+        "en": "CHANEL Snowy Holiday Christmas Event (Taipei)"
+      },
+      "summary": {
+        "ja": "雪の小屋、スキー体験、暖炉のセット。体験後にQRで限定ギフト交換。",
+        "zh": "白雪小木屋、滑雪體驗與壁爐造景，完成體驗掃QR碼可兌換限定體驗禮。",
+        "en": "Snow cabin, ski experience and fireplace set; scan QR after activities for a limited gift."
+      },
+      "price": null,
+      "startsOn": "2026-11-27",
+      "endsOn": "2026-12-27",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "新光三越信義A8北大門",
+        "zh": "新光三越信義A8北大門",
+        "en": "Shin Kong Mitsukoshi Xinyi A8 North Gate"
+      },
+      "sourceURL": "https://www.chanel.com/tw/fragrance-beauty/events/rccgpopup/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は新光三越信義A8北大門です。",
+            "zh": "會場在新光三越信義A8北大門。",
+            "en": "Held at Shin Kong Mitsukoshi Xinyi A8 North Gate."
+          },
+          {
+            "ja": "時間は11:00–21:30です。",
+            "zh": "時間：11:00–21:30。",
+            "en": "Hours: 11:00–21:30."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:00–21:30",
+          "zh": "11:00–21:30",
+          "en": "11:00–21:30"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "9db6b784003c-868593.webp",
+      "booking": null,
+      "country": "tw"
     }
   ]
 }
