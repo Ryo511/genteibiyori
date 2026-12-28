@@ -13198,7 +13198,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台湾総督府専売局松山煙草工場",
+            "zh": "松山文化創意園區",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "lat": 25.043611,
+          "lon": 121.5625
+        }
+      ],
       "video": null,
       "details": {
         "points": [

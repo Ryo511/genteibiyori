@@ -1412,7 +1412,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "横浜アリーナ",
+            "zh": "橫濱體育館",
+            "en": "Yokohama Arena"
+          },
+          "lat": 35.512389,
+          "lon": 139.620056
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3904,7 +3914,17 @@
       "prefectures": [
         "aichi"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "名古屋城",
+            "zh": "名古屋城",
+            "en": "Nagoya Castle"
+          },
+          "lat": 35.185556,
+          "lon": 136.898611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4064,7 +4084,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "六本木ヒルズ森タワー",
+            "zh": "六本木新城森大樓",
+            "en": "Roppongi Hills Mori Tower"
+          },
+          "lat": 35.660556,
+          "lon": 139.729167
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4293,7 +4323,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "有明アリーナ",
+            "zh": "有明體育館",
+            "en": "Ariake Arena"
+          },
+          "lat": 35.6434,
+          "lon": 139.7943
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4366,7 +4406,17 @@
         "aichi",
         "hokkaido"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ナゴヤドーム",
+            "zh": "名古屋巨蛋",
+            "en": "Nagoya Dome"
+          },
+          "lat": 35.185981,
+          "lon": 136.947314
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4583,7 +4633,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "小田急百貨店新宿店",
+            "zh": "小田急百貨店新宿分店",
+            "en": "Odakyu Department Store Shinjuku Store"
+          },
+          "lat": 35.69133,
+          "lon": 139.69952
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4647,7 +4707,17 @@
       "prefectures": [
         "aichi"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ナゴヤドーム",
+            "zh": "名古屋巨蛋",
+            "en": "Nagoya Dome"
+          },
+          "lat": 35.185981,
+          "lon": 136.947314
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4719,7 +4789,17 @@
       "prefectures": [
         "hyogo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "西宮神社",
+            "zh": "西宮神社",
+            "en": "Nishinomiya Shrine"
+          },
+          "lat": 34.735728,
+          "lon": 135.334578
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5035,7 +5115,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "東京ドーム",
+            "zh": "東京巨蛋",
+            "en": "Tokyo Dome"
+          },
+          "lat": 35.705556,
+          "lon": 139.751944
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6298,7 +6388,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "有楽町イトシア",
+            "zh": "有樂町ITOCiA",
+            "en": "Yurakucho ITOCiA"
+          },
+          "lat": 35.67425,
+          "lon": 139.76375
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6700,7 +6800,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "二子玉川ライズ",
+            "zh": "二子玉川RISE",
+            "en": "Futako-Tamagawa Rise"
+          },
+          "lat": 35.6122,
+          "lon": 139.628
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6834,7 +6944,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "東京国立博物館",
+            "zh": "東京國立博物館",
+            "en": "Tokyo National Museum"
+          },
+          "lat": 35.718889,
+          "lon": 139.776389
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7118,7 +7238,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "中野区立歴史民俗資料館",
+            "zh": "中野区立歴史民俗資料館",
+            "en": "Nakano Historical Museum"
+          },
+          "lat": 35.724246,
+          "lon": 139.665008
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7572,7 +7702,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "東京工芸大学",
+            "zh": "東京工藝大學",
+            "en": "Tokyo Polytechnic University"
+          },
+          "lat": 35.6905,
+          "lon": 139.681
+        }
+      ],
       "video": null,
       "details": {
         "points": [
