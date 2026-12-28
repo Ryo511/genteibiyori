@@ -861,6 +861,26 @@
       "mapQuery": null
     },
     {
+      "id": "b-c5b16f4aca54",
+      "name": "サーティワン",
+      "about": {
+        "ja": "アイスクリームショップ",
+        "zh": "冰淇淋店",
+        "en": "Ice cream shop"
+      },
+      "mapQuery": "サーティワン"
+    },
+    {
+      "id": "b-5516f83557a8",
+      "name": "グロウアップショウ ～ひまわりのサーカス団～",
+      "about": {
+        "ja": "アニメ",
+        "zh": "動畫",
+        "en": "Anime"
+      },
+      "mapQuery": "キュアメイドカフェ"
+    },
+    {
       "id": "b-f9b1cd1ec91a",
       "name": "Blend",
       "about": {
@@ -9184,6 +9204,188 @@
         "lottery": null
       },
       "photo": "f4eb5fc8ae2b-8c040b.webp",
+      "booking": null
+    },
+    {
+      "id": "284d9b6c22da",
+      "brandID": "b-c5b16f4aca54",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "softcream",
+      "name": {
+        "ja": "お正月スペシャルセット",
+        "zh": "31冰淇淋 新年特別組合",
+        "en": "New Year Special Set"
+      },
+      "summary": {
+        "ja": "かるた付きのお正月向けセット。1月1日から6日までの数量限定で、事前予約を受け付けています。",
+        "zh": "附有原創歌牌的新年組合，1月1日至6日數量限定販售，現正接受事先預約。",
+        "en": "A New Year set with original karuta cards, sold in limited quantities from January 1 to 6. Advance reservations are open."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-06",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国のサーティワン アイスクリーム",
+        "zh": "全國 31 冰淇淋門市",
+        "en": "Baskin-Robbins stores across Japan"
+      },
+      "sourceURL": "https://www.br31.jp/contents/topics/261228_02.html#spset",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "c6431a7165bb",
+      "brandID": "b-5516f83557a8",
+      "category": "collab",
+      "kind": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "アニメ「グロウアップショウ ～ひまわりのサーカス団～」×キュアメイドカフェ",
+        "zh": "動畫「Grow Up Show～向日葵馬戲團～」×Cure Maid Cafe",
+        "en": "Anime \"Grow Up Show: Sunflower Circus\" x Cure Maid Cafe"
+      },
+      "summary": {
+        "ja": "ひまわりサーカスをテーマにしたフードやキャラクターをイメージしたドリンクが楽しめるコラボカフェで、描き下ろしイラストのグッズ販売もある。",
+        "zh": "以向日葵馬戲團為主題推出聯名餐點與角色形象飲品，並同步販售全新繪製插圖周邊的合作咖啡廳。",
+        "en": "A collaboration cafe serving sunflower-circus-themed food and character-inspired drinks alongside newly illustrated merchandise."
+      },
+      "price": null,
+      "startsOn": "2026-12-25",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・秋葉原",
+        "zh": "東京・秋葉原",
+        "en": "Akihabara, Tokyo"
+      },
+      "places": {
+        "ja": "キュアメイドカフェ（オノデンビル4F ジーストア・アキバ内）",
+        "zh": "Cure Maid Cafe（Onoden大樓4樓 GeeStore秋葉原店內）",
+        "en": "Cure Maid Cafe (GeeStore Akiba, Onoden Building 4F)"
+      },
+      "sourceURL": "https://www.curemaid.jp/collab_cafe/growupshow2026/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ひまわりをかたどったオムライスやじゃがいものプレート、パフェ、アップルパイなどサーカスの世界観のメニューがそろう。",
+            "zh": "有向日葵造型蛋包飯、馬鈴薯拼盤、聖代和蘋果派等，呈現馬戲團世界觀的餐點。",
+            "en": "The menu features circus-themed dishes such as sunflower-style omelet rice, a potato plate, a parfait and apple pie."
+          },
+          {
+            "ja": "瑞佳や桜翔など10人をイメージしたコラボドリンクがあり、テイクアウトやドリンクチケットでの交換もできる。",
+            "zh": "共有10款以瑞佳、櫻翔等角色為靈感的聯名飲品，可外帶，也能使用飲品兌換券兌換。",
+            "en": "There are ten character-inspired collaboration drinks, available for takeout or redeemable with a drink ticket."
+          },
+          {
+            "ja": "コラボメニュー1品注文ごとに限定カードが1枚もらえ、グッズ購入・予約2,200円ごとにもランダムでもらえる。",
+            "zh": "每點一份聯名餐點可獲得一張限定收藏卡，在店內購買或預購周邊滿2,200日圓也能隨機獲得一張。",
+            "en": "You get one exclusive card per collaboration menu item ordered, and one random card for every 2,200 yen of related merchandise purchased or reserved."
+          },
+          {
+            "ja": "描き下ろしイラストのジャケットやTシャツ、アクスタ、缶バッジのほか、トートやパスケース、ステッカーなども販売される。",
+            "zh": "除了全新繪製插圖的外套、T恤、壓克力立牌和徽章，還有托特包、票卡套和貼紙等周邊販售。",
+            "en": "Merchandise includes newly illustrated jackets, T-shirts, acrylic stands and badges, plus tote bags, pass cases and stickers."
+          },
+          {
+            "ja": "物販のみの入店やオンライン販売、テラスでの展示もあり、メニューや特典は数量限定で整理券対応になる場合がある。",
+            "zh": "可只為購買周邊入店，也有線上販售與露台展示，餐點與特典數量有限，視擁擠狀況可能發放整理券。",
+            "en": "Goods-only visits, online sales and a terrace display are available, while menu items and bonuses are limited and numbered tickets may be used when crowded."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "27becea719d0",
+      "brandID": "b-c5b16f4aca54",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "softcream",
+      "name": {
+        "ja": "31 ウィンタースイーツコレクション",
+        "zh": "31冬季甜點系列",
+        "en": "31 Winter Sweets Collection"
+      },
+      "summary": {
+        "ja": "1月1日から始まる、冬のスイーツをテーマにしたフレーバーの企画です。",
+        "zh": "自1月1日起開賣，以冬季甜點為主題的多款風味企劃。",
+        "en": "A winter-themed sweets flavor lineup starting on January 1."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国のサーティワン アイスクリーム",
+        "zh": "全國 31 冰淇淋門市",
+        "en": "Baskin-Robbins stores across Japan"
+      },
+      "sourceURL": "https://www.br31.jp/contents/topics/261228_02.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1月1日からスタートすると案内されている。",
+            "zh": "公告指出自1月1日起開賣。",
+            "en": "Announced to start on January 1."
+          },
+          {
+            "ja": "スイーツをイメージしたフレーバーが勢ぞろいする。",
+            "zh": "多款以甜點為靈感的風味一齊登場。",
+            "en": "Features multiple flavors inspired by sweets."
+          },
+          {
+            "ja": "ウィンタースイーツコレクションと題された企画である。",
+            "zh": "是名為冬季甜點系列的企劃。",
+            "en": "Presented under the title Winter Sweets Collection."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
       "booking": null
     },
     {
