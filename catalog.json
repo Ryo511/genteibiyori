@@ -31,6 +31,16 @@
       "mapQuery": "御堂筋 阪神前交差点"
     },
     {
+      "id": "b-1b0b5259337e",
+      "name": "鎌倉紅谷",
+      "about": {
+        "ja": "鎌倉発の和菓子店",
+        "zh": "鎌倉和菓子店",
+        "en": "Japanese confectionery shop from Kamakura"
+      },
+      "mapQuery": "阪急うめだ本店"
+    },
+    {
       "id": "b-2203d96199c4",
       "name": "ザ・サウザンド京都",
       "about": {
@@ -59,6 +69,26 @@
         "en": "Observation deck"
       },
       "mapQuery": "ニデック京都タワー"
+    },
+    {
+      "id": "b-37f86d1a44b4",
+      "name": "ホテルメトロポリタン鎌倉",
+      "about": {
+        "ja": "ホテル",
+        "zh": "飯店",
+        "en": "Hotel"
+      },
+      "mapQuery": "ホテルメトロポリタン鎌倉"
+    },
+    {
+      "id": "b-78107c88d2d3",
+      "name": "銀座コージーコーナー",
+      "about": {
+        "ja": "洋菓子店",
+        "zh": "西式甜點店",
+        "en": "Pastry shop"
+      },
+      "mapQuery": "銀座コージーコーナー"
     },
     {
       "id": "b-613d62c4c46b",
@@ -219,6 +249,16 @@
         "en": "Department store"
       },
       "mapQuery": "阪神梅田本店"
+    },
+    {
+      "id": "b-531ec13c3deb",
+      "name": "MAN WITH A MISSION",
+      "about": {
+        "ja": "バンド",
+        "zh": "樂團",
+        "en": "Band"
+      },
+      "mapQuery": "SHIBUYA TSUTAYA"
     },
     {
       "id": "b-44d8ffe68114",
@@ -541,6 +581,16 @@
       "mapQuery": null
     },
     {
+      "id": "b-d053591186ec",
+      "name": "GREEN×EXPO 2027",
+      "about": {
+        "ja": "国際園芸博覧会",
+        "zh": "國際園藝博覽會",
+        "en": "International horticultural expo"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-34077416780b",
       "name": "KANEBO",
       "about": {
@@ -621,6 +671,16 @@
       "mapQuery": "伊勢丹新宿店メンズ館"
     },
     {
+      "id": "b-0c0a49f504b2",
+      "name": "薬屋のひとりごと",
+      "about": {
+        "ja": "人気アニメ・小説",
+        "zh": "人氣動畫・小說",
+        "en": "Popular anime and novels"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-74ab30c3d85e",
       "name": "ハリー・ポッター",
       "about": {
@@ -631,64 +691,94 @@
       "mapQuery": null
     },
     {
-      "id": "b-1b0b5259337e",
-      "name": "鎌倉紅谷",
+      "id": "b-8625edf98728",
+      "name": "Ado",
       "about": {
-        "ja": "鎌倉発の和菓子店",
-        "zh": "鎌倉和菓子店",
-        "en": "Japanese confectionery shop from Kamakura"
+        "ja": "歌手",
+        "zh": "歌手",
+        "en": "Singer"
       },
-      "mapQuery": "阪急うめだ本店"
+      "mapQuery": "有明アリーナ"
     },
     {
-      "id": "b-37f86d1a44b4",
-      "name": "ホテルメトロポリタン鎌倉",
+      "id": "b-e89bf2e56214",
+      "name": "小田急百貨店",
       "about": {
-        "ja": "ホテル",
-        "zh": "飯店",
-        "en": "Hotel"
+        "ja": "百貨店",
+        "zh": "百貨公司",
+        "en": "Department store"
       },
-      "mapQuery": "ホテルメトロポリタン鎌倉"
+      "mapQuery": "小田急百貨店新宿店"
     },
     {
-      "id": "b-78107c88d2d3",
-      "name": "銀座コージーコーナー",
+      "id": "b-75d2af2cecfc",
+      "name": "世田谷のボロ市",
       "about": {
-        "ja": "洋菓子店",
-        "zh": "西式甜點店",
-        "en": "Pastry shop"
+        "ja": "伝統の市",
+        "zh": "傳統市集",
+        "en": "Traditional market fair"
       },
-      "mapQuery": "銀座コージーコーナー"
+      "mapQuery": "ボロ市通り"
     },
     {
-      "id": "b-531ec13c3deb",
-      "name": "MAN WITH A MISSION",
+      "id": "b-fb2a664ab977",
+      "name": "Stray Kids",
       "about": {
-        "ja": "バンド",
-        "zh": "樂團",
-        "en": "Band"
+        "ja": "K-POPボーイズグループ",
+        "zh": "K-POP男團",
+        "en": "K-pop boy group"
       },
-      "mapQuery": "SHIBUYA TSUTAYA"
+      "mapQuery": "SHIBUYA109渋谷店"
     },
     {
-      "id": "b-d053591186ec",
-      "name": "GREEN×EXPO 2027",
+      "id": "b-9a83c88e132c",
+      "name": "Tokyo 米粉マルシェ",
       "about": {
-        "ja": "国際園芸博覧会",
-        "zh": "國際園藝博覽會",
-        "en": "International horticultural expo"
+        "ja": "米粉のマルシェ",
+        "zh": "米粉市集",
+        "en": "Rice-flour market"
       },
-      "mapQuery": null
+      "mapQuery": "二子玉川ライズ ガレリア"
     },
     {
-      "id": "b-0c0a49f504b2",
-      "name": "薬屋のひとりごと",
+      "id": "b-f460db02822e",
+      "name": "阿佐谷イルミネーション連合会",
       "about": {
-        "ja": "人気アニメ・小説",
-        "zh": "人氣動畫・小說",
-        "en": "Popular anime and novels"
+        "ja": "商店街のイルミネーション",
+        "zh": "商店街燈飾",
+        "en": "Shopping-street illumination"
       },
-      "mapQuery": null
+      "mapQuery": "JR阿佐ケ谷駅南口噴水広場"
+    },
+    {
+      "id": "b-8c46a1a589bf",
+      "name": "中野区立歴史民俗資料館",
+      "about": {
+        "ja": "資料館",
+        "zh": "資料館",
+        "en": "Local history museum"
+      },
+      "mapQuery": "中野区立歴史民俗資料館"
+    },
+    {
+      "id": "b-445d76cf4f4b",
+      "name": "杉並区",
+      "about": {
+        "ja": "区のまち歩きイベント",
+        "zh": "區的散步活動",
+        "en": "Ward walking event"
+      },
+      "mapQuery": "阿佐ケ谷駅南口駅前広場"
+    },
+    {
+      "id": "b-7a993c801756",
+      "name": "杉並アニメーションミュージアム",
+      "about": {
+        "ja": "アニメーションミュージアム",
+        "zh": "動畫博物館",
+        "en": "Animation museum"
+      },
+      "mapQuery": "杉並アニメーションミュージアム"
     },
     {
       "id": "b-f9b1cd1ec91a",
@@ -1120,6 +1210,100 @@
       "booking": null
     },
     {
+      "id": "8448b4905af1",
+      "brandID": "b-1b0b5259337e",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cookie",
+      "name": {
+        "ja": "詰合せ01 2027初春限定デザイン",
+        "zh": "綜合點心01 2027初春限定款",
+        "en": "Assortment 01 2027 Early Spring Limited Design"
+      },
+      "summary": {
+        "ja": "クルミッ子など3種の焼き菓子を、新年向けの限定パッケージに詰め合わせたセットです。",
+        "zh": "把包含胡桃菓子在內的三種餅乾，裝進新年限定包裝的綜合禮盒。",
+        "en": "An assorted set of three baked sweets including Kurumikko in a New Year limited-edition package."
+      },
+      "price": 915,
+      "startsOn": "2026-12-26",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "大阪府",
+        "zh": "大阪府",
+        "en": "Osaka Prefecture"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 地下1階 フードステージ",
+        "zh": "阪急梅田本店 地下1樓 美食舞台",
+        "en": "Hankyu Umeda Main Store, B1F Food Stage"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12719095_2067.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "クルミッ子2個、あじさい1枚、鎌倉だより3枚が入っています。",
+            "zh": "內含胡桃菓子2個、紫陽花餅乾1片、鎌倉餅乾3片。",
+            "en": "Contains 2 Kurumikko, 1 Ajisai cookie, and 3 Kamakura Dayori cookies."
+          },
+          {
+            "ja": "鎌倉だよりはプレーン、あずき、抹茶の3種の味が楽しめます。",
+            "zh": "鎌倉餅乾一次可以吃到原味、紅豆、抹茶三種口味。",
+            "en": "Kamakura Dayori includes plain, azuki red bean, and matcha flavors."
+          },
+          {
+            "ja": "期間中は通常の和菓子売場での販売はなく、フードステージでのみ購入できます。",
+            "zh": "活動期間內和菓子賣場沒有販售，只能到美食舞台購買。",
+            "en": "During this period it is only available at the Food Stage, not at the regular wagashi counter."
+          },
+          {
+            "ja": "スマートフォンで注文し、配送または店舗受取が選べるRemo Orderも利用できます。",
+            "zh": "也可以用手機下單，並選擇宅配或到店取貨的Remo Order服務。",
+            "en": "You can also order by smartphone with Remo Order for delivery or store pickup."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "クルミッ子",
+              "zh": "胡桃菓子",
+              "en": "Kurumikko"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "あじさい",
+              "zh": "紫陽花餅乾",
+              "en": "Ajisai cookie"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "鎌倉だより プレーン・あずき・抹茶",
+              "zh": "鎌倉餅乾 原味・紅豆・抹茶",
+              "en": "Kamakura Dayori Plain, Azuki and Matcha"
+            },
+            "price": null
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "8448b4905af1-0dc7de.webp",
+      "booking": null
+    },
+    {
       "id": "9c8b2ed592f9",
       "brandID": "b-2203d96199c4",
       "category": "drink",
@@ -1451,6 +1635,102 @@
       "booking": null
     },
     {
+      "id": "77abf5b91c60",
+      "brandID": "b-37f86d1a44b4",
+      "category": "popup",
+      "kind": "festival",
+      "art": "daifuku",
+      "name": {
+        "ja": "新春 和菓子実演イベント",
+        "zh": "新春和菓子實演活動",
+        "en": "New Year Wagashi Demonstration Event"
+      },
+      "summary": {
+        "ja": "元日限定でホテルロビーにて職人による練り切りの実演と作品展示を行い、宿泊者先着260名に特製和菓子を振る舞う新春イベントです。",
+        "zh": "僅在元旦於飯店大廳舉辦職人練切實演與作品展示，並致贈前260名住客特製和菓子的新春活動。",
+        "en": "A New Year's Day-only hotel lobby event featuring live nerikiri demonstrations, a wagashi gallery, and complimentary sweets for the first 260 overnight guests."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "神奈川・鎌倉",
+        "zh": "神奈川・鎌倉",
+        "en": "Kanagawa, Kamakura"
+      },
+      "places": {
+        "ja": "ホテルメトロポリタン 鎌倉 2 階 ロビー",
+        "zh": "鎌倉大都會飯店 2樓大廳",
+        "en": "Hotel Metropolitan Kamakura, 2F Lobby"
+      },
+      "sourceURL": "https://kamakura.metropolitan.jp/topics/temari_newyear_topics.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "ホテルメトロポリタン鎌倉",
+            "zh": "鎌倉大都會飯店",
+            "en": "Hotel Metropolitan Kamakura"
+          },
+          "lat": 35.319054,
+          "lon": 139.552261
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "手毬代表の御園井裕子氏による練り切り実演を13時と15時の2回、各回40～50分程度間近で見られる。",
+            "zh": "可近距離觀賞手毬代表御園井裕子帶來的練切實演，分13點與15點兩場，每場約40至50分鐘。",
+            "en": "Watch a close-up live nerikiri demonstration by Temari representative Yuko Misonoi in two sessions at 1pm and 3pm, about 40-50 minutes each."
+          },
+          {
+            "ja": "鎌倉の正月と四季をテーマにした鑑賞用練り切りをロビーの特設台に順次並べ、夜まで眺められる。",
+            "zh": "以鎌倉新年與四季為主題的欣賞用練切會陸續陳列於大廳特設展台，可欣賞至夜間。",
+            "en": "Admire display-only nerikiri inspired by New Year in Kamakura and the four seasons, added to a special lobby stand and viewable into the night."
+          },
+          {
+            "ja": "元日宿泊者先着260名にイベント特別仕立ての練り切りを進呈し、客室で味わえる。",
+            "zh": "元旦住客前260名可獲贈為本活動特別製作的練切，可在客房內享用。",
+            "en": "The first 260 overnight guests on New Year's Day receive a specially made nerikiri to enjoy in their room."
+          },
+          {
+            "ja": "観覧は無料で定員なしだが、混雑時は見えづらく制限される場合があり、実演品は試食できず、生菓子は当日中に食べる必要がある。",
+            "zh": "觀覽免費且無名額限制，但擁擠時可能視線不佳或管制入場，實演作品僅供觀賞，生菓子須於當日食用完畢。",
+            "en": "Viewing is free with no capacity limit, but may be restricted when crowded, demo pieces are display-only, and the fresh complimentary sweet must be eaten the same day."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "特製ふるまい和菓子（練り切り）",
+              "zh": "特製招待和菓子（練切）",
+              "en": "Special complimentary wagashi (nerikiri)"
+            },
+            "price": null
+          }
+        ],
+        "hours": {
+          "ja": "和菓子実演①13:00～ ②15:00～（各回40分～50分程度）、作品展示13:00～22:00頃、ふるまい和菓子進呈15:00～",
+          "zh": "和菓子實演①13:00起 ②15:00起（每場約40至50分鐘）、作品展示13:00至22:00左右、招待和菓子贈送15:00起",
+          "en": "Wagashi demo from 1:00pm and 3:00pm (about 40-50 min each), gallery 1:00pm to around 10:00pm, complimentary wagashi from 3:00pm"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "77abf5b91c60-9faa01.webp",
+      "booking": null
+    },
+    {
       "id": "16986b1acdfa",
       "brandID": "b-2203d96199c4",
       "category": "popup",
@@ -1657,6 +1937,77 @@
       "booking": null
     },
     {
+      "id": "396370ff0072",
+      "brandID": "b-78107c88d2d3",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cake",
+      "name": {
+        "ja": "干支のケーキ（未）",
+        "zh": "干支蛋糕（未羊）",
+        "en": "Zodiac Cake (Sheep)"
+      },
+      "summary": {
+        "ja": "未をテーマにした干支ケーキで新年を迎えられます。",
+        "zh": "以未羊為主題的干支蛋糕，迎接新年。",
+        "en": "A zodiac cake featuring the Sheep for the New Year."
+      },
+      "price": 810,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国の店舗（詳しくは公式サイト）",
+        "zh": "全國門市（詳見官網）",
+        "en": "Stores nationwide (see official site)"
+      },
+      "sourceURL": "https://www.cozycorner.co.jp/product/shinsyungihuto/84046.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "未の干支をモチーフにしたケーキです。",
+            "zh": "是以未羊干支為主題的蛋糕。",
+            "en": "A cake themed on the Sheep zodiac."
+          },
+          {
+            "ja": "税込810円のワンサイズで案内されています。",
+            "zh": "單一尺寸，含稅810日圓。",
+            "en": "One size listed at 810 yen including tax."
+          },
+          {
+            "ja": "12月30日発売予定と案内されています。",
+            "zh": "公告預定在12月30日開賣。",
+            "en": "Scheduled for release on December 30."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "干支のケーキ（未）",
+              "zh": "干支蛋糕（未羊）",
+              "en": "Zodiac Cake (Sheep)"
+            },
+            "price": 810
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "396370ff0072-1c4316.webp",
+      "booking": null
+    },
+    {
       "id": "7ecb0424c3ca",
       "brandID": "b-613d62c4c46b",
       "category": "popup",
@@ -1735,6 +2086,52 @@
       "booking": null
     },
     {
+      "id": "8abd0fd2b488",
+      "brandID": "b-78107c88d2d3",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cake",
+      "name": {
+        "ja": "スイーツおせち",
+        "zh": "甜點御節",
+        "en": "Sweets Osechi"
+      },
+      "summary": {
+        "ja": "おせちをイメージしたプチケーキの詰め合わせで新年をお祝いできます。",
+        "zh": "以年菜概念集合迷你蛋糕，適合迎接新年享用。",
+        "en": "An osechi-inspired assorted petit cake set for the New Year."
+      },
+      "price": 3219,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国の店舗（詳しくは公式サイト）",
+        "zh": "全國門市（詳見官網）",
+        "en": "Stores nationwide (see official site)"
+      },
+      "sourceURL": "https://www.cozycorner.co.jp/product/shinsyungihuto/10714.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "8abd0fd2b488-a2f882.webp",
+      "booking": null
+    },
+    {
       "id": "9efdac85b359",
       "brandID": "b-2734225656b2",
       "category": "fashion",
@@ -1806,6 +2203,77 @@
         "lottery": null
       },
       "photo": "9efdac85b359-ab54a7.webp",
+      "booking": null
+    },
+    {
+      "id": "d56bccbeeb68",
+      "brandID": "b-78107c88d2d3",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cake",
+      "name": {
+        "ja": "おみくじ付き初夢ケーキ",
+        "zh": "附籤詩初夢蛋糕",
+        "en": "Hatsuyume Cake with Fortune"
+      },
+      "summary": {
+        "ja": "おみくじが付いた新春向けのケーキを楽しめます。",
+        "zh": "附有籤詩的新春蛋糕，增添過年樂趣。",
+        "en": "A New Year cake that comes with an omikuji fortune."
+      },
+      "price": 810,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "全国の店舗（詳しくは公式サイト）",
+        "zh": "全國門市（詳見官網）",
+        "en": "Stores nationwide (see official site)"
+      },
+      "sourceURL": "https://www.cozycorner.co.jp/product/shinsyungihuto/78147.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "おみくじ付きで新年の運試しができるケーキです。",
+            "zh": "附籤詩的蛋糕，可以順便試試新年運勢。",
+            "en": "A cake with an omikuji for New Year fortune fun."
+          },
+          {
+            "ja": "税込810円で案内されています。",
+            "zh": "含稅810日圓。",
+            "en": "Listed at 810 yen including tax."
+          },
+          {
+            "ja": "12月30日発売予定と案内されています。",
+            "zh": "公告預定在12月30日開賣。",
+            "en": "Scheduled for release on December 30."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "おみくじ付き初夢ケーキ",
+              "zh": "附籤詩初夢蛋糕",
+              "en": "Hatsuyume Cake with Fortune"
+            },
+            "price": 810
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "d56bccbeeb68-7c6707.webp",
       "booking": null
     },
     {
@@ -3143,6 +3611,74 @@
         "lottery": null
       },
       "photo": "0d32f53c5194-807959.webp",
+      "booking": null
+    },
+    {
+      "id": "0f39b84b772d",
+      "brandID": "b-531ec13c3deb",
+      "category": "collab",
+      "kind": "popup",
+      "art": "shop",
+      "name": {
+        "ja": "MAN WITH A “POP UP” MISSION CAFE",
+        "zh": "MAN WITH A “POP UP” MISSION合作咖啡廳",
+        "en": "MAN WITH A “POP UP” MISSION CAFE"
+      },
+      "summary": {
+        "ja": "バンドと渋谷の店舗によるコラボカフェが年末から期間限定で開く。",
+        "zh": "樂團與澀谷店家合作的咖啡廳將從年底起期間限定開幕。",
+        "en": "A collaboration cafe by the band and the Shibuya store opens for a limited time starting at year-end."
+      },
+      "price": null,
+      "startsOn": "2026-12-28",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷",
+        "en": "Tokyo / Shibuya"
+      },
+      "places": {
+        "ja": "SHIBUYA TSUTAYA",
+        "zh": "SHIBUYA TSUTAYA",
+        "en": "SHIBUYA TSUTAYA"
+      },
+      "sourceURL": "https://shibuyatsutaya.tsite.jp/article/2936.html?utm_source=web&utm_medium=_slider&utm_campaign=2936",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "MAN WITH A MISSIONとSHIBUYA TSUTAYAのコラボ企画。",
+            "zh": "是MAN WITH A MISSION與SHIBUYA TSUTAYA的合作企劃。",
+            "en": "This is a collaboration between MAN WITH A MISSION and SHIBUYA TSUTAYA."
+          },
+          {
+            "ja": "12月28日から期間限定でオープンする。",
+            "zh": "自12月28日起期間限定開幕。",
+            "en": "It opens for a limited time starting December 28."
+          },
+          {
+            "ja": "SHIBUYA TSUTAYAは全館キャッシュレスで現金は使えない。",
+            "zh": "SHIBUYA TSUTAYA為全館無現金支付，無法使用現金。",
+            "en": "SHIBUYA TSUTAYA is fully cashless and does not accept cash."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "平日3,800円、土日祝4,300円（税込）",
+          "zh": "平日3,800日圓、週末與假日4,300日圓（含稅）",
+          "en": "Weekdays 3,800 yen, weekends and holidays 4,300 yen (tax incl.)"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "0f39b84b772d-0f611c.webp",
       "booking": null
     },
     {
@@ -5634,6 +6170,68 @@
       "booking": null
     },
     {
+      "id": "7cd9bf56e124",
+      "brandID": "b-2c19bcb86120",
+      "category": "collab",
+      "kind": "popup",
+      "art": "goods",
+      "name": {
+        "ja": "シュタインズ・ゲート 15th ANNIVERSARY 限定グッズ オンライン販売",
+        "zh": "命運石之門 15週年限定周邊線上販售",
+        "en": "STEINS;GATE 15th Anniversary Limited Goods Online Sale"
+      },
+      "summary": {
+        "ja": "展覧会の描き下ろしイラストを使った限定グッズをオンラインで受注販売します。",
+        "zh": "線上接單販售使用展覽全新繪製插畫的限定周邊。",
+        "en": "Limited goods featuring the exhibition's newly drawn illustrations are sold by online order."
+      },
+      "price": null,
+      "startsOn": "2026-12-21",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "全国",
+        "zh": "全國",
+        "en": "Nationwide"
+      },
+      "places": {
+        "ja": "墓場の画廊 ONLINE STORE",
+        "zh": "墓場畫廊 ONLINE STORE",
+        "en": "Hakaba no Garou ONLINE STORE"
+      },
+      "sourceURL": "https://cb-event.net/steinsgate15th/",
+      "featured": false,
+      "event": false,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "オリジナル描き下ろしイラストを使った限定グッズのオンライン販売です。",
+            "zh": "販售使用原創全新繪製插畫的限定周邊。",
+            "en": "Online sale of limited goods using original newly drawn illustrations."
+          },
+          {
+            "ja": "オンライン販売は購入特典付与の対象外です。",
+            "zh": "線上購買不附購物特典。",
+            "en": "Online purchases are not eligible for purchase bonuses."
+          },
+          {
+            "ja": "2027年4月中旬ごろより順次発送開始予定です。",
+            "zh": "預計2027年4月中旬起陸續出貨。",
+            "en": "Orders are scheduled to ship sequentially from around mid-April 2027."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "7cd9bf56e124-4a6d8c.webp",
+      "booking": null
+    },
+    {
       "id": "881b21c24fea",
       "brandID": "b-cd809b7021ca",
       "category": "popup",
@@ -5933,6 +6531,73 @@
         "lottery": null
       },
       "photo": "8fb061b13945-2391c3.webp",
+      "booking": null
+    },
+    {
+      "id": "306ef045bfea",
+      "brandID": "b-d053591186ec",
+      "category": "popup",
+      "kind": "festival",
+      "art": "frame",
+      "name": {
+        "ja": "２０２７年国際園芸博覧会",
+        "zh": "2027年國際園藝博覽會",
+        "en": "GREEN×EXPO 2027"
+      },
+      "summary": {
+        "ja": "横浜・上瀬谷で約半年にわたり四季の花や緑を通して自然との共生を考える国際園芸博覧会が開かれる。",
+        "zh": "在橫濱上瀨谷舉辦為期約半年的國際園藝博覽會，透過四季花卉與綠意思考與自然共生。",
+        "en": "An international horticultural expo will be held in Kamiseya, Yokohama for about six months, exploring living with nature through seasonal flowers and greenery."
+      },
+      "price": null,
+      "startsOn": "2027-03-19",
+      "endsOn": "2027-09-26",
+      "area": {
+        "ja": "横浜・上瀬谷",
+        "zh": "橫濱・上瀨谷",
+        "en": "Yokohama, Kamiseya"
+      },
+      "places": {
+        "ja": "横浜・上瀬谷の会場",
+        "zh": "橫濱・上瀨谷會場",
+        "en": "Expo venue in Kamiseya, Yokohama"
+      },
+      "sourceURL": "https://expo2027yokohama.or.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会期を通じて約1000万株の花や緑が会場を彩り、開幕時期には約40種600本の桜が楽しめる。",
+            "zh": "會期中約有1000萬株花卉綠意妝點會場，開幕期間可欣賞約40種600棵櫻花。",
+            "en": "About 10 million flowers and plants will fill the site, with about 600 cherry trees of 40 varieties in bloom around the opening."
+          },
+          {
+            "ja": "二十四節気七十二候を意識した構成で、6か月にわたり移り変わる季節の風景を体感できる。",
+            "zh": "以二十四節氣七十二候為概念，在6個月的會期中感受隨季節變化的景致。",
+            "en": "Based on the 24 solar terms, visitors can experience a landscape that changes with the seasons over six months."
+          },
+          {
+            "ja": "公式サイトで入場チケットの購入や来場日時予約、シャトルバスと駐車場の予約が案内されている。",
+            "zh": "官網提供門票購買、入場日期預約，以及接駁巴士與停車場預約等相關說明。",
+            "en": "The official site provides ticket purchases and reservations for visit dates, shuttle buses, and parking."
+          },
+          {
+            "ja": "公式マスコットのトゥンクトゥンクやアンバサダーの芦田愛菜とゆずの関連情報も発信されている。",
+            "zh": "同時公開官方吉祥物吐恩庫吐恩庫，以及代言人蘆田愛菜與柚子的相關資訊。",
+            "en": "Information about the official mascot Toonkutoonku and ambassadors Ashida Mana and Yuzu is also available."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "306ef045bfea-fa02ef.webp",
       "booking": null
     },
     {
@@ -7060,6 +7725,76 @@
       "booking": null
     },
     {
+      "id": "9e2446add08f",
+      "brandID": "b-0c0a49f504b2",
+      "category": "collab",
+      "kind": "popup",
+      "art": "drink",
+      "name": {
+        "ja": "劇場版 薬屋のひとりごと 亡妃の秘宝 T・ジョイ コラボカフェ",
+        "zh": "劇場版 藥師少女的獨語 T・JOY影城合作咖啡廳",
+        "en": "The Apothecary Diaries Movie Cafe at T-Joy Theaters"
+      },
+      "summary": {
+        "ja": "劇場版の公開を記念して、新宿・横浜・京都の映画館でコラボメニューを販売。",
+        "zh": "紀念劇場版上映，在新宿、橫濱和京都的電影院推出合作餐點。",
+        "en": "Theaters in Shinjuku, Yokohama and Kyoto serve a tie-in menu to celebrate the film."
+      },
+      "price": null,
+      "startsOn": "2026-12-11",
+      "endsOn": null,
+      "area": {
+        "ja": "東京・横浜・京都",
+        "zh": "東京・橫濱・京都",
+        "en": "Tokyo, Yokohama, Kyoto"
+      },
+      "places": {
+        "ja": "新宿バルト9、横浜ブルク13、T・ジョイ京都",
+        "zh": "新宿BALT 9、橫濱BURG 13、T・JOY京都",
+        "en": "Shinjuku Wald 9, Yokohama Burg 13, T-Joy Kyoto"
+      },
+      "sourceURL": "https://tjoy.co.jp/news/info/707",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo",
+        "kyoto"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "新宿三丁目イーストビル",
+            "zh": "新宿バルト9電影院",
+            "en": "Shinjuku San-chōme East Building"
+          },
+          "lat": 35.69,
+          "lon": 139.705861
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "「壬氏」をイメージしたドリンクを販売。「特製！中華まんセット」は新宿と横浜だけの限定。",
+            "zh": "販售以「壬氏」為主題的飲品。「特製中華包套餐」只在新宿和橫濱推出。",
+            "en": "A Jinshi-themed drink is sold; the steamed bun set is only in Shinjuku and Yokohama."
+          },
+          {
+            "ja": "購入者には先着でクリアしおり（全5種・ランダム）を配布。",
+            "zh": "購買者可獲得透明書籤（共5款，隨機），送完為止。",
+            "en": "Buyers get one of five random clear bookmarks, while supplies last."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "9e2446add08f-84807f.webp",
+      "booking": null
+    },
+    {
       "id": "f2a76c2b7a49",
       "brandID": "b-74ab30c3d85e",
       "category": "collab",
@@ -7201,413 +7936,35 @@
       "booking": null
     },
     {
-      "id": "8448b4905af1",
-      "brandID": "b-1b0b5259337e",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cookie",
-      "name": {
-        "ja": "詰合せ01 2027初春限定デザイン",
-        "zh": "綜合點心01 2027初春限定款",
-        "en": "Assortment 01 2027 Early Spring Limited Design"
-      },
-      "summary": {
-        "ja": "クルミッ子など3種の焼き菓子を、新年向けの限定パッケージに詰め合わせたセットです。",
-        "zh": "把包含胡桃菓子在內的三種餅乾，裝進新年限定包裝的綜合禮盒。",
-        "en": "An assorted set of three baked sweets including Kurumikko in a New Year limited-edition package."
-      },
-      "price": 915,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "大阪府",
-        "zh": "大阪府",
-        "en": "Osaka Prefecture"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 地下1階 フードステージ",
-        "zh": "阪急梅田本店 地下1樓 美食舞台",
-        "en": "Hankyu Umeda Main Store, B1F Food Stage"
-      },
-      "sourceURL": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12719095_2067.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "クルミッ子2個、あじさい1枚、鎌倉だより3枚が入っています。",
-            "zh": "內含胡桃菓子2個、紫陽花餅乾1片、鎌倉餅乾3片。",
-            "en": "Contains 2 Kurumikko, 1 Ajisai cookie, and 3 Kamakura Dayori cookies."
-          },
-          {
-            "ja": "鎌倉だよりはプレーン、あずき、抹茶の3種の味が楽しめます。",
-            "zh": "鎌倉餅乾一次可以吃到原味、紅豆、抹茶三種口味。",
-            "en": "Kamakura Dayori includes plain, azuki red bean, and matcha flavors."
-          },
-          {
-            "ja": "期間中は通常の和菓子売場での販売はなく、フードステージでのみ購入できます。",
-            "zh": "活動期間內和菓子賣場沒有販售，只能到美食舞台購買。",
-            "en": "During this period it is only available at the Food Stage, not at the regular wagashi counter."
-          },
-          {
-            "ja": "スマートフォンで注文し、配送または店舗受取が選べるRemo Orderも利用できます。",
-            "zh": "也可以用手機下單，並選擇宅配或到店取貨的Remo Order服務。",
-            "en": "You can also order by smartphone with Remo Order for delivery or store pickup."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "クルミッ子",
-              "zh": "胡桃菓子",
-              "en": "Kurumikko"
-            },
-            "price": null
-          },
-          {
-            "name": {
-              "ja": "あじさい",
-              "zh": "紫陽花餅乾",
-              "en": "Ajisai cookie"
-            },
-            "price": null
-          },
-          {
-            "name": {
-              "ja": "鎌倉だより プレーン・あずき・抹茶",
-              "zh": "鎌倉餅乾 原味・紅豆・抹茶",
-              "en": "Kamakura Dayori Plain, Azuki and Matcha"
-            },
-            "price": null
-          }
-        ],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "8448b4905af1-0dc7de.webp",
-      "booking": null
-    },
-    {
-      "id": "77abf5b91c60",
-      "brandID": "b-37f86d1a44b4",
+      "id": "88d33d62237e",
+      "brandID": "b-8625edf98728",
       "category": "popup",
-      "kind": "festival",
-      "art": "daifuku",
+      "kind": "stage",
+      "art": "mic",
       "name": {
-        "ja": "新春 和菓子実演イベント",
-        "zh": "新春和菓子實演活動",
-        "en": "New Year Wagashi Demonstration Event"
+        "ja": "Adoの歌ってみたツアー2027 東京公演",
+        "zh": "Ado翻唱巡演2027 東京公演",
+        "en": "Ado Utattemita Tour 2027, Tokyo"
       },
       "summary": {
-        "ja": "元日限定でホテルロビーにて職人による練り切りの実演と作品展示を行い、宿泊者先着260名に特製和菓子を振る舞う新春イベントです。",
-        "zh": "僅在元旦於飯店大廳舉辦職人練切實演與作品展示，並致贈前260名住客特製和菓子的新春活動。",
-        "en": "A New Year's Day-only hotel lobby event featuring live nerikiri demonstrations, a wagashi gallery, and complimentary sweets for the first 260 overnight guests."
+        "ja": "Adoの翻唱ツアーが有明アリーナで2日間。東京公演のチケットは公式で完売と案内されています。",
+        "zh": "Ado翻唱巡演在有明Arena舉行2天，官方公告東京場門票已完售。",
+        "en": "Ado's cover-song tour plays Ariake Arena for two days; Tokyo tickets are announced as sold out."
       },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "神奈川・鎌倉",
-        "zh": "神奈川・鎌倉",
-        "en": "Kanagawa, Kamakura"
-      },
-      "places": {
-        "ja": "ホテルメトロポリタン 鎌倉 2 階 ロビー",
-        "zh": "鎌倉大都會飯店 2樓大廳",
-        "en": "Hotel Metropolitan Kamakura, 2F Lobby"
-      },
-      "sourceURL": "https://kamakura.metropolitan.jp/topics/temari_newyear_topics.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ホテルメトロポリタン鎌倉",
-            "zh": "鎌倉大都會飯店",
-            "en": "Hotel Metropolitan Kamakura"
-          },
-          "lat": 35.319054,
-          "lon": 139.552261
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "手毬代表の御園井裕子氏による練り切り実演を13時と15時の2回、各回40～50分程度間近で見られる。",
-            "zh": "可近距離觀賞手毬代表御園井裕子帶來的練切實演，分13點與15點兩場，每場約40至50分鐘。",
-            "en": "Watch a close-up live nerikiri demonstration by Temari representative Yuko Misonoi in two sessions at 1pm and 3pm, about 40-50 minutes each."
-          },
-          {
-            "ja": "鎌倉の正月と四季をテーマにした鑑賞用練り切りをロビーの特設台に順次並べ、夜まで眺められる。",
-            "zh": "以鎌倉新年與四季為主題的欣賞用練切會陸續陳列於大廳特設展台，可欣賞至夜間。",
-            "en": "Admire display-only nerikiri inspired by New Year in Kamakura and the four seasons, added to a special lobby stand and viewable into the night."
-          },
-          {
-            "ja": "元日宿泊者先着260名にイベント特別仕立ての練り切りを進呈し、客室で味わえる。",
-            "zh": "元旦住客前260名可獲贈為本活動特別製作的練切，可在客房內享用。",
-            "en": "The first 260 overnight guests on New Year's Day receive a specially made nerikiri to enjoy in their room."
-          },
-          {
-            "ja": "観覧は無料で定員なしだが、混雑時は見えづらく制限される場合があり、実演品は試食できず、生菓子は当日中に食べる必要がある。",
-            "zh": "觀覽免費且無名額限制，但擁擠時可能視線不佳或管制入場，實演作品僅供觀賞，生菓子須於當日食用完畢。",
-            "en": "Viewing is free with no capacity limit, but may be restricted when crowded, demo pieces are display-only, and the fresh complimentary sweet must be eaten the same day."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "特製ふるまい和菓子（練り切り）",
-              "zh": "特製招待和菓子（練切）",
-              "en": "Special complimentary wagashi (nerikiri)"
-            },
-            "price": null
-          }
-        ],
-        "hours": {
-          "ja": "和菓子実演①13:00～ ②15:00～（各回40分～50分程度）、作品展示13:00～22:00頃、ふるまい和菓子進呈15:00～",
-          "zh": "和菓子實演①13:00起 ②15:00起（每場約40至50分鐘）、作品展示13:00至22:00左右、招待和菓子贈送15:00起",
-          "en": "Wagashi demo from 1:00pm and 3:00pm (about 40-50 min each), gallery 1:00pm to around 10:00pm, complimentary wagashi from 3:00pm"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "77abf5b91c60-9faa01.webp",
-      "booking": null
-    },
-    {
-      "id": "396370ff0072",
-      "brandID": "b-78107c88d2d3",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cake",
-      "name": {
-        "ja": "干支のケーキ（未）",
-        "zh": "干支蛋糕（未羊）",
-        "en": "Zodiac Cake (Sheep)"
-      },
-      "summary": {
-        "ja": "未をテーマにした干支ケーキで新年を迎えられます。",
-        "zh": "以未羊為主題的干支蛋糕，迎接新年。",
-        "en": "A zodiac cake featuring the Sheep for the New Year."
-      },
-      "price": 810,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "全国の店舗（詳しくは公式サイト）",
-        "zh": "全國門市（詳見官網）",
-        "en": "Stores nationwide (see official site)"
-      },
-      "sourceURL": "https://www.cozycorner.co.jp/product/shinsyungihuto/84046.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "未の干支をモチーフにしたケーキです。",
-            "zh": "是以未羊干支為主題的蛋糕。",
-            "en": "A cake themed on the Sheep zodiac."
-          },
-          {
-            "ja": "税込810円のワンサイズで案内されています。",
-            "zh": "單一尺寸，含稅810日圓。",
-            "en": "One size listed at 810 yen including tax."
-          },
-          {
-            "ja": "12月30日発売予定と案内されています。",
-            "zh": "公告預定在12月30日開賣。",
-            "en": "Scheduled for release on December 30."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "干支のケーキ（未）",
-              "zh": "干支蛋糕（未羊）",
-              "en": "Zodiac Cake (Sheep)"
-            },
-            "price": 810
-          }
-        ],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "396370ff0072-1c4316.webp",
-      "booking": null
-    },
-    {
-      "id": "8abd0fd2b488",
-      "brandID": "b-78107c88d2d3",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cake",
-      "name": {
-        "ja": "スイーツおせち",
-        "zh": "甜點御節",
-        "en": "Sweets Osechi"
-      },
-      "summary": {
-        "ja": "おせちをイメージしたプチケーキの詰め合わせで新年をお祝いできます。",
-        "zh": "以年菜概念集合迷你蛋糕，適合迎接新年享用。",
-        "en": "An osechi-inspired assorted petit cake set for the New Year."
-      },
-      "price": 3219,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "全国の店舗（詳しくは公式サイト）",
-        "zh": "全國門市（詳見官網）",
-        "en": "Stores nationwide (see official site)"
-      },
-      "sourceURL": "https://www.cozycorner.co.jp/product/shinsyungihuto/10714.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "8abd0fd2b488-a2f882.webp",
-      "booking": null
-    },
-    {
-      "id": "d56bccbeeb68",
-      "brandID": "b-78107c88d2d3",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cake",
-      "name": {
-        "ja": "おみくじ付き初夢ケーキ",
-        "zh": "附籤詩初夢蛋糕",
-        "en": "Hatsuyume Cake with Fortune"
-      },
-      "summary": {
-        "ja": "おみくじが付いた新春向けのケーキを楽しめます。",
-        "zh": "附有籤詩的新春蛋糕，增添過年樂趣。",
-        "en": "A New Year cake that comes with an omikuji fortune."
-      },
-      "price": 810,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "全国の店舗（詳しくは公式サイト）",
-        "zh": "全國門市（詳見官網）",
-        "en": "Stores nationwide (see official site)"
-      },
-      "sourceURL": "https://www.cozycorner.co.jp/product/shinsyungihuto/78147.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "おみくじ付きで新年の運試しができるケーキです。",
-            "zh": "附籤詩的蛋糕，可以順便試試新年運勢。",
-            "en": "A cake with an omikuji for New Year fortune fun."
-          },
-          {
-            "ja": "税込810円で案内されています。",
-            "zh": "含稅810日圓。",
-            "en": "Listed at 810 yen including tax."
-          },
-          {
-            "ja": "12月30日発売予定と案内されています。",
-            "zh": "公告預定在12月30日開賣。",
-            "en": "Scheduled for release on December 30."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "おみくじ付き初夢ケーキ",
-              "zh": "附籤詩初夢蛋糕",
-              "en": "Hatsuyume Cake with Fortune"
-            },
-            "price": 810
-          }
-        ],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "d56bccbeeb68-7c6707.webp",
-      "booking": null
-    },
-    {
-      "id": "0f39b84b772d",
-      "brandID": "b-531ec13c3deb",
-      "category": "collab",
-      "kind": "popup",
-      "art": "shop",
-      "name": {
-        "ja": "MAN WITH A “POP UP” MISSION CAFE",
-        "zh": "MAN WITH A “POP UP” MISSION合作咖啡廳",
-        "en": "MAN WITH A “POP UP” MISSION CAFE"
-      },
-      "summary": {
-        "ja": "バンドと渋谷の店舗によるコラボカフェが年末から期間限定で開く。",
-        "zh": "樂團與澀谷店家合作的咖啡廳將從年底起期間限定開幕。",
-        "en": "A collaboration cafe by the band and the Shibuya store opens for a limited time starting at year-end."
-      },
-      "price": null,
-      "startsOn": "2026-12-28",
+      "price": 10000,
+      "startsOn": "2027-01-10",
       "endsOn": "2027-01-11",
       "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷",
-        "en": "Tokyo / Shibuya"
+        "ja": "東京・有明",
+        "zh": "東京・有明",
+        "en": "Tokyo, Ariake"
       },
       "places": {
-        "ja": "SHIBUYA TSUTAYA",
-        "zh": "SHIBUYA TSUTAYA",
-        "en": "SHIBUYA TSUTAYA"
+        "ja": "有明アリーナ",
+        "zh": "有明Arena",
+        "en": "Ariake Arena"
       },
-      "sourceURL": "https://shibuyatsutaya.tsite.jp/article/2936.html?utm_source=web&utm_medium=_slider&utm_campaign=2936",
+      "sourceURL": "https://cloud9pro.co.jp/news/p/17477/",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -7618,231 +7975,560 @@
       "details": {
         "points": [
           {
-            "ja": "MAN WITH A MISSIONとSHIBUYA TSUTAYAのコラボ企画。",
-            "zh": "是MAN WITH A MISSION與SHIBUYA TSUTAYA的合作企劃。",
-            "en": "This is a collaboration between MAN WITH A MISSION and SHIBUYA TSUTAYA."
+            "ja": "1月10日は17:00、11日は16:00開演です。",
+            "zh": "1月10日17:00、11日16:00開演。",
+            "en": "Shows start 17:00 on Jan 10 and 16:00 on Jan 11."
           },
           {
-            "ja": "12月28日から期間限定でオープンする。",
-            "zh": "自12月28日起期間限定開幕。",
-            "en": "It opens for a limited time starting December 28."
+            "ja": "入場は顔写真登録が必要な電子チケット制です。",
+            "zh": "入場採需要登錄臉部照片的電子票制。",
+            "en": "Entry uses e-tickets with face-photo registration."
           },
           {
-            "ja": "SHIBUYA TSUTAYAは全館キャッシュレスで現金は使えない。",
-            "zh": "SHIBUYA TSUTAYA為全館無現金支付，無法使用現金。",
-            "en": "SHIBUYA TSUTAYA is fully cashless and does not accept cash."
+            "ja": "その後、大阪と愛知公演が続きます。",
+            "zh": "之後還有大阪與愛知場次。",
+            "en": "Osaka and Aichi dates follow."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "1月10日17:00開演、11日16:00開演",
+          "zh": "1月10日17:00開演、11日16:00開演",
+          "en": "Jan 10 from 17:00; Jan 11 from 16:00"
+        },
+        "fee": {
+          "ja": "A席10,000円、S席15,000円、VIP席20,000円（税込）",
+          "zh": "A席10,000日圓、S席15,000日圓、VIP席20,000日圓（含稅）",
+          "en": "A seats 10,000 yen; S seats 15,000 yen; VIP 20,000 yen (tax incl.)"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "cb49a5d926ec",
+      "brandID": "b-e89bf2e56214",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cookie",
+      "name": {
+        "ja": "小田急スイーツジャーニー クッキーワンダーランド",
+        "zh": "小田急甜點之旅 Cookie Wonderland",
+        "en": "Odakyu Sweets Journey: Cookie Wonderland"
+      },
+      "summary": {
+        "ja": "新宿店7階に80ブランド以上のクッキーが集まる6日間の催事です。新年の干支・羊を描いた限定缶もあります。",
+        "zh": "新宿店7樓集結80個以上餅乾品牌的6天催事，也有描繪新年生肖羊的限定餅乾罐。",
+        "en": "A six-day cookie fair on the Shinjuku store's 7F with over 80 brands, including New Year sheep tins."
+      },
+      "price": null,
+      "startsOn": "2027-01-06",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・新宿",
+        "zh": "東京・新宿",
+        "en": "Tokyo, Shinjuku"
+      },
+      "places": {
+        "ja": "小田急百貨店新宿店 7階イベントスペース",
+        "zh": "小田急百貨店新宿店 7樓活動空間",
+        "en": "Odakyu Department Store Shinjuku 7F event space"
+      },
+      "sourceURL": "https://www.odakyu-dept.co.jp/shinjuku/event/cookies.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2027年は会場を拡張しての開催です。",
+            "zh": "2027年擴大會場舉辦。",
+            "en": "The venue is expanded for 2027."
+          },
+          {
+            "ja": "一部ブランドは1月9日からの出店など、期間が分かれています。",
+            "zh": "部分品牌1月9日才登場，出店期間各有不同。",
+            "en": "Some brands only appear from Jan 9, so dates vary by brand."
+          },
+          {
+            "ja": "数量限定の缶が多いので、目当てのものは早めが安心です。",
+            "zh": "許多餅乾罐數量限定，想買的建議早點去。",
+            "en": "Many tins are limited in quantity, so go early for favourites."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "0bff5ff83404",
+      "brandID": "b-75d2af2cecfc",
+      "category": "popup",
+      "kind": "festival",
+      "art": "goods",
+      "name": {
+        "ja": "世田谷のボロ市（1月）",
+        "zh": "世田谷跳蚤市（1月）",
+        "en": "Setagaya Boroichi Market (January)"
+      },
+      "summary": {
+        "ja": "代官屋敷を中心にしたボロ市通りに数多くの露店が並ぶ、世田谷の冬の名物市です。同時開催のふるさと物産展もあります。",
+        "zh": "以代官屋敷為中心的ボロ市通りに眾多攤位林立，是世田谷冬季代表市集，同期還有故鄉物產展。",
+        "en": "Rows of stalls line Boroichi-dori around the Daikan residence at Setagaya's famous winter market, with a regional products fair alongside."
+      },
+      "price": null,
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-16",
+      "area": {
+        "ja": "東京・世田谷",
+        "zh": "東京・世田谷區",
+        "en": "Tokyo, Setagaya Ward"
+      },
+      "places": {
+        "ja": "ボロ市通りとその周辺（世田谷1丁目）",
+        "zh": "ボロ市通り及其周邊（世田谷1丁目）",
+        "en": "Boroichi-dori and surroundings (Setagaya 1-chome)"
+      },
+      "sourceURL": "https://www.city.setagaya.lg.jp/02072/10108.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1日に約20万人の人出で賑わいます。",
+            "zh": "一天約有20萬人到訪，十分熱鬧。",
+            "en": "About 200,000 people visit in a day."
+          },
+          {
+            "ja": "周辺道路は7:00〜22:00交通規制で、駐車場はありません。",
+            "zh": "周邊道路7:00〜22:00交通管制，沒有停車場。",
+            "en": "Nearby roads close 07:00-22:00 and there is no parking."
+          },
+          {
+            "ja": "最寄りは世田谷線・世田谷駅または上町駅から徒歩3分です。",
+            "zh": "最近車站是世田谷線世田谷站或上町站，步行3分鐘。",
+            "en": "Setagaya or Kamimachi station on the Setagaya Line is a 3-minute walk."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00〜20:00",
+          "zh": "9:00〜20:00",
+          "en": "09:00-20:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "fdc3572b435f",
+      "brandID": "b-fb2a664ab977",
+      "category": "collab",
+      "kind": "popup",
+      "art": "goods",
+      "name": {
+        "ja": "Stray Kids WINTER POPUP STORE 2027 東京会場",
+        "zh": "Stray Kids WINTER POPUP STORE 2027 東京會場",
+        "en": "Stray Kids WINTER POPUP STORE 2027, Tokyo"
+      },
+      "summary": {
+        "ja": "SHIBUYA109との冬コラボで開く期間限定ストア。東京会場は渋谷店8階で、商品エリアは事前予約制です。",
+        "zh": "與SHIBUYA109冬季聯名的期間限定店，東京會場在澀谷店8樓，商品區採事前預約制。",
+        "en": "A limited-time store for the SHIBUYA109 winter collaboration; the Tokyo venue is on Shibuya 8F and the goods area needs a reservation."
+      },
+      "price": null,
+      "startsOn": "2027-01-02",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "東京・渋谷",
+        "zh": "東京・澀谷",
+        "en": "Tokyo, Shibuya"
+      },
+      "places": {
+        "ja": "SHIBUYA109渋谷店 8階 DISP!!!",
+        "zh": "SHIBUYA109澀谷店 8樓 DISP!!!",
+        "en": "SHIBUYA109 Shibuya 8F DISP!!!"
+      },
+      "sourceURL": "https://shibuya109.jp/topics/disp-stray-kids-winter2027/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "OFFICIAL GOODSエリアは全日程事前予約制で、一般先着予約は12月29日13:00からです。",
+            "zh": "OFFICIAL GOODS商品區全期間事前預約制，一般先到先得預約12月29日13:00開始。",
+            "en": "The OFFICIAL GOODS area is reservation-only throughout; general first-come booking opens Dec 29 at 13:00."
+          },
+          {
+            "ja": "同じ8階ではコラボカフェも1月24日まで開きます。",
+            "zh": "同在8樓的聯名咖啡也開到1月24日。",
+            "en": "A collaboration cafe also runs on 8F until Jan 24."
+          },
+          {
+            "ja": "大阪・愛知・福岡会場もあり、期間は会場ごとに異なります。",
+            "zh": "大阪、愛知、福岡也有會場，期間各不相同。",
+            "en": "Osaka, Aichi and Fukuoka venues run on different dates."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "3ec71254a190",
+      "brandID": "b-9a83c88e132c",
+      "category": "food",
+      "kind": "gourmet",
+      "art": "croissant",
+      "name": {
+        "ja": "Tokyo 米粉マルシェ",
+        "zh": "Tokyo 米粉市集",
+        "en": "Tokyo Rice Flour Marche"
+      },
+      "summary": {
+        "ja": "国産米粉のパンやスイーツが買えるマルシェとキッチンカー、ステージイベントが集まる2日間です。",
+        "zh": "可買到國產米粉麵包與甜點的市集，加上餐車與舞台活動的2天活動。",
+        "en": "Two days of rice-flour bread and sweets stalls, kitchen cars and stage events."
+      },
+      "price": null,
+      "startsOn": "2027-01-30",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "東京・世田谷",
+        "zh": "東京・世田谷區",
+        "en": "Tokyo, Setagaya Ward"
+      },
+      "places": {
+        "ja": "二子玉川ライズ ガレリア",
+        "zh": "二子玉川RISE Galleria",
+        "en": "Futako-Tamagawa Rise Galleria"
+      },
+      "sourceURL": "https://tokyojapan.metro.tokyo.lg.jp/topics/topics-5110/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "入場は無料で、雨天でも開催されます。",
+            "zh": "免費入場，雨天照常舉行。",
+            "en": "Free entry and held rain or shine."
+          },
+          {
+            "ja": "米粉料理のキッチンカーも出店します。",
+            "zh": "也有米粉料理餐車出店。",
+            "en": "Kitchen cars serve rice-flour dishes too."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜17:00",
+          "zh": "10:00〜17:00",
+          "en": "10:00-17:00"
+        },
+        "fee": {
+          "ja": "入場無料",
+          "zh": "免費入場",
+          "en": "Free entry"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "569d5eeeee9c",
+      "brandID": "b-f460db02822e",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "阿佐谷イルミネーション",
+        "zh": "阿佐谷燈飾",
+        "en": "Asagaya Illumination"
+      },
+      "summary": {
+        "ja": "阿佐ケ谷駅南口の噴水広場と周辺商店街が日没後から光に包まれます。噴水広場は深夜1時まで点灯します。",
+        "zh": "阿佐谷站南口噴水廣場與周邊商店街日落後點燈，噴水廣場亮到凌晨1點。",
+        "en": "The station south-exit fountain plaza and nearby shopping streets light up after sunset, the plaza until 1 a.m."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "東京・杉並",
+        "zh": "東京・杉並區",
+        "en": "Tokyo, Suginami Ward"
+      },
+      "places": {
+        "ja": "JR阿佐ケ谷駅南口噴水広場ほか阿佐谷の商店街",
+        "zh": "JR阿佐谷站南口噴水廣場等阿佐谷商店街",
+        "en": "JR Asagaya Station south-exit fountain plaza and Asagaya shopping streets"
+      },
+      "sourceURL": "https://www.city.suginami.tokyo.jp/s033/event/29004.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "川端新興会やすずらん商店街など、複数の商店街が一緒に点灯しています。",
+            "zh": "川端新興會、鈴蘭商店街等多條商店街一起點燈。",
+            "en": "Several shopping streets join in, including Kawabata and Suzuran arcades."
+          },
+          {
+            "ja": "観覧は無料です。",
+            "zh": "觀賞免費。",
+            "en": "Viewing is free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "日没後から点灯（噴水広場は17:00〜翌1:00）",
+          "zh": "日落後點燈（噴水廣場17:00〜翌日1:00）",
+          "en": "From sunset (fountain plaza 17:00-01:00)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "721b5e3fd80f",
+      "brandID": "b-8c46a1a589bf",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "館蔵品展「暮らしの中に藁（わら）」",
+        "zh": "館藏展「生活中的稻草」",
+        "en": "Collection Exhibition: Straw in Everyday Life"
+      },
+      "summary": {
+        "ja": "かつて田畑が広がった中野で、藁が肥料から草履や布団までどう使われたかを館蔵品でたどる展示です。",
+        "zh": "透過館藏回顧昔日田野遍布的中野，稻草如何用於肥料、草鞋甚至被褥等生活用品。",
+        "en": "Collection pieces trace how straw was used in old farming Nakano, from fertilizer to sandals and bedding."
+      },
+      "price": null,
+      "startsOn": "2026-12-22",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "東京・中野",
+        "zh": "東京・中野區",
+        "en": "Tokyo, Nakano Ward"
+      },
+      "places": {
+        "ja": "中野区立歴史民俗資料館",
+        "zh": "中野區立歷史民俗資料館",
+        "en": "Nakano Ward Museum of History and Folklore"
+      },
+      "sourceURL": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/rekishiminzoku/kikakutenji/rekimin_kanzou1222-0214.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "お櫃入れや釡敷、草履など、手作りの藁製品が残されています。",
+            "zh": "留有飯桶套、鍋墊、草鞋等手工稻草製品。",
+            "en": "Handmade straw goods survive, from rice-tub covers to pot mats and sandals."
+          },
+          {
+            "ja": "1月31日には藁で鳥の飾りを作るワークショップもあります（事前申込み制）。",
+            "zh": "1月31日還有用稻草做鳥飾品的工作坊（需事前報名）。",
+            "en": "A straw bird-ornament workshop runs Jan 31 by advance application."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": null,
+      "booking": null
+    },
+    {
+      "id": "df427a6aa390",
+      "brandID": "b-445d76cf4f4b",
+      "category": "collab",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "ひらやすみデジタルスタンプラリー",
+        "zh": "平屋慢生活數位集章活動",
+        "en": "Hirayasumi Digital Stamp Rally"
+      },
+      "summary": {
+        "ja": "漫画「ひらやすみ」の舞台・杉並区のゆかりスポット約60か所を巡る1か月限定のスタンプラリーです。",
+        "zh": "巡訪漫畫「平屋慢生活」舞台杉並區約60處相關景點的1個月限定集章活動。",
+        "en": "A one-month stamp rally around about 60 Suginami spots linked to the manga Hirayasumi."
+      },
+      "price": null,
+      "startsOn": "2027-01-31",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "東京・杉並",
+        "zh": "東京・杉並區",
+        "en": "Tokyo, Suginami Ward"
+      },
+      "places": {
+        "ja": "阿佐ケ谷駅南口駅前広場ほか杉並区内約60か所",
+        "zh": "阿佐谷站南口站前廣場等杉並區內約60處",
+        "en": "Asagaya Station south-exit plaza and about 60 spots across Suginami Ward"
+      },
+      "sourceURL": "https://www.orangepage.net/event/cotolab/339368",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "参加は無料で、アプリのダウンロードも個人情報の登録も不要です。",
+            "zh": "免費參加，不需下載app也不需登錄個人資料。",
+            "en": "Free to join, with no app download or personal-data registration."
+          },
+          {
+            "ja": "20ポイント集めてアンケートに答えると、先着1,500名にオリジナルステッカーがもらえます。",
+            "zh": "集滿20點並填問卷，前1,500名可獲得原創貼紙。",
+            "en": "Collect 20 points and answer a survey for an original sticker, first 1,500 people."
+          },
+          {
+            "ja": "1月31日〜2月7日は紙MAPと手押しスタンプも登場します。",
+            "zh": "1月31日〜2月7日還有紙本地圖與手蓋印章。",
+            "en": "A paper map and hand stamps also appear Jan 31-Feb 7."
           }
         ],
         "lineup": [],
         "hours": null,
         "fee": {
-          "ja": "平日3,800円、土日祝4,300円（税込）",
-          "zh": "平日3,800日圓、週末與假日4,300日圓（含稅）",
-          "en": "Weekdays 3,800 yen, weekends and holidays 4,300 yen (tax incl.)"
+          "ja": "参加無料",
+          "zh": "免費參加",
+          "en": "Free to join"
         },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "0f39b84b772d-0f611c.webp",
-      "booking": null
-    },
-    {
-      "id": "7cd9bf56e124",
-      "brandID": "b-2c19bcb86120",
-      "category": "collab",
-      "kind": "popup",
-      "art": "goods",
-      "name": {
-        "ja": "シュタインズ・ゲート 15th ANNIVERSARY 限定グッズ オンライン販売",
-        "zh": "命運石之門 15週年限定周邊線上販售",
-        "en": "STEINS;GATE 15th Anniversary Limited Goods Online Sale"
-      },
-      "summary": {
-        "ja": "展覧会の描き下ろしイラストを使った限定グッズをオンラインで受注販売します。",
-        "zh": "線上接單販售使用展覽全新繪製插畫的限定周邊。",
-        "en": "Limited goods featuring the exhibition's newly drawn illustrations are sold by online order."
-      },
-      "price": null,
-      "startsOn": "2026-12-21",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "全国",
-        "zh": "全國",
-        "en": "Nationwide"
-      },
-      "places": {
-        "ja": "墓場の画廊 ONLINE STORE",
-        "zh": "墓場畫廊 ONLINE STORE",
-        "en": "Hakaba no Garou ONLINE STORE"
-      },
-      "sourceURL": "https://cb-event.net/steinsgate15th/",
-      "featured": false,
-      "event": false,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "オリジナル描き下ろしイラストを使った限定グッズのオンライン販売です。",
-            "zh": "販售使用原創全新繪製插畫的限定周邊。",
-            "en": "Online sale of limited goods using original newly drawn illustrations."
-          },
-          {
-            "ja": "オンライン販売は購入特典付与の対象外です。",
-            "zh": "線上購買不附購物特典。",
-            "en": "Online purchases are not eligible for purchase bonuses."
-          },
-          {
-            "ja": "2027年4月中旬ごろより順次発送開始予定です。",
-            "zh": "預計2027年4月中旬起陸續出貨。",
-            "en": "Orders are scheduled to ship sequentially from around mid-April 2027."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
         "reservation": null,
         "lottery": null
       },
-      "photo": "7cd9bf56e124-4a6d8c.webp",
+      "photo": null,
       "booking": null
     },
     {
-      "id": "306ef045bfea",
-      "brandID": "b-d053591186ec",
-      "category": "popup",
-      "kind": "festival",
+      "id": "f5b8bdbed327",
+      "brandID": "b-7a993c801756",
+      "category": "collab",
+      "kind": "exhibition",
       "art": "frame",
       "name": {
-        "ja": "２０２７年国際園芸博覧会",
-        "zh": "2027年國際園藝博覽會",
-        "en": "GREEN×EXPO 2027"
+        "ja": "TVアニメ「負けヒロインが多すぎる！」展",
+        "zh": "TV動畫「敗北女角太多了！」展",
+        "en": "Too Many Losing Heroines! Exhibition"
       },
       "summary": {
-        "ja": "横浜・上瀬谷で約半年にわたり四季の花や緑を通して自然との共生を考える国際園芸博覧会が開かれる。",
-        "zh": "在橫濱上瀨谷舉辦為期約半年的國際園藝博覽會，透過四季花卉與綠意思考與自然共生。",
-        "en": "An international horticultural expo will be held in Kamiseya, Yokohama for about six months, exploring living with nature through seasonal flowers and greenery."
+        "ja": "杉並区のA-1 Pictures制作アニメの企画展。フォトスポットや文芸部の再現コーナーがあります。",
+        "zh": "杉並區A-1 Pictures製作動畫的企劃展，有拍照景點與文藝部重現角落。",
+        "en": "An exhibition for the A-1 Pictures anime made in Suginami, with photo spots and a recreated literature-club corner."
       },
       "price": null,
-      "startsOn": "2027-03-19",
-      "endsOn": "2027-09-26",
+      "startsOn": "2026-12-05",
+      "endsOn": "2027-04-04",
       "area": {
-        "ja": "横浜・上瀬谷",
-        "zh": "橫濱・上瀨谷",
-        "en": "Yokohama, Kamiseya"
+        "ja": "東京・杉並",
+        "zh": "東京・杉並區",
+        "en": "Tokyo, Suginami Ward"
       },
       "places": {
-        "ja": "横浜・上瀬谷の会場",
-        "zh": "橫濱・上瀨谷會場",
-        "en": "Expo venue in Kamiseya, Yokohama"
+        "ja": "東京工芸大学 杉並アニメーションミュージアム（杉並会館3・4階）",
+        "zh": "東京工藝大學 杉並動畫博物館（杉並會館3・4樓）",
+        "en": "Tokyo Polytechnic University Suginami Animation Museum (Suginami Kaikan 3-4F)"
       },
-      "sourceURL": "https://expo2027yokohama.or.jp/",
-      "featured": false,
-      "event": true,
-      "prefectures": [],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会期を通じて約1000万株の花や緑が会場を彩り、開幕時期には約40種600本の桜が楽しめる。",
-            "zh": "會期中約有1000萬株花卉綠意妝點會場，開幕期間可欣賞約40種600棵櫻花。",
-            "en": "About 10 million flowers and plants will fill the site, with about 600 cherry trees of 40 varieties in bloom around the opening."
-          },
-          {
-            "ja": "二十四節気七十二候を意識した構成で、6か月にわたり移り変わる季節の風景を体感できる。",
-            "zh": "以二十四節氣七十二候為概念，在6個月的會期中感受隨季節變化的景致。",
-            "en": "Based on the 24 solar terms, visitors can experience a landscape that changes with the seasons over six months."
-          },
-          {
-            "ja": "公式サイトで入場チケットの購入や来場日時予約、シャトルバスと駐車場の予約が案内されている。",
-            "zh": "官網提供門票購買、入場日期預約，以及接駁巴士與停車場預約等相關說明。",
-            "en": "The official site provides ticket purchases and reservations for visit dates, shuttle buses, and parking."
-          },
-          {
-            "ja": "公式マスコットのトゥンクトゥンクやアンバサダーの芦田愛菜とゆずの関連情報も発信されている。",
-            "zh": "同時公開官方吉祥物吐恩庫吐恩庫，以及代言人蘆田愛菜與柚子的相關資訊。",
-            "en": "Information about the official mascot Toonkutoonku and ambassadors Ashida Mana and Yuzu is also available."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "306ef045bfea-fa02ef.webp",
-      "booking": null
-    },
-    {
-      "id": "9e2446add08f",
-      "brandID": "b-0c0a49f504b2",
-      "category": "collab",
-      "kind": "popup",
-      "art": "drink",
-      "name": {
-        "ja": "劇場版 薬屋のひとりごと 亡妃の秘宝 T・ジョイ コラボカフェ",
-        "zh": "劇場版 藥師少女的獨語 T・JOY影城合作咖啡廳",
-        "en": "The Apothecary Diaries Movie Cafe at T-Joy Theaters"
-      },
-      "summary": {
-        "ja": "劇場版の公開を記念して、新宿・横浜・京都の映画館でコラボメニューを販売。",
-        "zh": "紀念劇場版上映，在新宿、橫濱和京都的電影院推出合作餐點。",
-        "en": "Theaters in Shinjuku, Yokohama and Kyoto serve a tie-in menu to celebrate the film."
-      },
-      "price": null,
-      "startsOn": "2026-12-11",
-      "endsOn": null,
-      "area": {
-        "ja": "東京・横浜・京都",
-        "zh": "東京・橫濱・京都",
-        "en": "Tokyo, Yokohama, Kyoto"
-      },
-      "places": {
-        "ja": "新宿バルト9、横浜ブルク13、T・ジョイ京都",
-        "zh": "新宿BALT 9、橫濱BURG 13、T・JOY京都",
-        "en": "Shinjuku Wald 9, Yokohama Burg 13, T-Joy Kyoto"
-      },
-      "sourceURL": "https://tjoy.co.jp/news/info/707",
+      "sourceURL": "https://www.city.suginami.tokyo.jp/s033/event/29596.html",
       "featured": false,
       "event": true,
       "prefectures": [
-        "tokyo",
-        "kyoto"
+        "tokyo"
       ],
-      "spots": [
-        {
-          "name": {
-            "ja": "新宿三丁目イーストビル",
-            "zh": "新宿バルト9電影院",
-            "en": "Shinjuku San-chōme East Building"
-          },
-          "lat": 35.69,
-          "lon": 139.705861
-        }
-      ],
+      "spots": null,
       "video": null,
       "details": {
         "points": [
           {
-            "ja": "「壬氏」をイメージしたドリンクを販売。「特製！中華まんセット」は新宿と横浜だけの限定。",
-            "zh": "販售以「壬氏」為主題的飲品。「特製中華包套餐」只在新宿和橫濱推出。",
-            "en": "A Jinshi-themed drink is sold; the steamed bun set is only in Shinjuku and Yokohama."
+            "ja": "入館は無料で、当日直接会場へ行けます。",
+            "zh": "免費入館，當天直接前往會場即可。",
+            "en": "Admission is free and no booking is needed."
           },
           {
-            "ja": "購入者には先着でクリアしおり（全5種・ランダム）を配布。",
-            "zh": "購買者可獲得透明書籤（共5款，隨機），送完為止。",
-            "en": "Buyers get one of five random clear bookmarks, while supplies last."
+            "ja": "月曜日は休館です（祝日の場合は開館し翌平日休館）。",
+            "zh": "週一休館（遇假日則開館、隔天平日休館）。",
+            "en": "Closed Mondays, or the next weekday when Monday is a holiday."
           }
         ],
         "lineup": [],
-        "hours": null,
-        "fee": null,
+        "hours": {
+          "ja": "10:00〜18:00（入館は17:30まで）",
+          "zh": "10:00〜18:00（最後入館17:30）",
+          "en": "10:00-18:00 (last entry 17:30)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
         "reservation": null,
         "lottery": null
       },
-      "photo": "9e2446add08f-84807f.webp",
+      "photo": null,
       "booking": null
     },
     {
