@@ -281,21 +281,6 @@
       "mapQuery": "大井競馬場"
     },
     {
-      "id": "b-a08336f0ad17",
-      "name": "世田谷区",
-      "names": {
-        "ja": "世田谷区",
-        "zh": "世田谷區",
-        "en": "Setagaya City"
-      },
-      "about": {
-        "ja": "区の新年イベント",
-        "zh": "區的新年活動",
-        "en": "Ward New Year event"
-      },
-      "mapQuery": "せたがやイーグレットホール"
-    },
-    {
       "id": "b-0b605f90328b",
       "name": "鋼の錬金術師×黄泉のツガイ",
       "names": {
@@ -349,21 +334,6 @@
         "en": "Fashion brand"
       },
       "mapQuery": "銀座メゾンエルメス"
-    },
-    {
-      "id": "b-ae1047038f2b",
-      "name": "名古屋城",
-      "names": {
-        "ja": "名古屋城",
-        "zh": "名古屋城",
-        "en": "Nagoya Castle"
-      },
-      "about": {
-        "ja": "城・観光名所",
-        "zh": "城堡・觀光景點",
-        "en": "Castle / sightseeing spot"
-      },
-      "mapQuery": "名古屋城"
     },
     {
       "id": "b-5328b8bff4ac",
@@ -591,16 +561,6 @@
       "mapQuery": "伊勢丹新宿店メンズ館"
     },
     {
-      "id": "b-e5966263efe2",
-      "name": "BE:FIRST",
-      "about": {
-        "ja": "ダンス＆ボーカルグループ",
-        "zh": "唱跳團體",
-        "en": "Dance and vocal group"
-      },
-      "mapQuery": "東京ドーム"
-    },
-    {
       "id": "b-af54de4f7df0",
       "name": "バトナー",
       "names": {
@@ -639,21 +599,6 @@
         "en": "Sweets brands"
       },
       "mapQuery": "マイング"
-    },
-    {
-      "id": "b-75d2af2cecfc",
-      "name": "世田谷のボロ市",
-      "names": {
-        "ja": "世田谷のボロ市",
-        "zh": "世田谷跳蚤市",
-        "en": "Setagaya Boroichi"
-      },
-      "about": {
-        "ja": "伝統の市",
-        "zh": "傳統市集",
-        "en": "Traditional market fair"
-      },
-      "mapQuery": "ボロ市通り"
     },
     {
       "id": "b-941f34afd429",
@@ -826,21 +771,6 @@
       "mapQuery": "有楽町マルイ"
     },
     {
-      "id": "b-33c2bcf1af4c",
-      "name": "京王百貨店",
-      "names": {
-        "ja": "京王百貨店",
-        "zh": "京王百貨店",
-        "en": "Keio Department Store"
-      },
-      "about": {
-        "ja": "百貨店",
-        "zh": "百貨公司",
-        "en": "Department store"
-      },
-      "mapQuery": "京王百貨店新宿店"
-    },
-    {
       "id": "b-36ed70e65ca8",
       "name": "YOXO FESTIVAL",
       "about": {
@@ -986,21 +916,6 @@
       "mapQuery": "杉並区立郷土博物館"
     },
     {
-      "id": "b-8c46a1a589bf",
-      "name": "中野区立歴史民俗資料館",
-      "names": {
-        "ja": "中野区立歴史民俗資料館",
-        "zh": "中野區立歷史民俗資料館",
-        "en": "Nakano Historical Museum"
-      },
-      "about": {
-        "ja": "資料館",
-        "zh": "資料館",
-        "en": "Local history museum"
-      },
-      "mapQuery": "中野区立歴史民俗資料館"
-    },
-    {
       "id": "b-97dc7f271ea1",
       "name": "あしかがフラワーパーク",
       "names": {
@@ -1044,21 +959,6 @@
         "en": "Ward walking event"
       },
       "mapQuery": "阿佐ケ谷駅南口駅前広場"
-    },
-    {
-      "id": "b-e95a940031eb",
-      "name": "下北沢演劇祭",
-      "names": {
-        "ja": "下北沢演劇祭",
-        "zh": "下北澤戲劇祭",
-        "en": "Shimokitazawa Theatre Festival"
-      },
-      "about": {
-        "ja": "演劇祭",
-        "zh": "戲劇祭",
-        "en": "Theatre festival"
-      },
-      "mapQuery": "本多劇場"
     },
     {
       "id": "b-79e08d46f8cf",
@@ -1834,29 +1734,9 @@
       ],
       "video": null,
       "details": {
-        "points": [
-          {
-            "ja": "公演日は12月28日、30日、31日の3日間です。",
-            "zh": "公演日期是12月28日、30日、31日共3天。",
-            "en": "Shows are on Dec 28, 30 and 31."
-          },
-          {
-            "ja": "12月31日公演は21:30開演予定で、18歳未満は入場できません。",
-            "zh": "12月31日公演預定21:30開演，未滿18歲不得入場。",
-            "en": "The Dec 31 show starts at 21:30 and is 18+ only."
-          },
-          {
-            "ja": "一般発売はなく、最終受付は12月26日で終了しています。チケット状況は公式で確認してください。",
-            "zh": "沒有一般售票，最終受理已於12月26日結束，票況請看官方公告。",
-            "en": "There is no general sale and final applications closed Dec 26; check the official page for ticket status."
-          }
-        ],
+        "points": [],
         "lineup": [],
-        "hours": {
-          "ja": "12月28日18:30開演、30日18:00開演、31日21:30開演予定",
-          "zh": "12月28日18:30開演、30日18:00開演、31日21:30開演預定",
-          "en": "Dec 28 from 18:30, Dec 30 from 18:00, Dec 31 from 21:30"
-        },
+        "hours": null,
         "fee": {
           "ja": "全席指定11,000円、立ち見指定10,500円（税込）",
           "zh": "全席指定11,000日圓、站席指定10,500日圓（含稅）",
@@ -3079,7 +2959,7 @@
         "reservation": true,
         "lottery": null
       },
-      "photo": null,
+      "photo": "284d9b6c22da-b34b06.webp",
       "booking": null,
       "districts": null
     },
@@ -3357,82 +3237,6 @@
           },
           "lat": 35.6092,
           "lon": 139.7302
-        }
-      ]
-    },
-    {
-      "id": "20bfeddb95d3",
-      "brandID": "b-a08336f0ad17",
-      "category": "popup",
-      "kind": "festival",
-      "art": "kagamimochi",
-      "name": {
-        "ja": "世田谷区制95周年 新年のつどい・新年子どもまつり",
-        "zh": "世田谷區制95週年 新年聚會・新年兒童祭",
-        "en": "Setagaya 95th Anniversary New Year Gathering & Children's Festival"
-      },
-      "summary": {
-        "ja": "区役所一帯で7年ぶりに同時開催される新年イベント。式典や音楽コンサート、もちつき、雪遊び、模擬店などが並びます。",
-        "zh": "在區役所一帶睽違7年同時舉辦的新年活動，有典禮、音樂會、搗麻糬、雪遊び與模擬店等。",
-        "en": "A New Year event held around the ward office for the first time in seven years, with a ceremony, concert, mochi pounding, snow play and stalls."
-      },
-      "price": null,
-      "startsOn": "2027-01-10",
-      "endsOn": "2027-01-10",
-      "area": {
-        "ja": "東京・世田谷",
-        "zh": "東京・世田谷區",
-        "en": "Tokyo, Setagaya Ward"
-      },
-      "places": {
-        "ja": "せたがやイーグレットホール（世田谷区民会館）ほか区役所周辺",
-        "zh": "せたがやイーグレットホール（世田谷區民會館）等區役所周邊",
-        "en": "Setagaya Egret Hall (Ward Citizens' Hall) and around the ward office"
-      },
-      "sourceURL": "https://www.city.setagaya.lg.jp/02006/36337.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "新年のつどいは10:00〜13:00、新年子どもまつりは10:00〜15:00です。",
-            "zh": "新年聚會10:00〜13:00、新年兒童祭10:00〜15:00。",
-            "en": "The gathering runs 10:00-13:00 and the children's festival 10:00-15:00."
-          },
-          {
-            "ja": "駐車場はないので公共交通機関がおすすめです。",
-            "zh": "沒有停車場，建議搭大眾運輸。",
-            "en": "No parking; public transport is recommended."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜15:00",
-          "zh": "10:00〜15:00",
-          "en": "10:00-15:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "20bfeddb95d3-4c6841.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13112",
-          "region": "tokyo",
-          "name": {
-            "ja": "世田谷区",
-            "zh": "世田谷區",
-            "en": "Setagaya"
-          },
-          "lat": 35.6466,
-          "lon": 139.6532
         }
       ]
     },
@@ -3836,92 +3640,6 @@
           },
           "lat": 35.6706,
           "lon": 139.772
-        }
-      ]
-    },
-    {
-      "id": "1c3d6b420cd6",
-      "brandID": "b-ae1047038f2b",
-      "category": "popup",
-      "kind": "festival",
-      "art": "kagamimochi",
-      "name": {
-        "ja": "名古屋城冬まつり（2027年新春）",
-        "zh": "名古屋城冬祭（2027年新春）",
-        "en": "Nagoya Castle Winter Festival 2027"
-      },
-      "summary": {
-        "ja": "名古屋城で新春を祝う恒例行事です。1月2日の初開門から11日まで、おもてなし企画が続きます。",
-        "zh": "在名古屋城迎接新春的例行活動，從1月2日首次開門到11日，都有迎賓企劃。",
-        "en": "Nagoya Castle's New Year festival runs from the first opening on Jan 2 through Jan 11."
-      },
-      "price": null,
-      "startsOn": "2027-01-02",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "愛知・名古屋",
-        "zh": "愛知・名古屋",
-        "en": "Aichi, Nagoya"
-      },
-      "places": {
-        "ja": "名古屋城内",
-        "zh": "名古屋城內",
-        "en": "Inside Nagoya Castle"
-      },
-      "sourceURL": "https://www.nagoyajo.city.nagoya.jp/event/2026/11/20261127_4944.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "aichi"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "名古屋城",
-            "zh": "名古屋城",
-            "en": "Nagoya Castle"
-          },
-          "lat": 35.185556,
-          "lon": 136.898611
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "本丸御殿や西南隅櫓の特別公開、西の丸御蔵城宝館への最終入場は16:00までです。",
-            "zh": "本丸御殿、西南隅櫓特別公開與西之丸御藏城寶館的最後入場時間是16:00。",
-            "en": "Last entry to the Honmaru Palace, southwest turret and treasure hall is 16:00."
-          },
-          {
-            "ja": "詳しい企画内容は名古屋城の特設ページで確認できます。",
-            "zh": "詳細企劃內容可在名古屋城特設頁面確認。",
-            "en": "See the castle's special page for the full programme."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00〜16:30（閉門17:00）",
-          "zh": "9:00〜16:30（17:00關門）",
-          "en": "9:00-16:30 (gates close 17:00)"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "1c3d6b420cd6-06d9a6.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp23106",
-          "region": "aichi",
-          "name": {
-            "ja": "名古屋市中区",
-            "zh": "名古屋市中區",
-            "en": "Naka, Nagoya"
-          },
-          "lat": 35.1686,
-          "lon": 136.9103
         }
       ]
     },
@@ -4336,9 +4054,9 @@
         "en": "Ado Utattemita Tour 2027, Tokyo"
       },
       "summary": {
-        "ja": "Adoの翻唱ツアーが有明アリーナで2日間。東京公演のチケットは公式で完売と案内されています。",
-        "zh": "Ado翻唱巡演在有明Arena舉行2天，官方公告東京場門票已完售。",
-        "en": "Ado's cover-song tour plays Ariake Arena for two days; Tokyo tickets are announced as sold out."
+        "ja": "Adoの歌ってみたツアー2027の東京公演が有明アリーナで2日間開催される。一般発売は12月26日からプレイガイドで受け付ける。",
+        "zh": "Ado翻唱巡演2027東京場將在有明Arena舉行2天，一般售票自12月26日起在售票平台受理。",
+        "en": "The Tokyo dates of Ado's cover-song tour play Ariake Arena for two days, with general ticket sales starting December 26 through ticketing platforms."
       },
       "price": 10000,
       "startsOn": "2027-01-10",
@@ -4769,7 +4487,7 @@
         "reservation": null,
         "lottery": null
       },
-      "photo": null,
+      "photo": "c6431a7165bb-34a0e6.webp",
       "booking": null,
       "districts": [
         {
@@ -5446,101 +5164,6 @@
       ]
     },
     {
-      "id": "d5ffe8db7486",
-      "brandID": "b-e5966263efe2",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "BE:FIRST 5th Anniversary DOME TOUR 2027 東京公演",
-        "zh": "BE:FIRST 5th Anniversary DOME TOUR 2027 東京公演",
-        "en": "BE:FIRST 5th Anniversary Dome Tour 2027, Tokyo"
-      },
-      "summary": {
-        "ja": "BE:FIRST結成5周年のドームツアーが東京ドームから開幕します。東京公演は完売と公式が案内しています。",
-        "zh": "BE:FIRST成軍5週年巨蛋巡演從東京巨蛋開幕，官方公告東京場已完售。",
-        "en": "BE:FIRST opens its 5th anniversary dome tour at Tokyo Dome; Tokyo dates are sold out."
-      },
-      "price": 15500,
-      "startsOn": "2027-01-11",
-      "endsOn": "2027-01-12",
-      "area": {
-        "ja": "東京・水道橋",
-        "zh": "東京・水道橋",
-        "en": "Tokyo, Suidobashi"
-      },
-      "places": {
-        "ja": "東京ドーム",
-        "zh": "東京巨蛋",
-        "en": "Tokyo Dome"
-      },
-      "sourceURL": "https://befirst.tokyo/tour/dometour2027/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "東京ドーム",
-            "zh": "東京巨蛋",
-            "en": "Tokyo Dome"
-          },
-          "lat": 35.705556,
-          "lon": 139.751944
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "両日とも15:00開場、17:00開演です。",
-            "zh": "兩天都是15:00開場、17:00開演。",
-            "en": "Doors 15:00 and show 17:00 on both days."
-          },
-          {
-            "ja": "公式リセールの実施が予定されています。詳細は公式サイトで確認してください。",
-            "zh": "官方預定實施轉售（リセール），詳情請看官方網站。",
-            "en": "An official resale is planned; see the official site for details."
-          },
-          {
-            "ja": "その後、大阪・福岡・埼玉・愛知公演が続きます。",
-            "zh": "之後還有大阪、福岡、埼玉、愛知場次。",
-            "en": "Osaka, Fukuoka, Saitama and Aichi dates follow."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "15:00開場/17:00開演",
-          "zh": "15:00開場/17:00開演",
-          "en": "Doors 15:00 / Show 17:00"
-        },
-        "fee": {
-          "ja": "注釈付き指定席15,500円、一般指定席16,500円（税込）",
-          "zh": "註釋指定席15,500日圓、一般指定席16,500日圓（含稅）",
-          "en": "Restricted-view seats 15,500 yen; general seats 16,500 yen (tax incl.)"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "d5ffe8db7486-d88685.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13105",
-          "region": "tokyo",
-          "name": {
-            "ja": "文京区",
-            "zh": "文京區",
-            "en": "Bunkyo"
-          },
-          "lat": 35.708,
-          "lon": 139.7523
-        }
-      ]
-    },
-    {
       "id": "e03e0475c091",
       "brandID": "b-af54de4f7df0",
       "category": "fashion",
@@ -5810,87 +5433,6 @@
           },
           "lat": 33.5914,
           "lon": 130.4147
-        }
-      ]
-    },
-    {
-      "id": "0bff5ff83404",
-      "brandID": "b-75d2af2cecfc",
-      "category": "popup",
-      "kind": "festival",
-      "art": "goods",
-      "name": {
-        "ja": "世田谷のボロ市（1月）",
-        "zh": "世田谷跳蚤市（1月）",
-        "en": "Setagaya Boroichi Market (January)"
-      },
-      "summary": {
-        "ja": "代官屋敷を中心にしたボロ市通りに数多くの露店が並ぶ、世田谷の冬の名物市です。同時開催のふるさと物産展もあります。",
-        "zh": "以代官屋敷為中心的ボロ市通りに眾多攤位林立，是世田谷冬季代表市集，同期還有故鄉物產展。",
-        "en": "Rows of stalls line Boroichi-dori around the Daikan residence at Setagaya's famous winter market, with a regional products fair alongside."
-      },
-      "price": null,
-      "startsOn": "2027-01-15",
-      "endsOn": "2027-01-16",
-      "area": {
-        "ja": "東京・世田谷",
-        "zh": "東京・世田谷區",
-        "en": "Tokyo, Setagaya Ward"
-      },
-      "places": {
-        "ja": "ボロ市通りとその周辺（世田谷1丁目）",
-        "zh": "ボロ市通り及其周邊（世田谷1丁目）",
-        "en": "Boroichi-dori and surroundings (Setagaya 1-chome)"
-      },
-      "sourceURL": "https://www.city.setagaya.lg.jp/02072/10108.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1日に約20万人の人出で賑わいます。",
-            "zh": "一天約有20萬人到訪，十分熱鬧。",
-            "en": "About 200,000 people visit in a day."
-          },
-          {
-            "ja": "周辺道路は7:00〜22:00交通規制で、駐車場はありません。",
-            "zh": "周邊道路7:00〜22:00交通管制，沒有停車場。",
-            "en": "Nearby roads close 07:00-22:00 and there is no parking."
-          },
-          {
-            "ja": "最寄りは世田谷線・世田谷駅または上町駅から徒歩3分です。",
-            "zh": "最近車站是世田谷線世田谷站或上町站，步行3分鐘。",
-            "en": "Setagaya or Kamimachi station on the Setagaya Line is a 3-minute walk."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00〜20:00",
-          "zh": "9:00〜20:00",
-          "en": "09:00-20:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "0bff5ff83404-c9e282.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13112",
-          "region": "tokyo",
-          "name": {
-            "ja": "世田谷区",
-            "zh": "世田谷區",
-            "en": "Setagaya"
-          },
-          "lat": 35.6466,
-          "lon": 139.6532
         }
       ]
     },
@@ -7157,87 +6699,6 @@
       ]
     },
     {
-      "id": "33b7dea5d7dc",
-      "brandID": "b-33c2bcf1af4c",
-      "category": "food",
-      "kind": "gourmet",
-      "art": "bento",
-      "name": {
-        "ja": "第62回 元祖有名駅弁と全国うまいもの大会",
-        "zh": "第62回 元祖有名駅弁與全國美味大會",
-        "en": "62nd Famous Ekiben & Regional Foods Fair"
-      },
-      "summary": {
-        "ja": "新宿店7階に全国の有名駅弁とご当地グルメが集まる、新春恒例の催事です。",
-        "zh": "新宿店7樓集結全國有名車站便當與地方美食，是新春例行催事。",
-        "en": "A New Year fair on the Shinjuku store's 7F gathering famous station bentos and regional foods from across Japan."
-      },
-      "price": null,
-      "startsOn": "2027-01-06",
-      "endsOn": "2027-01-24",
-      "area": {
-        "ja": "東京・新宿",
-        "zh": "東京・新宿",
-        "en": "Tokyo, Shinjuku"
-      },
-      "places": {
-        "ja": "京王百貨店 新宿店 7階 大催場",
-        "zh": "京王百貨店新宿店 7樓大催場",
-        "en": "Keio Department Store Shinjuku 7F event hall"
-      },
-      "sourceURL": "https://www.keionet.com/info/shinjuku/ekiben2027/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "京王百貨店新宿店",
-            "zh": "京王百貨店新宿店",
-            "en": "Keio Department Store, Shinjuku"
-          },
-          "lat": 35.69013,
-          "lon": 139.69914
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1月17日と最終日1月24日は17:00閉場です。",
-            "zh": "1月17日與最後一天1月24日17:00閉場。",
-            "en": "Closes 17:00 on Jan 17 and on the final day, Jan 24."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜20:00",
-          "zh": "10:00〜20:00",
-          "en": "10:00-20:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "33b7dea5d7dc-b6cf2f.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13104",
-          "region": "tokyo",
-          "name": {
-            "ja": "新宿区",
-            "zh": "新宿區",
-            "en": "Shinjuku"
-          },
-          "lat": 35.6939,
-          "lon": 139.7034
-        }
-      ]
-    },
-    {
       "id": "64c8883c96de",
       "brandID": "b-36ed70e65ca8",
       "category": "popup",
@@ -7468,26 +6929,11 @@
       ],
       "video": null,
       "details": {
-        "points": [
-          {
-            "ja": "全日時指定制で、会場ではチケットを販売しません。",
-            "zh": "全場次指定日期時間，會場不售票。",
-            "en": "All entries are timed; no tickets are sold at the venue."
-          },
-          {
-            "ja": "1月1日は休業します。",
-            "zh": "1月1日休館。",
-            "en": "Closed on Jan 1."
-          }
-        ],
+        "points": [],
         "lineup": [],
         "hours": null,
-        "fee": {
-          "ja": "一般¥2,200（音声ガイド付き）",
-          "zh": "一般2,200日圓（含語音導覽）",
-          "en": "General ¥2,200 with audio guide"
-        },
-        "reservation": true,
+        "fee": null,
+        "reservation": null,
         "lottery": null
       },
       "photo": "68eadebac1b1-affc21.webp",
@@ -7707,7 +7153,7 @@
         "reservation": null,
         "lottery": null
       },
-      "photo": null,
+      "photo": "27becea719d0-e3e573.webp",
       "booking": null,
       "districts": null
     },
@@ -7966,7 +7412,8 @@
           "lat": 35.6995,
           "lon": 139.6364
         }
-      ]
+      ],
+      "official": false
     },
     {
       "id": "6227d2013612",
@@ -8384,88 +7831,6 @@
       ]
     },
     {
-      "id": "721b5e3fd80f",
-      "brandID": "b-8c46a1a589bf",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "館蔵品展「暮らしの中に藁（わら）」",
-        "zh": "館藏展「生活中的稻草」",
-        "en": "Collection Exhibition: Straw in Everyday Life"
-      },
-      "summary": {
-        "ja": "かつて田畑が広がった中野で、藁が肥料から草履や布団までどう使われたかを館蔵品でたどる展示です。",
-        "zh": "透過館藏回顧昔日田野遍布的中野，稻草如何用於肥料、草鞋甚至被褥等生活用品。",
-        "en": "Collection pieces trace how straw was used in old farming Nakano, from fertilizer to sandals and bedding."
-      },
-      "price": null,
-      "startsOn": "2026-12-22",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "東京・中野",
-        "zh": "東京・中野區",
-        "en": "Tokyo, Nakano Ward"
-      },
-      "places": {
-        "ja": "中野区立歴史民俗資料館",
-        "zh": "中野區立歷史民俗資料館",
-        "en": "Nakano Ward Museum of History and Folklore"
-      },
-      "sourceURL": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/rekishiminzoku/kikakutenji/rekimin_kanzou1222-0214.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "中野区立歴史民俗資料館",
-            "zh": "中野区立歴史民俗資料館",
-            "en": "Nakano Historical Museum"
-          },
-          "lat": 35.724246,
-          "lon": 139.665008
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "お櫃入れや釡敷、草履など、手作りの藁製品が残されています。",
-            "zh": "留有飯桶套、鍋墊、草鞋等手工稻草製品。",
-            "en": "Handmade straw goods survive, from rice-tub covers to pot mats and sandals."
-          },
-          {
-            "ja": "1月31日には藁で鳥の飾りを作るワークショップもあります（事前申込み制）。",
-            "zh": "1月31日還有用稻草做鳥飾品的工作坊（需事前報名）。",
-            "en": "A straw bird-ornament workshop runs Jan 31 by advance application."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "721b5e3fd80f-8da99c.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13114",
-          "region": "tokyo",
-          "name": {
-            "ja": "中野区",
-            "zh": "中野區",
-            "en": "Nakano"
-          },
-          "lat": 35.7073,
-          "lon": 139.6637
-        }
-      ]
-    },
-    {
       "id": "98d6a7704967",
       "brandID": "b-97dc7f271ea1",
       "category": "popup",
@@ -8796,83 +8161,6 @@
           },
           "lat": 35.6995,
           "lon": 139.6364
-        }
-      ]
-    },
-    {
-      "id": "e42b2478c9b4",
-      "brandID": "b-e95a940031eb",
-      "category": "popup",
-      "kind": "stage",
-      "art": "ticket",
-      "name": {
-        "ja": "第37回下北沢演劇祭",
-        "zh": "第37屆下北澤戲劇祭",
-        "en": "37th Shimokitazawa Theatre Festival"
-      },
-      "summary": {
-        "ja": "下北沢の複数の小劇場で1か月にわたり開かれる演劇祭。プロからアマチュア、公募プログラムまで幅広い舞台が並びます。",
-        "zh": "在下北澤多個小劇場舉行一個月的戲劇祭，從專業、業餘到公開招募節目都有。",
-        "en": "A month-long theatre festival across Shimokitazawa's small theatres, from professional and amateur troupes to open-call programmes."
-      },
-      "price": null,
-      "startsOn": "2027-02-01",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "東京・世田谷",
-        "zh": "東京・世田谷區",
-        "en": "Tokyo, Setagaya Ward"
-      },
-      "places": {
-        "ja": "本多劇場、ザ・スズナリほか下北沢の劇場",
-        "zh": "本多劇場、ザ・スズナリ等下北澤劇場",
-        "en": "Honda Theatre, The Suzunari and other Shimokitazawa theatres"
-      },
-      "sourceURL": "https://www.city.setagaya.lg.jp/kitazawachiiki/20615.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "本多劇場",
-            "zh": "本多劇場",
-            "en": "Honda Theater"
-          },
-          "lat": 35.661583,
-          "lon": 139.668306
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "公演ごとにチケットが必要で、申込み方法は演劇祭ホームページで案内されます。",
-            "zh": "各公演需購票，報名方式在戲劇祭官網公告。",
-            "en": "Each performance needs a ticket; booking details are on the festival site."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "e42b2478c9b4-540423.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13112",
-          "region": "tokyo",
-          "name": {
-            "ja": "世田谷区",
-            "zh": "世田谷區",
-            "en": "Setagaya"
-          },
-          "lat": 35.6466,
-          "lon": 139.6532
         }
       ]
     },
