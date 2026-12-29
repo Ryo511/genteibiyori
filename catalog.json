@@ -941,16 +941,6 @@
       "mapQuery": "代々木公園ケヤキ並木"
     },
     {
-      "id": "b-f22d1e20800f",
-      "name": "MINITEEN",
-      "about": {
-        "ja": "キャラクター",
-        "zh": "角色",
-        "en": "Characters"
-      },
-      "mapQuery": "SHIBUYA TSUTAYA"
-    },
-    {
       "id": "b-b75ea69f7566",
       "name": "FIRST DOWN USA",
       "about": {
@@ -10329,90 +10319,6 @@
       },
       "photo": "921465ec97f9-818dae.webp",
       "booking": null,
-      "districts": [
-        {
-          "id": "jp13113",
-          "region": "tokyo",
-          "name": {
-            "ja": "渋谷区",
-            "zh": "澀谷區",
-            "en": "Shibuya"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f5ea56f206f6",
-      "brandID": "b-f22d1e20800f",
-      "category": "popup",
-      "kind": "popup",
-      "art": "shop",
-      "name": {
-        "ja": "SNOW with MINITEEN SEVENTEEN Official Character POP-UP",
-        "zh": "SNOW with MINITEEN SEVENTEEN官方角色快閃店",
-        "en": "SNOW with MINITEEN SEVENTEEN Official Character POP-UP"
-      },
-      "summary": {
-        "ja": "SEVENTEENの公式キャラクターMINITEENの冬がテーマの催しが渋谷で期間限定で開かれている。",
-        "zh": "SEVENTEEN官方角色MINITEEN以冬季為主題，在澀谷期間限定登場。",
-        "en": "A winter-themed showcase for SEVENTEEN's official characters MINITEEN is open in Shibuya for a limited time."
-      },
-      "price": null,
-      "startsOn": "2026-12-17",
-      "endsOn": "2026-12-27",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷",
-        "en": "Tokyo / Shibuya"
-      },
-      "places": {
-        "ja": "SHIBUYA TSUTAYA B1F",
-        "zh": "SHIBUYA TSUTAYA B1F",
-        "en": "SHIBUYA TSUTAYA B1F"
-      },
-      "sourceURL": "https://shibuyatsutaya.tsite.jp/article/2967.html?utm_source=web&utm_medium=_slider&utm_campaign=2967",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "雪をイメージした冬の世界観でMINITEENに会える。",
-            "zh": "可以感受雪景般的冬季氛圍與MINITEEN見面。",
-            "en": "You can enjoy MINITEEN in a snowy winter setting."
-          },
-          {
-            "ja": "営業時間は10:00から21:00まで。",
-            "zh": "營業時間為10:00至21:00。",
-            "en": "Opening hours are 10:00 to 21:00."
-          },
-          {
-            "ja": "一部の日程は予約制で、Weverse Spotで入店予約を受け付けている。",
-            "zh": "部分日期採預約制，需透過Weverse Spot預約入店。",
-            "en": "Entry on some dates requires a reservation made via Weverse Spot."
-          },
-          {
-            "ja": "店内の様子はInstagramやTikTokで確認できる。",
-            "zh": "可透過Instagram和TikTok查看店內情況。",
-            "en": "You can preview the store interior on Instagram and TikTok."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00～21:00",
-          "zh": "10:00～21:00",
-          "en": "10:00-21:00"
-        },
-        "fee": null,
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "f5ea56f206f6-d94463.webp",
-      "booking": "https://spot.weverse.io/event/snowwith-miniteen-popup-tokyo",
       "districts": [
         {
           "id": "jp13113",
