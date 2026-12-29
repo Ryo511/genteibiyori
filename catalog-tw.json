@@ -71,16 +71,6 @@
       "mapQuery": "舊台中火車站前廣場、綠川、柳川"
     },
     {
-      "id": "b-6a1e3a770194",
-      "name": "LOEWE",
-      "about": {
-        "ja": "ファッションブランド",
-        "zh": "時尚品牌",
-        "en": "Fashion brand"
-      },
-      "mapQuery": "遠東SOGO台北復興館廣場"
-    },
-    {
       "id": "b-7b808f2ba696",
       "name": "宜蘭市",
       "about": {
@@ -269,6 +259,16 @@
         "en": "Department store"
       },
       "mapQuery": "BELLAVITA寶麗廣塲1F中庭"
+    },
+    {
+      "id": "b-2755d97e2a54",
+      "name": "松山文創園區",
+      "about": {
+        "ja": "文化創意園区",
+        "zh": "文創園區",
+        "en": "Cultural park"
+      },
+      "mapQuery": null
     },
     {
       "id": "b-e55726d214bf",
@@ -491,16 +491,6 @@
       "mapQuery": "Mitsui Shopping Park LaLaport 南港 1F"
     },
     {
-      "id": "b-d37f5e06cd46",
-      "name": "@cosme",
-      "about": {
-        "ja": "日本の美容総合プラットフォーム。",
-        "zh": "日本美妝綜合平台。",
-        "en": "Japan's beauty platform."
-      },
-      "mapQuery": "新光三越台北信義新天地A8館2F"
-    },
-    {
       "id": "b-6fa7215344bc",
       "name": "GRANDELINE",
       "about": {
@@ -619,26 +609,6 @@
         "en": "Shojo manga and anime by Bisco Hatori."
       },
       "mapQuery": "FANFANS CAFÉ 台北西門店"
-    },
-    {
-      "id": "b-43ff49022a10",
-      "name": "TOM FORD BEAUTY",
-      "about": {
-        "ja": "ビューティーブランド",
-        "zh": "美妝品牌",
-        "en": "Beauty brand"
-      },
-      "mapQuery": "台北101購物中心B1中環"
-    },
-    {
-      "id": "b-122fc1502071",
-      "name": "AHRES",
-      "about": {
-        "ja": "ビューティーブランド",
-        "zh": "美妝品牌",
-        "en": "Beauty brand"
-      },
-      "mapQuery": "勤美誠品綠園道1樓（公益路68號）"
     },
     {
       "id": "b-0346a1d8daae",
@@ -781,6 +751,16 @@
       "mapQuery": "臺中市立烏日國民中學"
     },
     {
+      "id": "b-bbef3be96a0d",
+      "name": "基隆美術館",
+      "about": {
+        "ja": "美術館",
+        "zh": "美術館",
+        "en": "Art museum"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-f96bf753b094",
       "name": "MAQuillAGE / ELIXIR",
       "about": {
@@ -809,16 +789,6 @@
         "en": "Fragrance brand"
       },
       "mapQuery": "濕地venue B1（林森北路107巷10號）"
-    },
-    {
-      "id": "b-9e59d1009269",
-      "name": "Cath Kidston",
-      "about": {
-        "ja": "ライフスタイルブランド",
-        "zh": "生活風格品牌",
-        "en": "Lifestyle brand"
-      },
-      "mapQuery": "台北漢來大飯店門口"
     },
     {
       "id": "b-01fc329e7ca3",
@@ -971,16 +941,6 @@
       "mapQuery": "真武山受玄宮"
     },
     {
-      "id": "b-d00b70c68545",
-      "name": "CWT",
-      "about": {
-        "ja": "同人誌イベント",
-        "zh": "同人誌活動",
-        "en": "Doujinshi event"
-      },
-      "mapQuery": "高雄展覽館北館1F"
-    },
-    {
       "id": "b-52a678e6e6d0",
       "name": "史努比",
       "about": {
@@ -1019,26 +979,6 @@
         "en": "National art museum in Taichung."
       },
       "mapQuery": "國立臺灣美術館 U108 SPACE"
-    },
-    {
-      "id": "b-0b2743c35070",
-      "name": "保生盃馬拉松",
-      "about": {
-        "ja": "台南のマラソン大会。",
-        "zh": "台南馬拉松賽事。",
-        "en": "Marathon event in Tainan."
-      },
-      "mapQuery": "歸仁區大武路一段"
-    },
-    {
-      "id": "b-0de9a639d9aa",
-      "name": "SUPER JUNIOR-D&E",
-      "about": {
-        "ja": "K-POPユニット",
-        "zh": "K-POP團體",
-        "en": "K-pop duo"
-      },
-      "mapQuery": "台北小巨蛋"
     },
     {
       "id": "b-199672ebb1db",
@@ -1239,16 +1179,6 @@
         "en": "Changhua County Government."
       },
       "mapQuery": "八卦山大佛風景區"
-    },
-    {
-      "id": "b-5f9b7eeb7736",
-      "name": "BEAMS JAPAN",
-      "about": {
-        "ja": "日本のクラフトと文化を発信するBEAMSのレーベル。",
-        "zh": "推廣日本工藝文化的BEAMS支線。",
-        "en": "BEAMS label showcasing Japanese craft and culture."
-      },
-      "mapQuery": "大稻埕拾久駅（迪化街一段32巷17號1樓）"
     },
     {
       "id": "b-9df7bf374cf9",
@@ -1511,6 +1441,16 @@
       "mapQuery": "高雄市立美術館2樓展覽室"
     },
     {
+      "id": "b-785dc8fff6ec",
+      "name": "新竹市玻璃工藝博物館",
+      "about": {
+        "ja": "ガラス工芸博物館",
+        "zh": "玻璃工藝博物館",
+        "en": "Glass museum"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-5b7c4bda7577",
       "name": "PEANUTS / Snoopy",
       "about": {
@@ -1571,6 +1511,16 @@
       "mapQuery": "國立故宮博物院南部院區"
     },
     {
+      "id": "b-1be00a2822a4",
+      "name": "回歸線娛樂",
+      "about": {
+        "ja": "展覧主催",
+        "zh": "展覽主辦",
+        "en": "Exhibition organizer"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-2b841646274a",
       "name": "高雄市立美術館",
       "about": {
@@ -1601,76 +1551,6 @@
       "mapQuery": "海邊路與成功二路交會處（輕軌高雄展覽館站C8旁）"
     },
     {
-      "id": "b-ebb364086ed5",
-      "name": "新北市立鶯歌陶瓷博物館",
-      "about": {
-        "ja": "陶磁博物館",
-        "zh": "陶瓷博物館",
-        "en": "Ceramics museum"
-      },
-      "mapQuery": "新北市立鶯歌陶瓷博物館"
-    },
-    {
-      "id": "b-fc1365890798",
-      "name": "國立臺灣歷史博物館",
-      "about": {
-        "ja": "歴史博物館",
-        "zh": "歷史博物館",
-        "en": "History museum"
-      },
-      "mapQuery": "國立臺灣歷史博物館展示教育大樓4樓第1特展室"
-    },
-    {
-      "id": "b-a9ae0bdadd0c",
-      "name": "Cafuné",
-      "about": {
-        "ja": "香港発のデザイナーバッグブランド。",
-        "zh": "香港設計師包袋品牌。",
-        "en": "Hong Kong designer bag brand."
-      },
-      "mapQuery": "台北SOGO大巨蛋遠東Garden City 2樓"
-    },
-    {
-      "id": "b-2755d97e2a54",
-      "name": "松山文創園區",
-      "about": {
-        "ja": "文化創意園区",
-        "zh": "文創園區",
-        "en": "Cultural park"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-bbef3be96a0d",
-      "name": "基隆美術館",
-      "about": {
-        "ja": "美術館",
-        "zh": "美術館",
-        "en": "Art museum"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-785dc8fff6ec",
-      "name": "新竹市玻璃工藝博物館",
-      "about": {
-        "ja": "ガラス工芸博物館",
-        "zh": "玻璃工藝博物館",
-        "en": "Glass museum"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-1be00a2822a4",
-      "name": "回歸線娛樂",
-      "about": {
-        "ja": "展覧主催",
-        "zh": "展覽主辦",
-        "en": "Exhibition organizer"
-      },
-      "mapQuery": null
-    },
-    {
       "id": "b-3cfe0736bd9d",
       "name": "台灣設計研究院",
       "about": {
@@ -1681,6 +1561,16 @@
       "mapQuery": null
     },
     {
+      "id": "b-ebb364086ed5",
+      "name": "新北市立鶯歌陶瓷博物館",
+      "about": {
+        "ja": "陶磁博物館",
+        "zh": "陶瓷博物館",
+        "en": "Ceramics museum"
+      },
+      "mapQuery": "新北市立鶯歌陶瓷博物館"
+    },
+    {
       "id": "b-d393c0a892cb",
       "name": "翡冷翠文創",
       "about": {
@@ -1689,6 +1579,16 @@
         "en": "Exhibition organizer"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-fc1365890798",
+      "name": "國立臺灣歷史博物館",
+      "about": {
+        "ja": "歴史博物館",
+        "zh": "歷史博物館",
+        "en": "History museum"
+      },
+      "mapQuery": "國立臺灣歷史博物館展示教育大樓4樓第1特展室"
     },
     {
       "id": "b-622f47e46e25",
@@ -2266,91 +2166,6 @@
         }
       ],
       "country": "tw"
-    },
-    {
-      "id": "248543521518",
-      "brandID": "b-6a1e3a770194",
-      "category": "collab",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "LOEWE『ナイトメアー・ビフォア・クリスマス』クリスマスインスタレーション",
-        "zh": "LOEWE「聖誕夜驚魂」聖誕裝置",
-        "en": "LOEWE The Nightmare Before Christmas Installation"
-      },
-      "summary": {
-        "ja": "忠孝復興新店オープンを記念し、巨大ツリーに『ナイトメアー・ビフォア・クリスマス』とAmazona 180の要素を取り入れる。",
-        "zh": "配合忠孝復興新店開幕，巨型聖誕樹融入「聖誕夜驚魂」與Amazona 180元素。",
-        "en": "Marking the Zhongxiao Fuxing store opening, a giant tree blends The Nightmare Before Christmas with Amazona 180 elements."
-      },
-      "price": null,
-      "startsOn": "2026-11-26",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台北市大安区",
-        "zh": "台北市大安區",
-        "en": "Da'an District, Taipei"
-      },
-      "places": {
-        "ja": "遠東SOGO台北復興館 広場",
-        "zh": "遠東SOGO台北復興館廣場",
-        "en": "Plaza, Far Eastern SOGO Taipei Fuxing Store"
-      },
-      "sourceURL": "https://woman.tvbs.com.tw/fashion/68767",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は遠東SOGO台北復興館 広場です。",
-            "zh": "會場在遠東SOGO台北復興館廣場。",
-            "en": "Held at Plaza, Far Eastern SOGO Taipei Fuxing Store."
-          },
-          {
-            "ja": "時間は未発表です。",
-            "zh": "時間：未公布。",
-            "en": "Hours: Not announced."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "未発表",
-          "zh": "未公布",
-          "en": "Not announced"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "248543521518-0399b3.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000030",
-          "region": "taipei",
-          "name": {
-            "ja": "大安区",
-            "zh": "大安區",
-            "en": "Daan"
-          }
-        }
-      ],
-      "country": "tw",
-      "official": false
     },
     {
       "id": "43b4348326d0",
@@ -3925,6 +3740,76 @@
         "lottery": null
       },
       "photo": "322478223a2b-c35271.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "41f4196a6ee4",
+      "brandID": "b-2755d97e2a54",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "松山文創園区アートウィンドウ計画—海潮如息：水、土地と私たち",
+        "zh": "松山文創園區藝術窗框計畫—海潮如息：水、土地與我們",
+        "en": "Art Window Project — Breathing Ocean: Water, Whenua, Us"
+      },
+      "summary": {
+        "ja": "オークランド写真祭と連携した屋外窓枠の写真展で、水と暮らすオークランドの人々の瞬間を映す。",
+        "zh": "與奧克蘭攝影節合作的戶外窗框攝影展，呈現奧克蘭居民與水相連的日常瞬間。",
+        "en": "An outdoor window-frame photography show with the Auckland Festival of Photography, capturing Aucklanders' everyday ties to water."
+      },
+      "price": null,
+      "startsOn": "2026-11-06",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "松山文創園区 文創大街",
+        "zh": "松山文創園區 文創大街 北向製菸工廠窗框",
+        "en": "Songshan Cultural and Creative Park, Tobacco Factory window frames"
+      },
+      "sourceURL": "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "24時間開放で、予約は不要です。",
+            "zh": "24小時開放、無需預約。",
+            "en": "Open 24 hours, no reservation needed."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "41f4196a6ee4-5951c9.webp",
       "booking": null,
       "districts": [
         {
@@ -6368,82 +6253,6 @@
       "country": "tw"
     },
     {
-      "id": "fabbfbef3591",
-      "brandID": "b-d37f5e06cd46",
-      "category": "beauty",
-      "kind": "style",
-      "art": "perfume",
-      "name": {
-        "ja": "@cosme 一起玩美bar! 期間限定ビューティー体験店",
-        "zh": "＠cosme 一起玩美bar！have fun! beauty 期間限定美妝體驗店",
-        "en": "@cosme Have Fun! Beauty Pop-up"
-      },
-      "summary": {
-        "ja": "@cosme台湾初の期間限定体験店。台日韓受賞コスメの試用、肌診断、ガチャミッション。",
-        "zh": "＠cosme台灣首間期間限定體驗店，集結台日韓得賞美妝，可免費試用、做肌膚檢測並玩扭蛋任務。",
-        "en": "@cosme Taiwan's first pop-up: award-winning TW/JP/KR beauty, free trials, skin checks and gacha missions."
-      },
-      "price": null,
-      "startsOn": "2026-12-01",
-      "endsOn": "2027-01-04",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "新光三越台北信義新天地A8館2F",
-        "zh": "新光三越台北信義新天地A8館2F",
-        "en": "Shin Kong Mitsukoshi Xinyi A8 2F"
-      },
-      "sourceURL": "https://www.cosme.net.tw/beautynews/31288",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は新光三越台北信義新天地A8館2Fです。",
-            "zh": "會場在新光三越台北信義新天地A8館2F。",
-            "en": "Held at Shin Kong Mitsukoshi Xinyi A8 2F."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "fabbfbef3591-23834c.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          }
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
-    {
       "id": "31d67426f9f6",
       "brandID": "b-6fa7215344bc",
       "category": "fashion",
@@ -7663,157 +7472,6 @@
       ],
       "country": "tw",
       "official": false
-    },
-    {
-      "id": "1dbc602e1dea",
-      "brandID": "b-43ff49022a10",
-      "category": "beauty",
-      "kind": "style",
-      "art": "perfume",
-      "name": {
-        "ja": "TOM FORD BEAUTY Soleil Neige 冬の光 雪山ロッジ",
-        "zh": "TOM FORD BEAUTY Soleil Neige冬日光芒雪地度假屋",
-        "en": "TOM FORD BEAUTY Soleil Neige Winter Glow Snow Lodge"
-      },
-      "summary": {
-        "ja": "台湾初の冬の光雪山ロッジ。銀白の雪景色とゴールドギフトの太陽ツリー、ホリデーメイクと台北101限定フレグランスセットを販売。",
-        "zh": "全台首家冬日光芒雪地度假屋以銀白雪景與金色禮盒太陽聖誕樹呈現，販售節慶彩妝與台北101獨家香氛組。",
-        "en": "Taiwan's first Winter Glow snow lodge with silvery snowscape and golden gift sun tree, selling holiday makeup and a Taipei 101-exclusive fragrance set."
-      },
-      "price": null,
-      "startsOn": "2026-11-25",
-      "endsOn": "2027-01-14",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "台北101ショッピングセンター B1中央",
-        "zh": "台北101購物中心B1中環",
-        "en": "Taipei 101 Mall, B1 central area"
-      },
-      "sourceURL": "https://m.cosme.net.tw:443/beautynews/31330",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北101ショッピングセンター B1中央です。",
-            "zh": "會場在台北101購物中心B1中環。",
-            "en": "Held at Taipei 101 Mall, B1 central area."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "1dbc602e1dea-1c630c.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          }
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
-    {
-      "id": "c9f706429557",
-      "brandID": "b-122fc1502071",
-      "category": "beauty",
-      "kind": "style",
-      "art": "perfume",
-      "name": {
-        "ja": "AHRES 勤美誠品緑園道 期間限定ポップアップ",
-        "zh": "AHRES勤美誠品綠園道期間限定快閃店",
-        "en": "AHRES Park Lane CMP Limited Pop-up"
-      },
-      "summary": {
-        "ja": "東京ライフビューティーブランドが赤橙色鳥居と工業風で演出。冬季限定香水2種とスキンケアが主役。",
-        "zh": "東京生活美妝品牌以紅橘色鳥居與工業風打造快閃店，主打兩款冬季限定香水與保養系列。",
-        "en": "The Tokyo lifestyle beauty brand stages a red-orange torii and industrial pop-up, spotlighting two winter-limited perfumes and skincare."
-      },
-      "price": null,
-      "startsOn": "2026-11-16",
-      "endsOn": "2027-01-14",
-      "area": {
-        "ja": "台中市西区",
-        "zh": "台中市西區",
-        "en": "West District, Taichung"
-      },
-      "places": {
-        "ja": "勤美誠品緑園道1階（公益路68号）",
-        "zh": "勤美誠品綠園道1樓（公益路68號）",
-        "en": "Park Lane by CMP, 1F (No. 68 Gongyi Road)"
-      },
-      "sourceURL": "https://ahres.jp/pages/ahres-park-lane-cmp-taichung",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taichung"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は勤美誠品緑園道1階（公益路68号）です。",
-            "zh": "會場在勤美誠品綠園道1樓（公益路68號）。",
-            "en": "Held at Park Lane by CMP, 1F (No. 68 Gongyi Road)."
-          },
-          {
-            "ja": "時間は日〜木11:00–21:30／金・土11:00–22:00です。",
-            "zh": "時間：週日至週四11:00–21:30，週五至週六11:00–22:00。",
-            "en": "Hours: Sun–Thu 11:00–21:30; Fri–Sat 11:00–22:00."
-          },
-          {
-            "ja": "料金は入場無料です。",
-            "zh": "費用：免費入場。",
-            "en": "Fee: Free entry."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "日〜木11:00–21:30／金・土11:00–22:00",
-          "zh": "週日至週四11:00–21:30，週五至週六11:00–22:00",
-          "en": "Sun–Thu 11:00–21:30; Fri–Sat 11:00–22:00"
-        },
-        "fee": {
-          "ja": "入場無料",
-          "zh": "免費入場",
-          "en": "Free entry"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "c9f706429557-15ba41.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw66000040",
-          "region": "taichung",
-          "name": {
-            "ja": "西区",
-            "zh": "西區",
-            "en": "West"
-          }
-        }
-      ],
-      "country": "tw"
     },
     {
       "id": "51661808fb2b",
@@ -9058,6 +8716,60 @@
       "official": false
     },
     {
+      "id": "9ecccb078d5f",
+      "brandID": "b-bbef3be96a0d",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "流動する港、世界の基隆『瓶中船 Ship in a Bottle』",
+        "zh": "流動的港口，世界的基隆「瓶中船」",
+        "en": "Flowing Port, the World's Keelung: Ship in a Bottle"
+      },
+      "summary": {
+        "ja": "現代アートと収蔵品で、基隆400年の港の歴史を海洋文化から都市の記憶まで読み直す展覧会。",
+        "zh": "以當代藝術與典藏作品重讀基隆四百年港口歷史，從海洋文化到城市記憶。",
+        "en": "Contemporary art and collection works reread Keelung's 400 years as a port, from maritime culture to city memory."
+      },
+      "price": null,
+      "startsOn": "2026-10-16",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "基隆市",
+        "zh": "基隆市",
+        "en": "Keelung City"
+      },
+      "places": {
+        "ja": "基隆美術館",
+        "zh": "基隆美術館 1樓、M樓",
+        "en": "Keelung Museum of Art"
+      },
+      "sourceURL": "https://kmoa.klcg.gov.tw/News_Photo_Content.aspx?n=7487&s=19317",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "keelung"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "無料",
+          "zh": "免費入場",
+          "en": "Free admission"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "9ecccb078d5f-d44a89.webp",
+      "booking": null,
+      "districts": null,
+      "country": "tw"
+    },
+    {
       "id": "bfcc6600b6a5",
       "brandID": "b-f96bf753b094",
       "category": "beauty",
@@ -9288,91 +9000,6 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
-    {
-      "id": "0019cb73e699",
-      "brandID": "b-9e59d1009269",
-      "category": "collab",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "Cath Kidston × 台北漢來大飯店 コラボクリスマスツリー",
-        "zh": "Cath Kidston × 台北漢來大飯店聯名聖誕樹裝置",
-        "en": "Cath Kidston x Grand Hilai Taipei Christmas Tree"
-      },
-      "summary": {
-        "ja": "Nutcracker Theatreのクリスマスプリントで作った高さ7mの英国風コラボツリー。",
-        "zh": "以Nutcracker Theatre聖誕印花打造7米高英倫風聯名聖誕樹。",
-        "en": "A seven-metre British-style collaboration tree in the Nutcracker Theatre Christmas print."
-      },
-      "price": null,
-      "startsOn": "2026-11-25",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "台北市南港区",
-        "zh": "台北市南港區",
-        "en": "Nangang District, Taipei"
-      },
-      "places": {
-        "ja": "台北漢來大飯店 入口",
-        "zh": "台北漢來大飯店門口",
-        "en": "Entrance of Grand Hilai Taipei"
-      },
-      "sourceURL": "https://woman.tvbs.com.tw/fashion/68767",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北漢來大飯店 入口です。",
-            "zh": "會場在台北漢來大飯店門口。",
-            "en": "Held at Entrance of Grand Hilai Taipei."
-          },
-          {
-            "ja": "時間は未発表です。",
-            "zh": "時間：未公布。",
-            "en": "Hours: Not announced."
-          },
-          {
-            "ja": "料金は観覧無料です。",
-            "zh": "費用：免費參觀。",
-            "en": "Fee: Free to view."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "未発表",
-          "zh": "未公布",
-          "en": "Not announced"
-        },
-        "fee": {
-          "ja": "観覧無料",
-          "zh": "免費參觀",
-          "en": "Free to view"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "0019cb73e699-f15fc8.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000090",
-          "region": "taipei",
-          "name": {
-            "ja": "南港区",
-            "zh": "南港區",
-            "en": "Nangang"
           }
         }
       ],
@@ -10811,100 +10438,6 @@
       "country": "tw"
     },
     {
-      "id": "155317a78ecc",
-      "brandID": "b-d00b70c68545",
-      "category": "collab",
-      "kind": "festival",
-      "art": "badge",
-      "name": {
-        "ja": "CWT-75 台湾同人誌即売会（台北）",
-        "zh": "CWT-75 台灣同人誌販售會（台北場）",
-        "en": "CWT-75 Taiwan Doujinshi Fair (Taipei)"
-      },
-      "summary": {
-        "ja": "台湾大型同人誌即売会の台北会場、多数の創作サークルが参加。",
-        "zh": "台灣大型同人誌販售會台北場，眾多創作社團參展。",
-        "en": "Taipei edition of Taiwan's large doujinshi fair with many creator circles."
-      },
-      "price": null,
-      "startsOn": "2027-02-13",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "台北市大安区",
-        "zh": "台北市大安區",
-        "en": "Da'an District, Taipei"
-      },
-      "places": {
-        "ja": "国立台湾大学総合体育館 1F・3F・4F",
-        "zh": "國立臺灣大學綜合體育館1F、3F、4F",
-        "en": "National Taiwan University Sports Center 1F, 3F, 4F"
-      },
-      "sourceURL": "https://www.comicworld.com.tw/HotNews/1033",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "国立台湾大学総合体育館",
-            "zh": "國立臺灣大學綜合體育館",
-            "en": "National Taiwan University Sports Center"
-          },
-          "lat": 25.021609,
-          "lon": 121.535176
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は国立台湾大学総合体育館 1F・3F・4Fです。",
-            "zh": "會場在國立臺灣大學綜合體育館1F、3F、4F。",
-            "en": "Held at National Taiwan University Sports Center 1F, 3F, 4F."
-          },
-          {
-            "ja": "時間は公式発表参照です。",
-            "zh": "時間：請見官方公告。",
-            "en": "Hours: See official announcement."
-          },
-          {
-            "ja": "料金は公式発表参照です。",
-            "zh": "費用：請見官方公告。",
-            "en": "Fee: See official announcement."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "公式発表参照",
-          "zh": "請見官方公告",
-          "en": "See official announcement"
-        },
-        "fee": {
-          "ja": "公式発表参照",
-          "zh": "請見官方公告",
-          "en": "See official announcement"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "155317a78ecc-eda7e8.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000030",
-          "region": "taipei",
-          "name": {
-            "ja": "大安区",
-            "zh": "大安區",
-            "en": "Daan"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
       "id": "48a4ec1ba873",
       "brandID": "b-52a678e6e6d0",
       "category": "collab",
@@ -11321,174 +10854,6 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "9345f43925dc",
-      "brandID": "b-0b2743c35070",
-      "category": "popup",
-      "kind": "festival",
-      "art": "badge",
-      "name": {
-        "ja": "2027台南保生盃全国マラソン",
-        "zh": "2027臺南保生盃全國馬拉松",
-        "en": "2027 Tainan Baosheng Cup Marathon"
-      },
-      "summary": {
-        "ja": "フル、ハーフ、9.5K、5K、3Kの複数部門がある台南のレース。",
-        "zh": "全馬、半馬、9.5K、5K與3K多組別的台南在地賽事。",
-        "en": "Tainan race with marathon, half, 9.5K, 5K and 3K categories."
-      },
-      "price": null,
-      "startsOn": "2027-02-14",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "台南市帰仁区",
-        "zh": "台南市歸仁區",
-        "en": "Guiren District, Tainan"
-      },
-      "places": {
-        "ja": "帰仁区大武路一段",
-        "zh": "歸仁區大武路一段",
-        "en": "Dawu Rd Sec.1, Guiren"
-      },
-      "sourceURL": "https://irunner.biji.co/BaoSheng2027",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tainan"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は帰仁区大武路一段です。",
-            "zh": "會場在歸仁區大武路一段。",
-            "en": "Held at Dawu Rd Sec.1, Guiren."
-          },
-          {
-            "ja": "時間は早朝スタート、公式案内参照です。",
-            "zh": "時間：清晨起跑，請見官方公告。",
-            "en": "Hours: Early morning start, see official notice."
-          },
-          {
-            "ja": "料金は公式案内参照です。",
-            "zh": "費用：請見官方公告。",
-            "en": "Fee: See official notice."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "早朝スタート、公式案内参照",
-          "zh": "清晨起跑，請見官方公告",
-          "en": "Early morning start, see official notice"
-        },
-        "fee": {
-          "ja": "公式案内参照",
-          "zh": "請見官方公告",
-          "en": "See official notice"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "9345f43925dc-df2c5d.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw67000280",
-          "region": "tainan",
-          "name": {
-            "ja": "歸仁区",
-            "zh": "歸仁區",
-            "en": "Guiren"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "9bff7ca1977c",
-      "brandID": "b-0de9a639d9aa",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 in TAIPEI",
-        "zh": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 in TAIPEI",
-        "en": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 in TAIPEI"
-      },
-      "summary": {
-        "ja": "ドンヘとウニョクのデビュー15周年ツアー。バレンタイン週末に台北アリーナで2公演。",
-        "zh": "東海與銀赫出道15週年巡迴，情人節週末小巨蛋兩場。",
-        "en": "Donghae and Eunhyuk's 15th-anniversary tour, with two Taipei Arena shows over Valentine's weekend."
-      },
-      "price": null,
-      "startsOn": "2027-02-13",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "台北市松山区",
-        "zh": "台北市松山區",
-        "en": "Songshan District, Taipei"
-      },
-      "places": {
-        "ja": "台北小巨蛋（台北アリーナ）",
-        "zh": "台北小巨蛋",
-        "en": "Taipei Arena"
-      },
-      "sourceURL": "https://kham.com.tw/application/UTK01/UTK0101_06.aspx?TYPE=1&CATEGORY=205",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北小巨蛋（台北アリーナ）です。",
-            "zh": "會場在台北小巨蛋。",
-            "en": "Held at Taipei Arena."
-          },
-          {
-            "ja": "時間は2/13 19:00、2/14 17:00です。",
-            "zh": "時間：2/13 19:00；2/14 17:00。",
-            "en": "Hours: Feb 13 19:00; Feb 14 17:00."
-          },
-          {
-            "ja": "料金はNT$800–6,980です。",
-            "zh": "費用：NT$800–6,980。",
-            "en": "Fee: NT$800-6,980."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "2/13 19:00、2/14 17:00",
-          "zh": "2/13 19:00；2/14 17:00",
-          "en": "Feb 13 19:00; Feb 14 17:00"
-        },
-        "fee": {
-          "ja": "NT$800–6,980",
-          "zh": "NT$800–6,980",
-          "en": "NT$800-6,980"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "9bff7ca1977c-668291.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000010",
-          "region": "taipei",
-          "name": {
-            "ja": "松山区",
-            "zh": "松山區",
-            "en": "Songshan"
           }
         }
       ],
@@ -12613,90 +11978,6 @@
             "ja": "大雅区",
             "zh": "大雅區",
             "en": "Daya"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "b7475d2f105c",
-      "brandID": "b-d00b70c68545",
-      "category": "popup",
-      "kind": "festival",
-      "art": "goods",
-      "name": {
-        "ja": "CWT-K52 台湾同人誌販売会（高雄）",
-        "zh": "CWT-K52 台灣同人誌販售會（高雄場）",
-        "en": "CWT-K52 Taiwan Doujinshi Fair (Kaohsiung)"
-      },
-      "summary": {
-        "ja": "台湾同人誌販売会高雄会場。創作サークルとコスプレが集まる。",
-        "zh": "台灣同人誌販售會高雄場，創作社團與Cosplay齊聚。",
-        "en": "Taiwan's doujinshi fair in Kaohsiung, gathering creator circles and cosplay."
-      },
-      "price": null,
-      "startsOn": "2027-02-20",
-      "endsOn": "2027-02-21",
-      "area": {
-        "ja": "高雄市前鎮区",
-        "zh": "高雄市前鎮區",
-        "en": "Qianzhen District, Kaohsiung"
-      },
-      "places": {
-        "ja": "高雄展覧館 北館1F",
-        "zh": "高雄展覽館北館1F",
-        "en": "Kaohsiung Exhibition Center, North Hall 1F"
-      },
-      "sourceURL": "https://www.comicworld.com.tw/HotNews/1035",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kaohsiung"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は高雄展覧館 北館1Fです。",
-            "zh": "會場在高雄展覽館北館1F。",
-            "en": "Held at Kaohsiung Exhibition Center, North Hall 1F."
-          },
-          {
-            "ja": "時間は公式発表参照です。",
-            "zh": "時間：請見官方公告。",
-            "en": "Hours: See official announcement."
-          },
-          {
-            "ja": "料金は公式発表参照です。",
-            "zh": "費用：請見官方公告。",
-            "en": "Fee: See official announcement."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "公式発表参照",
-          "zh": "請見官方公告",
-          "en": "See official announcement"
-        },
-        "fee": {
-          "ja": "公式発表参照",
-          "zh": "請見官方公告",
-          "en": "See official announcement"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "b7475d2f105c-942b7c.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw64000090",
-          "region": "kaohsiung",
-          "name": {
-            "ja": "前鎮区",
-            "zh": "前鎮區",
-            "en": "Qianzhen"
           }
         }
       ],
@@ -13918,90 +13199,6 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "602947c6d839",
-      "brandID": "b-5f9b7eeb7736",
-      "category": "fashion",
-      "kind": "style",
-      "art": "tshirt",
-      "name": {
-        "ja": "BEAMS JAPAN TAIPEI POP UP 大稲埕期間限定店",
-        "zh": "BEAMS JAPAN TAIPEI POP UP 大稻埕期間限定店",
-        "en": "BEAMS JAPAN TAIPEI Pop-up in Dadaocheng"
-      },
-      "summary": {
-        "ja": "100日限定店。日本の職人工芸セレクト、台北限定Tシャツ、台日コラボ商品。",
-        "zh": "BEAMS JAPAN百日限定店，日本職人工藝選物與台北限定T恤及台日聯名商品。",
-        "en": "100-day limited store with Japanese artisan crafts, Taipei-exclusive tees and Taiwan-Japan collabs."
-      },
-      "price": null,
-      "startsOn": "2026-11-21",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "台北市大同区",
-        "zh": "台北市大同區",
-        "en": "Datong District, Taipei"
-      },
-      "places": {
-        "ja": "大稲埕拾久駅（迪化街一段32巷17号1F）",
-        "zh": "大稻埕拾久駅（迪化街一段32巷17號1樓）",
-        "en": "Dadaocheng Shijiu Station, 1F No.17 Ln32 Sec1 Dihua St"
-      },
-      "sourceURL": "https://www.beams.tw/news/261107/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は大稲埕拾久駅（迪化街一段32巷17号1F）です。",
-            "zh": "會場在大稻埕拾久駅（迪化街一段32巷17號1樓）。",
-            "en": "Held at Dadaocheng Shijiu Station, 1F No.17 Ln32 Sec1 Dihua St."
-          },
-          {
-            "ja": "時間は未発表です。",
-            "zh": "時間：未公布。",
-            "en": "Hours: TBA."
-          },
-          {
-            "ja": "料金は無料入場です。",
-            "zh": "費用：免費入場。",
-            "en": "Fee: Free entry."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "未発表",
-          "zh": "未公布",
-          "en": "TBA"
-        },
-        "fee": {
-          "ja": "無料入場",
-          "zh": "免費入場",
-          "en": "Free entry"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "602947c6d839-da19ec.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000060",
-          "region": "taipei",
-          "name": {
-            "ja": "大同区",
-            "zh": "大同區",
-            "en": "Datong"
           }
         }
       ],
@@ -16666,6 +15863,56 @@
       "country": "tw"
     },
     {
+      "id": "8913273de47e",
+      "brandID": "b-785dc8fff6ec",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "ガラスは止まらない：チェコ・ガラスの新鋭展",
+        "zh": "玻璃從不停歇：捷克玻璃新銳創作展",
+        "en": "Never Stay Still: Emerging Voices in Contemporary Czech Glass"
+      },
+      "summary": {
+        "ja": "チェコの若手ガラス作家26名が、数百年の伝統の上で工芸・デザイン・アートの交わりを探る。",
+        "zh": "匯集26位捷克玻璃新銳創作者，在數百年玻璃傳統上探索工藝、設計與藝術的交會。",
+        "en": "Twenty-six emerging Czech glass artists explore where craft, design and art meet atop centuries of glassmaking tradition."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2027-04-04",
+      "area": {
+        "ja": "新竹市",
+        "zh": "新竹市",
+        "en": "Hsinchu City"
+      },
+      "places": {
+        "ja": "新竹市ガラス工芸博物館",
+        "zh": "新竹市玻璃工藝博物館",
+        "en": "Glass Museum of Hsinchu City"
+      },
+      "sourceURL": "https://culture.hccg.gov.tw/ch/home.jsp?id=159&parentpath=0,3&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=202611150001&t=MunicipalNews&mserno=201808270007",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hsinchu"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "8913273de47e-e5fbc5.webp",
+      "booking": null,
+      "districts": null,
+      "country": "tw"
+    },
+    {
       "id": "0a195ba9ee1c",
       "brandID": "b-5b7c4bda7577",
       "category": "popup",
@@ -17231,6 +16478,81 @@
       "country": "tw"
     },
     {
+      "id": "f57ab3a30ef0",
+      "brandID": "b-1be00a2822a4",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "DEATH NOTE【正義の対決】没入体験展",
+        "zh": "死亡筆記本【正義的對決】沉浸體驗展",
+        "en": "Death Note: Clash of Justice Immersive Exhibition"
+      },
+      "summary": {
+        "ja": "アニメ20周年を記念した没入型謎解き展で、Lかキラのルートを選び、再現された名場面でスマホを使って手がかりを集める。",
+        "zh": "動畫20週年沉浸解謎展，觀眾選L或奇樂路線，在重現的經典場景中用手機蒐集線索破案。",
+        "en": "A 20th-anniversary immersive puzzle exhibition where visitors pick the L or Kira route and solve clues by phone inside recreated scenes."
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": "2027-04-06",
+      "area": {
+        "ja": "台北市中正区",
+        "zh": "台北市中正區",
+        "en": "Zhongzheng District, Taipei"
+      },
+      "places": {
+        "ja": "華山1914文化創意産業園区 西一館",
+        "zh": "華山1914文化創意產業園區 西一館",
+        "en": "Huashan 1914 Creative Park, West 1 Hall"
+      },
+      "sourceURL": "https://deathnote.tropicse.com/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "特典付きチケットは数量限定です。",
+            "zh": "特典票限量，售完為止。",
+            "en": "Bonus tickets are limited."
+          },
+          {
+            "ja": "スマホとモバイル通信が必要です。",
+            "zh": "需自備手機與行動網路。",
+            "en": "Bring a smartphone with mobile data."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "単線NT$550〜",
+          "zh": "單線NT$550起",
+          "en": "Single route from NT$550"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "f57ab3a30ef0-2fa0b0.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "037b27546bbd",
       "brandID": "b-e55726d214bf",
       "category": "popup",
@@ -17577,6 +16899,72 @@
       "country": "tw"
     },
     {
+      "id": "685dfb8a2fc3",
+      "brandID": "b-3cfe0736bd9d",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "2026 ゴールデンピン・デザイン展",
+        "zh": "2026 金點設計展",
+        "en": "2026 Golden Pin Design Exhibition"
+      },
+      "summary": {
+        "ja": "「設計之間」をテーマに、ゴールデンピン設計賞とコンセプト設計賞の作品を通して日常とデザインの関係を探る。",
+        "zh": "以「設計之間」為題，集結金點設計獎與概念設計獎作品，探討設計如何回到日常生活。",
+        "en": "Themed Design in the Spaces Between, it gathers Golden Pin award works on design in daily life."
+      },
+      "price": null,
+      "startsOn": "2026-11-17",
+      "endsOn": "2027-04-25",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "松菸 台湾デザイン館",
+        "zh": "松菸台灣設計館 01、02、04 展間",
+        "en": "Taiwan Design Museum, Songshan Cultural and Creative Park"
+      },
+      "sourceURL": "https://www.songshanculturalpark.org/exhibition/activity/ef7b55b4-2233-4615-91d4-52b85290628a",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "月曜休館です。",
+            "zh": "週一休館。",
+            "en": "Closed on Mondays."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "685dfb8a2fc3-dd73c5.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "c988e236e537",
       "brandID": "b-ebb364086ed5",
       "category": "popup",
@@ -17647,6 +17035,76 @@
             "ja": "鶯歌区",
             "zh": "鶯歌區",
             "en": "Yingge"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "ac8bee3e15b0",
+      "brandID": "b-d393c0a892cb",
+      "category": "collab",
+      "kind": "exhibition",
+      "art": "goods",
+      "name": {
+        "ja": "ポケモン×工芸展―美とわざの大発見―（台北会場）",
+        "zh": "寶可夢 × 工藝展：美與匠心的綺趣相遇（台北站）",
+        "en": "POKÉMON X KOGEI — Playful Encounters of Pokémon and Japanese Craft (Taipei)"
+      },
+      "summary": {
+        "ja": "日本の工芸家20名が金工・陶芸・染織・木工などで制作した作品約100点を集めた、日本以外のアジア初開催。",
+        "zh": "20位日本工藝家以金工、陶藝、染織、木工等技法創作約100件作品，台北為日本以外亞洲首站。",
+        "en": "About 100 works by 20 Japanese craft artists in metal, ceramics, textiles and wood, in its first Asian showing outside Japan."
+      },
+      "price": null,
+      "startsOn": "2027-02-08",
+      "endsOn": "2027-05-02",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "松山文創園区 5号倉庫",
+        "zh": "松山文創園區 五號倉庫",
+        "en": "Songshan Cultural and Creative Park, Warehouse No. 5"
+      },
+      "sourceURL": "https://www.firenzecx.com/pokemon_taipei/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "参観日を指定して購入し、時間指定はありません。",
+            "zh": "指定參觀日期購票、不指定時段。",
+            "en": "Tickets are for a chosen date, with no set time slot."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "前売NT$350、一般NT$450",
+          "zh": "預售NT$350、一般NT$450",
+          "en": "Advance NT$350, general NT$450"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "ac8bee3e15b0-025a04.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
           }
         }
       ],
@@ -17899,476 +17357,6 @@
             "ja": "安南区",
             "zh": "安南區",
             "en": "Annan"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "2eecbb3360ef",
-      "brandID": "b-a9ae0bdadd0c",
-      "category": "fashion",
-      "kind": "style",
-      "art": "handbag",
-      "name": {
-        "ja": "Cafuné 台北ポップアップストア",
-        "zh": "Cafuné 台北快閃店",
-        "en": "Cafuné Taipei Pop-up Store"
-      },
-      "summary": {
-        "ja": "香港デザイナーバッグブランドの半年ポップアップ。Cadence BagとSoft Stanceが台湾初登場。",
-        "zh": "香港設計師包袋品牌Cafuné半年快閃，Cadence Bag與Soft Stance首度在台亮相。",
-        "en": "Six-month pop-up by the Hong Kong designer bag brand; Cadence Bag and Soft Stance debut in Taiwan."
-      },
-      "price": null,
-      "startsOn": "2026-11-25",
-      "endsOn": "2027-05-31",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "台北SOGO大巨蛋遠東Garden City 2階",
-        "zh": "台北SOGO大巨蛋遠東Garden City 2樓",
-        "en": "Taipei SOGO Dome Far Eastern Garden City, 2F"
-      },
-      "sourceURL": "https://woman.tvbs.com.tw/fashion/68763",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北SOGO大巨蛋遠東Garden City 2階です。",
-            "zh": "會場在台北SOGO大巨蛋遠東Garden City 2樓。",
-            "en": "Held at Taipei SOGO Dome Far Eastern Garden City, 2F."
-          },
-          {
-            "ja": "時間はモール営業時間に準ずるです。",
-            "zh": "時間：依商場營業時間。",
-            "en": "Hours: Mall hours."
-          },
-          {
-            "ja": "料金は入場無料です。",
-            "zh": "費用：免費入場。",
-            "en": "Fee: Free entry."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "モール営業時間に準ずる",
-          "zh": "依商場營業時間",
-          "en": "Mall hours"
-        },
-        "fee": {
-          "ja": "入場無料",
-          "zh": "免費入場",
-          "en": "Free entry"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "2eecbb3360ef-331c51.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          }
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
-    {
-      "id": "41f4196a6ee4",
-      "brandID": "b-2755d97e2a54",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "松山文創園区アートウィンドウ計画—海潮如息：水、土地と私たち",
-        "zh": "松山文創園區藝術窗框計畫—海潮如息：水、土地與我們",
-        "en": "Art Window Project — Breathing Ocean: Water, Whenua, Us"
-      },
-      "summary": {
-        "ja": "オークランド写真祭と連携した屋外窓枠の写真展で、水と暮らすオークランドの人々の瞬間を映す。",
-        "zh": "與奧克蘭攝影節合作的戶外窗框攝影展，呈現奧克蘭居民與水相連的日常瞬間。",
-        "en": "An outdoor window-frame photography show with the Auckland Festival of Photography, capturing Aucklanders' everyday ties to water."
-      },
-      "price": null,
-      "startsOn": "2026-11-06",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "松山文創園区 文創大街",
-        "zh": "松山文創園區 文創大街 北向製菸工廠窗框",
-        "en": "Songshan Cultural and Creative Park, Tobacco Factory window frames"
-      },
-      "sourceURL": "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "24時間開放で、予約は不要です。",
-            "zh": "24小時開放、無需預約。",
-            "en": "Open 24 hours, no reservation needed."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "41f4196a6ee4-5951c9.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "9ecccb078d5f",
-      "brandID": "b-bbef3be96a0d",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "流動する港、世界の基隆『瓶中船 Ship in a Bottle』",
-        "zh": "流動的港口，世界的基隆「瓶中船」",
-        "en": "Flowing Port, the World's Keelung: Ship in a Bottle"
-      },
-      "summary": {
-        "ja": "現代アートと収蔵品で、基隆400年の港の歴史を海洋文化から都市の記憶まで読み直す展覧会。",
-        "zh": "以當代藝術與典藏作品重讀基隆四百年港口歷史，從海洋文化到城市記憶。",
-        "en": "Contemporary art and collection works reread Keelung's 400 years as a port, from maritime culture to city memory."
-      },
-      "price": null,
-      "startsOn": "2026-10-16",
-      "endsOn": "2027-01-24",
-      "area": {
-        "ja": "基隆市",
-        "zh": "基隆市",
-        "en": "Keelung City"
-      },
-      "places": {
-        "ja": "基隆美術館",
-        "zh": "基隆美術館 1樓、M樓",
-        "en": "Keelung Museum of Art"
-      },
-      "sourceURL": "https://kmoa.klcg.gov.tw/News_Photo_Content.aspx?n=7487&s=19317",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "keelung"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "無料",
-          "zh": "免費入場",
-          "en": "Free admission"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "9ecccb078d5f-d44a89.webp",
-      "booking": null,
-      "districts": null,
-      "country": "tw"
-    },
-    {
-      "id": "8913273de47e",
-      "brandID": "b-785dc8fff6ec",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "ガラスは止まらない：チェコ・ガラスの新鋭展",
-        "zh": "玻璃從不停歇：捷克玻璃新銳創作展",
-        "en": "Never Stay Still: Emerging Voices in Contemporary Czech Glass"
-      },
-      "summary": {
-        "ja": "チェコの若手ガラス作家26名が、数百年の伝統の上で工芸・デザイン・アートの交わりを探る。",
-        "zh": "匯集26位捷克玻璃新銳創作者，在數百年玻璃傳統上探索工藝、設計與藝術的交會。",
-        "en": "Twenty-six emerging Czech glass artists explore where craft, design and art meet atop centuries of glassmaking tradition."
-      },
-      "price": null,
-      "startsOn": "2026-12-01",
-      "endsOn": "2027-04-04",
-      "area": {
-        "ja": "新竹市",
-        "zh": "新竹市",
-        "en": "Hsinchu City"
-      },
-      "places": {
-        "ja": "新竹市ガラス工芸博物館",
-        "zh": "新竹市玻璃工藝博物館",
-        "en": "Glass Museum of Hsinchu City"
-      },
-      "sourceURL": "https://culture.hccg.gov.tw/ch/home.jsp?id=159&parentpath=0,3&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=202611150001&t=MunicipalNews&mserno=201808270007",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hsinchu"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "8913273de47e-e5fbc5.webp",
-      "booking": null,
-      "districts": null,
-      "country": "tw"
-    },
-    {
-      "id": "f57ab3a30ef0",
-      "brandID": "b-1be00a2822a4",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "DEATH NOTE【正義の対決】没入体験展",
-        "zh": "死亡筆記本【正義的對決】沉浸體驗展",
-        "en": "Death Note: Clash of Justice Immersive Exhibition"
-      },
-      "summary": {
-        "ja": "アニメ20周年を記念した没入型謎解き展で、Lかキラのルートを選び、再現された名場面でスマホを使って手がかりを集める。",
-        "zh": "動畫20週年沉浸解謎展，觀眾選L或奇樂路線，在重現的經典場景中用手機蒐集線索破案。",
-        "en": "A 20th-anniversary immersive puzzle exhibition where visitors pick the L or Kira route and solve clues by phone inside recreated scenes."
-      },
-      "price": null,
-      "startsOn": "2026-12-19",
-      "endsOn": "2027-04-06",
-      "area": {
-        "ja": "台北市中正区",
-        "zh": "台北市中正區",
-        "en": "Zhongzheng District, Taipei"
-      },
-      "places": {
-        "ja": "華山1914文化創意産業園区 西一館",
-        "zh": "華山1914文化創意產業園區 西一館",
-        "en": "Huashan 1914 Creative Park, West 1 Hall"
-      },
-      "sourceURL": "https://deathnote.tropicse.com/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "特典付きチケットは数量限定です。",
-            "zh": "特典票限量，售完為止。",
-            "en": "Bonus tickets are limited."
-          },
-          {
-            "ja": "スマホとモバイル通信が必要です。",
-            "zh": "需自備手機與行動網路。",
-            "en": "Bring a smartphone with mobile data."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "単線NT$550〜",
-          "zh": "單線NT$550起",
-          "en": "Single route from NT$550"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "f57ab3a30ef0-2fa0b0.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000050",
-          "region": "taipei",
-          "name": {
-            "ja": "中正区",
-            "zh": "中正區",
-            "en": "Zhongzheng"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "685dfb8a2fc3",
-      "brandID": "b-3cfe0736bd9d",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "2026 ゴールデンピン・デザイン展",
-        "zh": "2026 金點設計展",
-        "en": "2026 Golden Pin Design Exhibition"
-      },
-      "summary": {
-        "ja": "「設計之間」をテーマに、ゴールデンピン設計賞とコンセプト設計賞の作品を通して日常とデザインの関係を探る。",
-        "zh": "以「設計之間」為題，集結金點設計獎與概念設計獎作品，探討設計如何回到日常生活。",
-        "en": "Themed Design in the Spaces Between, it gathers Golden Pin award works on design in daily life."
-      },
-      "price": null,
-      "startsOn": "2026-11-17",
-      "endsOn": "2027-04-25",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "松菸 台湾デザイン館",
-        "zh": "松菸台灣設計館 01、02、04 展間",
-        "en": "Taiwan Design Museum, Songshan Cultural and Creative Park"
-      },
-      "sourceURL": "https://www.songshanculturalpark.org/exhibition/activity/ef7b55b4-2233-4615-91d4-52b85290628a",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "月曜休館です。",
-            "zh": "週一休館。",
-            "en": "Closed on Mondays."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "685dfb8a2fc3-dd73c5.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          }
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "ac8bee3e15b0",
-      "brandID": "b-d393c0a892cb",
-      "category": "collab",
-      "kind": "exhibition",
-      "art": "goods",
-      "name": {
-        "ja": "ポケモン×工芸展―美とわざの大発見―（台北会場）",
-        "zh": "寶可夢 × 工藝展：美與匠心的綺趣相遇（台北站）",
-        "en": "POKÉMON X KOGEI — Playful Encounters of Pokémon and Japanese Craft (Taipei)"
-      },
-      "summary": {
-        "ja": "日本の工芸家20名が金工・陶芸・染織・木工などで制作した作品約100点を集めた、日本以外のアジア初開催。",
-        "zh": "20位日本工藝家以金工、陶藝、染織、木工等技法創作約100件作品，台北為日本以外亞洲首站。",
-        "en": "About 100 works by 20 Japanese craft artists in metal, ceramics, textiles and wood, in its first Asian showing outside Japan."
-      },
-      "price": null,
-      "startsOn": "2027-02-08",
-      "endsOn": "2027-05-02",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "松山文創園区 5号倉庫",
-        "zh": "松山文創園區 五號倉庫",
-        "en": "Songshan Cultural and Creative Park, Warehouse No. 5"
-      },
-      "sourceURL": "https://www.firenzecx.com/pokemon_taipei/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "参観日を指定して購入し、時間指定はありません。",
-            "zh": "指定參觀日期購票、不指定時段。",
-            "en": "Tickets are for a chosen date, with no set time slot."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "前売NT$350、一般NT$450",
-          "zh": "預售NT$350、一般NT$450",
-          "en": "Advance NT$350, general NT$450"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "ac8bee3e15b0-025a04.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
           }
         }
       ],

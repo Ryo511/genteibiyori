@@ -41,16 +41,6 @@
       "mapQuery": "阪急うめだ本店"
     },
     {
-      "id": "b-2203d96199c4",
-      "name": "ザ・サウザンド京都",
-      "about": {
-        "ja": "ホテル",
-        "zh": "飯店",
-        "en": "Hotel"
-      },
-      "mapQuery": "ザ・サウザンド京都"
-    },
-    {
       "id": "b-0f1bbf958c56",
       "name": "桑田佳祐",
       "about": {
@@ -119,16 +109,6 @@
         "en": "City district / mixed-use complex"
       },
       "mapQuery": "TAKANAWA GATEWAY CITY"
-    },
-    {
-      "id": "b-a8429b011292",
-      "name": "六本木ヒルズ",
-      "about": {
-        "ja": "複合施設",
-        "zh": "複合商業設施",
-        "en": "Mixed-use complex"
-      },
-      "mapQuery": "六本木ヒルズアリーナ"
     },
     {
       "id": "b-02f8c62da81b",
@@ -241,16 +221,6 @@
       "mapQuery": "阪急うめだ本店"
     },
     {
-      "id": "b-59f5bf7c11ca",
-      "name": "光の街・博多",
-      "about": {
-        "ja": "イルミネーションイベント",
-        "zh": "燈飾活動",
-        "en": "Illumination event"
-      },
-      "mapQuery": "JR博多駅前広場"
-    },
-    {
       "id": "b-ecdb6dfd69ff",
       "name": "Disney",
       "about": {
@@ -269,16 +239,6 @@
         "en": "Department store"
       },
       "mapQuery": "阪神梅田本店"
-    },
-    {
-      "id": "b-531ec13c3deb",
-      "name": "MAN WITH A MISSION",
-      "about": {
-        "ja": "バンド",
-        "zh": "樂團",
-        "en": "Band"
-      },
-      "mapQuery": "SHIBUYA TSUTAYA"
     },
     {
       "id": "b-44d8ffe68114",
@@ -367,6 +327,16 @@
         "ja": "アニメ",
         "zh": "動畫",
         "en": "Anime series"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-55643374ef72",
+      "name": "東京都",
+      "about": {
+        "ja": "自治体",
+        "zh": "東京都政府",
+        "en": "Tokyo Metropolitan Government"
       },
       "mapQuery": null
     },
@@ -511,6 +481,16 @@
       "mapQuery": "京都市京セラ美術館"
     },
     {
+      "id": "b-e7d15ec3344b",
+      "name": "千葉県立美術館",
+      "about": {
+        "ja": "美術館",
+        "zh": "美術館",
+        "en": "Art museum"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-7934c90d8182",
       "name": "たべっ子どうぶつ",
       "about": {
@@ -641,12 +621,32 @@
       "mapQuery": "SHIBUYA109渋谷店"
     },
     {
+      "id": "b-a0f1d83296f8",
+      "name": "呪術廻戦",
+      "about": {
+        "ja": "人気漫画・アニメ",
+        "zh": "人氣漫畫／動畫",
+        "en": "Popular manga and anime"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-324414a0b834",
       "name": "KATSEYE",
       "about": {
         "ja": "グローバル・ガール・グループ",
         "zh": "全球女子團體",
         "en": "Global girl group"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-400fc0404e76",
+      "name": "横浜赤レンガ倉庫",
+      "about": {
+        "ja": "歴史的建造物の商業施設",
+        "zh": "歷史建築商業設施",
+        "en": "Historic warehouse complex"
       },
       "mapQuery": null
     },
@@ -691,6 +691,16 @@
       "mapQuery": "マイング"
     },
     {
+      "id": "b-039a4a516dd8",
+      "name": "僕のヒーローアカデミア",
+      "about": {
+        "ja": "人気アニメ",
+        "zh": "人氣動畫",
+        "en": "Popular anime"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-d939c4383429",
       "name": "杉並区立郷土博物館",
       "about": {
@@ -709,6 +719,26 @@
         "en": "Local history museum"
       },
       "mapQuery": "中野区立歴史民俗資料館"
+    },
+    {
+      "id": "b-97dc7f271ea1",
+      "name": "あしかがフラワーパーク",
+      "about": {
+        "ja": "フラワーパーク",
+        "zh": "花卉公園",
+        "en": "Flower park"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-21c9930b7153",
+      "name": "江ノ島電鉄",
+      "about": {
+        "ja": "鉄道会社",
+        "zh": "鐵道公司",
+        "en": "Railway company"
+      },
+      "mapQuery": null
     },
     {
       "id": "b-445d76cf4f4b",
@@ -739,16 +769,6 @@
         "en": "Art museum"
       },
       "mapQuery": "京都府立堂本印象美術館"
-    },
-    {
-      "id": "b-a00777cbf329",
-      "name": "中野東図書館",
-      "about": {
-        "ja": "区立図書館",
-        "zh": "區立圖書館",
-        "en": "Ward library"
-      },
-      "mapQuery": "中野東図書館"
     },
     {
       "id": "b-d8cb65342e76",
@@ -877,76 +897,6 @@
         "ja": "映画",
         "zh": "電影",
         "en": "Film"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-55643374ef72",
-      "name": "東京都",
-      "about": {
-        "ja": "自治体",
-        "zh": "東京都政府",
-        "en": "Tokyo Metropolitan Government"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-e7d15ec3344b",
-      "name": "千葉県立美術館",
-      "about": {
-        "ja": "美術館",
-        "zh": "美術館",
-        "en": "Art museum"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-a0f1d83296f8",
-      "name": "呪術廻戦",
-      "about": {
-        "ja": "人気漫画・アニメ",
-        "zh": "人氣漫畫／動畫",
-        "en": "Popular manga and anime"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-400fc0404e76",
-      "name": "横浜赤レンガ倉庫",
-      "about": {
-        "ja": "歴史的建造物の商業施設",
-        "zh": "歷史建築商業設施",
-        "en": "Historic warehouse complex"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-039a4a516dd8",
-      "name": "僕のヒーローアカデミア",
-      "about": {
-        "ja": "人気アニメ",
-        "zh": "人氣動畫",
-        "en": "Popular anime"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-97dc7f271ea1",
-      "name": "あしかがフラワーパーク",
-      "about": {
-        "ja": "フラワーパーク",
-        "zh": "花卉公園",
-        "en": "Flower park"
-      },
-      "mapQuery": null
-    },
-    {
-      "id": "b-21c9930b7153",
-      "name": "江ノ島電鉄",
-      "about": {
-        "ja": "鉄道会社",
-        "zh": "鐵道公司",
-        "en": "Railway company"
       },
       "mapQuery": null
     },
@@ -1447,91 +1397,6 @@
       ]
     },
     {
-      "id": "9c8b2ed592f9",
-      "brandID": "b-2203d96199c4",
-      "category": "drink",
-      "kind": "gourmet",
-      "art": "matcha",
-      "name": {
-        "ja": "大福茶",
-        "zh": "大福茶",
-        "en": "Daifuku-cha"
-      },
-      "summary": {
-        "ja": "大晦日に宿泊する客室向けに無病息災を願って用意される京都伝統の祝い茶です。",
-        "zh": "為除夕當晚住宿房客準備、祈求無病消災的京都傳統賀年茶。",
-        "en": "A traditional Kyoto New Year tea for good health, prepared for rooms on New Year's Eve."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "京都",
-        "zh": "京都",
-        "en": "Kyoto"
-      },
-      "places": {
-        "ja": "ザ・サウザンド京都 客室",
-        "zh": "THE THOUSAND KYOTO 客房",
-        "en": "THE THOUSAND KYOTO Guest Rooms"
-      },
-      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [
-        "kyoto"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ザ・サウザンド京都",
-            "zh": "THE THOUSAND KYOTO",
-            "en": "THE THOUSAND KYOTO"
-          },
-          "lat": 34.986465,
-          "lon": 135.761749
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "大晦日に宿泊する全ての客室に届けられる限定のおもてなしです。",
-            "zh": "僅提供給除夕當晚入住的所有客房的限定款待。",
-            "en": "Exclusive hospitality for all rooms staying on New Year's Eve."
-          },
-          {
-            "ja": "1室につき1缶が用意され、新年の始まりに味わえます。",
-            "zh": "每間房提供一罐，可在新年之初品嚐。",
-            "en": "One can is provided per room to enjoy at the start of the new year."
-          },
-          {
-            "ja": "疫病を鎮めた伝承に由来する縁起物のお茶です。",
-            "zh": "是源自鎮壓疫病傳說的吉祥茶飲。",
-            "en": "A lucky tea rooted in a legend of quelling plague."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "9c8b2ed592f9-62fe12.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp26106",
-          "region": "kyoto",
-          "name": {
-            "ja": "京都市下京区",
-            "zh": "京都市下京區",
-            "en": "Shimogyo, Kyoto"
-          }
-        }
-      ]
-    },
-    {
       "id": "d3245ac59901",
       "brandID": "b-0f1bbf958c56",
       "category": "popup",
@@ -1620,99 +1485,6 @@
             "ja": "横浜市港北区",
             "zh": "橫濱市港北區",
             "en": "Kohoku, Yokohama"
-          }
-        }
-      ]
-    },
-    {
-      "id": "20e962736546",
-      "brandID": "b-2203d96199c4",
-      "category": "drink",
-      "kind": "gourmet",
-      "art": "beer",
-      "name": {
-        "ja": "振る舞い酒",
-        "zh": "新年敬酒款待",
-        "en": "New Year Sake Service"
-      },
-      "summary": {
-        "ja": "新年を祝ってソムリエ厳選の日本酒をロビーで配る元日限定の振る舞いです。",
-        "zh": "元旦當天在大廳免費提供侍酒師挑選清酒的新年祝賀活動。",
-        "en": "A New Year's Day hospitality serving sake selected by a sommelier in the lobby."
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "京都",
-        "zh": "京都",
-        "en": "Kyoto"
-      },
-      "places": {
-        "ja": "ザ・サウザンド京都 1階 ロビー",
-        "zh": "THE THOUSAND KYOTO 1樓 大廳",
-        "en": "THE THOUSAND KYOTO 1F Lobby"
-      },
-      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kyoto"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ザ・サウザンド京都",
-            "zh": "THE THOUSAND KYOTO",
-            "en": "THE THOUSAND KYOTO"
-          },
-          "lat": 34.986465,
-          "lon": 135.761749
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "来館者の無病息災と幸せを願って日本酒が振る舞われます。",
-            "zh": "為祈願來訪者健康幸福而提供日本酒。",
-            "en": "Sake is served to wish visitors good health and happiness."
-          },
-          {
-            "ja": "ソムリエが選んだ日本酒を楽しめるのが特徴です。",
-            "zh": "特色是能品嚐到侍酒師精選的日本酒。",
-            "en": "Features sake specially selected by a sommelier."
-          },
-          {
-            "ja": "子ども向けには甘酒が用意され、誰でも無料で参加できます。",
-            "zh": "另為孩童準備甜酒釀，所有人皆可免費參加。",
-            "en": "Amazake is available for children, and participation is free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00～12:00",
-          "zh": "9:00～12:00",
-          "en": "9:00 AM - 12:00 PM"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "20e962736546-134005.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp26106",
-          "region": "kyoto",
-          "name": {
-            "ja": "京都市下京区",
-            "zh": "京都市下京區",
-            "en": "Shimogyo, Kyoto"
           }
         }
       ]
@@ -1934,234 +1706,6 @@
             "ja": "鎌倉市",
             "zh": "鎌倉市",
             "en": "Kamakura"
-          }
-        }
-      ]
-    },
-    {
-      "id": "16986b1acdfa",
-      "brandID": "b-2203d96199c4",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "三味線コンサート",
-        "zh": "三味線現場演奏會",
-        "en": "Shamisen Concert"
-      },
-      "summary": {
-        "ja": "ロビーの大階段で津軽三味線の生演奏を間近で楽しめる正月限定の無料コンサートです。",
-        "zh": "在飯店大廳階梯近距離欣賞津輕三味線現場演奏的新年限定免費音樂會。",
-        "en": "A free New Year concert offering live Tsugaru-shamisen performances up close in the lobby."
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-02",
-      "area": {
-        "ja": "京都",
-        "zh": "京都",
-        "en": "Kyoto"
-      },
-      "places": {
-        "ja": "ザ・サウザンド京都 1階 ロビー大階段",
-        "zh": "THE THOUSAND KYOTO 1樓 大廳大階梯",
-        "en": "THE THOUSAND KYOTO 1F Lobby Grand Stairs"
-      },
-      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kyoto"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ザ・サウザンド京都",
-            "zh": "THE THOUSAND KYOTO",
-            "en": "THE THOUSAND KYOTO"
-          },
-          "lat": 34.986465,
-          "lon": 135.761749
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "津軽三味線奏者の寂空-JACK-氏と谷川祐司氏が演奏を担当します。",
-            "zh": "由寂空-JACK-與谷川祐司兩位津輕三味線演奏家擔綱演出。",
-            "en": "Features live performances by Tsugaru-shamisen players Jakku and Yuji Tanikawa."
-          },
-          {
-            "ja": "元日は3部制、2日は2部制で開催され、宿泊者以外も参加できます。",
-            "zh": "元旦分三場、1月2日分兩場舉行，住客以外也能參加。",
-            "en": "Three sets on New Year's Day and two sets on Jan 2, open to visitors as well as guests."
-          },
-          {
-            "ja": "観覧は無料で、ロビーの開放的な空間で楽しめます。",
-            "zh": "免費觀賞，可在大廳開闊空間欣賞。",
-            "en": "Admission is free in the open lobby space."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "1月1日 9:30～、17:00～、18:00～、1月2日 17:00～、18:00～",
-          "zh": "1月1日 9:30、17:00、18:00起，1月2日 17:00、18:00起",
-          "en": "Jan 1 from 9:30, 17:00, 18:00; Jan 2 from 17:00, 18:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "16986b1acdfa-c85fd2.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp26106",
-          "region": "kyoto",
-          "name": {
-            "ja": "京都市下京区",
-            "zh": "京都市下京區",
-            "en": "Shimogyo, Kyoto"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2d869dc9a7bf",
-      "brandID": "b-2203d96199c4",
-      "category": "food",
-      "kind": "gourmet",
-      "art": "bento",
-      "name": {
-        "ja": "年末年始特別会席",
-        "zh": "年末年初特別會席料理",
-        "en": "Year-End Special Kaiseki"
-      },
-      "summary": {
-        "ja": "庭を望む日本料理店で新年を祝う食材を使った年末年始限定の会席です。",
-        "zh": "在可眺望庭園的日本料理店品嚐、慶祝新年的年末年初限定會席料理。",
-        "en": "A limited year-end kaiseki celebrating the New Year at the garden-view Japanese restaurant."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "京都",
-        "zh": "京都",
-        "en": "Kyoto"
-      },
-      "places": {
-        "ja": "ザ・サウザンド京都 2階 日本料理「KIZAHASHI」",
-        "zh": "THE THOUSAND KYOTO 2樓 日本料理「KIZAHASHI」",
-        "en": "THE THOUSAND KYOTO 2F Japanese Restaurant KIZAHASHI"
-      },
-      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [
-        "kyoto"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ザ・サウザンド京都",
-            "zh": "THE THOUSAND KYOTO",
-            "en": "THE THOUSAND KYOTO"
-          },
-          "lat": 34.986465,
-          "lon": 135.761749
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "ランチ2種とディナー2種があり、1日昼はお節御膳のみの提供です。",
-            "zh": "有午餐兩種與晚餐兩種，1月1日午餐僅提供御節御膳。",
-            "en": "Two lunch and two dinner options; lunch on Jan 1 is osechi set only."
-          },
-          {
-            "ja": "期間中はアラカルトの提供がなく、会席のみで営業します。",
-            "zh": "期間內不提供單點，僅提供會席料理。",
-            "en": "No a la carte during the period; kaiseki only."
-          },
-          {
-            "ja": "深緑の庭を望む落ち着いた空間で食事ができます。",
-            "zh": "可在眺望深綠庭園的寧靜空間中用餐。",
-            "en": "Dine in a tranquil space overlooking the lush garden."
-          },
-          {
-            "ja": "表示価格にはサービス料15%と消費税が含まれています。",
-            "zh": "標示價格已含15%服務費與消費稅。",
-            "en": "Prices include 15% service charge and consumption tax."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "ランチ 凛",
-              "zh": "午餐 凛",
-              "en": "Lunch Rin"
-            },
-            "price": 12000
-          },
-          {
-            "name": {
-              "ja": "ランチ 紫",
-              "zh": "午餐 紫",
-              "en": "Lunch Murasaki"
-            },
-            "price": 15000
-          },
-          {
-            "name": {
-              "ja": "ディナー 光",
-              "zh": "晚餐 光",
-              "en": "Dinner Hikari"
-            },
-            "price": 20000
-          },
-          {
-            "name": {
-              "ja": "ディナー 雅",
-              "zh": "晚餐 雅",
-              "en": "Dinner Miyabi"
-            },
-            "price": 23000
-          },
-          {
-            "name": {
-              "ja": "1月1日ランチ お節御膳",
-              "zh": "1月1日午餐 御節御膳",
-              "en": "Jan 1 Lunch Osechi Set"
-            },
-            "price": 12000
-          }
-        ],
-        "hours": {
-          "ja": "ランチ 11:30～15:30（L.O.14:30）、ディナー 17:30～21:30（L.O.20:00）",
-          "zh": "午餐 11:30～15:30（最後點餐14:30）、晚餐 17:30～21:30（最後點餐20:00）",
-          "en": "Lunch 11:30-15:30 (L.O. 14:30), Dinner 17:30-21:30 (L.O. 20:00)"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "2d869dc9a7bf-e00bc8.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp26106",
-          "region": "kyoto",
-          "name": {
-            "ja": "京都市下京区",
-            "zh": "京都市下京區",
-            "en": "Shimogyo, Kyoto"
           }
         }
       ]
@@ -2615,189 +2159,6 @@
       ]
     },
     {
-      "id": "e7b971adbd24",
-      "brandID": "b-a8429b011292",
-      "category": "popup",
-      "kind": "festival",
-      "art": "kagamimochi",
-      "name": {
-        "ja": "六本木ヒルズのお正月 2027",
-        "zh": "六本木之丘的新年 2027",
-        "en": "Roppongi Hills New Year 2027"
-      },
-      "summary": {
-        "ja": "和太鼓や獅子舞、餅つきや昔遊びなど、家族で楽しめる新春の行事をアリーナで開く2日間の催しです。",
-        "zh": "在露天廣場舉辦為期兩天的新春活動，有太鼓、舞獅、搗麻糬和童玩體驗，適合全家同樂。",
-        "en": "A two-day New Year event at the Arena with taiko drums, lion dances, mochi-making and traditional games for families."
-      },
-      "price": null,
-      "startsOn": "2027-01-02",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "東京・六本木",
-        "zh": "東京・六本木",
-        "en": "Tokyo, Roppongi"
-      },
-      "places": {
-        "ja": "六本木ヒルズアリーナ",
-        "zh": "六本木ヒルズアリーナ",
-        "en": "Roppongi Hills Arena"
-      },
-      "sourceURL": "https://www.roppongihills.com/events/2027/01/0660.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "両日とも和太鼓道場ドンドコの演奏と獅子舞があり、時間帯ごとにステージで見られます。",
-            "zh": "兩天都有太鼓演奏和舞獅表演，依時刻表在舞台上演出。",
-            "en": "Both days feature taiko performances and lion dances on stage at scheduled times."
-          },
-          {
-            "ja": "1月2日は先着200名の振舞酒があり、当日12時から会場の整理券配布所で整理券を受け取ります。",
-            "zh": "1月2日提供限量200名的迎賓酒，當天中午12點起在會場整理券發放處領取號碼牌。",
-            "en": "On Jan 2, celebratory sake is offered to the first 200 guests with numbered tickets from noon at the venue counter."
-          },
-          {
-            "ja": "1月3日は琴の演奏と体験、餅つきと振舞餅のほか、コマやけん玉などの昔遊びを親子で体験できます。",
-            "zh": "1月3日有古箏演奏與體驗、搗麻糬與分送麻糬，還有陀螺、劍玉等親子童玩體驗。",
-            "en": "On Jan 3, enjoy koto performances and trials, mochi-pounding and mochi giveaways, plus classic toys for parents and kids."
-          },
-          {
-            "ja": "餅つきは先着50名、振舞餅は先着150名で、それぞれ整理券が必要で、昔遊びは無料で参加できます。",
-            "zh": "搗麻糬限額50名、分送麻糬限額150名，都需要整理券，童玩體驗則可免費參加。",
-            "en": "Mochi-pounding is limited to 50 and mochi giveaway to 150 guests with tickets, while traditional games are free."
-          },
-          {
-            "ja": "岡畑農園の蜂蜜梅干しなどの出店もあり、荒天中止や混雑時の待ち時間に注意が必要です。",
-            "zh": "現場還有岡畑農園的蜂蜜醃梅等攤位，惡劣天氣可能取消，擁擠時可能需要等候。",
-            "en": "An Okahata Farm umeboshi stall is also on site; the event may be canceled in bad weather and waits may occur when crowded."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "1月2日：12:00～15:00、1月3日：11:00～16:00",
-          "zh": "1月2日：12:00～15:00、1月3日：11:00～16:00",
-          "en": "Jan 2: 12:00-15:00, Jan 3: 11:00-16:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "e7b971adbd24-2d1a16.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13103",
-          "region": "tokyo",
-          "name": {
-            "ja": "港区",
-            "zh": "港區",
-            "en": "Minato"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f8b42e19c73f",
-      "brandID": "b-2203d96199c4",
-      "category": "popup",
-      "kind": "festival",
-      "art": "frame",
-      "name": {
-        "ja": "千の大絵馬",
-        "zh": "千人大型繪馬",
-        "en": "Thousand O-Ema"
-      },
-      "summary": {
-        "ja": "大きな絵馬型タペストリーに願い事を書き込めるホテル恒例の正月企画です。",
-        "zh": "可在大型繪馬造型掛布上寫下心願的飯店例行新年企劃。",
-        "en": "An annual New Year project where visitors write wishes on a large ema-shaped tapestry."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-03",
-      "area": {
-        "ja": "京都",
-        "zh": "京都",
-        "en": "Kyoto"
-      },
-      "places": {
-        "ja": "ザ・サウザンド京都 1階 アートギャラリー",
-        "zh": "THE THOUSAND KYOTO 1樓 藝廊",
-        "en": "THE THOUSAND KYOTO 1F Art Gallery"
-      },
-      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kyoto"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ザ・サウザンド京都",
-            "zh": "THE THOUSAND KYOTO",
-            "en": "THE THOUSAND KYOTO"
-          },
-          "lat": 34.986465,
-          "lon": 135.761749
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "来館者なら誰でも自由に願い事を書き込むことができます。",
-            "zh": "來館者皆可自由寫下心願。",
-            "en": "Anyone visiting the hotel can freely write a wish."
-          },
-          {
-            "ja": "好きな時間に参加できるため、滞在の合間に立ち寄れます。",
-            "zh": "可在喜歡的時間參加，方便在住宿空檔前往。",
-            "en": "You can join at any time during the display period."
-          },
-          {
-            "ja": "集まった願いは成就を祈って石清水八幡宮へ奉納されます。",
-            "zh": "收集到的心願將祈求實現後奉納至石清水八幡宮。",
-            "en": "Collected wishes will be dedicated to Iwashimizu Hachimangu for fulfillment."
-          },
-          {
-            "ja": "参加は無料です。",
-            "zh": "參加免費。",
-            "en": "Participation is free."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "f8b42e19c73f-3c4026.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp26106",
-          "region": "kyoto",
-          "name": {
-            "ja": "京都市下京区",
-            "zh": "京都市下京區",
-            "en": "Shimogyo, Kyoto"
-          }
-        }
-      ]
-    },
-    {
       "id": "0322056e43cc",
       "brandID": "b-02f8c62da81b",
       "category": "popup",
@@ -2878,133 +2239,6 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e1f279f97d10",
-      "brandID": "b-2203d96199c4",
-      "category": "food",
-      "kind": "gourmet",
-      "art": "meal",
-      "name": {
-        "ja": "年末年始限定イタリアンランチ＆ディナー",
-        "zh": "年末年初限定義大利午餐與晚餐",
-        "en": "Year-End Limited Italian Lunch & Dinner"
-      },
-      "summary": {
-        "ja": "オープンキッチンのレストランで味わう年末年始だけのランチとディナーのコースです。",
-        "zh": "在開放式廚房餐廳品嚐的 only 年末年初限定的午餐與晚餐套餐。",
-        "en": "Limited year-end lunch and dinner courses served at the open-kitchen Italian restaurant."
-      },
-      "price": null,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-01-04",
-      "area": {
-        "ja": "京都",
-        "zh": "京都",
-        "en": "Kyoto"
-      },
-      "places": {
-        "ja": "ザ・サウザンド京都 2階 イタリア料理「SCALAE」",
-        "zh": "THE THOUSAND KYOTO 2樓 義大利料理「SCALAE」",
-        "en": "THE THOUSAND KYOTO 2F Italian Restaurant SCALAE"
-      },
-      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [
-        "kyoto"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ザ・サウザンド京都",
-            "zh": "THE THOUSAND KYOTO",
-            "en": "THE THOUSAND KYOTO"
-          },
-          "lat": 34.986465,
-          "lon": 135.761749
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "ランチ2種とディナー2種から予算や場面に合わせて選べます。",
-            "zh": "午餐兩種、晚餐兩種，可依預算與場合選擇。",
-            "en": "Choose from two lunch and two dinner courses to suit your budget and occasion."
-          },
-          {
-            "ja": "活気あるオープンキッチンの音や香りに包まれて食事ができます。",
-            "zh": "可在充滿活力的開放式廚房聲音與香氣中用餐。",
-            "en": "Dine surrounded by the sounds and aromas of the lively open kitchen."
-          },
-          {
-            "ja": "表示価格にはサービス料15%と消費税が含まれています。",
-            "zh": "標示價格已含15%服務費與消費稅。",
-            "en": "Prices include 15% service charge and consumption tax."
-          },
-          {
-            "ja": "12月22日～1月4日は休まず毎日営業します。",
-            "zh": "12月22日至1月4日期間每天營業不休息。",
-            "en": "Open daily from Dec 22 to Jan 4 with no holidays."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "ランチ Auguri",
-              "zh": "午餐 Auguri",
-              "en": "Lunch Auguri"
-            },
-            "price": 8000
-          },
-          {
-            "name": {
-              "ja": "ランチ Sorriso",
-              "zh": "午餐 Sorriso",
-              "en": "Lunch Sorriso"
-            },
-            "price": 12000
-          },
-          {
-            "name": {
-              "ja": "ディナー Speranza",
-              "zh": "晚餐 Speranza",
-              "en": "Dinner Speranza"
-            },
-            "price": 16000
-          },
-          {
-            "name": {
-              "ja": "ディナー Futuro",
-              "zh": "晚餐 Futuro",
-              "en": "Dinner Futuro"
-            },
-            "price": 20000
-          }
-        ],
-        "hours": {
-          "ja": "ランチ 11:30～15:30（L.O.14:30）、ディナー 17:30～21:30（L.O.20:30）",
-          "zh": "午餐 11:30～15:30（最後點餐14:30）、晚餐 17:30～21:30（最後點餐20:30）",
-          "en": "Lunch 11:30-15:30 (L.O. 14:30), Dinner 17:30-21:30 (L.O. 20:30)"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "e1f279f97d10-ea6f20.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp26106",
-          "region": "kyoto",
-          "name": {
-            "ja": "京都市下京区",
-            "zh": "京都市下京區",
-            "en": "Shimogyo, Kyoto"
           }
         }
       ]
@@ -3507,117 +2741,6 @@
       ]
     },
     {
-      "id": "898c3be4c53c",
-      "brandID": "b-2203d96199c4",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cake",
-      "name": {
-        "ja": "5種の御重スイーツセット",
-        "zh": "五款御重甜點組",
-        "en": "5-Kind Ojubako Sweets Set"
-      },
-      "summary": {
-        "ja": "和風スイーツや定番ケーキ5種を重箱に詰め、好みの飲み物と楽しむ年末年始メニューです。",
-        "zh": "把和風甜點與經典蛋糕等五款裝進重箱、搭配飲品享用的年末年初甜點。",
-        "en": "A year-end set of five Japanese-style and classic mini sweets in a jubako box with drinks."
-      },
-      "price": null,
-      "startsOn": "2026-12-26",
-      "endsOn": "2027-01-07",
-      "area": {
-        "ja": "京都",
-        "zh": "京都",
-        "en": "Kyoto"
-      },
-      "places": {
-        "ja": "ザ・サウザンド京都 2階 カフェ＆バー「TEA AND BAR」",
-        "zh": "THE THOUSAND KYOTO 2樓 咖啡廳與酒吧「TEA AND BAR」",
-        "en": "THE THOUSAND KYOTO 2F Cafe & Bar TEA AND BAR"
-      },
-      "sourceURL": "https://www.keihanhotels-resorts.co.jp/the-thousand-kyoto/plan/special-offer/newyear-2027.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [
-        "kyoto"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ザ・サウザンド京都",
-            "zh": "THE THOUSAND KYOTO",
-            "en": "THE THOUSAND KYOTO"
-          },
-          "lat": 34.986465,
-          "lon": 135.761749
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "5種のミニスイーツを重箱に詰めた見た目も華やかなセットです。",
-            "zh": "五款迷你甜點裝在重箱中，外觀華麗。",
-            "en": "Five mini sweets presented in a festive jubako box."
-          },
-          {
-            "ja": "家族やグループで分けて食べるのにも向いています。",
-            "zh": "適合家人或朋友一起分享食用。",
-            "en": "Suitable for sharing with family or friends."
-          },
-          {
-            "ja": "コーヒーや和紅茶などと合わせて新春のひとときを過ごせます。",
-            "zh": "可搭配咖啡、和紅茶等飲品度過新春時光。",
-            "en": "Enjoy with coffee, Japanese black tea and other drinks."
-          },
-          {
-            "ja": "お席の利用は2時間までで、フリーフローは2日前正午までの予約が必要です。",
-            "zh": "用餐限時2小時，暢飲方案需於兩天前中午前預約。",
-            "en": "Seating is limited to 2 hours; the free-flow plan requires booking by noon two days prior."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "5種の御重スイーツ ドリンクセット",
-              "zh": "五款御重甜點附飲料套餐",
-              "en": "Ojubako Sweets with Drink Set"
-            },
-            "price": 2800
-          },
-          {
-            "name": {
-              "ja": "5種の御重スイーツ フリーフロープラン",
-              "zh": "五款御重甜點暢飲方案",
-              "en": "Ojubako Sweets Free-Flow Plan"
-            },
-            "price": 3800
-          }
-        ],
-        "hours": {
-          "ja": "11:30～20:00（L.O.）",
-          "zh": "11:30～20:00（最後點餐）",
-          "en": "11:30 AM - 8:00 PM (L.O.)"
-        },
-        "fee": null,
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "898c3be4c53c-80d485.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp26106",
-          "region": "kyoto",
-          "name": {
-            "ja": "京都市下京区",
-            "zh": "京都市下京區",
-            "en": "Shimogyo, Kyoto"
-          }
-        }
-      ]
-    },
-    {
       "id": "d0ca52989949",
       "brandID": "b-05509e4345b8",
       "category": "popup",
@@ -3959,80 +3082,6 @@
       ]
     },
     {
-      "id": "04194b6d2e30",
-      "brandID": "b-59f5bf7c11ca",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "光の街・博多",
-        "zh": "光之街・博多",
-        "en": "Hikari no Machi Hakata"
-      },
-      "summary": {
-        "ja": "JR博多駅前広場が約80万球の光に包まれる、福岡の冬の風物詩です。15周年の今年は新しいシンボルが登場しました。",
-        "zh": "JR博多站前廣場被約80萬顆燈泡包圍，是福岡冬天的代表景色。15週年的今年還有新地標登場。",
-        "en": "JR Hakata Station plaza glows with about 800,000 lights, with a new symbol object for its 15th year."
-      },
-      "price": null,
-      "startsOn": "2026-11-03",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "福岡・博多",
-        "zh": "福岡・博多",
-        "en": "Fukuoka, Hakata"
-      },
-      "places": {
-        "ja": "JR博多駅前広場",
-        "zh": "JR博多站前廣場",
-        "en": "JR Hakata Station plaza"
-      },
-      "sourceURL": "https://www.jrhakatacity.com/uploads/pdfs/jrhakatacity/000002/000002/e365bd46.pdf",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "fukuoka"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "新しいシンボルオブジェ「Hakatarium」の中心部では、15分に一度ショータイムが開催されます。",
-            "zh": "新地標「Hakatarium」中央每15分鐘會有一場燈光秀。",
-            "en": "The new Hakatarium symbol object runs a light show every 15 minutes."
-          },
-          {
-            "ja": "駅前なので、博多駅に着いたその足で立ち寄れます。",
-            "zh": "就在車站前，抵達博多站就能順路欣賞。",
-            "en": "Right outside the station, easy to see on arrival in Hakata."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "17:00〜23:00",
-          "zh": "17:00〜23:00",
-          "en": "17:00-23:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "04194b6d2e30-7971c8.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp40132",
-          "region": "fukuoka",
-          "name": {
-            "ja": "福岡市博多区",
-            "zh": "福岡市博多區",
-            "en": "Hakata, Fukuoka"
-          }
-        }
-      ]
-    },
-    {
       "id": "0c3a494e20d8",
       "brandID": "b-ecdb6dfd69ff",
       "category": "collab",
@@ -4182,85 +3231,6 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0f39b84b772d",
-      "brandID": "b-531ec13c3deb",
-      "category": "collab",
-      "kind": "popup",
-      "art": "shop",
-      "name": {
-        "ja": "MAN WITH A “POP UP” MISSION CAFE",
-        "zh": "MAN WITH A “POP UP” MISSION合作咖啡廳",
-        "en": "MAN WITH A “POP UP” MISSION CAFE"
-      },
-      "summary": {
-        "ja": "バンドと渋谷の店舗によるコラボカフェが年末から期間限定で開く。",
-        "zh": "樂團與澀谷店家合作的咖啡廳將從年底起期間限定開幕。",
-        "en": "A collaboration cafe by the band and the Shibuya store opens for a limited time starting at year-end."
-      },
-      "price": null,
-      "startsOn": "2026-12-28",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・渋谷",
-        "zh": "東京・澀谷",
-        "en": "Tokyo / Shibuya"
-      },
-      "places": {
-        "ja": "SHIBUYA TSUTAYA",
-        "zh": "SHIBUYA TSUTAYA",
-        "en": "SHIBUYA TSUTAYA"
-      },
-      "sourceURL": "https://shibuyatsutaya.tsite.jp/article/2936.html?utm_source=web&utm_medium=_slider&utm_campaign=2936",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "MAN WITH A MISSIONとSHIBUYA TSUTAYAのコラボ企画。",
-            "zh": "是MAN WITH A MISSION與SHIBUYA TSUTAYA的合作企劃。",
-            "en": "This is a collaboration between MAN WITH A MISSION and SHIBUYA TSUTAYA."
-          },
-          {
-            "ja": "12月28日から期間限定でオープンする。",
-            "zh": "自12月28日起期間限定開幕。",
-            "en": "It opens for a limited time starting December 28."
-          },
-          {
-            "ja": "SHIBUYA TSUTAYAは全館キャッシュレスで現金は使えない。",
-            "zh": "SHIBUYA TSUTAYA為全館無現金支付，無法使用現金。",
-            "en": "SHIBUYA TSUTAYA is fully cashless and does not accept cash."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "平日3,800円、土日祝4,300円（税込）",
-          "zh": "平日3,800日圓、週末與假日4,300日圓（含稅）",
-          "en": "Weekdays 3,800 yen, weekends and holidays 4,300 yen (tax incl.)"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "0f39b84b772d-0f611c.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13113",
-          "region": "tokyo",
-          "name": {
-            "ja": "渋谷区",
-            "zh": "澀谷區",
-            "en": "Shibuya"
           }
         }
       ]
@@ -5155,6 +4125,75 @@
             "ja": "豊島区",
             "zh": "豐島區",
             "en": "Toshima"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9f517faa2361",
+      "brandID": "b-55643374ef72",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "goods",
+      "name": {
+        "ja": "第70回東京都伝統工芸品展",
+        "zh": "第70屆東京都傳統工藝品展",
+        "en": "70th Tokyo Traditional Crafts Fair"
+      },
+      "summary": {
+        "ja": "東京の職人の工芸品の展示販売に実演や製作体験を交えた催しです。",
+        "zh": "展售東京職人傳統工藝品，並有實演與製作體驗。",
+        "en": "A fair selling Tokyo artisans' traditional crafts, with demonstrations and hands-on workshops."
+      },
+      "price": null,
+      "startsOn": "2027-01-07",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "東京・渋谷区",
+        "zh": "東京・澀谷區",
+        "en": "Tokyo, Shibuya City"
+      },
+      "places": {
+        "ja": "新宿髙島屋11階 催会場",
+        "zh": "新宿高島屋11樓催事場",
+        "en": "Takashimaya Shinjuku Store 11F"
+      },
+      "sourceURL": "https://www.dento-tokyo.metro.tokyo.lg.jp/events/2027/0107.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "製作体験は一部事前予約制で、当日予約もできます。",
+            "zh": "部分製作體驗需事前預約，也可當日預約。",
+            "en": "Some workshops need advance booking; same-day booking is also available."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "入場無料（体験は有料）",
+          "zh": "免費入場（體驗付費）",
+          "en": "Free admission; workshops charged"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "9f517faa2361-ff5a97.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13113",
+          "region": "tokyo",
+          "name": {
+            "ja": "渋谷区",
+            "zh": "澀谷區",
+            "en": "Shibuya"
           }
         }
       ]
@@ -6446,6 +5485,65 @@
       ]
     },
     {
+      "id": "5dcdfff02941",
+      "brandID": "b-e7d15ec3344b",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "plush",
+      "name": {
+        "ja": "大チーバくん展 -さかざきちはるとチーバくんの20年",
+        "zh": "大千葉君展－坂崎千春與千葉君的20年",
+        "en": "Great Chi-ba-kun Exhibition: 20 Years of Chiharu Sakazaki and Chi-ba-kun"
+      },
+      "summary": {
+        "ja": "誕生20年を迎える千葉県公式キャラクターの歩みと作者の新作を紹介する展覧会です。",
+        "zh": "介紹迎來20週年的千葉縣官方角色歷程與作者新作的展覽。",
+        "en": "An exhibition on the 20-year history of Chiba's official mascot and its creator's new works."
+      },
+      "price": null,
+      "startsOn": "2026-10-31",
+      "endsOn": "2027-01-17",
+      "area": {
+        "ja": "千葉・千葉市",
+        "zh": "千葉・千葉市",
+        "en": "Chiba, Chiba City"
+      },
+      "places": {
+        "ja": "千葉県立美術館",
+        "zh": "千葉縣立美術館",
+        "en": "Chiba Prefectural Museum of Art"
+      },
+      "sourceURL": "https://www.pref.chiba.lg.jp/bunshin/museum/chi-ba-kun-ex2026.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "chiba"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ショップエリアは無料で入場できます。",
+            "zh": "商店區可免費入場。",
+            "en": "The shop area is free to enter."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "一般¥1,000",
+          "zh": "一般1,000日圓",
+          "en": "General ¥1,000"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "5dcdfff02941-485216.webp",
+      "booking": null,
+      "districts": null
+    },
+    {
       "id": "d59d20c5120a",
       "brandID": "b-7934c90d8182",
       "category": "popup",
@@ -7656,6 +6754,80 @@
       ]
     },
     {
+      "id": "68eadebac1b1",
+      "brandID": "b-a0f1d83296f8",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "芥見下々『呪術廻戦』完結展（新宿会場）",
+        "zh": "芥見下下「咒術迴戰」完結展（新宿場）",
+        "en": "Gege Akutami Jujutsu Kaisen Final Exhibition (Shinjuku)"
+      },
+      "summary": {
+        "ja": "連載完結を受け、新宿を舞台に創作の裏側をたどる最終の展覧会です。",
+        "zh": "配合連載完結，在新宿回顧創作幕後的最終展覽。",
+        "en": "The final exhibition tracing the manga's creation, held in Shinjuku after the series' conclusion."
+      },
+      "price": null,
+      "startsOn": "2026-12-25",
+      "endsOn": "2027-01-25",
+      "area": {
+        "ja": "東京・新宿区",
+        "zh": "東京・新宿區",
+        "en": "Tokyo, Shinjuku City"
+      },
+      "places": {
+        "ja": "新宿住友ビル 三角広場",
+        "zh": "新宿住友大樓 三角廣場",
+        "en": "Sankaku Hiroba, Shinjuku Sumitomo Building"
+      },
+      "sourceURL": "https://jujutsuten.com/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "全日時指定制で、会場ではチケットを販売しません。",
+            "zh": "全場次指定日期時間，會場不售票。",
+            "en": "All entries are timed; no tickets are sold at the venue."
+          },
+          {
+            "ja": "1月1日は休業します。",
+            "zh": "1月1日休館。",
+            "en": "Closed on Jan 1."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "一般¥2,200（音声ガイド付き）",
+          "zh": "一般2,200日圓（含語音導覽）",
+          "en": "General ¥2,200 with audio guide"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "68eadebac1b1-affc21.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13104",
+          "region": "tokyo",
+          "name": {
+            "ja": "新宿区",
+            "zh": "新宿區",
+            "en": "Shinjuku"
+          }
+        }
+      ]
+    },
+    {
       "id": "463471bc3d79",
       "brandID": "b-324414a0b834",
       "category": "popup",
@@ -7857,6 +7029,71 @@
       "photo": null,
       "booking": null,
       "districts": null
+    },
+    {
+      "id": "294f986f5864",
+      "brandID": "b-400fc0404e76",
+      "category": "food",
+      "kind": "festival",
+      "art": "meal",
+      "name": {
+        "ja": "酒処 鍋小屋 2027 supported by ダイショー",
+        "zh": "酒處 鍋小屋 2027",
+        "en": "Sakadokoro Nabe Goya 2027"
+      },
+      "summary": {
+        "ja": "全国18種のご当地鍋と100種以上の日本酒を食べ比べできる冬のフードフェスです。",
+        "zh": "可品嚐全國18種地方鍋物與100種以上日本酒的冬季美食祭。",
+        "en": "A winter food festival to taste 18 regional hot pots and over 100 kinds of sake from across Japan."
+      },
+      "price": null,
+      "startsOn": "2027-01-16",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "神奈川・横浜市",
+        "zh": "神奈川・橫濱市",
+        "en": "Kanagawa, Yokohama"
+      },
+      "places": {
+        "ja": "横浜赤レンガ倉庫イベント広場",
+        "zh": "橫濱紅磚倉庫活動廣場",
+        "en": "Yokohama Red Brick Warehouse Event Plaza"
+      },
+      "sourceURL": "https://www.yokohama-akarenga.jp/event/nabe-goya",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "数量限定の食べ比べチケットは売り切れる場合があります。",
+            "zh": "限量品嚐票券可能售完。",
+            "en": "Limited tasting tickets may sell out."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "294f986f5864-bface8.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14104",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市中区",
+            "zh": "橫濱市中區",
+            "en": "Naka, Yokohama"
+          }
+        }
+      ]
     },
     {
       "id": "3ec71254a190",
@@ -8275,6 +7512,75 @@
       ]
     },
     {
+      "id": "9f0376c8481d",
+      "brandID": "b-039a4a516dd8",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "『僕のヒーローアカデミア』TVアニメ10周年記念展 OUR HERO（東京会場）",
+        "zh": "「我的英雄學院」TV動畫10週年紀念展 OUR HERO（東京場）",
+        "en": "My Hero Academia TV Anime 10th Anniversary Exhibition OUR HERO (Tokyo)"
+      },
+      "summary": {
+        "ja": "テレビアニメ10周年を祝い、名場面や作品への想いを集めた記念展です。",
+        "zh": "為慶祝電視動畫10週年而辦的紀念展，匯集名場面與粉絲心意。",
+        "en": "A 10th-anniversary exhibition celebrating the TV anime with memorable scenes and fan messages."
+      },
+      "price": null,
+      "startsOn": "2027-01-08",
+      "endsOn": "2027-02-07",
+      "area": {
+        "ja": "東京・中央区",
+        "zh": "東京・中央區",
+        "en": "Tokyo, Chuo City"
+      },
+      "places": {
+        "ja": "東京建物 ぴあ カンファレンス（TOFROM YAESU TOWER 6F）",
+        "zh": "東京建物 Pia Conference（TOFROM YAESU TOWER 6樓）",
+        "en": "Tokyo Tatemono Pia Conference (TOFROM YAESU TOWER 6F)"
+      },
+      "sourceURL": "https://heroaca-anime-10th-ex.com/information-tokyo",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1月8〜15日と土日祝は日時指定券、その他の平日は期間中有効な券です。",
+            "zh": "1月8至15日及週末假日為指定日期時間券，其他平日為期間有效券。",
+            "en": "Jan 8-15 and weekends/holidays use timed tickets; other weekdays use period-valid tickets."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "一般¥2,500",
+          "zh": "一般2,500日圓",
+          "en": "General ¥2,500"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "9f0376c8481d-650e0a.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13102",
+          "region": "tokyo",
+          "name": {
+            "ja": "中央区",
+            "zh": "中央區",
+            "en": "Chuo"
+          }
+        }
+      ]
+    },
+    {
       "id": "047c424f7e22",
       "brandID": "b-d939c4383429",
       "category": "popup",
@@ -8438,6 +7744,213 @@
             "ja": "中野区",
             "zh": "中野區",
             "en": "Nakano"
+          }
+        }
+      ]
+    },
+    {
+      "id": "98d6a7704967",
+      "brandID": "b-97dc7f271ea1",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "光の花の庭 Flower Fantasy 2026-2027",
+        "zh": "光之花庭 Flower Fantasy 2026-2027",
+        "en": "Garden of Illuminated Flowers: Flower Fantasy 2026-2027"
+      },
+      "summary": {
+        "ja": "500万球を超える光で園内を彩る、日本三大イルミネーションの25回目の開催です。",
+        "zh": "以逾500萬顆燈泡點亮園區、日本三大燈飾的第25屆活動。",
+        "en": "The 25th edition of a top-three Japanese illumination, lighting the park with over five million bulbs."
+      },
+      "price": null,
+      "startsOn": "2026-10-17",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "栃木・足利市",
+        "zh": "栃木・足利市",
+        "en": "Tochigi, Ashikaga"
+      },
+      "places": {
+        "ja": "あしかがフラワーパーク",
+        "zh": "足利花卉公園",
+        "en": "Ashikaga Flower Park"
+      },
+      "sourceURL": "https://www.ashikaga.co.jp/flowerfantasy_special2026/jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tochigi"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "12月31日は休園します。",
+            "zh": "12月31日休園。",
+            "en": "Closed on Dec 31."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "夜の部 大人¥1,500",
+          "zh": "夜間部大人1,500日圓",
+          "en": "Evening adults ¥1,500"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "98d6a7704967-8dc688.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp09202",
+          "region": "tochigi",
+          "name": {
+            "ja": "足利市",
+            "zh": "足利市",
+            "en": "Ashikaga"
+          }
+        }
+      ]
+    },
+    {
+      "id": "148775740682",
+      "brandID": "b-21c9930b7153",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "湘南の宝石2026-2027",
+        "zh": "湘南寶石 2026-2027",
+        "en": "Shonan Jewel 2026-2027"
+      },
+      "summary": {
+        "ja": "江の島一帯を宝石のような光で包む、日本三大イルミネーションの冬イベントです。",
+        "zh": "以寶石般光芒包覆江之島一帶的日本三大燈飾冬季活動。",
+        "en": "A winter illumination wrapping Enoshima in jewel-like light, counted among Japan's top three."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "神奈川・藤沢市",
+        "zh": "神奈川・藤澤市",
+        "en": "Kanagawa, Fujisawa"
+      },
+      "places": {
+        "ja": "江の島サムエル・コッキング苑ほか",
+        "zh": "江之島 Samuel Cocking 苑及片瀨海岸一帶",
+        "en": "Enoshima Samuel Cocking Garden and Katase Coast area"
+      },
+      "sourceURL": "https://enoshima-seacandle.com/event/shonannohoseki/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "シーキャンドルは別料金です。",
+            "zh": "Sea Candle展望塔另付費。",
+            "en": "The Sea Candle tower is charged separately."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "17時以降 大人¥500〜",
+          "zh": "17時後大人500日圓起",
+          "en": "Adults from ¥500 after 17:00"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "148775740682-886a36.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14205",
+          "region": "kanagawa",
+          "name": {
+            "ja": "藤沢市",
+            "zh": "藤澤市",
+            "en": "Fujisawa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "46d65c7b3aaf",
+      "brandID": "b-400fc0404e76",
+      "category": "sweets",
+      "kind": "festival",
+      "art": "cake",
+      "name": {
+        "ja": "Yokohama Strawberry Festival 2027",
+        "zh": "橫濱草莓節 2027",
+        "en": "Yokohama Strawberry Festival 2027"
+      },
+      "summary": {
+        "ja": "いちごスイーツやグッズが集まる、横浜の冬の定番いちごイベントです。",
+        "zh": "匯集草莓甜點與周邊的橫濱冬季草莓盛事。",
+        "en": "Yokohama's winter strawberry event gathering strawberry sweets, drinks and goods."
+      },
+      "price": null,
+      "startsOn": "2027-02-04",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "神奈川・横浜市",
+        "zh": "神奈川・橫濱市",
+        "en": "Kanagawa, Yokohama"
+      },
+      "places": {
+        "ja": "横浜赤レンガ倉庫",
+        "zh": "橫濱紅磚倉庫",
+        "en": "Yokohama Red Brick Warehouse"
+      },
+      "sourceURL": "https://www.yokohama-akarenga.jp/strawberryfes/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "小学生以下は保護者同伴で無料です。",
+            "zh": "小學生以下由保護者陪同免費。",
+            "en": "Elementary school children and younger enter free with a guardian."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "入場¥500〜",
+          "zh": "入場500日圓起",
+          "en": "Admission from ¥500"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "46d65c7b3aaf-298a5f.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14104",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市中区",
+            "zh": "橫濱市中區",
+            "en": "Naka, Yokohama"
           }
         }
       ]
@@ -8739,71 +8252,6 @@
             "ja": "京都市北区",
             "zh": "京都市北區",
             "en": "Kita, Kyoto"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6c508f5eb5a4",
-      "brandID": "b-a00777cbf329",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "企画展示「奥原しんこ・コラージュワークス展」",
-        "zh": "企劃展「奥原しんこ・拼貼作品展」",
-        "en": "Shinko Okuhara Collage Works Exhibition"
-      },
-      "summary": {
-        "ja": "イラストレーター奥原しんこさんのコラージュ作品を、冬から春の風景を感じられる形で展示します。",
-        "zh": "展出插畫家奥原しんこ的拼貼作品，可感受冬到春的風景。",
-        "en": "Collage works by illustrator Shinko Okuhara, evoking scenes from winter into spring."
-      },
-      "price": null,
-      "startsOn": "2026-12-26",
-      "endsOn": "2027-03-25",
-      "area": {
-        "ja": "東京・中野",
-        "zh": "東京・中野區",
-        "en": "Tokyo, Nakano Ward"
-      },
-      "places": {
-        "ja": "中野東図書館 8階 特別展示室",
-        "zh": "中野東圖書館 8樓特別展示室",
-        "en": "Nakano Higashi Library 8F special exhibition room"
-      },
-      "sourceURL": "https://library.city.tokyo-nakano.lg.jp/kids/event/?id=774",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "対象はどなたでもで、休館日を除いて見られます。",
-            "zh": "任何人皆可參觀，休館日除外。",
-            "en": "Open to everyone, except on library closing days."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "6c508f5eb5a4-7ffd48.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13114",
-          "region": "tokyo",
-          "name": {
-            "ja": "中野区",
-            "zh": "中野區",
-            "en": "Nakano"
           }
         }
       ]
@@ -10530,549 +9978,6 @@
             "ja": "京都市中京区",
             "zh": "京都市中京區",
             "en": "Nakagyo, Kyoto"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9f517faa2361",
-      "brandID": "b-55643374ef72",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "goods",
-      "name": {
-        "ja": "第70回東京都伝統工芸品展",
-        "zh": "第70屆東京都傳統工藝品展",
-        "en": "70th Tokyo Traditional Crafts Fair"
-      },
-      "summary": {
-        "ja": "東京の職人の工芸品の展示販売に実演や製作体験を交えた催しです。",
-        "zh": "展售東京職人傳統工藝品，並有實演與製作體驗。",
-        "en": "A fair selling Tokyo artisans' traditional crafts, with demonstrations and hands-on workshops."
-      },
-      "price": null,
-      "startsOn": "2027-01-07",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "東京・渋谷区",
-        "zh": "東京・澀谷區",
-        "en": "Tokyo, Shibuya City"
-      },
-      "places": {
-        "ja": "新宿髙島屋11階 催会場",
-        "zh": "新宿高島屋11樓催事場",
-        "en": "Takashimaya Shinjuku Store 11F"
-      },
-      "sourceURL": "https://www.dento-tokyo.metro.tokyo.lg.jp/events/2027/0107.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "製作体験は一部事前予約制で、当日予約もできます。",
-            "zh": "部分製作體驗需事前預約，也可當日預約。",
-            "en": "Some workshops need advance booking; same-day booking is also available."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "入場無料（体験は有料）",
-          "zh": "免費入場（體驗付費）",
-          "en": "Free admission; workshops charged"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "9f517faa2361-ff5a97.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13113",
-          "region": "tokyo",
-          "name": {
-            "ja": "渋谷区",
-            "zh": "澀谷區",
-            "en": "Shibuya"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5dcdfff02941",
-      "brandID": "b-e7d15ec3344b",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "plush",
-      "name": {
-        "ja": "大チーバくん展 -さかざきちはるとチーバくんの20年",
-        "zh": "大千葉君展－坂崎千春與千葉君的20年",
-        "en": "Great Chi-ba-kun Exhibition: 20 Years of Chiharu Sakazaki and Chi-ba-kun"
-      },
-      "summary": {
-        "ja": "誕生20年を迎える千葉県公式キャラクターの歩みと作者の新作を紹介する展覧会です。",
-        "zh": "介紹迎來20週年的千葉縣官方角色歷程與作者新作的展覽。",
-        "en": "An exhibition on the 20-year history of Chiba's official mascot and its creator's new works."
-      },
-      "price": null,
-      "startsOn": "2026-10-31",
-      "endsOn": "2027-01-17",
-      "area": {
-        "ja": "千葉・千葉市",
-        "zh": "千葉・千葉市",
-        "en": "Chiba, Chiba City"
-      },
-      "places": {
-        "ja": "千葉県立美術館",
-        "zh": "千葉縣立美術館",
-        "en": "Chiba Prefectural Museum of Art"
-      },
-      "sourceURL": "https://www.pref.chiba.lg.jp/bunshin/museum/chi-ba-kun-ex2026.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "chiba"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "ショップエリアは無料で入場できます。",
-            "zh": "商店區可免費入場。",
-            "en": "The shop area is free to enter."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "一般¥1,000",
-          "zh": "一般1,000日圓",
-          "en": "General ¥1,000"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "5dcdfff02941-485216.webp",
-      "booking": null,
-      "districts": null
-    },
-    {
-      "id": "68eadebac1b1",
-      "brandID": "b-a0f1d83296f8",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "芥見下々『呪術廻戦』完結展（新宿会場）",
-        "zh": "芥見下下「咒術迴戰」完結展（新宿場）",
-        "en": "Gege Akutami Jujutsu Kaisen Final Exhibition (Shinjuku)"
-      },
-      "summary": {
-        "ja": "連載完結を受け、新宿を舞台に創作の裏側をたどる最終の展覧会です。",
-        "zh": "配合連載完結，在新宿回顧創作幕後的最終展覽。",
-        "en": "The final exhibition tracing the manga's creation, held in Shinjuku after the series' conclusion."
-      },
-      "price": null,
-      "startsOn": "2026-12-25",
-      "endsOn": "2027-01-25",
-      "area": {
-        "ja": "東京・新宿区",
-        "zh": "東京・新宿區",
-        "en": "Tokyo, Shinjuku City"
-      },
-      "places": {
-        "ja": "新宿住友ビル 三角広場",
-        "zh": "新宿住友大樓 三角廣場",
-        "en": "Sankaku Hiroba, Shinjuku Sumitomo Building"
-      },
-      "sourceURL": "https://jujutsuten.com/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "全日時指定制で、会場ではチケットを販売しません。",
-            "zh": "全場次指定日期時間，會場不售票。",
-            "en": "All entries are timed; no tickets are sold at the venue."
-          },
-          {
-            "ja": "1月1日は休業します。",
-            "zh": "1月1日休館。",
-            "en": "Closed on Jan 1."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "一般¥2,200（音声ガイド付き）",
-          "zh": "一般2,200日圓（含語音導覽）",
-          "en": "General ¥2,200 with audio guide"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "68eadebac1b1-affc21.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13104",
-          "region": "tokyo",
-          "name": {
-            "ja": "新宿区",
-            "zh": "新宿區",
-            "en": "Shinjuku"
-          }
-        }
-      ]
-    },
-    {
-      "id": "294f986f5864",
-      "brandID": "b-400fc0404e76",
-      "category": "food",
-      "kind": "festival",
-      "art": "meal",
-      "name": {
-        "ja": "酒処 鍋小屋 2027 supported by ダイショー",
-        "zh": "酒處 鍋小屋 2027",
-        "en": "Sakadokoro Nabe Goya 2027"
-      },
-      "summary": {
-        "ja": "全国18種のご当地鍋と100種以上の日本酒を食べ比べできる冬のフードフェスです。",
-        "zh": "可品嚐全國18種地方鍋物與100種以上日本酒的冬季美食祭。",
-        "en": "A winter food festival to taste 18 regional hot pots and over 100 kinds of sake from across Japan."
-      },
-      "price": null,
-      "startsOn": "2027-01-16",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "神奈川・横浜市",
-        "zh": "神奈川・橫濱市",
-        "en": "Kanagawa, Yokohama"
-      },
-      "places": {
-        "ja": "横浜赤レンガ倉庫イベント広場",
-        "zh": "橫濱紅磚倉庫活動廣場",
-        "en": "Yokohama Red Brick Warehouse Event Plaza"
-      },
-      "sourceURL": "https://www.yokohama-akarenga.jp/event/nabe-goya",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "数量限定の食べ比べチケットは売り切れる場合があります。",
-            "zh": "限量品嚐票券可能售完。",
-            "en": "Limited tasting tickets may sell out."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "294f986f5864-bface8.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp14104",
-          "region": "kanagawa",
-          "name": {
-            "ja": "横浜市中区",
-            "zh": "橫濱市中區",
-            "en": "Naka, Yokohama"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9f0376c8481d",
-      "brandID": "b-039a4a516dd8",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "『僕のヒーローアカデミア』TVアニメ10周年記念展 OUR HERO（東京会場）",
-        "zh": "「我的英雄學院」TV動畫10週年紀念展 OUR HERO（東京場）",
-        "en": "My Hero Academia TV Anime 10th Anniversary Exhibition OUR HERO (Tokyo)"
-      },
-      "summary": {
-        "ja": "テレビアニメ10周年を祝い、名場面や作品への想いを集めた記念展です。",
-        "zh": "為慶祝電視動畫10週年而辦的紀念展，匯集名場面與粉絲心意。",
-        "en": "A 10th-anniversary exhibition celebrating the TV anime with memorable scenes and fan messages."
-      },
-      "price": null,
-      "startsOn": "2027-01-08",
-      "endsOn": "2027-02-07",
-      "area": {
-        "ja": "東京・中央区",
-        "zh": "東京・中央區",
-        "en": "Tokyo, Chuo City"
-      },
-      "places": {
-        "ja": "東京建物 ぴあ カンファレンス（TOFROM YAESU TOWER 6F）",
-        "zh": "東京建物 Pia Conference（TOFROM YAESU TOWER 6樓）",
-        "en": "Tokyo Tatemono Pia Conference (TOFROM YAESU TOWER 6F)"
-      },
-      "sourceURL": "https://heroaca-anime-10th-ex.com/information-tokyo",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tokyo"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "1月8〜15日と土日祝は日時指定券、その他の平日は期間中有効な券です。",
-            "zh": "1月8至15日及週末假日為指定日期時間券，其他平日為期間有效券。",
-            "en": "Jan 8-15 and weekends/holidays use timed tickets; other weekdays use period-valid tickets."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "一般¥2,500",
-          "zh": "一般2,500日圓",
-          "en": "General ¥2,500"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "9f0376c8481d-650e0a.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp13102",
-          "region": "tokyo",
-          "name": {
-            "ja": "中央区",
-            "zh": "中央區",
-            "en": "Chuo"
-          }
-        }
-      ]
-    },
-    {
-      "id": "98d6a7704967",
-      "brandID": "b-97dc7f271ea1",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "光の花の庭 Flower Fantasy 2026-2027",
-        "zh": "光之花庭 Flower Fantasy 2026-2027",
-        "en": "Garden of Illuminated Flowers: Flower Fantasy 2026-2027"
-      },
-      "summary": {
-        "ja": "500万球を超える光で園内を彩る、日本三大イルミネーションの25回目の開催です。",
-        "zh": "以逾500萬顆燈泡點亮園區、日本三大燈飾的第25屆活動。",
-        "en": "The 25th edition of a top-three Japanese illumination, lighting the park with over five million bulbs."
-      },
-      "price": null,
-      "startsOn": "2026-10-17",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "栃木・足利市",
-        "zh": "栃木・足利市",
-        "en": "Tochigi, Ashikaga"
-      },
-      "places": {
-        "ja": "あしかがフラワーパーク",
-        "zh": "足利花卉公園",
-        "en": "Ashikaga Flower Park"
-      },
-      "sourceURL": "https://www.ashikaga.co.jp/flowerfantasy_special2026/jp/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tochigi"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "12月31日は休園します。",
-            "zh": "12月31日休園。",
-            "en": "Closed on Dec 31."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "夜の部 大人¥1,500",
-          "zh": "夜間部大人1,500日圓",
-          "en": "Evening adults ¥1,500"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "98d6a7704967-8dc688.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp09202",
-          "region": "tochigi",
-          "name": {
-            "ja": "足利市",
-            "zh": "足利市",
-            "en": "Ashikaga"
-          }
-        }
-      ]
-    },
-    {
-      "id": "148775740682",
-      "brandID": "b-21c9930b7153",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "湘南の宝石2026-2027",
-        "zh": "湘南寶石 2026-2027",
-        "en": "Shonan Jewel 2026-2027"
-      },
-      "summary": {
-        "ja": "江の島一帯を宝石のような光で包む、日本三大イルミネーションの冬イベントです。",
-        "zh": "以寶石般光芒包覆江之島一帶的日本三大燈飾冬季活動。",
-        "en": "A winter illumination wrapping Enoshima in jewel-like light, counted among Japan's top three."
-      },
-      "price": null,
-      "startsOn": "2026-12-01",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "神奈川・藤沢市",
-        "zh": "神奈川・藤澤市",
-        "en": "Kanagawa, Fujisawa"
-      },
-      "places": {
-        "ja": "江の島サムエル・コッキング苑ほか",
-        "zh": "江之島 Samuel Cocking 苑及片瀨海岸一帶",
-        "en": "Enoshima Samuel Cocking Garden and Katase Coast area"
-      },
-      "sourceURL": "https://enoshima-seacandle.com/event/shonannohoseki/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "シーキャンドルは別料金です。",
-            "zh": "Sea Candle展望塔另付費。",
-            "en": "The Sea Candle tower is charged separately."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "17時以降 大人¥500〜",
-          "zh": "17時後大人500日圓起",
-          "en": "Adults from ¥500 after 17:00"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "148775740682-886a36.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp14205",
-          "region": "kanagawa",
-          "name": {
-            "ja": "藤沢市",
-            "zh": "藤澤市",
-            "en": "Fujisawa"
-          }
-        }
-      ]
-    },
-    {
-      "id": "46d65c7b3aaf",
-      "brandID": "b-400fc0404e76",
-      "category": "sweets",
-      "kind": "festival",
-      "art": "cake",
-      "name": {
-        "ja": "Yokohama Strawberry Festival 2027",
-        "zh": "橫濱草莓節 2027",
-        "en": "Yokohama Strawberry Festival 2027"
-      },
-      "summary": {
-        "ja": "いちごスイーツやグッズが集まる、横浜の冬の定番いちごイベントです。",
-        "zh": "匯集草莓甜點與周邊的橫濱冬季草莓盛事。",
-        "en": "Yokohama's winter strawberry event gathering strawberry sweets, drinks and goods."
-      },
-      "price": null,
-      "startsOn": "2027-02-04",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "神奈川・横浜市",
-        "zh": "神奈川・橫濱市",
-        "en": "Kanagawa, Yokohama"
-      },
-      "places": {
-        "ja": "横浜赤レンガ倉庫",
-        "zh": "橫濱紅磚倉庫",
-        "en": "Yokohama Red Brick Warehouse"
-      },
-      "sourceURL": "https://www.yokohama-akarenga.jp/strawberryfes/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "小学生以下は保護者同伴で無料です。",
-            "zh": "小學生以下由保護者陪同免費。",
-            "en": "Elementary school children and younger enter free with a guardian."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "入場¥500〜",
-          "zh": "入場500日圓起",
-          "en": "Admission from ¥500"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "46d65c7b3aaf-298a5f.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp14104",
-          "region": "kanagawa",
-          "name": {
-            "ja": "横浜市中区",
-            "zh": "橫濱市中區",
-            "en": "Naka, Yokohama"
           }
         }
       ]
