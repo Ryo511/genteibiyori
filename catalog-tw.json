@@ -33,6 +33,11 @@
     {
       "id": "b-101d267c6fc3",
       "name": "臺北自來水園區",
+      "names": {
+        "ja": "臺北自來水園區",
+        "zh": "臺北自來水園區",
+        "en": "Taipei Water Park"
+      },
       "about": {
         "ja": "公館にある水道をテーマにした公園。",
         "zh": "位於公館、以自來水為主題的園區。",
@@ -43,6 +48,11 @@
     {
       "id": "b-5f17388bb546",
       "name": "新北市政府",
+      "names": {
+        "ja": "新北市政府",
+        "zh": "新北市政府",
+        "en": "New Taipei City"
+      },
       "about": {
         "ja": "自治体イベント",
         "zh": "市政府活動",
@@ -63,6 +73,11 @@
     {
       "id": "b-60d37200fc45",
       "name": "台中市政府",
+      "names": {
+        "ja": "台中市政府",
+        "zh": "台中市政府",
+        "en": "Taichung City"
+      },
       "about": {
         "ja": "自治体イベント",
         "zh": "市政府活動",
@@ -73,6 +88,11 @@
     {
       "id": "b-7b808f2ba696",
       "name": "宜蘭市",
+      "names": {
+        "ja": "宜蘭市",
+        "zh": "宜蘭市",
+        "en": "Yilan City"
+      },
       "about": {
         "ja": "自治体",
         "zh": "政府機關",
@@ -83,6 +103,11 @@
     {
       "id": "b-00f1f8fae5fb",
       "name": "臺北耶誕",
+      "names": {
+        "ja": "臺北耶誕",
+        "zh": "臺北耶誕",
+        "en": "Taipei Christmas"
+      },
       "about": {
         "ja": "クリスマスイベント",
         "zh": "聖誕活動",
@@ -93,6 +118,11 @@
     {
       "id": "b-b7d8fde12c51",
       "name": "桃園市政府",
+      "names": {
+        "ja": "桃園市政府",
+        "zh": "桃園市政府",
+        "en": "Taoyuan City"
+      },
       "about": {
         "ja": "桃園市の自治体。",
         "zh": "桃園市政府。",
@@ -103,6 +133,11 @@
     {
       "id": "b-68d2096f6e8e",
       "name": "花蓮県政府",
+      "names": {
+        "ja": "花蓮県政府",
+        "zh": "花蓮縣政府",
+        "en": "Hualien County"
+      },
       "about": {
         "ja": "花蓮県の自治体。",
         "zh": "花蓮縣政府。",
@@ -113,6 +148,11 @@
     {
       "id": "b-13746ddd9300",
       "name": "羅東鎮",
+      "names": {
+        "ja": "羅東鎮",
+        "zh": "羅東鎮",
+        "en": "Luodong Township"
+      },
       "about": {
         "ja": "宜蘭の商業中心の町。",
         "zh": "宜蘭商業中心鄉鎮。",
@@ -133,6 +173,11 @@
     {
       "id": "b-19255c8713a2",
       "name": "國立自然科學博物館",
+      "names": {
+        "ja": "國立自然科學博物館",
+        "zh": "國立自然科學博物館",
+        "en": "National Museum of Natural Science"
+      },
       "about": {
         "ja": "台中の国立科学博物館。",
         "zh": "台中國立科學博物館。",
@@ -143,6 +188,11 @@
     {
       "id": "b-a3fe4363c24a",
       "name": "台南好Young",
+      "names": {
+        "ja": "台南好Young",
+        "zh": "台南好Young",
+        "en": "Tainan Hao Young"
+      },
       "about": {
         "ja": "台南市の年越しイベント。",
         "zh": "台南市跨年活動。",
@@ -153,6 +203,11 @@
     {
       "id": "b-8b6674065dcb",
       "name": "高雄市青年局",
+      "names": {
+        "ja": "高雄市青年局",
+        "zh": "高雄市青年局",
+        "en": "Kaohsiung Youth Bureau"
+      },
       "about": {
         "ja": "高雄市の青年支援部門。",
         "zh": "高雄市青年事務單位。",
@@ -163,6 +218,11 @@
     {
       "id": "b-dd65276951ae",
       "name": "高雄夢時代",
+      "names": {
+        "ja": "高雄夢時代",
+        "zh": "高雄夢時代",
+        "en": "Kaohsiung Dream Mall"
+      },
       "about": {
         "ja": "ショッピングモール",
         "zh": "購物中心",
@@ -173,6 +233,11 @@
     {
       "id": "b-39b3a72cb675",
       "name": "台北市政府",
+      "names": {
+        "ja": "台北市政府",
+        "zh": "台北市政府",
+        "en": "Taipei City"
+      },
       "about": {
         "ja": "自治体イベント",
         "zh": "市政府活動",
@@ -183,6 +248,11 @@
     {
       "id": "b-9942188bd6a6",
       "name": "臺東縣政府",
+      "names": {
+        "ja": "臺東縣政府",
+        "zh": "臺東縣政府",
+        "en": "Taitung County"
+      },
       "about": {
         "ja": "自治体イベント",
         "zh": "縣政府活動",
@@ -203,6 +273,11 @@
     {
       "id": "b-34f81187b1d8",
       "name": "MIRAE未来美",
+      "names": {
+        "ja": "MIRAE未来美",
+        "zh": "MIRAE未來美",
+        "en": "MIRAE"
+      },
       "about": {
         "ja": "スキンケアブランド",
         "zh": "保養品牌",
@@ -213,6 +288,11 @@
     {
       "id": "b-7664d0faf672",
       "name": "屏東縣政府",
+      "names": {
+        "ja": "屏東縣政府",
+        "zh": "屏東縣政府",
+        "en": "Pingtung County"
+      },
       "about": {
         "ja": "自治体イベント",
         "zh": "縣政府活動",
@@ -233,6 +313,11 @@
     {
       "id": "b-48a9b3a039ea",
       "name": "台北市立美術館",
+      "names": {
+        "ja": "台北市立美術館",
+        "zh": "台北市立美術館",
+        "en": "Taipei Fine Arts Museum"
+      },
       "about": {
         "ja": "台北を代表する公立美術館。",
         "zh": "台北代表性的公立美術館。",
@@ -243,6 +328,11 @@
     {
       "id": "b-023ff603348f",
       "name": "誠品生活",
+      "names": {
+        "ja": "誠品生活",
+        "zh": "誠品生活",
+        "en": "eslite spectrum"
+      },
       "about": {
         "ja": "台湾の書店・ライフスタイルブランド。",
         "zh": "台灣書店與生活風格品牌。",
@@ -263,6 +353,11 @@
     {
       "id": "b-2755d97e2a54",
       "name": "松山文創園區",
+      "names": {
+        "ja": "松山文創園區",
+        "zh": "松山文創園區",
+        "en": "Songshan Cultural and Creative Park"
+      },
       "about": {
         "ja": "文化創意園区",
         "zh": "文創園區",
@@ -273,6 +368,11 @@
     {
       "id": "b-e55726d214bf",
       "name": "國立故宮博物院",
+      "names": {
+        "ja": "國立故宮博物院",
+        "zh": "國立故宮博物院",
+        "en": "National Palace Museum"
+      },
       "about": {
         "ja": "中華文物コレクションで知られる博物館。",
         "zh": "以中華文物收藏聞名的博物館。",
@@ -283,6 +383,11 @@
     {
       "id": "b-c67a62784f28",
       "name": "南紡購物中心",
+      "names": {
+        "ja": "南紡購物中心",
+        "zh": "南紡購物中心",
+        "en": "T.S. Mall"
+      },
       "about": {
         "ja": "台南の大型ショッピングモール。",
         "zh": "台南大型購物中心。",
@@ -293,6 +398,11 @@
     {
       "id": "b-216511cf0b2f",
       "name": "藤本壮介",
+      "names": {
+        "ja": "藤本壮介",
+        "zh": "藤本壯介",
+        "en": "Sou Fujimoto"
+      },
       "about": {
         "ja": "建築家",
         "zh": "建築師",
@@ -313,6 +423,11 @@
     {
       "id": "b-e43181d3d3e2",
       "name": "新光三越",
+      "names": {
+        "ja": "新光三越",
+        "zh": "新光三越",
+        "en": "Shin Kong Mitsukoshi"
+      },
       "about": {
         "ja": "百貨店",
         "zh": "百貨",
@@ -333,6 +448,11 @@
     {
       "id": "b-0c39f8cecdb9",
       "name": "寶可夢",
+      "names": {
+        "ja": "ポケモン",
+        "zh": "寶可夢",
+        "en": "Pokémon"
+      },
       "about": {
         "ja": "ゲーム・アニメ",
         "zh": "電玩・動畫",
@@ -353,6 +473,11 @@
     {
       "id": "b-0418314a4d61",
       "name": "華山1914",
+      "names": {
+        "ja": "華山1914",
+        "zh": "華山1914",
+        "en": "Huashan 1914"
+      },
       "about": {
         "ja": "文創園区",
         "zh": "文創園區",
@@ -363,6 +488,11 @@
     {
       "id": "b-8d2d1224b28e",
       "name": "高雄市政府",
+      "names": {
+        "ja": "高雄市政府",
+        "zh": "高雄市政府",
+        "en": "Kaohsiung City"
+      },
       "about": {
         "ja": "自治体",
         "zh": "政府機關",
@@ -373,6 +503,11 @@
     {
       "id": "b-15e90858844a",
       "name": "國立臺灣博物館",
+      "names": {
+        "ja": "國立臺灣博物館",
+        "zh": "國立臺灣博物館",
+        "en": "National Taiwan Museum"
+      },
       "about": {
         "ja": "台湾最古の博物館。",
         "zh": "台灣最古老的博物館。",
@@ -383,6 +518,11 @@
     {
       "id": "b-317a7a18ab4c",
       "name": "台南市政府",
+      "names": {
+        "ja": "台南市政府",
+        "zh": "台南市政府",
+        "en": "Tainan City"
+      },
       "about": {
         "ja": "自治体",
         "zh": "政府機關",
@@ -393,6 +533,11 @@
     {
       "id": "b-e3a087a4ba99",
       "name": "遠東SOGO",
+      "names": {
+        "ja": "遠東SOGO",
+        "zh": "遠東SOGO",
+        "en": "Far Eastern SOGO"
+      },
       "about": {
         "ja": "百貨店",
         "zh": "百貨公司",
@@ -403,6 +548,11 @@
     {
       "id": "b-feef989c4816",
       "name": "小熊維尼",
+      "names": {
+        "ja": "くまのプーさん",
+        "zh": "小熊維尼",
+        "en": "Winnie the Pooh"
+      },
       "about": {
         "ja": "キャラクター",
         "zh": "角色",
@@ -433,6 +583,11 @@
     {
       "id": "b-e678ef2ee51a",
       "name": "臺北市政府觀光傳播局",
+      "names": {
+        "ja": "臺北市政府觀光傳播局",
+        "zh": "臺北市政府觀光傳播局",
+        "en": "Taipei City Tourism"
+      },
       "about": {
         "ja": "台北市の観光行政機関。",
         "zh": "台北市觀光行政機關。",
@@ -453,6 +608,11 @@
     {
       "id": "b-9cfc4bbf0625",
       "name": "零零特賣",
+      "names": {
+        "ja": "零零特賣",
+        "zh": "零零特賣",
+        "en": "LinLin Sale"
+      },
       "about": {
         "ja": "美妝特売イベントブランド。",
         "zh": "美妝特賣活動品牌。",
@@ -473,6 +633,11 @@
     {
       "id": "b-d526b0037ba6",
       "name": "微風南山",
+      "names": {
+        "ja": "微風南山",
+        "zh": "微風南山",
+        "en": "Breeze Nanshan"
+      },
       "about": {
         "ja": "ショッピングモール",
         "zh": "購物中心",
@@ -523,6 +688,11 @@
     {
       "id": "b-5481c6a3eec2",
       "name": "亞洲香水節",
+      "names": {
+        "ja": "亞洲香水節",
+        "zh": "亞洲香水節",
+        "en": "Asia Fragrance Festival"
+      },
       "about": {
         "ja": "香水イベント",
         "zh": "香水活動",
@@ -533,6 +703,11 @@
     {
       "id": "b-eb25ab35ee4e",
       "name": "台南国家美術館",
+      "names": {
+        "ja": "台南国家美術館",
+        "zh": "台南國家美術館",
+        "en": "Tainan Art Museum"
+      },
       "about": {
         "ja": "台南の国立美術館。",
         "zh": "台南國立美術館。",
@@ -543,6 +718,11 @@
     {
       "id": "b-2af348b4dfac",
       "name": "渣打銀行",
+      "names": {
+        "ja": "渣打銀行",
+        "zh": "渣打銀行",
+        "en": "Standard Chartered"
+      },
       "about": {
         "ja": "銀行",
         "zh": "銀行",
@@ -553,6 +733,11 @@
     {
       "id": "b-ab019cd8ad2b",
       "name": "老男孩",
+      "names": {
+        "ja": "老男孩",
+        "zh": "老男孩",
+        "en": "Old Boys"
+      },
       "about": {
         "ja": "ミュージカル",
         "zh": "音樂劇",
@@ -573,6 +758,11 @@
     {
       "id": "b-4dab2f22fb72",
       "name": "高雄馬拉松",
+      "names": {
+        "ja": "高雄馬拉松",
+        "zh": "高雄馬拉松",
+        "en": "Kaohsiung Marathon"
+      },
       "about": {
         "ja": "高雄の都市マラソン。",
         "zh": "高雄城市馬拉松。",
@@ -603,6 +793,11 @@
     {
       "id": "b-09779bb73cae",
       "name": "櫻蘭高校男公關部",
+      "names": {
+        "ja": "桜蘭高校ホスト部",
+        "zh": "櫻蘭高校男公關部",
+        "en": "Ouran High School Host Club"
+      },
       "about": {
         "ja": "葉鳥ビスコ原作の少女漫画・アニメ。",
         "zh": "葉鳥ビスコ原作的少女漫畫與動畫。",
@@ -613,6 +808,11 @@
     {
       "id": "b-0346a1d8daae",
       "name": "王裔婷",
+      "names": {
+        "ja": "王裔婷",
+        "zh": "王裔婷",
+        "en": "Wang Yiting"
+      },
       "about": {
         "ja": "台湾の陶芸作家。",
         "zh": "台灣陶藝作家。",
@@ -623,6 +823,11 @@
     {
       "id": "b-b36dff8da8ce",
       "name": "金門馬拉松",
+      "names": {
+        "ja": "金門馬拉松",
+        "zh": "金門馬拉松",
+        "en": "Kinmen Marathon"
+      },
       "about": {
         "ja": "金門の年次マラソン大会。",
         "zh": "金門年度馬拉松。",
@@ -633,6 +838,11 @@
     {
       "id": "b-538512c4c6bc",
       "name": "草蜢",
+      "names": {
+        "ja": "草蜢",
+        "zh": "草蜢",
+        "en": "Grasshopper"
+      },
       "about": {
         "ja": "音楽グループ",
         "zh": "音樂團體",
@@ -653,6 +863,11 @@
     {
       "id": "b-96da499e36d9",
       "name": "超動漫研究社",
+      "names": {
+        "ja": "超動漫研究社",
+        "zh": "超動漫研究社",
+        "en": "Super Anime Club"
+      },
       "about": {
         "ja": "アニメグッズのポップアップ企画。",
         "zh": "動漫周邊快閃企劃。",
@@ -673,6 +888,11 @@
     {
       "id": "b-082db13d5e39",
       "name": "麵包超人",
+      "names": {
+        "ja": "アンパンマン",
+        "zh": "麵包超人",
+        "en": "Anpanman"
+      },
       "about": {
         "ja": "やなせたかしの国民的キャラクター。",
         "zh": "柳瀨嵩創作的國民角色。",
@@ -683,6 +903,11 @@
     {
       "id": "b-5e65a4d49455",
       "name": "世貿年貨大展",
+      "names": {
+        "ja": "世貿年貨大展",
+        "zh": "世貿年貨大展",
+        "en": "Taipei Lunar New Year Fair"
+      },
       "about": {
         "ja": "年貨展",
         "zh": "年貨展",
@@ -693,6 +918,11 @@
     {
       "id": "b-6ac1afc9e38d",
       "name": "遠東百貨",
+      "names": {
+        "ja": "遠東百貨",
+        "zh": "遠東百貨",
+        "en": "Far Eastern Department Store"
+      },
       "about": {
         "ja": "台湾の百貨店チェーン。",
         "zh": "台灣百貨連鎖。",
@@ -723,6 +953,11 @@
     {
       "id": "b-e2d79db38ecc",
       "name": "台北國際電玩展",
+      "names": {
+        "ja": "台北國際電玩展",
+        "zh": "台北國際電玩展",
+        "en": "Taipei Game Show"
+      },
       "about": {
         "ja": "台湾のゲーム展示会。",
         "zh": "台灣電玩展覽。",
@@ -733,6 +968,11 @@
     {
       "id": "b-d9e1d85ffefe",
       "name": "尖石鄉",
+      "names": {
+        "ja": "尖石鄉",
+        "zh": "尖石鄉",
+        "en": "Jianshi Township"
+      },
       "about": {
         "ja": "マラソン大会",
         "zh": "馬拉松賽事",
@@ -743,6 +983,11 @@
     {
       "id": "b-dd64f2e6021d",
       "name": "台中資訊盃",
+      "names": {
+        "ja": "台中資訊盃",
+        "zh": "台中資訊盃",
+        "en": "Taichung Info Cup"
+      },
       "about": {
         "ja": "台中のチャリティーマラソン。",
         "zh": "台中公益馬拉松。",
@@ -753,6 +998,11 @@
     {
       "id": "b-bbef3be96a0d",
       "name": "基隆美術館",
+      "names": {
+        "ja": "基隆美術館",
+        "zh": "基隆美術館",
+        "en": "Keelung Museum of Art"
+      },
       "about": {
         "ja": "美術館",
         "zh": "美術館",
@@ -773,6 +1023,11 @@
     {
       "id": "b-817eb4e272d8",
       "name": "Naissance 奈森思",
+      "names": {
+        "ja": "Naissance 奈森思",
+        "zh": "Naissance 奈森思",
+        "en": "Naissance"
+      },
       "about": {
         "ja": "台湾のシューズブランド。",
         "zh": "台灣鞋履品牌。",
@@ -813,6 +1068,11 @@
     {
       "id": "b-2601098e5440",
       "name": "水水市集",
+      "names": {
+        "ja": "水水市集",
+        "zh": "水水市集",
+        "en": "ShuiShui Market"
+      },
       "about": {
         "ja": "台湾の手作りマーケット。",
         "zh": "台灣手作市集。",
@@ -843,6 +1103,11 @@
     {
       "id": "b-7baa2d271cb5",
       "name": "東宝",
+      "names": {
+        "ja": "東宝",
+        "zh": "東寶",
+        "en": "TOHO"
+      },
       "about": {
         "ja": "日本の映画・演劇会社。",
         "zh": "日本電影與戲劇公司。",
@@ -863,6 +1128,11 @@
     {
       "id": "b-506d6e994417",
       "name": "蔡依林",
+      "names": {
+        "ja": "蔡依林",
+        "zh": "蔡依林",
+        "en": "Jolin Tsai"
+      },
       "about": {
         "ja": "台湾を代表するポップスター。",
         "zh": "台灣代表性流行天后。",
@@ -873,6 +1143,11 @@
     {
       "id": "b-6d7aa3296622",
       "name": "台北國際動漫節",
+      "names": {
+        "ja": "台北國際動漫節",
+        "zh": "台北國際動漫節",
+        "en": "Taipei Comics & Animation Festival"
+      },
       "about": {
         "ja": "台湾最大級の漫画・アニメイベント。",
         "zh": "台灣大型動漫盛會。",
@@ -883,6 +1158,11 @@
     {
       "id": "b-f48d84a59a2d",
       "name": "迪化街",
+      "names": {
+        "ja": "迪化街",
+        "zh": "迪化街",
+        "en": "Dihua Street"
+      },
       "about": {
         "ja": "商店街",
         "zh": "商圈",
@@ -893,6 +1173,11 @@
     {
       "id": "b-ad1b5a8ca1ce",
       "name": "新化老街",
+      "names": {
+        "ja": "新化老街",
+        "zh": "新化老街",
+        "en": "Xinhua Old Street"
+      },
       "about": {
         "ja": "老街",
         "zh": "老街",
@@ -923,6 +1208,11 @@
     {
       "id": "b-a0e6c17119c0",
       "name": "十鼓撃楽団",
+      "names": {
+        "ja": "十鼓撃楽団",
+        "zh": "十鼓擊樂團",
+        "en": "Ten Drum Art Percussion Group"
+      },
       "about": {
         "ja": "台湾の太鼓パフォーマンス団体。",
         "zh": "台灣鼓樂表演團體。",
@@ -933,6 +1223,11 @@
     {
       "id": "b-ed3f5afbb08b",
       "name": "真武山受玄宮",
+      "names": {
+        "ja": "真武山受玄宮",
+        "zh": "真武山受玄宮",
+        "en": "Zhenwushan Shouxuan Temple"
+      },
       "about": {
         "ja": "廟",
         "zh": "廟宇",
@@ -943,6 +1238,11 @@
     {
       "id": "b-52a678e6e6d0",
       "name": "史努比",
+      "names": {
+        "ja": "スヌーピー",
+        "zh": "史努比",
+        "en": "Snoopy"
+      },
       "about": {
         "ja": "キャラクター",
         "zh": "角色",
@@ -953,6 +1253,11 @@
     {
       "id": "b-77b0b69d27b3",
       "name": "龍崎光節",
+      "names": {
+        "ja": "龍崎光節",
+        "zh": "龍崎光節",
+        "en": "Longci Light Festival"
+      },
       "about": {
         "ja": "光のアート祭",
         "zh": "光影藝術節",
@@ -963,6 +1268,11 @@
     {
       "id": "b-7d6e45e92869",
       "name": "小小兵",
+      "names": {
+        "ja": "ミニオン",
+        "zh": "小小兵",
+        "en": "Minions"
+      },
       "about": {
         "ja": "映画『怪盗グルー』シリーズの人気キャラ。",
         "zh": "「神偷奶爸」系列人氣角色。",
@@ -973,6 +1283,11 @@
     {
       "id": "b-08eba942dd37",
       "name": "國立臺灣美術館",
+      "names": {
+        "ja": "國立臺灣美術館",
+        "zh": "國立臺灣美術館",
+        "en": "National Taiwan Museum of Fine Arts"
+      },
       "about": {
         "ja": "台中の国立美術館。",
         "zh": "台中國立美術館。",
@@ -993,6 +1308,11 @@
     {
       "id": "b-e89802f83367",
       "name": "鹽水武廟",
+      "names": {
+        "ja": "鹽水武廟",
+        "zh": "鹽水武廟",
+        "en": "Yanshui Wu Temple"
+      },
       "about": {
         "ja": "廟・民俗行事",
         "zh": "廟宇民俗",
@@ -1013,6 +1333,11 @@
     {
       "id": "b-1a162fd1a588",
       "name": "台北國際書展",
+      "names": {
+        "ja": "台北國際書展",
+        "zh": "台北國際書展",
+        "en": "Taipei International Book Exhibition"
+      },
       "about": {
         "ja": "ブックフェア",
         "zh": "書展",
@@ -1063,6 +1388,11 @@
     {
       "id": "b-76a5ed8abb71",
       "name": "晨曦麥香馬拉松",
+      "names": {
+        "ja": "晨曦麥香馬拉松",
+        "zh": "晨曦麥香馬拉松",
+        "en": "Dawn Wheat Marathon"
+      },
       "about": {
         "ja": "大雅の麦畑マラソン。",
         "zh": "大雅麥田馬拉松。",
@@ -1083,6 +1413,11 @@
     {
       "id": "b-dec2486c4567",
       "name": "冬恋蘭陽温泉季",
+      "names": {
+        "ja": "冬恋蘭陽温泉季",
+        "zh": "冬戀蘭陽溫泉季",
+        "en": "Yilan Hot Spring Season"
+      },
       "about": {
         "ja": "宜蘭礁渓の温泉フェスティバル。",
         "zh": "宜蘭礁溪溫泉季。",
@@ -1093,6 +1428,11 @@
     {
       "id": "b-3e5325327df3",
       "name": "南投燈会",
+      "names": {
+        "ja": "南投燈会",
+        "zh": "南投燈會",
+        "en": "Nantou Lantern Festival"
+      },
       "about": {
         "ja": "ランタン祭",
         "zh": "燈會",
@@ -1103,6 +1443,11 @@
     {
       "id": "b-cf3472525f92",
       "name": "中臺灣燈會",
+      "names": {
+        "ja": "中臺灣燈會",
+        "zh": "中臺灣燈會",
+        "en": "Central Taiwan Lantern Festival"
+      },
       "about": {
         "ja": "台中の春節ランタンイベント。",
         "zh": "台中的春節燈會。",
@@ -1113,6 +1458,11 @@
     {
       "id": "b-493d9b84ccf3",
       "name": "南澳泰雅文化館",
+      "names": {
+        "ja": "南澳泰雅文化館",
+        "zh": "南澳泰雅文化館",
+        "en": "Nan'ao Atayal Cultural Center"
+      },
       "about": {
         "ja": "文化館",
         "zh": "文化館",
@@ -1123,6 +1473,11 @@
     {
       "id": "b-7c6d8b36174d",
       "name": "黃小琥",
+      "names": {
+        "ja": "黃小琥",
+        "zh": "黃小琥",
+        "en": "Tiger Huang"
+      },
       "about": {
         "ja": "歌手",
         "zh": "歌手",
@@ -1133,6 +1488,11 @@
     {
       "id": "b-193c3c231453",
       "name": "平溪天燈節",
+      "names": {
+        "ja": "平溪天燈節",
+        "zh": "平溪天燈節",
+        "en": "Pingxi Sky Lantern Festival"
+      },
       "about": {
         "ja": "天燈祭",
         "zh": "天燈節",
@@ -1173,6 +1533,11 @@
     {
       "id": "b-fca16bfe5866",
       "name": "彰化県政府",
+      "names": {
+        "ja": "彰化県政府",
+        "zh": "彰化縣政府",
+        "en": "Changhua County"
+      },
       "about": {
         "ja": "彰化県の自治体。",
         "zh": "彰化縣政府。",
@@ -1183,6 +1548,11 @@
     {
       "id": "b-9df7bf374cf9",
       "name": "普濟殿",
+      "names": {
+        "ja": "普濟殿",
+        "zh": "普濟殿",
+        "en": "Puji Temple"
+      },
       "about": {
         "ja": "廟",
         "zh": "廟宇",
@@ -1193,6 +1563,11 @@
     {
       "id": "b-9e90f0eac322",
       "name": "亞洲藝術雙年展",
+      "names": {
+        "ja": "亞洲藝術雙年展",
+        "zh": "亞洲藝術雙年展",
+        "en": "Asian Art Biennial"
+      },
       "about": {
         "ja": "台中で開かれるアジア美術の祭典。",
         "zh": "在台中舉辦的亞洲藝術雙年展。",
@@ -1203,6 +1578,11 @@
     {
       "id": "b-01cafd2d7962",
       "name": "月津港燈節",
+      "names": {
+        "ja": "月津港燈節",
+        "zh": "月津港燈節",
+        "en": "Yuejin Lantern Festival"
+      },
       "about": {
         "ja": "ランタン祭",
         "zh": "燈節",
@@ -1213,6 +1593,11 @@
     {
       "id": "b-4debf558b54b",
       "name": "進擊的巨人",
+      "names": {
+        "ja": "進撃の巨人",
+        "zh": "進擊的巨人",
+        "en": "Attack on Titan"
+      },
       "about": {
         "ja": "諫山創原作の世界的ヒット漫画・アニメ。",
         "zh": "諫山創原作的全球熱門漫畫與動畫。",
@@ -1223,6 +1608,11 @@
     {
       "id": "b-7b07743d4e6e",
       "name": "臺南市美術館",
+      "names": {
+        "ja": "臺南市美術館",
+        "zh": "臺南市美術館",
+        "en": "Tainan Art Museum"
+      },
       "about": {
         "ja": "美術館",
         "zh": "美術館",
@@ -1243,6 +1633,11 @@
     {
       "id": "b-a2fcb5406e99",
       "name": "奇美博物館",
+      "names": {
+        "ja": "奇美博物館",
+        "zh": "奇美博物館",
+        "en": "Chimei Museum"
+      },
       "about": {
         "ja": "西洋美術コレクションで知られる台南の博物館。",
         "zh": "以西洋藝術收藏聞名的台南博物館。",
@@ -1253,6 +1648,11 @@
     {
       "id": "b-08bd22d642aa",
       "name": "武陵農場",
+      "names": {
+        "ja": "武陵農場",
+        "zh": "武陵農場",
+        "en": "Wuling Farm"
+      },
       "about": {
         "ja": "農場",
         "zh": "農場",
@@ -1263,6 +1663,11 @@
     {
       "id": "b-6518834d2de8",
       "name": "三麗鷗",
+      "names": {
+        "ja": "サンリオ",
+        "zh": "三麗鷗",
+        "en": "Sanrio"
+      },
       "about": {
         "ja": "キャラクター",
         "zh": "角色",
@@ -1273,6 +1678,11 @@
     {
       "id": "b-b0ff9b04cbec",
       "name": "布丁狗",
+      "names": {
+        "ja": "ポムポムプリン",
+        "zh": "布丁狗",
+        "en": "Pompompurin"
+      },
       "about": {
         "ja": "サンリオキャラクター",
         "zh": "三麗鷗角色",
@@ -1293,6 +1703,11 @@
     {
       "id": "b-7ec03fe450e3",
       "name": "INESS一寧香氛",
+      "names": {
+        "ja": "INESS一寧香氛",
+        "zh": "INESS一寧香氛",
+        "en": "INESS"
+      },
       "about": {
         "ja": "高雄発の香氛ブランド。",
         "zh": "高雄原創香氛品牌。",
@@ -1303,6 +1718,11 @@
     {
       "id": "b-ee502d5a2eec",
       "name": "安妮特．梅薩潔",
+      "names": {
+        "ja": "安妮特．梅薩潔",
+        "zh": "安妮特．梅薩潔",
+        "en": "Annette Messager"
+      },
       "about": {
         "ja": "現代アーティスト",
         "zh": "當代藝術家",
@@ -1313,6 +1733,11 @@
     {
       "id": "b-09517dc67527",
       "name": "麥可．克雷格－馬丁",
+      "names": {
+        "ja": "麥可．克雷格－馬丁",
+        "zh": "麥可．克雷格－馬丁",
+        "en": "Michael Craig-Martin"
+      },
       "about": {
         "ja": "英国のコンセプチュアルアーティスト。",
         "zh": "英國觀念藝術家。",
@@ -1323,6 +1748,11 @@
     {
       "id": "b-3eb6bd6576aa",
       "name": "台灣燈會",
+      "names": {
+        "ja": "台灣燈會",
+        "zh": "台灣燈會",
+        "en": "Taiwan Lantern Festival"
+      },
       "about": {
         "ja": "台湾最大の元宵ランタンイベント。",
         "zh": "台灣最大的元宵燈會。",
@@ -1333,6 +1763,11 @@
     {
       "id": "b-e7bdb2e696c0",
       "name": "國立科學工藝博物館",
+      "names": {
+        "ja": "國立科學工藝博物館",
+        "zh": "國立科學工藝博物館",
+        "en": "National Science and Technology Museum"
+      },
       "about": {
         "ja": "科学博物館",
         "zh": "科學博物館",
@@ -1343,6 +1778,11 @@
     {
       "id": "b-ccd94bcde987",
       "name": "新北燈會",
+      "names": {
+        "ja": "新北燈會",
+        "zh": "新北燈會",
+        "en": "New Taipei Lantern Festival"
+      },
       "about": {
         "ja": "新北市のランタンフェスティバル。",
         "zh": "新北市燈會。",
@@ -1373,6 +1813,11 @@
     {
       "id": "b-39266792cf50",
       "name": "司馬庫斯",
+      "names": {
+        "ja": "司馬庫斯",
+        "zh": "司馬庫斯",
+        "en": "Smangus"
+      },
       "about": {
         "ja": "新竹山間部のタイヤル族部落。",
         "zh": "新竹山區泰雅族部落。",
@@ -1383,6 +1828,11 @@
     {
       "id": "b-5075ce11d566",
       "name": "國立臺灣文學館",
+      "names": {
+        "ja": "國立臺灣文學館",
+        "zh": "國立臺灣文學館",
+        "en": "National Museum of Taiwan Literature"
+      },
       "about": {
         "ja": "台南にある文学博物館。",
         "zh": "位於台南的文學博物館。",
@@ -1393,6 +1843,11 @@
     {
       "id": "b-f829c156fb76",
       "name": "義大利貿易推廣辦事處",
+      "names": {
+        "ja": "義大利貿易推廣辦事處",
+        "zh": "義大利貿易推廣辦事處",
+        "en": "Italian Trade Agency"
+      },
       "about": {
         "ja": "イタリア政府の貿易振興機関。",
         "zh": "義大利政府貿易推廣機構。",
@@ -1403,6 +1858,11 @@
     {
       "id": "b-7ea1a845e652",
       "name": "溫蒂漫步 Wendy Wander",
+      "names": {
+        "ja": "溫蒂漫步 Wendy Wander",
+        "zh": "溫蒂漫步 Wendy Wander",
+        "en": "Wendy Wander"
+      },
       "about": {
         "ja": "バンド",
         "zh": "樂團",
@@ -1413,6 +1873,11 @@
     {
       "id": "b-debde0062542",
       "name": "排球少年!!",
+      "names": {
+        "ja": "ハイキュー!!",
+        "zh": "排球少年!!",
+        "en": "Haikyu!!"
+      },
       "about": {
         "ja": "アニメ",
         "zh": "動畫",
@@ -1423,6 +1888,11 @@
     {
       "id": "b-abc596f3c1cc",
       "name": "雱 PĀNG",
+      "names": {
+        "ja": "雱 PĀNG",
+        "zh": "雱 PĀNG",
+        "en": "PĀNG"
+      },
       "about": {
         "ja": "台湾のジェンダーレス香氛ブランド。",
         "zh": "台灣無性別香氛品牌。",
@@ -1433,6 +1903,11 @@
     {
       "id": "b-f25a835e8040",
       "name": "林勝雄",
+      "names": {
+        "ja": "林勝雄",
+        "zh": "林勝雄",
+        "en": "Lin Sheng-hsiung"
+      },
       "about": {
         "ja": "アーティスト",
         "zh": "藝術家",
@@ -1443,6 +1918,11 @@
     {
       "id": "b-785dc8fff6ec",
       "name": "新竹市玻璃工藝博物館",
+      "names": {
+        "ja": "新竹市玻璃工藝博物館",
+        "zh": "新竹市玻璃工藝博物館",
+        "en": "Glass Museum of Hsinchu City"
+      },
       "about": {
         "ja": "ガラス工芸博物館",
         "zh": "玻璃工藝博物館",
@@ -1463,6 +1943,11 @@
     {
       "id": "b-8e1c8fa41e7f",
       "name": "藥師少女的獨語",
+      "names": {
+        "ja": "薬屋のひとりごと",
+        "zh": "藥師少女的獨語",
+        "en": "The Apothecary Diaries"
+      },
       "about": {
         "ja": "人気ライトノベル・アニメ作品。",
         "zh": "人氣輕小說與動畫作品。",
@@ -1473,6 +1958,11 @@
     {
       "id": "b-62e23749c00b",
       "name": "膽大黨",
+      "names": {
+        "ja": "ダンダダン",
+        "zh": "膽大黨",
+        "en": "DAN DA DAN"
+      },
       "about": {
         "ja": "龍幸伸の漫画を原作とする人気アニメ。",
         "zh": "改編自龍幸伸漫畫的人氣動畫。",
@@ -1483,6 +1973,11 @@
     {
       "id": "b-b63583b0a2cd",
       "name": "真珠美人魚",
+      "names": {
+        "ja": "ぴちぴちピッチ",
+        "zh": "真珠美人魚",
+        "en": "Mermaid Melody"
+      },
       "about": {
         "ja": "アニメ",
         "zh": "動畫",
@@ -1493,6 +1988,11 @@
     {
       "id": "b-6c94acad7989",
       "name": "國家地理",
+      "names": {
+        "ja": "國家地理",
+        "zh": "國家地理",
+        "en": "National Geographic"
+      },
       "about": {
         "ja": "メディア",
         "zh": "媒體",
@@ -1503,6 +2003,11 @@
     {
       "id": "b-a45ed8a11cef",
       "name": "國立故宮博物院南部院區",
+      "names": {
+        "ja": "國立故宮博物院南部院區",
+        "zh": "國立故宮博物院南部院區",
+        "en": "Southern Branch of the National Palace Museum"
+      },
       "about": {
         "ja": "故宮のアジア芸術拠点。",
         "zh": "故宮亞洲藝術據點。",
@@ -1523,6 +2028,11 @@
     {
       "id": "b-2b841646274a",
       "name": "高雄市立美術館",
+      "names": {
+        "ja": "高雄市立美術館",
+        "zh": "高雄市立美術館",
+        "en": "Kaohsiung Museum of Fine Arts"
+      },
       "about": {
         "ja": "美術館",
         "zh": "美術館",
@@ -1533,6 +2043,11 @@
     {
       "id": "b-e6bb5c14a338",
       "name": "富邦美術館",
+      "names": {
+        "ja": "富邦美術館",
+        "zh": "富邦美術館",
+        "en": "Fubon Art Museum"
+      },
       "about": {
         "ja": "美術館",
         "zh": "美術館",
@@ -1553,6 +2068,11 @@
     {
       "id": "b-3cfe0736bd9d",
       "name": "台灣設計研究院",
+      "names": {
+        "ja": "台灣設計研究院",
+        "zh": "台灣設計研究院",
+        "en": "Taiwan Design Research Institute"
+      },
       "about": {
         "ja": "デザイン研究機関",
         "zh": "設計研究院",
@@ -1563,6 +2083,11 @@
     {
       "id": "b-ebb364086ed5",
       "name": "新北市立鶯歌陶瓷博物館",
+      "names": {
+        "ja": "新北市立鶯歌陶瓷博物館",
+        "zh": "新北市立鶯歌陶瓷博物館",
+        "en": "New Taipei City Yingge Ceramics Museum"
+      },
       "about": {
         "ja": "陶磁博物館",
         "zh": "陶瓷博物館",
@@ -1583,6 +2108,11 @@
     {
       "id": "b-fc1365890798",
       "name": "國立臺灣歷史博物館",
+      "names": {
+        "ja": "國立臺灣歷史博物館",
+        "zh": "國立臺灣歷史博物館",
+        "en": "National Museum of Taiwan History"
+      },
       "about": {
         "ja": "歴史博物館",
         "zh": "歷史博物館",
@@ -1593,6 +2123,11 @@
     {
       "id": "b-622f47e46e25",
       "name": "桃園市兒童美術館",
+      "names": {
+        "ja": "桃園市兒童美術館",
+        "zh": "桃園市兒童美術館",
+        "en": "Taoyuan Children's Art Center"
+      },
       "about": {
         "ja": "児童美術館",
         "zh": "兒童美術館",
@@ -1647,7 +2182,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Top City台中大遠百",
+            "zh": "Top City台中大遠百",
+            "en": "Top City"
+          },
+          "lat": 24.1646,
+          "lon": 120.6445
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -1691,7 +2236,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -1731,7 +2278,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北文華東方酒店",
+            "zh": "台北文華東方酒店",
+            "en": "Mandarin Oriental, Taipei"
+          },
+          "lat": 25.055806,
+          "lon": 121.548278
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -1775,7 +2332,9 @@
             "ja": "松山区",
             "zh": "松山區",
             "en": "Songshan"
-          }
+          },
+          "lat": 25.0592,
+          "lon": 121.559
         }
       ],
       "country": "tw",
@@ -1851,7 +2410,9 @@
             "ja": "松山区",
             "zh": "松山區",
             "en": "Songshan"
-          }
+          },
+          "lat": 25.0592,
+          "lon": 121.559
         }
       ],
       "country": "tw",
@@ -1892,7 +2453,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北自来水園区",
+            "zh": "臺北自來水園區",
+            "en": "Taipei Water Park"
+          },
+          "lat": 25.012559,
+          "lon": 121.530015
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -1918,7 +2489,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -2002,7 +2575,9 @@
             "ja": "淡水区",
             "zh": "淡水區",
             "en": "Tamsui"
-          }
+          },
+          "lat": 25.1667,
+          "lon": 121.4333
         }
       ],
       "country": "tw"
@@ -2042,7 +2617,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "BELLAVITA",
+            "zh": "BELLAVITA寶麗廣場",
+            "en": "BELLAVITA"
+          },
+          "lat": 25.03956,
+          "lon": 121.56771
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2077,7 +2662,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -2162,7 +2749,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -2256,7 +2845,9 @@
             "ja": "宜蘭市",
             "zh": "宜蘭市",
             "en": "Yilan"
-          }
+          },
+          "lat": 24.75,
+          "lon": 121.75
         }
       ],
       "country": "tw"
@@ -2341,7 +2932,9 @@
             "ja": "大安区",
             "zh": "大安區",
             "en": "Daan"
-          }
+          },
+          "lat": 25.0264,
+          "lon": 121.5344
         }
       ],
       "country": "tw"
@@ -2425,7 +3018,9 @@
             "ja": "大園区",
             "zh": "大園區",
             "en": "Dayuan"
-          }
+          },
+          "lat": 25.0667,
+          "lon": 121.2
         }
       ],
       "country": "tw"
@@ -2465,7 +3060,17 @@
       "prefectures": [
         "hualien"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "東大門夜市",
+            "zh": "東大門夜市",
+            "en": "Dongdamen Night Market"
+          },
+          "lat": 23.973722,
+          "lon": 121.611389
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2509,7 +3114,9 @@
             "ja": "花蓮市",
             "zh": "花蓮市",
             "en": "Hualien"
-          }
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
         }
       ],
       "country": "tw"
@@ -2603,7 +3210,9 @@
             "ja": "羅東鎮",
             "zh": "羅東鎮",
             "en": "Luodong"
-          }
+          },
+          "lat": 24.6767,
+          "lon": 121.7669
         }
       ],
       "country": "tw"
@@ -2643,7 +3252,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北101",
+            "zh": "台北101",
+            "en": "Taipei 101"
+          },
+          "lat": 25.033611,
+          "lon": 121.564722
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2687,7 +3306,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -2728,7 +3349,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立自然科学博物館",
+            "zh": "國立自然科學博物館",
+            "en": "National Museum of Natural Science"
+          },
+          "lat": 24.1575,
+          "lon": 120.666389
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2772,7 +3403,9 @@
             "ja": "北区",
             "zh": "北區",
             "en": "North"
-          }
+          },
+          "lat": 24.1576,
+          "lon": 120.681
         }
       ],
       "country": "tw"
@@ -2856,7 +3489,9 @@
             "ja": "安平区",
             "zh": "安平區",
             "en": "Anping"
-          }
+          },
+          "lat": 22.9935,
+          "lon": 120.1649
         }
       ],
       "country": "tw"
@@ -2896,7 +3531,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "統一夢時代",
+            "zh": "夢時代",
+            "en": "Dream Mall"
+          },
+          "lat": 22.595,
+          "lon": 120.306944
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2940,7 +3585,9 @@
             "ja": "前鎮区",
             "zh": "前鎮區",
             "en": "Qianzhen"
-          }
+          },
+          "lat": 22.6006,
+          "lon": 120.315
         }
       ],
       "country": "tw"
@@ -3034,7 +3681,9 @@
             "ja": "前鎮区",
             "zh": "前鎮區",
             "en": "Qianzhen"
-          }
+          },
+          "lat": 22.6006,
+          "lon": 120.315
         }
       ],
       "country": "tw"
@@ -3074,7 +3723,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市政府",
+            "zh": "臺北市政府",
+            "en": "Taipei City Hall"
+          },
+          "lat": 25.0375,
+          "lon": 121.564444
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3109,7 +3768,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -3193,7 +3854,9 @@
             "ja": "台東市",
             "zh": "台東市",
             "en": "Taitung"
-          }
+          },
+          "lat": 22.7583,
+          "lon": 121.1444
         }
       ],
       "country": "tw"
@@ -3233,7 +3896,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北アリーナ",
+            "zh": "臺北小巨蛋",
+            "en": "Taipei Arena"
+          },
+          "lat": 25.050698,
+          "lon": 121.550122
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3277,7 +3950,9 @@
             "ja": "松山区",
             "zh": "松山區",
             "en": "Songshan"
-          }
+          },
+          "lat": 25.0592,
+          "lon": 121.559
         }
       ],
       "country": "tw"
@@ -3317,7 +3992,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "誠品生活南西店",
+            "zh": "誠品生活南西店",
+            "en": "eslite spectrum Nanxi"
+          },
+          "lat": 25.052139,
+          "lon": 121.520666
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3352,7 +4037,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw",
@@ -3447,7 +4134,9 @@
             "ja": "屏東市",
             "zh": "屏東市",
             "en": "Pingtung"
-          }
+          },
+          "lat": 22.6761,
+          "lon": 120.4942
         }
       ],
       "country": "tw"
@@ -3532,7 +4221,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -3573,7 +4264,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市立美術館",
+            "zh": "臺北市立美術館",
+            "en": "Taipei Fine Arts Museum"
+          },
+          "lat": 25.0725,
+          "lon": 121.525
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3608,7 +4309,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -3648,7 +4351,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "誠品生活松菸店",
+            "zh": "誠品生活松菸店",
+            "en": "eslite spectrum Songyan"
+          },
+          "lat": 25.044534,
+          "lon": 121.561283
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3674,7 +4387,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -3714,7 +4429,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "BELLAVITA",
+            "zh": "BELLAVITA寶麗廣場",
+            "en": "BELLAVITA"
+          },
+          "lat": 25.03956,
+          "lon": 121.56771
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3749,7 +4474,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -3789,7 +4516,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "松山文創園区",
+            "zh": "松山文創園區",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "lat": 25.043611,
+          "lon": 121.5625
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3819,7 +4556,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -3859,7 +4598,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102222,
+          "lon": 121.548611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3903,7 +4652,9 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
+          },
+          "lat": 25.0833,
+          "lon": 121.517
         }
       ],
       "country": "tw"
@@ -3943,7 +4694,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立自然科学博物館",
+            "zh": "國立自然科學博物館",
+            "en": "National Museum of Natural Science"
+          },
+          "lat": 24.1575,
+          "lon": 120.666389
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3987,7 +4748,9 @@
             "ja": "北区",
             "zh": "北區",
             "en": "North"
-          }
+          },
+          "lat": 24.1576,
+          "lon": 120.681
         }
       ],
       "country": "tw"
@@ -4027,7 +4790,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "南紡モール",
+            "zh": "南紡購物中心",
+            "en": "T.S. Mall"
+          },
+          "lat": 22.990722,
+          "lon": 120.232972
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4071,7 +4844,9 @@
             "ja": "東区",
             "zh": "東區",
             "en": "East"
-          }
+          },
+          "lat": 22.9857,
+          "lon": 120.226
         }
       ],
       "country": "tw",
@@ -4166,7 +4941,9 @@
             "ja": "大安区",
             "zh": "大安區",
             "en": "Daan"
-          }
+          },
+          "lat": 25.0264,
+          "lon": 121.5344
         },
         {
           "id": "tw63000040",
@@ -4175,7 +4952,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -4241,7 +5020,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -4325,7 +5106,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -4365,7 +5148,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "旧台中駅",
+            "zh": "舊台中火車站",
+            "en": "Old Taichung Station"
+          },
+          "lat": 24.1369,
+          "lon": 120.685
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4409,7 +5202,9 @@
             "ja": "中区",
             "zh": "中區",
             "en": "Central"
-          }
+          },
+          "lat": 24.142,
+          "lon": 120.68
         }
       ],
       "country": "tw"
@@ -4475,7 +5270,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -4516,7 +5313,17 @@
       "prefectures": [
         "new-taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "板橋大遠百Mega City",
+            "zh": "板橋大遠百",
+            "en": "Mega City"
+          },
+          "lat": 25.012972,
+          "lon": 121.467028
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4542,7 +5349,9 @@
             "ja": "板橋区",
             "zh": "板橋區",
             "en": "Banqiao"
-          }
+          },
+          "lat": 25.0111,
+          "lon": 121.4458
         }
       ],
       "country": "tw",
@@ -4618,7 +5427,9 @@
             "ja": "北区",
             "zh": "北區",
             "en": "North"
-          }
+          },
+          "lat": 23.0109,
+          "lon": 120.207
         }
       ],
       "country": "tw"
@@ -4693,7 +5504,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -4733,7 +5546,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北101",
+            "zh": "台北101",
+            "en": "Taipei 101"
+          },
+          "lat": 25.033611,
+          "lon": 121.564722
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4777,7 +5600,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -4863,7 +5688,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -4957,7 +5784,9 @@
             "ja": "前金区",
             "zh": "前金區",
             "en": "Qianjin"
-          }
+          },
+          "lat": 22.6288,
+          "lon": 120.295
         }
       ],
       "country": "tw"
@@ -5051,7 +5880,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -5091,7 +5922,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "新営文化センター",
+            "zh": "新營文化中心",
+            "en": "Xinying Cultural Center"
+          },
+          "lat": 23.3084,
+          "lon": 120.316
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5135,7 +5976,9 @@
             "ja": "新營区",
             "zh": "新營區",
             "en": "Xinying"
-          }
+          },
+          "lat": 23.3,
+          "lon": 120.2833
         }
       ],
       "country": "tw"
@@ -5175,7 +6018,17 @@
       "prefectures": [
         "hsinchu"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "遠東SOGO 新竹店",
+            "zh": "遠東SOGO 新竹店",
+            "en": "Far Eastern SOGO Hsinchu"
+          },
+          "lat": 24.810147,
+          "lon": 120.977632
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5211,7 +6064,19 @@
       },
       "photo": "a91d4acc6267-49bdf8.webp",
       "booking": null,
-      "districts": null,
+      "districts": [
+        {
+          "id": "tw10018010",
+          "region": "hsinchu",
+          "name": {
+            "ja": "新竹市東区",
+            "zh": "新竹市東區",
+            "en": "East"
+          },
+          "lat": 24.7959,
+          "lon": 120.993
+        }
+      ],
       "country": "tw"
     },
     {
@@ -5303,7 +6168,9 @@
             "ja": "東区",
             "zh": "東區",
             "en": "East"
-          }
+          },
+          "lat": 24.1373,
+          "lon": 120.697
         }
       ],
       "country": "tw",
@@ -5398,7 +6265,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -5482,7 +6351,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw",
@@ -5558,7 +6429,9 @@
             "ja": "桃園区",
             "zh": "桃園區",
             "en": "Taoyuan"
-          }
+          },
+          "lat": 24.9889,
+          "lon": 121.3111
         }
       ],
       "country": "tw"
@@ -5634,7 +6507,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -5718,7 +6593,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -5794,7 +6671,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -5834,7 +6713,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ららぽーと台北南港",
+            "zh": "LaLaport南港",
+            "en": "LaLaport Taipei-Nangang"
+          },
+          "lat": 25.059583,
+          "lon": 121.6175
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5869,7 +6758,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw",
@@ -5945,7 +6836,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -5986,7 +6879,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "微風南山",
+            "zh": "微風南山",
+            "en": "Breeze Nanshan"
+          },
+          "lat": 25.0344,
+          "lon": 121.5669
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6021,7 +6924,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -6061,7 +6966,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ららぽーと台北南港",
+            "zh": "LaLaport南港",
+            "en": "LaLaport Taipei-Nangang"
+          },
+          "lat": 25.059583,
+          "lon": 121.6175
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6105,7 +7020,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw",
@@ -6146,7 +7063,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "微風南山",
+            "zh": "微風南山",
+            "en": "Breeze Nanshan"
+          },
+          "lat": 25.0344,
+          "lon": 121.5669
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6181,7 +7108,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -6221,7 +7150,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "誠品生活南西店",
+            "zh": "誠品生活南西店",
+            "en": "eslite spectrum Nanxi"
+          },
+          "lat": 25.052139,
+          "lon": 121.520666
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6247,7 +7186,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -6287,7 +7228,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Top City台中大遠百",
+            "zh": "Top City台中大遠百",
+            "en": "Top City"
+          },
+          "lat": 24.1646,
+          "lon": 120.6445
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6331,7 +7282,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -6397,7 +7350,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -6544,7 +7499,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -6639,7 +7596,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -6723,7 +7682,9 @@
             "ja": "永康区",
             "zh": "永康區",
             "en": "Yongkang"
-          }
+          },
+          "lat": 23.0333,
+          "lon": 120.25
         }
       ],
       "country": "tw",
@@ -6818,7 +7779,9 @@
             "ja": "中西区",
             "zh": "中西區",
             "en": "West Central"
-          }
+          },
+          "lat": 22.9965,
+          "lon": 120.194
         }
       ],
       "country": "tw"
@@ -6902,7 +7865,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -6942,7 +7907,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台中国家歌劇院",
+            "zh": "臺中國家歌劇院",
+            "en": "National Taichung Theater"
+          },
+          "lat": 24.1628,
+          "lon": 120.641
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6986,7 +7961,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -7026,7 +8003,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北アリーナ",
+            "zh": "臺北小巨蛋",
+            "en": "Taipei Arena"
+          },
+          "lat": 25.050698,
+          "lon": 121.550122
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7070,7 +8057,9 @@
             "ja": "松山区",
             "zh": "松山區",
             "en": "Songshan"
-          }
+          },
+          "lat": 25.0592,
+          "lon": 121.559
         }
       ],
       "country": "tw"
@@ -7110,7 +8099,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "統一夢時代",
+            "zh": "夢時代",
+            "en": "Dream Mall"
+          },
+          "lat": 22.595,
+          "lon": 120.306944
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7154,7 +8153,9 @@
             "ja": "左營区",
             "zh": "左營區",
             "en": "Zuoying"
-          }
+          },
+          "lat": 22.6822,
+          "lon": 120.294
         },
         {
           "id": "tw64000090",
@@ -7163,7 +8164,9 @@
             "ja": "前鎮区",
             "zh": "前鎮區",
             "en": "Qianzhen"
-          }
+          },
+          "lat": 22.6006,
+          "lon": 120.315
         }
       ],
       "country": "tw"
@@ -7248,7 +8251,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -7288,7 +8293,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Qスクエア（京站）",
+            "zh": "京站時尚廣場",
+            "en": "Q Square"
+          },
+          "lat": 25.0493,
+          "lon": 121.517
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7323,7 +8338,9 @@
             "ja": "大同区",
             "zh": "大同區",
             "en": "Datong"
-          }
+          },
+          "lat": 25.0597,
+          "lon": 121.5142
         }
       ],
       "country": "tw",
@@ -7400,7 +8417,9 @@
             "ja": "板橋区",
             "zh": "板橋區",
             "en": "Banqiao"
-          }
+          },
+          "lat": 25.0111,
+          "lon": 121.4458
         }
       ],
       "country": "tw",
@@ -7467,7 +8486,9 @@
             "ja": "萬華区",
             "zh": "萬華區",
             "en": "Wanhua"
-          }
+          },
+          "lat": 25.0333,
+          "lon": 121.483
         }
       ],
       "country": "tw",
@@ -7544,7 +8565,9 @@
             "ja": "鶯歌区",
             "zh": "鶯歌區",
             "en": "Yingge"
-          }
+          },
+          "lat": 24.956,
+          "lon": 121.355
         }
       ],
       "country": "tw"
@@ -7628,7 +8651,9 @@
             "ja": "金城鎮",
             "zh": "金城鎮",
             "en": "Jincheng"
-          }
+          },
+          "lat": 24.4167,
+          "lon": 118.3167
         }
       ],
       "country": "tw"
@@ -7668,7 +8693,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "南紡モール",
+            "zh": "南紡購物中心",
+            "en": "T.S. Mall"
+          },
+          "lat": 22.990722,
+          "lon": 120.232972
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7703,7 +8738,9 @@
             "ja": "東区",
             "zh": "東區",
             "en": "East"
-          }
+          },
+          "lat": 22.9857,
+          "lon": 120.226
         }
       ],
       "country": "tw"
@@ -7743,7 +8780,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北アリーナ",
+            "zh": "臺北小巨蛋",
+            "en": "Taipei Arena"
+          },
+          "lat": 25.050698,
+          "lon": 121.550122
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7787,7 +8834,9 @@
             "ja": "松山区",
             "zh": "松山區",
             "en": "Songshan"
-          }
+          },
+          "lat": 25.0592,
+          "lon": 121.559
         }
       ],
       "country": "tw",
@@ -7882,7 +8931,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -7922,7 +8973,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "統一夢時代",
+            "zh": "夢時代購物中心",
+            "en": "Dream Mall"
+          },
+          "lat": 22.595,
+          "lon": 120.306944
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7966,7 +9027,9 @@
             "ja": "前鎮区",
             "zh": "前鎮區",
             "en": "Qianzhen"
-          }
+          },
+          "lat": 22.6006,
+          "lon": 120.315
         }
       ],
       "country": "tw",
@@ -8061,7 +9124,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -8145,7 +9210,9 @@
             "ja": "北区",
             "zh": "北區",
             "en": "North"
-          }
+          },
+          "lat": 24.1576,
+          "lon": 120.681
         }
       ],
       "country": "tw",
@@ -8186,7 +9253,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北世界貿易センター",
+            "zh": "台北世界貿易中心",
+            "en": "Taipei World Trade Center"
+          },
+          "lat": 25.034643,
+          "lon": 121.562079
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8221,7 +9298,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -8380,7 +9459,9 @@
             "ja": "左營区",
             "zh": "左營區",
             "en": "Zuoying"
-          }
+          },
+          "lat": 22.6822,
+          "lon": 120.294
         }
       ],
       "country": "tw"
@@ -8420,7 +9501,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ららぽーと台北南港",
+            "zh": "LaLaport南港",
+            "en": "LaLaport Taipei-Nangang"
+          },
+          "lat": 25.059583,
+          "lon": 121.6175
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8446,7 +9537,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -8540,7 +9633,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -8624,7 +9719,9 @@
             "ja": "尖石郷",
             "zh": "尖石鄉",
             "en": "Jianshi"
-          }
+          },
+          "lat": 24.6128,
+          "lon": 121.2962
         }
       ],
       "country": "tw",
@@ -8709,7 +9806,9 @@
             "ja": "烏日区",
             "zh": "烏日區",
             "en": "Wuri"
-          }
+          },
+          "lat": 24.0887,
+          "lon": 120.632
         }
       ],
       "country": "tw",
@@ -8750,7 +9849,17 @@
       "prefectures": [
         "keelung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "基隆美術館",
+            "zh": "基隆美術館",
+            "en": "Keelung Museum of Art"
+          },
+          "lat": 25.1312,
+          "lon": 121.744
+        }
+      ],
       "video": null,
       "details": {
         "points": [],
@@ -8766,7 +9875,19 @@
       },
       "photo": "9ecccb078d5f-d44a89.webp",
       "booking": null,
-      "districts": null,
+      "districts": [
+        {
+          "id": "tw10017010",
+          "region": "keelung",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          },
+          "lat": 25.1478,
+          "lon": 121.772
+        }
+      ],
       "country": "tw"
     },
     {
@@ -8830,7 +9951,9 @@
             "ja": "大安区",
             "zh": "大安區",
             "en": "Daan"
-          }
+          },
+          "lat": 25.0264,
+          "lon": 121.5344
         }
       ],
       "country": "tw",
@@ -8915,7 +10038,9 @@
             "ja": "前鎮区",
             "zh": "前鎮區",
             "en": "Qianzhen"
-          }
+          },
+          "lat": 22.6006,
+          "lon": 120.315
         }
       ],
       "country": "tw",
@@ -9000,7 +10125,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw",
@@ -9041,7 +10168,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Top City台中大遠百",
+            "zh": "Top City台中大遠百",
+            "en": "Top City"
+          },
+          "lat": 24.1646,
+          "lon": 120.6445
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9085,7 +10222,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -9125,7 +10264,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Top City台中大遠百",
+            "zh": "Top City台中大遠百",
+            "en": "Top City"
+          },
+          "lat": 24.1646,
+          "lon": 120.6445
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9169,7 +10318,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -9209,7 +10360,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9253,7 +10414,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -9293,7 +10456,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市立児童新楽園",
+            "zh": "臺北市立兒童新樂園",
+            "en": "Taipei Children's Amusement Park"
+          },
+          "lat": 25.0972,
+          "lon": 121.515
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9337,7 +10510,9 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
+          },
+          "lat": 25.0833,
+          "lon": 121.517
         }
       ],
       "country": "tw"
@@ -9377,7 +10552,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9421,7 +10606,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -9515,7 +10702,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -9555,7 +10744,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Top City台中大遠百",
+            "zh": "Top City台中大遠百",
+            "en": "Top City"
+          },
+          "lat": 24.1646,
+          "lon": 120.6445
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9599,7 +10798,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -9693,7 +10894,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -9733,7 +10936,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北世界貿易センター",
+            "zh": "台北世界貿易中心",
+            "en": "Taipei World Trade Center"
+          },
+          "lat": 25.034643,
+          "lon": 121.562079
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9768,7 +10981,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -9834,7 +11049,9 @@
             "ja": "大同区",
             "zh": "大同區",
             "en": "Datong"
-          }
+          },
+          "lat": 25.0597,
+          "lon": 121.5142
         }
       ],
       "country": "tw"
@@ -9928,7 +11145,9 @@
             "ja": "新化区",
             "zh": "新化區",
             "en": "Xinhua"
-          }
+          },
+          "lat": 23.0383,
+          "lon": 120.3108
         }
       ],
       "country": "tw"
@@ -9968,7 +11187,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ららぽーと台北南港",
+            "zh": "LaLaport南港",
+            "en": "LaLaport Taipei-Nangang"
+          },
+          "lat": 25.059583,
+          "lon": 121.6175
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10012,7 +11241,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -10052,7 +11283,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Top City台中大遠百",
+            "zh": "Top City台中大遠百",
+            "en": "Top City"
+          },
+          "lat": 24.1646,
+          "lon": 120.6445
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10096,7 +11337,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -10136,7 +11379,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北アリーナ",
+            "zh": "臺北小巨蛋",
+            "en": "Taipei Arena"
+          },
+          "lat": 25.050698,
+          "lon": 121.550122
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10180,7 +11433,9 @@
             "ja": "松山区",
             "zh": "松山區",
             "en": "Songshan"
-          }
+          },
+          "lat": 25.0592,
+          "lon": 121.559
         }
       ],
       "country": "tw"
@@ -10264,7 +11519,9 @@
             "ja": "仁德区",
             "zh": "仁德區",
             "en": "Rende"
-          }
+          },
+          "lat": 22.95,
+          "lon": 120.2333
         }
       ],
       "country": "tw"
@@ -10348,7 +11605,9 @@
             "ja": "新店区",
             "zh": "新店區",
             "en": "Xindian"
-          }
+          },
+          "lat": 24.95,
+          "lon": 121.5333
         }
       ],
       "country": "tw"
@@ -10388,7 +11647,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10432,7 +11701,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -10472,7 +11743,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台中駅鉄道文化園区",
+            "zh": "臺中驛鐵道文化園區",
+            "en": "Taichung Station Railway Cultural Park"
+          },
+          "lat": 24.1369,
+          "lon": 120.685
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10516,7 +11797,9 @@
             "ja": "中区",
             "zh": "中區",
             "en": "Central"
-          }
+          },
+          "lat": 24.142,
+          "lon": 120.68
         }
       ],
       "country": "tw",
@@ -10601,7 +11884,9 @@
             "ja": "龍崎区",
             "zh": "龍崎區",
             "en": "Longqi"
-          }
+          },
+          "lat": 22.9667,
+          "lon": 120.3833
         }
       ],
       "country": "tw"
@@ -10641,7 +11926,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "愛河湾",
+            "zh": "愛河灣",
+            "en": "Love River Bay"
+          },
+          "lat": 22.617778,
+          "lon": 120.288889
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10685,7 +11980,9 @@
             "ja": "鹽埕区",
             "zh": "鹽埕區",
             "en": "Yancheng"
-          }
+          },
+          "lat": 22.6247,
+          "lon": 120.2868
         }
       ],
       "country": "tw"
@@ -10779,7 +12076,9 @@
             "ja": "西区",
             "zh": "西區",
             "en": "West"
-          }
+          },
+          "lat": 24.1445,
+          "lon": 120.665
         }
       ],
       "country": "tw"
@@ -10819,7 +12118,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市立美術館",
+            "zh": "臺北市立美術館",
+            "en": "Taipei Fine Arts Museum"
+          },
+          "lat": 25.0725,
+          "lon": 121.525
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10854,7 +12163,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -10894,7 +12205,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ららぽーと台北南港",
+            "zh": "LaLaport南港",
+            "en": "LaLaport Taipei-Nangang"
+          },
+          "lat": 25.059583,
+          "lon": 121.6175
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -10938,7 +12259,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -10978,7 +12301,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "鹽水武廟",
+            "zh": "鹽水武廟",
+            "en": "Yanshui Martial Temple"
+          },
+          "lat": 23.323898,
+          "lon": 120.265822
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11022,7 +12355,9 @@
             "ja": "鹽水区",
             "zh": "鹽水區",
             "en": "Yanshui"
-          }
+          },
+          "lat": 23.3,
+          "lon": 120.2331
         }
       ],
       "country": "tw"
@@ -11062,7 +12397,17 @@
       "prefectures": [
         "new-taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "十分",
+            "zh": "十分廣場",
+            "en": "Shifen"
+          },
+          "lat": 25.0411,
+          "lon": 121.775
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11106,7 +12451,9 @@
             "ja": "平溪区",
             "zh": "平溪區",
             "en": "Pingxi"
-          }
+          },
+          "lat": 25.0258,
+          "lon": 121.7391
         }
       ],
       "country": "tw"
@@ -11146,7 +12493,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北アリーナ",
+            "zh": "臺北小巨蛋",
+            "en": "Taipei Arena"
+          },
+          "lat": 25.050698,
+          "lon": 121.550122
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11190,7 +12547,9 @@
             "ja": "松山区",
             "zh": "松山區",
             "en": "Songshan"
-          }
+          },
+          "lat": 25.0592,
+          "lon": 121.559
         }
       ],
       "country": "tw"
@@ -11230,7 +12589,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北世界貿易センター",
+            "zh": "台北世界貿易中心",
+            "en": "Taipei World Trade Center"
+          },
+          "lat": 25.034643,
+          "lon": 121.562079
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11274,7 +12643,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -11368,7 +12739,9 @@
             "ja": "前鎮区",
             "zh": "前鎮區",
             "en": "Qianzhen"
-          }
+          },
+          "lat": 22.6006,
+          "lon": 120.315
         }
       ],
       "country": "tw"
@@ -11462,7 +12835,9 @@
             "ja": "宜蘭市",
             "zh": "宜蘭市",
             "en": "Yilan"
-          }
+          },
+          "lat": 24.75,
+          "lon": 121.75
         }
       ],
       "country": "tw"
@@ -11546,7 +12921,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -11630,7 +13007,9 @@
             "ja": "前鎮区",
             "zh": "前鎮區",
             "en": "Qianzhen"
-          }
+          },
+          "lat": 22.6006,
+          "lon": 120.315
         }
       ],
       "country": "tw",
@@ -11671,7 +13050,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102222,
+          "lon": 121.548611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -11715,7 +13104,9 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
+          },
+          "lat": 25.0833,
+          "lon": 121.517
         }
       ],
       "country": "tw"
@@ -11809,7 +13200,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw",
@@ -11894,7 +13287,9 @@
             "ja": "中壢区",
             "zh": "中壢區",
             "en": "Zhongli"
-          }
+          },
+          "lat": 24.9569,
+          "lon": 121.2236
         }
       ],
       "country": "tw"
@@ -11978,7 +13373,9 @@
             "ja": "大雅区",
             "zh": "大雅區",
             "en": "Daya"
-          }
+          },
+          "lat": 24.2242,
+          "lon": 120.6478
         }
       ],
       "country": "tw"
@@ -12062,7 +13459,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -12156,7 +13555,9 @@
             "ja": "大同区",
             "zh": "大同區",
             "en": "Datong"
-          }
+          },
+          "lat": 25.0597,
+          "lon": 121.5142
         }
       ],
       "country": "tw"
@@ -12240,7 +13641,9 @@
             "ja": "礁溪郷",
             "zh": "礁溪鄉",
             "en": "Jiaoxi"
-          }
+          },
+          "lat": 24.8167,
+          "lon": 121.7333
         }
       ],
       "country": "tw"
@@ -12324,7 +13727,9 @@
             "ja": "南投市",
             "zh": "南投市",
             "en": "Nantou"
-          }
+          },
+          "lat": 23.9167,
+          "lon": 120.6833
         }
       ],
       "country": "tw"
@@ -12408,7 +13813,9 @@
             "ja": "西屯区",
             "zh": "西屯區",
             "en": "Xitun"
-          }
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
@@ -12492,7 +13899,9 @@
             "ja": "中西区",
             "zh": "中西區",
             "en": "West Central"
-          }
+          },
+          "lat": 22.9965,
+          "lon": 120.194
         }
       ],
       "country": "tw",
@@ -12577,7 +13986,9 @@
             "ja": "南澳郷",
             "zh": "南澳鄉",
             "en": "Nanao"
-          }
+          },
+          "lat": 24.4667,
+          "lon": 121.8
         }
       ],
       "country": "tw"
@@ -12663,7 +14074,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -12757,7 +14170,9 @@
             "ja": "平溪区",
             "zh": "平溪區",
             "en": "Pingxi"
-          }
+          },
+          "lat": 25.0258,
+          "lon": 121.7391
         }
       ],
       "country": "tw"
@@ -12851,7 +14266,9 @@
             "ja": "左營区",
             "zh": "左營區",
             "en": "Zuoying"
-          }
+          },
+          "lat": 22.6822,
+          "lon": 120.294
         }
       ],
       "country": "tw"
@@ -12926,7 +14343,9 @@
             "ja": "桃園区",
             "zh": "桃園區",
             "en": "Taoyuan"
-          }
+          },
+          "lat": 24.9889,
+          "lon": 121.3111
         }
       ],
       "country": "tw"
@@ -13020,7 +14439,9 @@
             "ja": "左營区",
             "zh": "左營區",
             "en": "Zuoying"
-          }
+          },
+          "lat": 22.6822,
+          "lon": 120.294
         }
       ],
       "country": "tw",
@@ -13115,7 +14536,9 @@
             "ja": "彰化市",
             "zh": "彰化市",
             "en": "Changhua"
-          }
+          },
+          "lat": 24.0667,
+          "lon": 120.5333
         }
       ],
       "country": "tw"
@@ -13155,7 +14578,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102222,
+          "lon": 121.548611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13199,7 +14632,9 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
+          },
+          "lat": 25.0833,
+          "lon": 121.517
         }
       ],
       "country": "tw"
@@ -13239,7 +14674,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "普濟殿",
+            "zh": "普濟殿",
+            "en": "Puji Temple, Tainan"
+          },
+          "lat": 22.998912,
+          "lon": 120.199172
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13283,7 +14728,9 @@
             "ja": "中西区",
             "zh": "中西區",
             "en": "West Central"
-          }
+          },
+          "lat": 22.9965,
+          "lon": 120.194
         }
       ],
       "country": "tw",
@@ -13378,7 +14825,9 @@
             "ja": "西区",
             "zh": "西區",
             "en": "West"
-          }
+          },
+          "lat": 24.1445,
+          "lon": 120.665
         }
       ],
       "country": "tw"
@@ -13472,7 +14921,9 @@
             "ja": "鹽水区",
             "zh": "鹽水區",
             "en": "Yanshui"
-          }
+          },
+          "lat": 23.3,
+          "lon": 120.2331
         }
       ],
       "country": "tw"
@@ -13512,7 +14963,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "西門町",
+            "zh": "西門町",
+            "en": "Ximending"
+          },
+          "lat": 25.0426,
+          "lon": 121.508
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13556,7 +15017,9 @@
             "ja": "萬華区",
             "zh": "萬華區",
             "en": "Wanhua"
-          }
+          },
+          "lat": 25.0333,
+          "lon": 121.483
         }
       ],
       "country": "tw"
@@ -13640,7 +15103,9 @@
             "ja": "鹽水区",
             "zh": "鹽水區",
             "en": "Yanshui"
-          }
+          },
+          "lat": 23.3,
+          "lon": 120.2331
         }
       ],
       "country": "tw"
@@ -13680,7 +15145,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "松山文創園区",
+            "zh": "松山文創園區",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "lat": 25.043611,
+          "lon": 121.5625
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13724,7 +15199,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -13764,7 +15241,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台南市美術館",
+            "zh": "臺南市美術館",
+            "en": "Tainan Art Museum"
+          },
+          "lat": 22.991031,
+          "lon": 120.205196
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13808,7 +15295,9 @@
             "ja": "中西区",
             "zh": "中西區",
             "en": "West Central"
-          }
+          },
+          "lat": 22.9965,
+          "lon": 120.194
         }
       ],
       "country": "tw"
@@ -13848,7 +15337,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "三井ショッピングパーク ららぽーと台中",
+            "zh": "LaLaport台中",
+            "en": "Mitsui Shopping Park LaLaport Taichung"
+          },
+          "lat": 24.135003,
+          "lon": 120.692271
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -13883,7 +15382,9 @@
             "ja": "東区",
             "zh": "東區",
             "en": "East"
-          }
+          },
+          "lat": 24.1373,
+          "lon": 120.697
         }
       ],
       "country": "tw",
@@ -13924,7 +15425,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "奇美博物館",
+            "zh": "奇美博物館",
+            "en": "Chimei Museum"
+          },
+          "lat": 22.926667,
+          "lon": 120.243611
+        }
+      ],
       "video": "mdp88hcMCHo",
       "details": {
         "points": [
@@ -13968,7 +15479,9 @@
             "ja": "仁德区",
             "zh": "仁德區",
             "en": "Rende"
-          }
+          },
+          "lat": 22.95,
+          "lon": 120.2333
         }
       ],
       "country": "tw"
@@ -14008,7 +15521,17 @@
       "prefectures": [
         "pingtung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "四重渓温泉",
+            "zh": "四重溪溫泉",
+            "en": "Sichongxi Hot Spring"
+          },
+          "lat": 22.095833,
+          "lon": 120.750278
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14052,7 +15575,9 @@
             "ja": "車城郷",
             "zh": "車城鄉",
             "en": "Checheng"
-          }
+          },
+          "lat": 22.0833,
+          "lon": 120.75
         }
       ],
       "country": "tw"
@@ -14092,7 +15617,17 @@
       "prefectures": [
         "taichung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "武陵農場",
+            "zh": "武陵農場",
+            "en": "Wuling Farm"
+          },
+          "lat": 24.3458,
+          "lon": 121.308
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14136,7 +15671,9 @@
             "ja": "和平区",
             "zh": "和平區",
             "en": "Heping"
-          }
+          },
+          "lat": 24.2667,
+          "lon": 121.15
         }
       ],
       "country": "tw"
@@ -14212,7 +15749,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -14306,7 +15845,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -14347,7 +15888,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "ららぽーと台北南港",
+            "zh": "LaLaport南港",
+            "en": "LaLaport Taipei-Nangang"
+          },
+          "lat": 25.059583,
+          "lon": 121.6175
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14391,7 +15942,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -14476,7 +16029,9 @@
             "ja": "左營区",
             "zh": "左營區",
             "en": "Zuoying"
-          }
+          },
+          "lat": 22.6822,
+          "lon": 120.294
         }
       ],
       "country": "tw",
@@ -14571,7 +16126,9 @@
             "ja": "西区",
             "zh": "西區",
             "en": "West"
-          }
+          },
+          "lat": 24.1445,
+          "lon": 120.665
         }
       ],
       "country": "tw"
@@ -14611,7 +16168,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "高雄市立美術館",
+            "zh": "高雄市立美術館",
+            "en": "Kaohsiung Museum of Fine Arts"
+          },
+          "lat": 22.6565,
+          "lon": 120.2863
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14655,7 +16222,9 @@
             "ja": "鼓山区",
             "zh": "鼓山區",
             "en": "Gushan"
-          }
+          },
+          "lat": 22.6489,
+          "lon": 120.2725
         }
       ],
       "country": "tw"
@@ -14695,7 +16264,17 @@
       "prefectures": [
         "miaoli"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "高鉄苗栗駅",
+            "zh": "高鐵苗栗站",
+            "en": "Miaoli HSR Station"
+          },
+          "lat": 24.606006,
+          "lon": 120.825266
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -14739,7 +16318,9 @@
             "ja": "後龍鎮",
             "zh": "後龍鎮",
             "en": "Houlong"
-          }
+          },
+          "lat": 24.6167,
+          "lon": 120.7667
         }
       ],
       "country": "tw"
@@ -14833,7 +16414,9 @@
             "ja": "三民区",
             "zh": "三民區",
             "en": "Sanmin"
-          }
+          },
+          "lat": 22.6562,
+          "lon": 120.327
         }
       ],
       "country": "tw"
@@ -14927,7 +16510,9 @@
             "ja": "三重区",
             "zh": "三重區",
             "en": "Sanchong"
-          }
+          },
+          "lat": 25.0667,
+          "lon": 121.4833
         }
       ],
       "country": "tw"
@@ -14967,7 +16552,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "駁二芸術特区",
+            "zh": "駁二藝術特區",
+            "en": "Pier-2 Art Center"
+          },
+          "lat": 22.6199,
+          "lon": 120.282
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15011,7 +16606,9 @@
             "ja": "鹽埕区",
             "zh": "鹽埕區",
             "en": "Yancheng"
-          }
+          },
+          "lat": 22.6247,
+          "lon": 120.2868
         }
       ],
       "country": "tw"
@@ -15051,7 +16648,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "駁二芸術特区",
+            "zh": "駁二藝術特區",
+            "en": "Pier-2 Art Center"
+          },
+          "lat": 22.6199,
+          "lon": 120.282
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15095,7 +16702,9 @@
             "ja": "鹽埕区",
             "zh": "鹽埕區",
             "en": "Yancheng"
-          }
+          },
+          "lat": 22.6247,
+          "lon": 120.2868
         }
       ],
       "country": "tw"
@@ -15135,7 +16744,17 @@
       "prefectures": [
         "hsinchu"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "司馬庫斯",
+            "zh": "司馬庫斯",
+            "en": "Smangus"
+          },
+          "lat": 24.5776,
+          "lon": 121.3326
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15179,7 +16798,9 @@
             "ja": "尖石郷",
             "zh": "尖石鄉",
             "en": "Jianshi"
-          }
+          },
+          "lat": 24.6128,
+          "lon": 121.2962
         }
       ],
       "country": "tw"
@@ -15219,7 +16840,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市立美術館",
+            "zh": "臺北市立美術館",
+            "en": "Taipei Fine Arts Museum"
+          },
+          "lat": 25.0725,
+          "lon": 121.525
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15263,7 +16894,9 @@
             "ja": "中山区",
             "zh": "中山區",
             "en": "Zhongshan"
-          }
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
         }
       ],
       "country": "tw"
@@ -15303,7 +16936,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾文学館",
+            "zh": "國立臺灣文學館",
+            "en": "National Museum of Taiwan Literature"
+          },
+          "lat": 22.992,
+          "lon": 120.2046
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15347,7 +16990,9 @@
             "ja": "中西区",
             "zh": "中西區",
             "en": "West Central"
-          }
+          },
+          "lat": 22.9965,
+          "lon": 120.194
         }
       ],
       "country": "tw"
@@ -15387,7 +17032,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "松山文創園区",
+            "zh": "松山文創園區",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "lat": 25.043611,
+          "lon": 121.5625
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15431,7 +17086,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -15517,7 +17174,9 @@
             "ja": "南港区",
             "zh": "南港區",
             "en": "Nangang"
-          }
+          },
+          "lat": 25.0533,
+          "lon": 121.6074
         }
       ],
       "country": "tw"
@@ -15557,7 +17216,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102222,
+          "lon": 121.548611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15601,7 +17270,9 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
+          },
+          "lat": 25.0833,
+          "lon": 121.517
         }
       ],
       "country": "tw"
@@ -15706,7 +17377,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -15746,7 +17419,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "誠品生活松菸店",
+            "zh": "誠品生活松菸店",
+            "en": "eslite spectrum Songyan"
+          },
+          "lat": 25.044534,
+          "lon": 121.561283
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15772,7 +17455,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw",
@@ -15813,7 +17498,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "高雄市立美術館",
+            "zh": "高雄市立美術館",
+            "en": "Kaohsiung Museum of Fine Arts"
+          },
+          "lat": 22.6565,
+          "lon": 120.2863
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -15857,7 +17552,9 @@
             "ja": "鼓山区",
             "zh": "鼓山區",
             "en": "Gushan"
-          }
+          },
+          "lat": 22.6489,
+          "lon": 120.2725
         }
       ],
       "country": "tw"
@@ -15983,7 +17680,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -16059,7 +17758,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -16099,7 +17800,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16134,7 +17845,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -16174,7 +17887,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16209,7 +17932,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -16294,7 +18019,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -16334,7 +18061,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16378,7 +18115,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -16472,7 +18211,9 @@
             "ja": "太保市",
             "zh": "太保市",
             "en": "Taibao"
-          }
+          },
+          "lat": 23.4833,
+          "lon": 120.3333
         }
       ],
       "country": "tw"
@@ -16512,7 +18253,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "崋山1914文化創意産業園区",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044609,
+          "lon": 121.529183
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16547,7 +18298,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -16587,7 +18340,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102222,
+          "lon": 121.548611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16631,7 +18394,9 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
+          },
+          "lat": 25.0833,
+          "lon": 121.517
         }
       ],
       "country": "tw"
@@ -16725,7 +18490,9 @@
             "ja": "鼓山区",
             "zh": "鼓山區",
             "en": "Gushan"
-          }
+          },
+          "lat": 22.6489,
+          "lon": 120.2725
         }
       ],
       "country": "tw"
@@ -16765,7 +18532,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "富邦美術館",
+            "zh": "富邦美術館",
+            "en": "Fubon Art Museum"
+          },
+          "lat": 25.039391,
+          "lon": 121.571208
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16809,7 +18586,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -16849,7 +18628,17 @@
       "prefectures": [
         "kaohsiung"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "高雄展覧館",
+            "zh": "高雄展覽館",
+            "en": "Kaohsiung Exhibition Center"
+          },
+          "lat": 22.6079,
+          "lon": 120.299
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16893,7 +18682,9 @@
             "ja": "苓雅区",
             "zh": "苓雅區",
             "en": "Lingya"
-          }
+          },
+          "lat": 22.6236,
+          "lon": 120.317
         }
       ],
       "country": "tw"
@@ -16933,7 +18724,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "台灣設計館",
+            "zh": "台灣設計館",
+            "en": "Taiwan Design Museum"
+          },
+          "lat": 25.0442,
+          "lon": 121.561
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -16959,7 +18760,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -17035,7 +18838,9 @@
             "ja": "鶯歌区",
             "zh": "鶯歌區",
             "en": "Yingge"
-          }
+          },
+          "lat": 24.956,
+          "lon": 121.355
         }
       ],
       "country": "tw"
@@ -17075,7 +18880,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "松山文創園区",
+            "zh": "松山文創園區",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "lat": 25.043611,
+          "lon": 121.5625
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -17105,7 +18920,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"
@@ -17145,7 +18962,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102222,
+          "lon": 121.548611
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -17189,7 +19016,9 @@
             "ja": "士林区",
             "zh": "士林區",
             "en": "Shilin"
-          }
+          },
+          "lat": 25.0833,
+          "lon": 121.517
         }
       ],
       "country": "tw"
@@ -17229,7 +19058,17 @@
       "prefectures": [
         "taipei"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾博物館",
+            "zh": "國立臺灣博物館",
+            "en": "National Taiwan Museum"
+          },
+          "lat": 25.042753,
+          "lon": 121.515039
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -17273,7 +19112,9 @@
             "ja": "中正区",
             "zh": "中正區",
             "en": "Zhongzheng"
-          }
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -17313,7 +19154,17 @@
       "prefectures": [
         "tainan"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "国立台湾歴史博物館",
+            "zh": "國立臺灣歷史博物館",
+            "en": "National Museum of Taiwan History"
+          },
+          "lat": 23.05828,
+          "lon": 120.2351
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -17357,7 +19208,9 @@
             "ja": "安南区",
             "zh": "安南區",
             "en": "Annan"
-          }
+          },
+          "lat": 23.0473,
+          "lon": 120.1847
         }
       ],
       "country": "tw"
@@ -17432,7 +19285,9 @@
             "ja": "中壢区",
             "zh": "中壢區",
             "en": "Zhongli"
-          }
+          },
+          "lat": 24.9569,
+          "lon": 121.2236
         }
       ],
       "country": "tw"
@@ -17507,7 +19362,9 @@
             "ja": "板橋区",
             "zh": "板橋區",
             "en": "Banqiao"
-          }
+          },
+          "lat": 25.0111,
+          "lon": 121.4458
         }
       ],
       "country": "tw"
@@ -17591,7 +19448,9 @@
             "ja": "信義区",
             "zh": "信義區",
             "en": "Xinyi"
-          }
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
         }
       ],
       "country": "tw"

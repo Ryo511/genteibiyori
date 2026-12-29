@@ -3,6 +3,11 @@
     {
       "id": "b-eda9fc32ac72",
       "name": "ヨルノヨ",
+      "names": {
+        "ja": "ヨルノヨ",
+        "zh": "YORUNOYO",
+        "en": "YORUNOYO"
+      },
       "about": {
         "ja": "横浜のイルミネーションイベント",
         "zh": "橫濱燈飾活動",
@@ -13,6 +18,11 @@
     {
       "id": "b-f85b58f4b2e3",
       "name": "プラダ",
+      "names": {
+        "ja": "プラダ",
+        "zh": "PRADA",
+        "en": "PRADA"
+      },
       "about": {
         "ja": "ファッションブランド",
         "zh": "時尚品牌",
@@ -23,6 +33,11 @@
     {
       "id": "b-2d483517fbde",
       "name": "御堂筋イルミネーション",
+      "names": {
+        "ja": "御堂筋イルミネーション",
+        "zh": "御堂筋燈飾",
+        "en": "Midosuji Illumination"
+      },
       "about": {
         "ja": "イルミネーションイベント",
         "zh": "燈飾活動",
@@ -33,6 +48,11 @@
     {
       "id": "b-1b0b5259337e",
       "name": "鎌倉紅谷",
+      "names": {
+        "ja": "鎌倉紅谷",
+        "zh": "鎌倉紅谷",
+        "en": "Kamakura Beniya"
+      },
       "about": {
         "ja": "鎌倉発の和菓子店",
         "zh": "鎌倉和菓子店",
@@ -43,6 +63,11 @@
     {
       "id": "b-0f1bbf958c56",
       "name": "桑田佳祐",
+      "names": {
+        "ja": "桑田佳祐",
+        "zh": "桑田佳祐",
+        "en": "Keisuke Kuwata"
+      },
       "about": {
         "ja": "ミュージシャン",
         "zh": "音樂人",
@@ -53,6 +78,11 @@
     {
       "id": "b-b881578358c8",
       "name": "ニデック京都タワー",
+      "names": {
+        "ja": "ニデック京都タワー",
+        "zh": "京都塔",
+        "en": "Nidec Kyoto Tower"
+      },
       "about": {
         "ja": "展望台",
         "zh": "觀景台",
@@ -63,6 +93,11 @@
     {
       "id": "b-37f86d1a44b4",
       "name": "ホテルメトロポリタン鎌倉",
+      "names": {
+        "ja": "ホテルメトロポリタン鎌倉",
+        "zh": "鎌倉大都會大飯店",
+        "en": "Hotel Metropolitan Kamakura"
+      },
       "about": {
         "ja": "ホテル",
         "zh": "飯店",
@@ -73,6 +108,11 @@
     {
       "id": "b-78107c88d2d3",
       "name": "銀座コージーコーナー",
+      "names": {
+        "ja": "銀座コージーコーナー",
+        "zh": "銀座 Cozy Corner",
+        "en": "Ginza Cozy Corner"
+      },
       "about": {
         "ja": "洋菓子店",
         "zh": "西式甜點店",
@@ -83,6 +123,11 @@
     {
       "id": "b-613d62c4c46b",
       "name": "長崎スタジアムシティ",
+      "names": {
+        "ja": "長崎スタジアムシティ",
+        "zh": "長崎 Stadium City",
+        "en": "Nagasaki Stadium City"
+      },
       "about": {
         "ja": "複合施設",
         "zh": "複合商業設施",
@@ -113,6 +158,11 @@
     {
       "id": "b-02f8c62da81b",
       "name": "阪急うめだ本店",
+      "names": {
+        "ja": "阪急うめだ本店",
+        "zh": "阪急梅田本店",
+        "en": "Hankyu Umeda"
+      },
       "about": {
         "ja": "百貨店",
         "zh": "百貨公司",
@@ -123,6 +173,11 @@
     {
       "id": "b-a17d08e97e1a",
       "name": "ワンサードリサーチ、ハイベックス",
+      "names": {
+        "ja": "ワンサードリサーチ、ハイベックス",
+        "zh": "ONE THIRD RESEARCH、HIVEX",
+        "en": "ONE THIRD RESEARCH, HIVEX"
+      },
       "about": {
         "ja": "フットウェアブランド",
         "zh": "鞋履品牌",
@@ -133,6 +188,11 @@
     {
       "id": "b-6208a3eeaa23",
       "name": "シンヤコヅカ",
+      "names": {
+        "ja": "シンヤコヅカ",
+        "zh": "SHINYAKOZUKA",
+        "en": "SHINYAKOZUKA"
+      },
       "about": {
         "ja": "ファッションブランド",
         "zh": "時尚品牌",
@@ -143,6 +203,11 @@
     {
       "id": "b-04e08f0d2dba",
       "name": "モモタロウジーンズ",
+      "names": {
+        "ja": "モモタロウジーンズ",
+        "zh": "桃太郎牛仔褲",
+        "en": "Momotaro Jeans"
+      },
       "about": {
         "ja": "デニムブランド",
         "zh": "丹寧品牌",
@@ -163,6 +228,11 @@
     {
       "id": "b-c5b16f4aca54",
       "name": "サーティワン",
+      "names": {
+        "ja": "サーティワン",
+        "zh": "31冰淇淋",
+        "en": "Baskin-Robbins"
+      },
       "about": {
         "ja": "アイスクリームショップ",
         "zh": "冰淇淋店",
@@ -173,6 +243,11 @@
     {
       "id": "b-8aa3fc2308d3",
       "name": "伊藤潤二×サンリオキャラクターズ",
+      "names": {
+        "ja": "伊藤潤二×サンリオキャラクターズ",
+        "zh": "伊藤潤二×三麗鷗",
+        "en": "Junji Ito × Sanrio Characters"
+      },
       "about": {
         "ja": "マンガ×キャラクターコラボ",
         "zh": "漫畫×角色聯名",
@@ -193,6 +268,11 @@
     {
       "id": "b-04446ce71fa0",
       "name": "東京メガイルミ",
+      "names": {
+        "ja": "東京メガイルミ",
+        "zh": "東京 MEGA 燈飾",
+        "en": "Tokyo Mega Illumination"
+      },
       "about": {
         "ja": "イルミネーションイベント",
         "zh": "燈飾活動",
@@ -203,6 +283,11 @@
     {
       "id": "b-a08336f0ad17",
       "name": "世田谷区",
+      "names": {
+        "ja": "世田谷区",
+        "zh": "世田谷區",
+        "en": "Setagaya City"
+      },
       "about": {
         "ja": "区の新年イベント",
         "zh": "區的新年活動",
@@ -213,6 +298,11 @@
     {
       "id": "b-0b605f90328b",
       "name": "鋼の錬金術師×黄泉のツガイ",
+      "names": {
+        "ja": "鋼の錬金術師×黄泉のツガイ",
+        "zh": "鋼之鍊金術師×黃泉使者",
+        "en": "Fullmetal Alchemist × Daemons of the Shadow Realm"
+      },
       "about": {
         "ja": "マンガ作品",
         "zh": "漫畫作品",
@@ -233,6 +323,11 @@
     {
       "id": "b-65646c3c76ab",
       "name": "阪神梅田本店",
+      "names": {
+        "ja": "阪神梅田本店",
+        "zh": "阪神梅田本店",
+        "en": "Hanshin Umeda"
+      },
       "about": {
         "ja": "百貨店",
         "zh": "百貨公司",
@@ -243,6 +338,11 @@
     {
       "id": "b-44d8ffe68114",
       "name": "エルメス",
+      "names": {
+        "ja": "エルメス",
+        "zh": "愛馬仕",
+        "en": "Hermès"
+      },
       "about": {
         "ja": "ファッションブランド",
         "zh": "時尚品牌",
@@ -253,6 +353,11 @@
     {
       "id": "b-ae1047038f2b",
       "name": "名古屋城",
+      "names": {
+        "ja": "名古屋城",
+        "zh": "名古屋城",
+        "en": "Nagoya Castle"
+      },
       "about": {
         "ja": "城・観光名所",
         "zh": "城堡・觀光景點",
@@ -263,6 +368,11 @@
     {
       "id": "b-5328b8bff4ac",
       "name": "ドラゴンクエスト×ファイナルファンタジー",
+      "names": {
+        "ja": "ドラゴンクエスト×ファイナルファンタジー",
+        "zh": "勇者鬥惡龍×Final Fantasy",
+        "en": "Dragon Quest × Final Fantasy"
+      },
       "about": {
         "ja": "ゲーム",
         "zh": "電玩遊戲",
@@ -273,6 +383,11 @@
     {
       "id": "b-02b1749bb78d",
       "name": "ハイキュー!!",
+      "names": {
+        "ja": "ハイキュー!!",
+        "zh": "排球少年!!",
+        "en": "Haikyu!!"
+      },
       "about": {
         "ja": "漫画・アニメ",
         "zh": "漫畫・動畫",
@@ -283,6 +398,11 @@
     {
       "id": "b-9cd2dcbc49a5",
       "name": "恵比寿ガーデンプレイス",
+      "names": {
+        "ja": "恵比寿ガーデンプレイス",
+        "zh": "惠比壽花園廣場",
+        "en": "Yebisu Garden Place"
+      },
       "about": {
         "ja": "複合施設",
         "zh": "複合商業設施",
@@ -313,6 +433,11 @@
     {
       "id": "b-c0f35a91d13a",
       "name": "ブルーノ・マーズ",
+      "names": {
+        "ja": "ブルーノ・マーズ",
+        "zh": "火星人布魯諾",
+        "en": "Bruno Mars"
+      },
       "about": {
         "ja": "ミュージシャン",
         "zh": "音樂人",
@@ -323,6 +448,11 @@
     {
       "id": "b-d7f3d986dfe3",
       "name": "ラブライブ！虹ヶ咲学園スクールアイドル同好会",
+      "names": {
+        "ja": "ラブライブ！虹ヶ咲学園スクールアイドル同好会",
+        "zh": "Love Live! 虹咲學園學園偶像同好會",
+        "en": "Love Live! Nijigasaki High School Idol Club"
+      },
       "about": {
         "ja": "アニメ",
         "zh": "動畫",
@@ -333,6 +463,11 @@
     {
       "id": "b-55643374ef72",
       "name": "東京都",
+      "names": {
+        "ja": "東京都",
+        "zh": "東京都",
+        "en": "Tokyo Metropolitan Government"
+      },
       "about": {
         "ja": "自治体",
         "zh": "東京都政府",
@@ -343,6 +478,11 @@
     {
       "id": "b-5516f83557a8",
       "name": "グロウアップショウ ～ひまわりのサーカス団～",
+      "names": {
+        "ja": "グロウアップショウ ～ひまわりのサーカス団～",
+        "zh": "Grow Up Show ～向日葵馬戲團～",
+        "en": "Grow Up Show: Sunflower Circus"
+      },
       "about": {
         "ja": "アニメ",
         "zh": "動畫",
@@ -353,6 +493,11 @@
     {
       "id": "b-7877bfe3fae7",
       "name": "代々木フォレスト・オブ・ライツ",
+      "names": {
+        "ja": "代々木フォレスト・オブ・ライツ",
+        "zh": "代代木光之森",
+        "en": "Yoyogi Forest of Lights"
+      },
       "about": {
         "ja": "イルミネーション",
         "zh": "燈飾活動",
@@ -363,6 +508,11 @@
     {
       "id": "b-e89bf2e56214",
       "name": "小田急百貨店",
+      "names": {
+        "ja": "小田急百貨店",
+        "zh": "小田急百貨店",
+        "en": "Odakyu Department Store"
+      },
       "about": {
         "ja": "百貨店",
         "zh": "百貨公司",
@@ -383,6 +533,11 @@
     {
       "id": "b-20906b089095",
       "name": "西宮神社",
+      "names": {
+        "ja": "西宮神社",
+        "zh": "西宮神社",
+        "en": "Nishinomiya Shrine"
+      },
       "about": {
         "ja": "神社",
         "zh": "神社",
@@ -393,6 +548,11 @@
     {
       "id": "b-041911f7282a",
       "name": "ガチャガチャ展",
+      "names": {
+        "ja": "ガチャガチャ展",
+        "zh": "扭蛋展",
+        "en": "Gacha Gacha Exhibition"
+      },
       "about": {
         "ja": "カプセルトイの展覧会",
         "zh": "扭蛋展覽",
@@ -403,6 +563,11 @@
     {
       "id": "b-33369f88d199",
       "name": "ムーレー",
+      "names": {
+        "ja": "ムーレー",
+        "zh": "MooRER",
+        "en": "MooRER"
+      },
       "about": {
         "ja": "アウターブランド",
         "zh": "外套品牌",
@@ -413,6 +578,11 @@
     {
       "id": "b-703f93506f45",
       "name": "アーレス",
+      "names": {
+        "ja": "アーレス",
+        "zh": "AHRES",
+        "en": "AHRES"
+      },
       "about": {
         "ja": "ビューティーブランド",
         "zh": "美妝品牌",
@@ -433,6 +603,11 @@
     {
       "id": "b-af54de4f7df0",
       "name": "バトナー",
+      "names": {
+        "ja": "バトナー",
+        "zh": "BATONER",
+        "en": "BATONER"
+      },
       "about": {
         "ja": "ニットブランド",
         "zh": "針織品牌",
@@ -453,6 +628,11 @@
     {
       "id": "b-73f606647a3b",
       "name": "Maison de 博多の森 / Pretty Fukuoka",
+      "names": {
+        "ja": "Maison de 博多の森 / Pretty Fukuoka",
+        "zh": "Maison de 博多之森 / Pretty Fukuoka",
+        "en": "Maison de Hakata no Mori / Pretty Fukuoka"
+      },
       "about": {
         "ja": "スイーツブランド",
         "zh": "甜點品牌",
@@ -463,6 +643,11 @@
     {
       "id": "b-75d2af2cecfc",
       "name": "世田谷のボロ市",
+      "names": {
+        "ja": "世田谷のボロ市",
+        "zh": "世田谷跳蚤市",
+        "en": "Setagaya Boroichi"
+      },
       "about": {
         "ja": "伝統の市",
         "zh": "傳統市集",
@@ -473,6 +658,11 @@
     {
       "id": "b-941f34afd429",
       "name": "日展",
+      "names": {
+        "ja": "日展",
+        "zh": "日展",
+        "en": "Nitten"
+      },
       "about": {
         "ja": "総合公募展",
         "zh": "綜合公開徵展",
@@ -483,6 +673,11 @@
     {
       "id": "b-e7d15ec3344b",
       "name": "千葉県立美術館",
+      "names": {
+        "ja": "千葉県立美術館",
+        "zh": "千葉縣立美術館",
+        "en": "Chiba Prefectural Museum of Art"
+      },
       "about": {
         "ja": "美術館",
         "zh": "美術館",
@@ -493,6 +688,11 @@
     {
       "id": "b-7934c90d8182",
       "name": "たべっ子どうぶつ",
+      "names": {
+        "ja": "たべっ子どうぶつ",
+        "zh": "愉快動物餅",
+        "en": "Tabekko Doubutsu"
+      },
       "about": {
         "ja": "ビスケット・キャラクター",
         "zh": "餅乾・角色",
@@ -503,6 +703,11 @@
     {
       "id": "b-7672f4078dd5",
       "name": "日本橋三越本店",
+      "names": {
+        "ja": "日本橋三越本店",
+        "zh": "日本橋三越本店",
+        "en": "Nihombashi Mitsukoshi"
+      },
       "about": {
         "ja": "百貨店",
         "zh": "百貨公司",
@@ -513,6 +718,11 @@
     {
       "id": "b-59ffe604e62f",
       "name": "バーバリー",
+      "names": {
+        "ja": "バーバリー",
+        "zh": "BURBERRY",
+        "en": "Burberry"
+      },
       "about": {
         "ja": "ファッションブランド",
         "zh": "時尚品牌",
@@ -523,6 +733,11 @@
     {
       "id": "b-9e1e430add16",
       "name": "純烈",
+      "names": {
+        "ja": "純烈",
+        "zh": "純烈",
+        "en": "Junretsu"
+      },
       "about": {
         "ja": "歌謡コーラスグループ",
         "zh": "歌謠合唱團體",
@@ -533,6 +748,11 @@
     {
       "id": "b-feb06a3a4df4",
       "name": "しろたん",
+      "names": {
+        "ja": "しろたん",
+        "zh": "海豹小白",
+        "en": "Shirotan"
+      },
       "about": {
         "ja": "キャラクター",
         "zh": "角色",
@@ -543,6 +763,11 @@
     {
       "id": "b-6f50e1992595",
       "name": "ディオール",
+      "names": {
+        "ja": "ディオール",
+        "zh": "DIOR",
+        "en": "Dior"
+      },
       "about": {
         "ja": "ラグジュアリーブランド",
         "zh": "精品品牌",
@@ -563,6 +788,11 @@
     {
       "id": "b-443372f505dd",
       "name": "文豪ストレイドッグス",
+      "names": {
+        "ja": "文豪ストレイドッグス",
+        "zh": "文豪野犬",
+        "en": "Bungo Stray Dogs"
+      },
       "about": {
         "ja": "アニメ",
         "zh": "動畫",
@@ -583,6 +813,11 @@
     {
       "id": "b-5102b9b437fa",
       "name": "リラックマ×鬼滅の刃",
+      "names": {
+        "ja": "リラックマ×鬼滅の刃",
+        "zh": "拉拉熊×鬼滅之刃",
+        "en": "Rilakkuma × Demon Slayer"
+      },
       "about": {
         "ja": "キャラクターコラボ",
         "zh": "角色聯名",
@@ -593,6 +828,11 @@
     {
       "id": "b-33c2bcf1af4c",
       "name": "京王百貨店",
+      "names": {
+        "ja": "京王百貨店",
+        "zh": "京王百貨店",
+        "en": "Keio Department Store"
+      },
       "about": {
         "ja": "百貨店",
         "zh": "百貨公司",
@@ -623,6 +863,11 @@
     {
       "id": "b-a0f1d83296f8",
       "name": "呪術廻戦",
+      "names": {
+        "ja": "呪術廻戦",
+        "zh": "咒術迴戰",
+        "en": "Jujutsu Kaisen"
+      },
       "about": {
         "ja": "人気漫画・アニメ",
         "zh": "人氣漫畫／動畫",
@@ -643,6 +888,11 @@
     {
       "id": "b-400fc0404e76",
       "name": "横浜赤レンガ倉庫",
+      "names": {
+        "ja": "横浜赤レンガ倉庫",
+        "zh": "橫濱紅磚倉庫",
+        "en": "Yokohama Red Brick Warehouse"
+      },
       "about": {
         "ja": "歴史的建造物の商業施設",
         "zh": "歷史建築商業設施",
@@ -653,6 +903,11 @@
     {
       "id": "b-9a83c88e132c",
       "name": "Tokyo 米粉マルシェ",
+      "names": {
+        "ja": "Tokyo 米粉マルシェ",
+        "zh": "Tokyo 米粉市集",
+        "en": "Tokyo Rice Flour Marche"
+      },
       "about": {
         "ja": "米粉のマルシェ",
         "zh": "米粉市集",
@@ -663,6 +918,11 @@
     {
       "id": "b-f460db02822e",
       "name": "阿佐谷イルミネーション連合会",
+      "names": {
+        "ja": "阿佐谷イルミネーション連合会",
+        "zh": "阿佐谷燈飾",
+        "en": "Asagaya Illumination"
+      },
       "about": {
         "ja": "商店街のイルミネーション",
         "zh": "商店街燈飾",
@@ -673,6 +933,11 @@
     {
       "id": "b-a03d9233f729",
       "name": "東京国立博物館",
+      "names": {
+        "ja": "東京国立博物館",
+        "zh": "東京國立博物館",
+        "en": "Tokyo National Museum"
+      },
       "about": {
         "ja": "博物館",
         "zh": "博物館",
@@ -693,6 +958,11 @@
     {
       "id": "b-039a4a516dd8",
       "name": "僕のヒーローアカデミア",
+      "names": {
+        "ja": "僕のヒーローアカデミア",
+        "zh": "我的英雄學院",
+        "en": "My Hero Academia"
+      },
       "about": {
         "ja": "人気アニメ",
         "zh": "人氣動畫",
@@ -703,6 +973,11 @@
     {
       "id": "b-d939c4383429",
       "name": "杉並区立郷土博物館",
+      "names": {
+        "ja": "杉並区立郷土博物館",
+        "zh": "杉並區立鄉土博物館",
+        "en": "Suginami Historical Museum"
+      },
       "about": {
         "ja": "郷土博物館",
         "zh": "鄉土博物館",
@@ -713,6 +988,11 @@
     {
       "id": "b-8c46a1a589bf",
       "name": "中野区立歴史民俗資料館",
+      "names": {
+        "ja": "中野区立歴史民俗資料館",
+        "zh": "中野區立歷史民俗資料館",
+        "en": "Nakano Historical Museum"
+      },
       "about": {
         "ja": "資料館",
         "zh": "資料館",
@@ -723,6 +1003,11 @@
     {
       "id": "b-97dc7f271ea1",
       "name": "あしかがフラワーパーク",
+      "names": {
+        "ja": "あしかがフラワーパーク",
+        "zh": "足利花卉公園",
+        "en": "Ashikaga Flower Park"
+      },
       "about": {
         "ja": "フラワーパーク",
         "zh": "花卉公園",
@@ -733,6 +1018,11 @@
     {
       "id": "b-21c9930b7153",
       "name": "江ノ島電鉄",
+      "names": {
+        "ja": "江ノ島電鉄",
+        "zh": "江之島電鐵",
+        "en": "Enoshima Electric Railway"
+      },
       "about": {
         "ja": "鉄道会社",
         "zh": "鐵道公司",
@@ -743,6 +1033,11 @@
     {
       "id": "b-445d76cf4f4b",
       "name": "杉並区",
+      "names": {
+        "ja": "杉並区",
+        "zh": "杉並區",
+        "en": "Suginami City"
+      },
       "about": {
         "ja": "区のまち歩きイベント",
         "zh": "區的散步活動",
@@ -753,6 +1048,11 @@
     {
       "id": "b-e95a940031eb",
       "name": "下北沢演劇祭",
+      "names": {
+        "ja": "下北沢演劇祭",
+        "zh": "下北澤戲劇祭",
+        "en": "Shimokitazawa Theatre Festival"
+      },
       "about": {
         "ja": "演劇祭",
         "zh": "戲劇祭",
@@ -763,6 +1063,11 @@
     {
       "id": "b-79e08d46f8cf",
       "name": "堂本印象美術館",
+      "names": {
+        "ja": "堂本印象美術館",
+        "zh": "堂本印象美術館",
+        "en": "Domoto Insho Museum"
+      },
       "about": {
         "ja": "美術館",
         "zh": "美術館",
@@ -773,6 +1078,11 @@
     {
       "id": "b-d8cb65342e76",
       "name": "ヨコハマミライト",
+      "names": {
+        "ja": "ヨコハマミライト",
+        "zh": "橫濱未來之光",
+        "en": "YOKOHAMA MIRIGHT"
+      },
       "about": {
         "ja": "イルミネーション",
         "zh": "燈飾活動",
@@ -783,6 +1093,11 @@
     {
       "id": "b-7a993c801756",
       "name": "杉並アニメーションミュージアム",
+      "names": {
+        "ja": "杉並アニメーションミュージアム",
+        "zh": "杉並動畫博物館",
+        "en": "Suginami Animation Museum"
+      },
       "about": {
         "ja": "アニメーションミュージアム",
         "zh": "動畫博物館",
@@ -823,6 +1138,11 @@
     {
       "id": "b-c411c94a4696",
       "name": "ポケモン",
+      "names": {
+        "ja": "ポケモン",
+        "zh": "寶可夢",
+        "en": "Pokémon"
+      },
       "about": {
         "ja": "ゲーム・アニメ",
         "zh": "遊戲・動畫",
@@ -833,6 +1153,11 @@
     {
       "id": "b-123eba735b2d",
       "name": "然花抄院",
+      "names": {
+        "ja": "然花抄院",
+        "zh": "然花抄院",
+        "en": "Zen Kashoin"
+      },
       "about": {
         "ja": "菓子処",
         "zh": "甜點店",
@@ -843,6 +1168,11 @@
     {
       "id": "b-bac6bcb8dddf",
       "name": "ブルーアーカイブ",
+      "names": {
+        "ja": "ブルーアーカイブ",
+        "zh": "蔚藍檔案",
+        "en": "Blue Archive"
+      },
       "about": {
         "ja": "ゲーム",
         "zh": "遊戲",
@@ -853,6 +1183,11 @@
     {
       "id": "b-5f2d920310a5",
       "name": "嬉野茶",
+      "names": {
+        "ja": "嬉野茶",
+        "zh": "嬉野茶",
+        "en": "Ureshino Tea"
+      },
       "about": {
         "ja": "日本茶",
         "zh": "日本茶",
@@ -863,6 +1198,11 @@
     {
       "id": "b-0a9d2cb81213",
       "name": "ワンピース",
+      "names": {
+        "ja": "ワンピース",
+        "zh": "航海王",
+        "en": "One Piece"
+      },
       "about": {
         "ja": "漫画・アニメ",
         "zh": "漫畫・動畫",
@@ -873,6 +1213,11 @@
     {
       "id": "b-283522ceb70a",
       "name": "サンローラン",
+      "names": {
+        "ja": "サンローラン",
+        "zh": "SAINT LAURENT",
+        "en": "Saint Laurent"
+      },
       "about": {
         "ja": "ファッションブランド",
         "zh": "時尚品牌",
@@ -883,6 +1228,11 @@
     {
       "id": "b-0c0a49f504b2",
       "name": "薬屋のひとりごと",
+      "names": {
+        "ja": "薬屋のひとりごと",
+        "zh": "藥師少女的獨語",
+        "en": "The Apothecary Diaries"
+      },
       "about": {
         "ja": "人気アニメ・小説",
         "zh": "人氣動畫・小說",
@@ -893,6 +1243,11 @@
     {
       "id": "b-74ab30c3d85e",
       "name": "ハリー・ポッター",
+      "names": {
+        "ja": "ハリー・ポッター",
+        "zh": "哈利波特",
+        "en": "Harry Potter"
+      },
       "about": {
         "ja": "映画",
         "zh": "電影",
@@ -913,6 +1268,11 @@
     {
       "id": "b-d9e8f618383b",
       "name": "ムーミン",
+      "names": {
+        "ja": "ムーミン",
+        "zh": "嚕嚕米",
+        "en": "Moomin"
+      },
       "about": {
         "ja": "キャラクター",
         "zh": "角色",
@@ -923,6 +1283,11 @@
     {
       "id": "b-1152142d6157",
       "name": "表参道イルミネーション",
+      "names": {
+        "ja": "表参道イルミネーション",
+        "zh": "表參道燈飾",
+        "en": "Omotesando Illumination"
+      },
       "about": {
         "ja": "イルミネーションイベント",
         "zh": "燈飾活動",
@@ -933,6 +1298,11 @@
     {
       "id": "b-a3e41269e0c1",
       "name": "青の洞窟 SHIBUYA",
+      "names": {
+        "ja": "青の洞窟 SHIBUYA",
+        "zh": "青之洞窟 SHIBUYA",
+        "en": "Ao no Dokutsu SHIBUYA"
+      },
       "about": {
         "ja": "イルミネーションイベント",
         "zh": "燈飾活動",
@@ -973,6 +1343,11 @@
     {
       "id": "b-982169af8e40",
       "name": "ブルガリ",
+      "names": {
+        "ja": "ブルガリ",
+        "zh": "寶格麗",
+        "en": "BVLGARI"
+      },
       "about": {
         "ja": "ラグジュアリーブランド",
         "zh": "奢華品牌",
@@ -983,6 +1358,11 @@
     {
       "id": "b-cc3110c3e2e3",
       "name": "みなとみらい Christmas Market",
+      "names": {
+        "ja": "みなとみらい Christmas Market",
+        "zh": "港未來聖誕市集",
+        "en": "Minatomirai Christmas Market"
+      },
       "about": {
         "ja": "クリスマスマーケット",
         "zh": "聖誕市集",
@@ -1100,7 +1480,9 @@
             "ja": "横浜市中区",
             "zh": "橫濱市中區",
             "en": "Naka, Yokohama"
-          }
+          },
+          "lat": 35.4447,
+          "lon": 139.6421
         }
       ]
     },
@@ -1189,7 +1571,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -1268,7 +1652,9 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         },
         {
           "id": "jp27128",
@@ -1277,7 +1663,9 @@
             "ja": "大阪市中央区",
             "zh": "大阪市中央區",
             "en": "Chuo, Osaka"
-          }
+          },
+          "lat": 34.6811,
+          "lon": 135.5097
         }
       ]
     },
@@ -1316,7 +1704,17 @@
       "prefectures": [
         "osaka"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急梅田本店",
+            "en": "Hankyu Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -1382,7 +1780,9 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         }
       ]
     },
@@ -1475,7 +1875,9 @@
             "ja": "横浜市港北区",
             "zh": "橫濱市港北區",
             "en": "Kohoku, Yokohama"
-          }
+          },
+          "lat": 35.5189,
+          "lon": 139.6331
         }
       ]
     },
@@ -1514,7 +1916,17 @@
       "prefectures": [
         "kyoto"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "京都タワー",
+            "zh": "京都塔",
+            "en": "Kyoto Tower"
+          },
+          "lat": 34.9875,
+          "lon": 135.759167
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -1589,7 +2001,9 @@
             "ja": "京都市下京区",
             "zh": "京都市下京區",
             "en": "Shimogyo, Kyoto"
-          }
+          },
+          "lat": 34.9875,
+          "lon": 135.7556
         }
       ]
     },
@@ -1696,7 +2110,9 @@
             "ja": "鎌倉市",
             "zh": "鎌倉市",
             "en": "Kamakura"
-          }
+          },
+          "lat": 35.3192,
+          "lon": 139.5472
         }
       ]
     },
@@ -1857,7 +2273,9 @@
             "ja": "長崎市",
             "zh": "長崎市",
             "en": "Nagasaki"
-          }
+          },
+          "lat": 32.7495,
+          "lon": 129.8796
         }
       ]
     },
@@ -1989,7 +2407,9 @@
             "ja": "福岡市中央区",
             "zh": "福岡市中央區",
             "en": "Chuo, Fukuoka"
-          }
+          },
+          "lat": 33.5892,
+          "lon": 130.3928
         }
       ]
     },
@@ -2100,7 +2520,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "TAKANAWA GATEWAY CITY",
+            "zh": "TAKANAWA GATEWAY CITY",
+            "en": "TAKANAWA GATEWAY CITY"
+          },
+          "lat": 35.6355,
+          "lon": 139.7407
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -2144,7 +2574,9 @@
             "ja": "港区",
             "zh": "港區",
             "en": "Minato"
-          }
+          },
+          "lat": 35.658,
+          "lon": 139.7515
         }
       ]
     },
@@ -2229,7 +2661,9 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         }
       ]
     },
@@ -2318,7 +2752,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -2412,7 +2848,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -2501,7 +2939,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -2590,7 +3030,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -2726,7 +3168,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -2819,7 +3263,9 @@
             "ja": "文京区",
             "zh": "文京區",
             "en": "Bunkyo"
-          }
+          },
+          "lat": 35.708,
+          "lon": 139.7523
         }
       ]
     },
@@ -2908,7 +3354,9 @@
             "ja": "品川区",
             "zh": "品川區",
             "en": "Shinagawa"
-          }
+          },
+          "lat": 35.6092,
+          "lon": 139.7302
         }
       ]
     },
@@ -2982,7 +3430,9 @@
             "ja": "世田谷区",
             "zh": "世田谷區",
             "en": "Setagaya"
-          }
+          },
+          "lat": 35.6466,
+          "lon": 139.6532
         }
       ]
     },
@@ -3067,7 +3517,9 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         }
       ]
     },
@@ -3106,7 +3558,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店",
+            "zh": "伊勢丹新宿店",
+            "en": "Isetan Shinjuku"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3146,7 +3608,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -3185,7 +3649,17 @@
       "prefectures": [
         "osaka"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "阪神梅田本店",
+            "zh": "阪神梅田本店",
+            "en": "Hanshin Umeda Main Store"
+          },
+          "lat": 34.700691,
+          "lon": 135.497528
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -3221,7 +3695,9 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         }
       ]
     },
@@ -3357,7 +3833,9 @@
             "ja": "中央区",
             "zh": "中央區",
             "en": "Chuo"
-          }
+          },
+          "lat": 35.6706,
+          "lon": 139.772
         }
       ]
     },
@@ -3441,7 +3919,9 @@
             "ja": "名古屋市中区",
             "zh": "名古屋市中區",
             "en": "Naka, Nagoya"
-          }
+          },
+          "lat": 35.1686,
+          "lon": 136.9103
         }
       ]
     },
@@ -3549,7 +4029,9 @@
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
@@ -3638,7 +4120,9 @@
             "ja": "港区",
             "zh": "港區",
             "en": "Minato"
-          }
+          },
+          "lat": 35.658,
+          "lon": 139.7515
         }
       ]
     },
@@ -3731,7 +4215,9 @@
             "ja": "目黒区",
             "zh": "目黑區",
             "en": "Meguro"
-          }
+          },
+          "lat": 35.6415,
+          "lon": 139.6983
         },
         {
           "id": "jp13113",
@@ -3740,7 +4226,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -3830,7 +4318,9 @@
             "ja": "福岡市博多区",
             "zh": "福岡市博多區",
             "en": "Hakata, Fukuoka"
-          }
+          },
+          "lat": 33.5914,
+          "lon": 130.4147
         }
       ]
     },
@@ -3923,7 +4413,9 @@
             "ja": "江東区",
             "zh": "江東區",
             "en": "Koto"
-          }
+          },
+          "lat": 35.6728,
+          "lon": 139.8173
         }
       ]
     },
@@ -4017,7 +4509,9 @@
             "ja": "札幌市豊平区",
             "zh": "札幌市豐平區",
             "en": "Toyohira, Sapporo"
-          }
+          },
+          "lat": 43.0133,
+          "lon": 141.3911
         },
         {
           "id": "jp23102",
@@ -4026,7 +4520,9 @@
             "ja": "名古屋市東区",
             "zh": "名古屋市東區",
             "en": "Higashi, Nagoya"
-          }
+          },
+          "lat": 35.1794,
+          "lon": 136.9261
         }
       ]
     },
@@ -4115,7 +4611,9 @@
             "ja": "豊島区",
             "zh": "豐島區",
             "en": "Toshima"
-          }
+          },
+          "lat": 35.7261,
+          "lon": 139.7167
         }
       ]
     },
@@ -4154,7 +4652,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "新宿髙島屋",
+            "zh": "新宿高島屋",
+            "en": "Shinjuku Takashimaya"
+          },
+          "lat": 35.687694,
+          "lon": 139.702139
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4184,7 +4692,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -4269,7 +4779,9 @@
             "ja": "千代田区",
             "zh": "千代田區",
             "en": "Chiyoda"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7536
         }
       ]
     },
@@ -4357,7 +4869,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -4442,7 +4956,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -4535,7 +5051,9 @@
             "ja": "名古屋市東区",
             "zh": "名古屋市東區",
             "en": "Higashi, Nagoya"
-          }
+          },
+          "lat": 35.1794,
+          "lon": 136.9261
         }
       ]
     },
@@ -4624,7 +5142,9 @@
             "ja": "西宮市",
             "zh": "西宮市",
             "en": "Nishinomiya"
-          }
+          },
+          "lat": 34.7376,
+          "lon": 135.3417
         }
       ]
     },
@@ -4663,7 +5183,17 @@
       "prefectures": [
         "osaka"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "なんばスカイオ",
+            "zh": "難波 SkyO",
+            "en": "Namba SkyO"
+          },
+          "lat": 34.664921,
+          "lon": 135.501114
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -4717,7 +5247,9 @@
             "ja": "大阪市中央区",
             "zh": "大阪市中央區",
             "en": "Chuo, Osaka"
-          }
+          },
+          "lat": 34.6811,
+          "lon": 135.5097
         }
       ]
     },
@@ -4811,7 +5343,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -4905,7 +5439,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -4998,7 +5534,9 @@
             "ja": "文京区",
             "zh": "文京區",
             "en": "Bunkyo"
-          }
+          },
+          "lat": 35.708,
+          "lon": 139.7523
         }
       ]
     },
@@ -5092,7 +5630,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -5131,7 +5671,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "SHIBUYA TSUTAYA",
+            "zh": "SHIBUYA TSUTAYA",
+            "en": "SHIBUYA TSUTAYA"
+          },
+          "lat": 35.659917,
+          "lon": 139.700306
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5161,7 +5711,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -5255,7 +5807,9 @@
             "ja": "福岡市博多区",
             "zh": "福岡市博多區",
             "en": "Hakata, Fukuoka"
-          }
+          },
+          "lat": 33.5914,
+          "lon": 130.4147
         }
       ]
     },
@@ -5334,7 +5888,9 @@
             "ja": "世田谷区",
             "zh": "世田谷區",
             "en": "Setagaya"
-          }
+          },
+          "lat": 35.6466,
+          "lon": 139.6532
         }
       ]
     },
@@ -5470,7 +6026,9 @@
             "ja": "京都市左京区",
             "zh": "京都市左京區",
             "en": "Sakyo, Kyoto"
-          }
+          },
+          "lat": 35.0483,
+          "lon": 135.7783
         }
       ]
     },
@@ -5509,7 +6067,17 @@
       "prefectures": [
         "chiba"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "千葉県立美術館",
+            "zh": "千葉縣立美術館",
+            "en": "Chiba Prefectural Museum of Art"
+          },
+          "lat": 35.601139,
+          "lon": 140.100917
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5531,7 +6099,19 @@
       },
       "photo": "5dcdfff02941-485216.webp",
       "booking": null,
-      "districts": null
+      "districts": [
+        {
+          "id": "jp12101",
+          "region": "chiba",
+          "name": {
+            "ja": "千葉市中央区",
+            "zh": "千葉市中央區",
+            "en": "Chuo, Chiba"
+          },
+          "lat": 35.6206,
+          "lon": 140.1358
+        }
+      ]
     },
     {
       "id": "d59d20c5120a",
@@ -5568,7 +6148,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "銀座三越",
+            "zh": "銀座三越",
+            "en": "Ginza Mitsukoshi"
+          },
+          "lat": 35.671577,
+          "lon": 139.765594
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -5617,7 +6207,9 @@
             "ja": "中央区",
             "zh": "中央區",
             "en": "Chuo"
-          }
+          },
+          "lat": 35.6706,
+          "lon": 139.772
         }
       ]
     },
@@ -5706,7 +6298,9 @@
             "ja": "中央区",
             "zh": "中央區",
             "en": "Chuo"
-          }
+          },
+          "lat": 35.6706,
+          "lon": 139.772
         }
       ]
     },
@@ -5805,7 +6399,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -5898,7 +6494,9 @@
             "ja": "千代田区",
             "zh": "千代田區",
             "en": "Chiyoda"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7536
         }
       ]
     },
@@ -5937,7 +6535,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "東京スカイツリー",
+            "zh": "東京晴空塔",
+            "en": "Tokyo Skytree"
+          },
+          "lat": 35.710056,
+          "lon": 139.810722
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6036,7 +6644,9 @@
             "ja": "墨田区",
             "zh": "墨田區",
             "en": "Sumida"
-          }
+          },
+          "lat": 35.7107,
+          "lon": 139.8015
         }
       ]
     },
@@ -6075,7 +6685,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "伊勢丹新宿店",
+            "zh": "伊勢丹新宿店",
+            "en": "Isetan Shinjuku"
+          },
+          "lat": 35.691074,
+          "lon": 139.704651
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6101,7 +6721,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -6204,7 +6826,9 @@
             "ja": "大阪市中央区",
             "zh": "大阪市中央區",
             "en": "Chuo, Osaka"
-          }
+          },
+          "lat": 34.6811,
+          "lon": 135.5097
         }
       ]
     },
@@ -6303,7 +6927,9 @@
             "ja": "千代田区",
             "zh": "千代田區",
             "en": "Chiyoda"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7536
         }
       ]
     },
@@ -6342,7 +6968,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "Vlag yokohama",
+            "zh": "Vlag yokohama",
+            "en": "Vlag yokohama"
+          },
+          "lat": 35.468845,
+          "lon": 139.624023
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6406,13 +7042,26 @@
       "booking": null,
       "districts": [
         {
+          "id": "jp14102",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市神奈川区",
+            "zh": "橫濱市神奈川區",
+            "en": "Kanagawa, Yokohama"
+          },
+          "lat": 35.4769,
+          "lon": 139.6294
+        },
+        {
           "id": "jp14103",
           "region": "kanagawa",
           "name": {
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
@@ -6501,7 +7150,9 @@
             "ja": "千代田区",
             "zh": "千代田區",
             "en": "Chiyoda"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7536
         }
       ]
     },
@@ -6540,7 +7191,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "京王百貨店新宿店",
+            "zh": "京王百貨店新宿店",
+            "en": "Keio Department Store, Shinjuku"
+          },
+          "lat": 35.69013,
+          "lon": 139.69914
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6570,7 +7231,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -6664,7 +7327,9 @@
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
@@ -6703,7 +7368,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "SHIBUYA109渋谷店",
+            "zh": "SHIBUYA109 澀谷店",
+            "en": "SHIBUYA109"
+          },
+          "lat": 35.659544,
+          "lon": 139.699011
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6739,7 +7414,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -6778,7 +7455,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "新宿住友ビル",
+            "zh": "新宿住友大樓",
+            "en": "Shinjuku Sumitomo Building"
+          },
+          "lat": 35.691265,
+          "lon": 139.692605
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -6813,7 +7500,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -6953,7 +7642,9 @@
             "ja": "横浜市港北区",
             "zh": "橫濱市港北區",
             "en": "Kohoku, Yokohama"
-          }
+          },
+          "lat": 35.5189,
+          "lon": 139.6331
         }
       ]
     },
@@ -7055,7 +7746,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "横浜赤レンガ倉庫",
+            "zh": "橫濱紅磚倉庫",
+            "en": "Yokohama Red Brick Warehouse"
+          },
+          "lat": 35.4522,
+          "lon": 139.643
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7081,7 +7782,9 @@
             "ja": "横浜市中区",
             "zh": "橫濱市中區",
             "en": "Naka, Yokohama"
-          }
+          },
+          "lat": 35.4447,
+          "lon": 139.6421
         }
       ]
     },
@@ -7169,7 +7872,9 @@
             "ja": "世田谷区",
             "zh": "世田谷區",
             "en": "Setagaya"
-          }
+          },
+          "lat": 35.6466,
+          "lon": 139.6532
         }
       ]
     },
@@ -7208,7 +7913,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "阿佐ケ谷駅",
+            "zh": "阿佐谷站",
+            "en": "Asagaya Station"
+          },
+          "lat": 35.705,
+          "lon": 139.635
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7247,7 +7962,9 @@
             "ja": "杉並区",
             "zh": "杉並區",
             "en": "Suginami"
-          }
+          },
+          "lat": 35.6995,
+          "lon": 139.6364
         }
       ]
     },
@@ -7340,7 +8057,9 @@
             "ja": "台東区",
             "zh": "台東區",
             "en": "Taito"
-          }
+          },
+          "lat": 35.7125,
+          "lon": 139.78
         }
       ]
     },
@@ -7497,7 +8216,9 @@
             "ja": "福岡市博多区",
             "zh": "福岡市博多區",
             "en": "Hakata, Fukuoka"
-          }
+          },
+          "lat": 33.5914,
+          "lon": 130.4147
         }
       ]
     },
@@ -7566,7 +8287,9 @@
             "ja": "中央区",
             "zh": "中央區",
             "en": "Chuo"
-          }
+          },
+          "lat": 35.6706,
+          "lon": 139.772
         }
       ]
     },
@@ -7654,7 +8377,9 @@
             "ja": "杉並区",
             "zh": "杉並區",
             "en": "Suginami"
-          }
+          },
+          "lat": 35.6995,
+          "lon": 139.6364
         }
       ]
     },
@@ -7734,7 +8459,9 @@
             "ja": "中野区",
             "zh": "中野區",
             "en": "Nakano"
-          }
+          },
+          "lat": 35.7073,
+          "lon": 139.6637
         }
       ]
     },
@@ -7773,7 +8500,17 @@
       "prefectures": [
         "tochigi"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "あしかがフラワーパーク",
+            "zh": "足利花卉公園",
+            "en": "Ashikaga Flower Park"
+          },
+          "lat": 36.315,
+          "lon": 139.522028
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7803,7 +8540,9 @@
             "ja": "足利市",
             "zh": "足利市",
             "en": "Ashikaga"
-          }
+          },
+          "lat": 36.3402,
+          "lon": 139.4497
         }
       ]
     },
@@ -7842,7 +8581,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "江の島サムエル・コッキング苑",
+            "zh": "江之島 Samuel Cocking 苑",
+            "en": "Enoshima Samuel Cocking Garden"
+          },
+          "lat": 35.299722,
+          "lon": 139.478333
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7872,7 +8621,9 @@
             "ja": "藤沢市",
             "zh": "藤澤市",
             "en": "Fujisawa"
-          }
+          },
+          "lat": 35.3388,
+          "lon": 139.4909
         }
       ]
     },
@@ -7911,7 +8662,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "横浜赤レンガ倉庫",
+            "zh": "橫濱紅磚倉庫",
+            "en": "Yokohama Red Brick Warehouse"
+          },
+          "lat": 35.4522,
+          "lon": 139.643
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -7941,7 +8702,9 @@
             "ja": "横浜市中区",
             "zh": "橫濱市中區",
             "en": "Naka, Yokohama"
-          }
+          },
+          "lat": 35.4447,
+          "lon": 139.6421
         }
       ]
     },
@@ -7980,7 +8743,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "阿佐ケ谷駅",
+            "zh": "阿佐谷站",
+            "en": "Asagaya Station"
+          },
+          "lat": 35.705,
+          "lon": 139.635
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8020,7 +8793,9 @@
             "ja": "杉並区",
             "zh": "杉並區",
             "en": "Suginami"
-          }
+          },
+          "lat": 35.6995,
+          "lon": 139.6364
         }
       ]
     },
@@ -8059,7 +8834,17 @@
       "prefectures": [
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "本多劇場",
+            "zh": "本多劇場",
+            "en": "Honda Theater"
+          },
+          "lat": 35.661583,
+          "lon": 139.668306
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8085,7 +8870,9 @@
             "ja": "世田谷区",
             "zh": "世田谷區",
             "en": "Setagaya"
-          }
+          },
+          "lat": 35.6466,
+          "lon": 139.6532
         }
       ]
     },
@@ -8242,7 +9029,9 @@
             "ja": "京都市北区",
             "zh": "京都市北區",
             "en": "Kita, Kyoto"
-          }
+          },
+          "lat": 35.0411,
+          "lon": 135.7542
         }
       ]
     },
@@ -8281,7 +9070,17 @@
       "prefectures": [
         "kanagawa"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "グランモール公園",
+            "zh": "Grand Mall 公園",
+            "en": "Grand Mall Park"
+          },
+          "lat": 35.457167,
+          "lon": 139.631167
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -8326,7 +9125,9 @@
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
@@ -8414,7 +9215,9 @@
             "ja": "杉並区",
             "zh": "杉並區",
             "en": "Suginami"
-          }
+          },
+          "lat": 35.6995,
+          "lon": 139.6364
         }
       ]
     },
@@ -8697,7 +9500,9 @@
             "ja": "さいたま市大宮区",
             "zh": "埼玉市大宮區",
             "en": "Omiya, Saitama"
-          }
+          },
+          "lat": 35.9061,
+          "lon": 139.6286
         },
         {
           "id": "jp13101",
@@ -8706,7 +9511,9 @@
             "ja": "千代田区",
             "zh": "千代田區",
             "en": "Chiyoda"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7536
         },
         {
           "id": "jp13112",
@@ -8715,7 +9522,9 @@
             "ja": "世田谷区",
             "zh": "世田谷區",
             "en": "Setagaya"
-          }
+          },
+          "lat": 35.6466,
+          "lon": 139.6532
         },
         {
           "id": "jp14103",
@@ -8724,7 +9533,9 @@
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
@@ -8881,7 +9692,9 @@
             "ja": "京都市中京区",
             "zh": "京都市中京區",
             "en": "Nakagyo, Kyoto"
-          }
+          },
+          "lat": 35.01,
+          "lon": 135.7514
         }
       ]
     },
@@ -8993,7 +9806,17 @@
         "kyoto",
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "渋谷ヒカリエ",
+            "zh": "澀谷 Hikarie",
+            "en": "Shibuya Hikarie"
+          },
+          "lat": 35.6589,
+          "lon": 139.703
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9043,7 +9866,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         },
         {
           "id": "jp26104",
@@ -9052,7 +9877,9 @@
             "ja": "京都市中京区",
             "zh": "京都市中京區",
             "en": "Nakagyo, Kyoto"
-          }
+          },
+          "lat": 35.01,
+          "lon": 135.7514
         }
       ]
     },
@@ -9232,7 +10059,17 @@
         "kyoto",
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "渋谷ヒカリエ",
+            "zh": "澀谷 Hikarie",
+            "en": "Shibuya Hikarie"
+          },
+          "lat": 35.6589,
+          "lon": 139.703
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9282,7 +10119,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         },
         {
           "id": "jp26104",
@@ -9291,7 +10130,9 @@
             "ja": "京都市中京区",
             "zh": "京都市中京區",
             "en": "Nakagyo, Kyoto"
-          }
+          },
+          "lat": 35.01,
+          "lon": 135.7514
         }
       ]
     },
@@ -9479,7 +10320,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -9725,7 +10568,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -9806,7 +10651,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         }
       ]
     },
@@ -9909,7 +10756,17 @@
         "kyoto",
         "tokyo"
       ],
-      "spots": null,
+      "spots": [
+        {
+          "name": {
+            "ja": "渋谷ヒカリエ",
+            "zh": "澀谷 Hikarie",
+            "en": "Shibuya Hikarie"
+          },
+          "lat": 35.6589,
+          "lon": 139.703
+        }
+      ],
       "video": null,
       "details": {
         "points": [
@@ -9959,7 +10816,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         },
         {
           "id": "jp26104",
@@ -9968,7 +10827,9 @@
             "ja": "京都市中京区",
             "zh": "京都市中京區",
             "en": "Nakagyo, Kyoto"
-          }
+          },
+          "lat": 35.01,
+          "lon": 135.7514
         }
       ]
     },
@@ -10052,7 +10913,9 @@
             "ja": "新宿区",
             "zh": "新宿區",
             "en": "Shinjuku"
-          }
+          },
+          "lat": 35.6939,
+          "lon": 139.7034
         },
         {
           "id": "jp13113",
@@ -10061,7 +10924,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -10145,7 +11010,9 @@
             "ja": "中央区",
             "zh": "中央區",
             "en": "Chuo"
-          }
+          },
+          "lat": 35.6706,
+          "lon": 139.772
         }
       ]
     },
@@ -10229,7 +11096,9 @@
             "ja": "港区",
             "zh": "港區",
             "en": "Minato"
-          }
+          },
+          "lat": 35.658,
+          "lon": 139.7515
         },
         {
           "id": "jp13113",
@@ -10238,7 +11107,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -10327,7 +11198,9 @@
             "ja": "渋谷区",
             "zh": "澀谷區",
             "en": "Shibuya"
-          }
+          },
+          "lat": 35.6637,
+          "lon": 139.6977
         }
       ]
     },
@@ -10469,7 +11342,9 @@
             "ja": "武蔵野市",
             "zh": "武藏野市",
             "en": "Musashino"
-          }
+          },
+          "lat": 35.7177,
+          "lon": 139.5661
         }
       ]
     },
@@ -10562,7 +11437,9 @@
             "ja": "港区",
             "zh": "港區",
             "en": "Minato"
-          }
+          },
+          "lat": 35.658,
+          "lon": 139.7515
         }
       ]
     },
@@ -10656,7 +11533,9 @@
             "ja": "福岡市博多区",
             "zh": "福岡市博多區",
             "en": "Hakata, Fukuoka"
-          }
+          },
+          "lat": 33.5914,
+          "lon": 130.4147
         }
       ]
     },
@@ -10741,7 +11620,9 @@
             "ja": "大阪市北区",
             "zh": "大阪市北區",
             "en": "Kita, Osaka"
-          }
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         }
       ]
     },
@@ -10830,7 +11711,9 @@
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
@@ -10929,7 +11812,9 @@
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
@@ -11023,7 +11908,9 @@
             "ja": "横浜市西区",
             "zh": "橫濱市西區",
             "en": "Nishi, Yokohama"
-          }
+          },
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     }
