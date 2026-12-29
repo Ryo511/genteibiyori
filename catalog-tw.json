@@ -1631,6 +1631,76 @@
       "mapQuery": "台北SOGO大巨蛋遠東Garden City 2樓"
     },
     {
+      "id": "b-2755d97e2a54",
+      "name": "松山文創園區",
+      "about": {
+        "ja": "文化創意園区",
+        "zh": "文創園區",
+        "en": "Cultural park"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-bbef3be96a0d",
+      "name": "基隆美術館",
+      "about": {
+        "ja": "美術館",
+        "zh": "美術館",
+        "en": "Art museum"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-785dc8fff6ec",
+      "name": "新竹市玻璃工藝博物館",
+      "about": {
+        "ja": "ガラス工芸博物館",
+        "zh": "玻璃工藝博物館",
+        "en": "Glass museum"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-1be00a2822a4",
+      "name": "回歸線娛樂",
+      "about": {
+        "ja": "展覧主催",
+        "zh": "展覽主辦",
+        "en": "Exhibition organizer"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-3cfe0736bd9d",
+      "name": "台灣設計研究院",
+      "about": {
+        "ja": "デザイン研究機関",
+        "zh": "設計研究院",
+        "en": "Design research institute"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-d393c0a892cb",
+      "name": "翡冷翠文創",
+      "about": {
+        "ja": "展覧主催",
+        "zh": "展覽主辦",
+        "en": "Exhibition organizer"
+      },
+      "mapQuery": null
+    },
+    {
+      "id": "b-622f47e46e25",
+      "name": "桃園市兒童美術館",
+      "about": {
+        "ja": "児童美術館",
+        "zh": "兒童美術館",
+        "en": "Children's art museum"
+      },
+      "mapQuery": null
+    },
+    {
       "id": "b-cec11f954e07",
       "name": "CHANEL",
       "about": {
@@ -17918,6 +17988,466 @@
       ],
       "country": "tw",
       "official": false
+    },
+    {
+      "id": "41f4196a6ee4",
+      "brandID": "b-2755d97e2a54",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "松山文創園区アートウィンドウ計画—海潮如息：水、土地と私たち",
+        "zh": "松山文創園區藝術窗框計畫—海潮如息：水、土地與我們",
+        "en": "Art Window Project — Breathing Ocean: Water, Whenua, Us"
+      },
+      "summary": {
+        "ja": "オークランド写真祭と連携した屋外窓枠の写真展で、水と暮らすオークランドの人々の瞬間を映す。",
+        "zh": "與奧克蘭攝影節合作的戶外窗框攝影展，呈現奧克蘭居民與水相連的日常瞬間。",
+        "en": "An outdoor window-frame photography show with the Auckland Festival of Photography, capturing Aucklanders' everyday ties to water."
+      },
+      "price": null,
+      "startsOn": "2026-11-06",
+      "endsOn": "2027-01-03",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "松山文創園区 文創大街",
+        "zh": "松山文創園區 文創大街 北向製菸工廠窗框",
+        "en": "Songshan Cultural and Creative Park, Tobacco Factory window frames"
+      },
+      "sourceURL": "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "24時間開放で、予約は不要です。",
+            "zh": "24小時開放、無需預約。",
+            "en": "Open 24 hours, no reservation needed."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "41f4196a6ee4-5951c9.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "9ecccb078d5f",
+      "brandID": "b-bbef3be96a0d",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "流動する港、世界の基隆『瓶中船 Ship in a Bottle』",
+        "zh": "流動的港口，世界的基隆「瓶中船」",
+        "en": "Flowing Port, the World's Keelung: Ship in a Bottle"
+      },
+      "summary": {
+        "ja": "現代アートと収蔵品で、基隆400年の港の歴史を海洋文化から都市の記憶まで読み直す展覧会。",
+        "zh": "以當代藝術與典藏作品重讀基隆四百年港口歷史，從海洋文化到城市記憶。",
+        "en": "Contemporary art and collection works reread Keelung's 400 years as a port, from maritime culture to city memory."
+      },
+      "price": null,
+      "startsOn": "2026-10-16",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "基隆市",
+        "zh": "基隆市",
+        "en": "Keelung City"
+      },
+      "places": {
+        "ja": "基隆美術館",
+        "zh": "基隆美術館 1樓、M樓",
+        "en": "Keelung Museum of Art"
+      },
+      "sourceURL": "https://kmoa.klcg.gov.tw/News_Photo_Content.aspx?n=7487&s=19317",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "keelung"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "無料",
+          "zh": "免費入場",
+          "en": "Free admission"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "9ecccb078d5f-d44a89.webp",
+      "booking": null,
+      "districts": null,
+      "country": "tw"
+    },
+    {
+      "id": "8913273de47e",
+      "brandID": "b-785dc8fff6ec",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "ガラスは止まらない：チェコ・ガラスの新鋭展",
+        "zh": "玻璃從不停歇：捷克玻璃新銳創作展",
+        "en": "Never Stay Still: Emerging Voices in Contemporary Czech Glass"
+      },
+      "summary": {
+        "ja": "チェコの若手ガラス作家26名が、数百年の伝統の上で工芸・デザイン・アートの交わりを探る。",
+        "zh": "匯集26位捷克玻璃新銳創作者，在數百年玻璃傳統上探索工藝、設計與藝術的交會。",
+        "en": "Twenty-six emerging Czech glass artists explore where craft, design and art meet atop centuries of glassmaking tradition."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2027-04-04",
+      "area": {
+        "ja": "新竹市",
+        "zh": "新竹市",
+        "en": "Hsinchu City"
+      },
+      "places": {
+        "ja": "新竹市ガラス工芸博物館",
+        "zh": "新竹市玻璃工藝博物館",
+        "en": "Glass Museum of Hsinchu City"
+      },
+      "sourceURL": "https://culture.hccg.gov.tw/ch/home.jsp?id=159&parentpath=0,3&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=202611150001&t=MunicipalNews&mserno=201808270007",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hsinchu"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "8913273de47e-e5fbc5.webp",
+      "booking": null,
+      "districts": null,
+      "country": "tw"
+    },
+    {
+      "id": "f57ab3a30ef0",
+      "brandID": "b-1be00a2822a4",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "DEATH NOTE【正義の対決】没入体験展",
+        "zh": "死亡筆記本【正義的對決】沉浸體驗展",
+        "en": "Death Note: Clash of Justice Immersive Exhibition"
+      },
+      "summary": {
+        "ja": "アニメ20周年を記念した没入型謎解き展で、Lかキラのルートを選び、再現された名場面でスマホを使って手がかりを集める。",
+        "zh": "動畫20週年沉浸解謎展，觀眾選L或奇樂路線，在重現的經典場景中用手機蒐集線索破案。",
+        "en": "A 20th-anniversary immersive puzzle exhibition where visitors pick the L or Kira route and solve clues by phone inside recreated scenes."
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": "2027-04-06",
+      "area": {
+        "ja": "台北市中正区",
+        "zh": "台北市中正區",
+        "en": "Zhongzheng District, Taipei"
+      },
+      "places": {
+        "ja": "華山1914文化創意産業園区 西一館",
+        "zh": "華山1914文化創意產業園區 西一館",
+        "en": "Huashan 1914 Creative Park, West 1 Hall"
+      },
+      "sourceURL": "https://deathnote.tropicse.com/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "特典付きチケットは数量限定です。",
+            "zh": "特典票限量，售完為止。",
+            "en": "Bonus tickets are limited."
+          },
+          {
+            "ja": "スマホとモバイル通信が必要です。",
+            "zh": "需自備手機與行動網路。",
+            "en": "Bring a smartphone with mobile data."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "単線NT$550〜",
+          "zh": "單線NT$550起",
+          "en": "Single route from NT$550"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "f57ab3a30ef0-2fa0b0.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "685dfb8a2fc3",
+      "brandID": "b-3cfe0736bd9d",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "2026 ゴールデンピン・デザイン展",
+        "zh": "2026 金點設計展",
+        "en": "2026 Golden Pin Design Exhibition"
+      },
+      "summary": {
+        "ja": "「設計之間」をテーマに、ゴールデンピン設計賞とコンセプト設計賞の作品を通して日常とデザインの関係を探る。",
+        "zh": "以「設計之間」為題，集結金點設計獎與概念設計獎作品，探討設計如何回到日常生活。",
+        "en": "Themed Design in the Spaces Between, it gathers Golden Pin award works on design in daily life."
+      },
+      "price": null,
+      "startsOn": "2026-11-17",
+      "endsOn": "2027-04-25",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "松菸 台湾デザイン館",
+        "zh": "松菸台灣設計館 01、02、04 展間",
+        "en": "Taiwan Design Museum, Songshan Cultural and Creative Park"
+      },
+      "sourceURL": "https://www.songshanculturalpark.org/exhibition/activity/ef7b55b4-2233-4615-91d4-52b85290628a",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "月曜休館です。",
+            "zh": "週一休館。",
+            "en": "Closed on Mondays."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "685dfb8a2fc3-dd73c5.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "ac8bee3e15b0",
+      "brandID": "b-d393c0a892cb",
+      "category": "collab",
+      "kind": "exhibition",
+      "art": "goods",
+      "name": {
+        "ja": "ポケモン×工芸展―美とわざの大発見―（台北会場）",
+        "zh": "寶可夢 × 工藝展：美與匠心的綺趣相遇（台北站）",
+        "en": "POKÉMON X KOGEI — Playful Encounters of Pokémon and Japanese Craft (Taipei)"
+      },
+      "summary": {
+        "ja": "日本の工芸家20名が金工・陶芸・染織・木工などで制作した作品約100点を集めた、日本以外のアジア初開催。",
+        "zh": "20位日本工藝家以金工、陶藝、染織、木工等技法創作約100件作品，台北為日本以外亞洲首站。",
+        "en": "About 100 works by 20 Japanese craft artists in metal, ceramics, textiles and wood, in its first Asian showing outside Japan."
+      },
+      "price": null,
+      "startsOn": "2027-02-08",
+      "endsOn": "2027-05-02",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "松山文創園区 5号倉庫",
+        "zh": "松山文創園區 五號倉庫",
+        "en": "Songshan Cultural and Creative Park, Warehouse No. 5"
+      },
+      "sourceURL": "https://www.firenzecx.com/pokemon_taipei/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "参観日を指定して購入し、時間指定はありません。",
+            "zh": "指定參觀日期購票、不指定時段。",
+            "en": "Tickets are for a chosen date, with no set time slot."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "前売NT$350、一般NT$450",
+          "zh": "預售NT$350、一般NT$450",
+          "en": "Advance NT$350, general NT$450"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "ac8bee3e15b0-025a04.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          }
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "1a38d6472adc",
+      "brandID": "b-622f47e46e25",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "バルバの謎",
+        "zh": "巴魯巴的謎題",
+        "en": "The Puzzle of Baluba"
+      },
+      "summary": {
+        "ja": "6つの謎の展示エリアで日常を解体し想像を組み直し、自分だけの「バルバ」を生み出す年度テーマ展。",
+        "zh": "年度主題展以六道謎題展區邀大小朋友拆解日常、重組想像，創造屬於自己的「巴魯巴」。",
+        "en": "An annual themed show with six puzzle zones inviting visitors to take apart the everyday and create their own Baluba."
+      },
+      "price": null,
+      "startsOn": "2026-12-23",
+      "endsOn": "2027-05-23",
+      "area": {
+        "ja": "桃園市中壢区",
+        "zh": "桃園市中壢區",
+        "en": "Zhongli District, Taoyuan"
+      },
+      "places": {
+        "ja": "桃園市児童美術館",
+        "zh": "桃園市兒童美術館",
+        "en": "Taoyuan Children's Museum of Art"
+      },
+      "sourceURL": "https://culture.tycg.gov.tw/News_Content.aspx?n=11103&s=2074441",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taoyuan"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "18歳未満と65歳以上は無料です。",
+            "zh": "未滿18歲及65歲以上免費。",
+            "en": "Free for under-18s and ages 65+."
+          },
+          {
+            "ja": "火曜休館です。",
+            "zh": "週二休館。",
+            "en": "Closed on Tuesdays."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "一般NT$100",
+          "zh": "全票NT$100",
+          "en": "General NT$100"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "1a38d6472adc-6718aa.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw68000020",
+          "region": "taoyuan",
+          "name": {
+            "ja": "中壢区",
+            "zh": "中壢區",
+            "en": "Zhongli"
+          }
+        }
+      ],
+      "country": "tw"
     },
     {
       "id": "e8faa69eaf02",
