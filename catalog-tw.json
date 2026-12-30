@@ -86,6 +86,16 @@
       "mapQuery": "舊台中火車站前廣場、綠川、柳川"
     },
     {
+      "id": "b-a3fa80b76db8",
+      "name": "南投縣政府",
+      "about": {
+        "ja": "自治体",
+        "zh": "南投縣政府",
+        "en": "Nantou County Government"
+      },
+      "mapQuery": "清境農場遊客休閒中心"
+    },
+    {
       "id": "b-7b808f2ba696",
       "name": "宜蘭市",
       "names": {
@@ -169,6 +179,16 @@
         "en": "German luxury watchmaker."
       },
       "mapQuery": "台北101松智路入口廣場"
+    },
+    {
+      "id": "b-0ef5fb4ddd67",
+      "name": "雲林縣政府",
+      "about": {
+        "ja": "自治体",
+        "zh": "雲林縣政府",
+        "en": "Yunlin County Government"
+      },
+      "mapQuery": "斗六膨鼠森林公園"
     },
     {
       "id": "b-19255c8713a2",
@@ -1311,6 +1331,16 @@
       "mapQuery": "國立臺灣美術館 U108 SPACE"
     },
     {
+      "id": "b-1d4b6a334e0f",
+      "name": "幾米",
+      "about": {
+        "ja": "絵本作家",
+        "zh": "繪本作家",
+        "en": "Picture-book artist"
+      },
+      "mapQuery": "華山1914文化創意產業園區"
+    },
+    {
       "id": "b-199672ebb1db",
       "name": "BEIDELLI",
       "about": {
@@ -1561,6 +1591,16 @@
       "mapQuery": "八卦山大佛風景區"
     },
     {
+      "id": "b-dd93d6b89a52",
+      "name": "彰化縣文化局",
+      "about": {
+        "ja": "文化局",
+        "zh": "彰化縣文化局",
+        "en": "Changhua County Cultural Affairs Bureau"
+      },
+      "mapQuery": "彰化縣立美術館"
+    },
+    {
       "id": "b-9df7bf374cf9",
       "name": "普濟殿",
       "names": {
@@ -1659,6 +1699,16 @@
         "en": "Tainan museum known for Western art."
       },
       "mapQuery": "奇美博物館一樓特展廳"
+    },
+    {
+      "id": "b-4a46c85c114f",
+      "name": "勤美璞真文化藝術基金會",
+      "about": {
+        "ja": "文化藝術基金会",
+        "zh": "勤美璞真文化藝術基金會",
+        "en": "CMP Pujen Foundation for Arts and Culture"
+      },
+      "mapQuery": "勤美術館 台中"
     },
     {
       "id": "b-08bd22d642aa",
@@ -2166,54 +2216,14 @@
       "mapQuery": "國立歷史博物館"
     },
     {
-      "id": "b-a3fa80b76db8",
-      "name": "南投縣政府",
+      "id": "b-5fdc2488e8df",
+      "name": "苗栗縣政府文化觀光局",
       "about": {
-        "ja": "自治体",
-        "zh": "南投縣政府",
-        "en": "Nantou County Government"
+        "ja": "文化観光局",
+        "zh": "苗栗縣政府文化觀光局",
+        "en": "Miaoli County Culture and Tourism Bureau"
       },
-      "mapQuery": "清境農場遊客休閒中心"
-    },
-    {
-      "id": "b-0ef5fb4ddd67",
-      "name": "雲林縣政府",
-      "about": {
-        "ja": "自治体",
-        "zh": "雲林縣政府",
-        "en": "Yunlin County Government"
-      },
-      "mapQuery": "斗六膨鼠森林公園"
-    },
-    {
-      "id": "b-1d4b6a334e0f",
-      "name": "幾米",
-      "about": {
-        "ja": "絵本作家",
-        "zh": "繪本作家",
-        "en": "Picture-book artist"
-      },
-      "mapQuery": "華山1914文化創意產業園區"
-    },
-    {
-      "id": "b-dd93d6b89a52",
-      "name": "彰化縣文化局",
-      "about": {
-        "ja": "文化局",
-        "zh": "彰化縣文化局",
-        "en": "Changhua County Cultural Affairs Bureau"
-      },
-      "mapQuery": "彰化縣立美術館"
-    },
-    {
-      "id": "b-4a46c85c114f",
-      "name": "勤美璞真文化藝術基金會",
-      "about": {
-        "ja": "文化藝術基金会",
-        "zh": "勤美璞真文化藝術基金會",
-        "en": "CMP Pujen Foundation for Arts and Culture"
-      },
-      "mapQuery": "勤美術館 台中"
+      "mapQuery": "苗北藝文中心"
     },
     {
       "id": "b-cec11f954e07",
@@ -2837,6 +2847,93 @@
       "country": "tw"
     },
     {
+      "id": "293464320548",
+      "brandID": "b-a3fa80b76db8",
+      "category": "popup",
+      "kind": "stage",
+      "art": "mic",
+      "name": {
+        "ja": "2027清境銀河カウントダウン祭",
+        "zh": "2027清境銀河跨年祭",
+        "en": "2027 Cingjing Galaxy New Year's Eve Festival"
+      },
+      "summary": {
+        "ja": "海抜の高い清境で星空と音楽に包まれて新年を迎える一夜です。",
+        "zh": "在高山清境的星空與音樂中迎接新年的一夜。",
+        "en": "One night of music and stars high in Cingjing to ring in the new year."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "南投県仁愛郷",
+        "zh": "南投縣仁愛鄉",
+        "en": "Ren'ai Township, Nantou County"
+      },
+      "places": {
+        "ja": "清境農場遊客休閒中心",
+        "zh": "清境農場遊客休閒中心（清境統一商場）",
+        "en": "Cingjing Farm Visitor Center"
+      },
+      "sourceURL": "https://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%b8%85%e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8%80%e8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8b%e8%bf%8e%e6%8e%a52027%ef%bc%81-%f0%9f%8e%86/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "nantou"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "清境農場遊客休閒中心",
+            "zh": "清境農場遊客休閒中心",
+            "en": "Cingjing Farm Visitor Center"
+          },
+          "lat": 24.056,
+          "lon": 121.162
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "圧軸は草屯囝仔で、原住民歌手・舞踊団も出演します。",
+            "zh": "壓軸草屯囝仔，另有原民歌手與文化藝術團。",
+            "en": "Headlined by Caotun Kids, with Indigenous singers and a dance troupe."
+          },
+          {
+            "ja": "高山の星空と花火の下でカウントダウンします。",
+            "zh": "在高山星空與煙火下倒數。",
+            "en": "Countdown under high-mountain stars and fireworks."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "18:00開始",
+          "zh": "18:00開始",
+          "en": "Starts 18:00"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "293464320548-c287ec.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10008130",
+          "region": "nantou",
+          "name": {
+            "ja": "仁愛郷",
+            "zh": "仁愛鄉",
+            "en": "Renai"
+          },
+          "lat": 24.0253,
+          "lon": 121.1311
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "43b4348326d0",
       "brandID": "b-7b808f2ba696",
       "category": "popup",
@@ -3393,6 +3490,88 @@
       ],
       "country": "tw",
       "official": false
+    },
+    {
+      "id": "99ec75dfc907",
+      "brandID": "b-0ef5fb4ddd67",
+      "category": "popup",
+      "kind": "stage",
+      "art": "mic",
+      "name": {
+        "ja": "Holy High 音浪全開カウントダウンナイト",
+        "zh": "Holy High 音浪全開跨年夜",
+        "en": "Holy High New Year's Eve Concert"
+      },
+      "summary": {
+        "ja": "斗六の森林公園で台湾ポップス9組と迎える屋外カウントダウンです。",
+        "zh": "在斗六膨鼠森林公園與9組歌手樂團一起戶外跨年倒數。",
+        "en": "An outdoor countdown in Douliu's forest park with nine Taiwanese pop acts."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "雲林県斗六市",
+        "zh": "雲林縣斗六市",
+        "en": "Douliu City, Yunlin County"
+      },
+      "places": {
+        "ja": "斗六膨鼠森林公園",
+        "zh": "斗六膨鼠森林公園",
+        "en": "Douliu Pengshu Forest Park"
+      },
+      "sourceURL": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yunlin"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "斗六膨鼠森林公園",
+            "zh": "斗六膨鼠森林公園",
+            "en": "Douliu Pengshu Forest Park"
+          },
+          "lat": 23.698,
+          "lon": 120.541
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "李千娜・卓文萱・陳勢安・理想混蛋ら9組が出演します。",
+            "zh": "李千娜、卓文萱、陳勢安、理想混蛋等9組演出。",
+            "en": "Nine acts including Lee Chien-na and Bestards perform."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "19:00開始",
+          "zh": "19:00開始",
+          "en": "Starts 19:00"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "99ec75dfc907-851be7.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10009010",
+          "region": "yunlin",
+          "name": {
+            "ja": "斗六市",
+            "zh": "斗六市",
+            "en": "Douliu"
+          },
+          "lat": 23.7075,
+          "lon": 120.5439
+        }
+      ],
+      "country": "tw"
     },
     {
       "id": "a18f3971ec5e",
@@ -12342,6 +12521,97 @@
       "country": "tw"
     },
     {
+      "id": "cb186358cc47",
+      "brandID": "b-1d4b6a334e0f",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "「與幾米頭碰頭」全境式沉浸互動展（幾米25周年）",
+        "zh": "「與幾米頭碰頭」全境式沉浸互動展（幾米25週年）",
+        "en": "Head-to-Head with Jimmy Liao Immersive Interactive Exhibition"
+      },
+      "summary": {
+        "ja": "幾米の絵本世界に全身で入り込める、華山の没入型インタラクティブ展です。",
+        "zh": "在華山全身走進幾米繪本世界的沉浸式互動展。",
+        "en": "An immersive, interactive exhibition at Huashan that lets you step inside Jimmy Liao's picture-book world."
+      },
+      "price": 450,
+      "startsOn": "2026-12-24",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "台北市中正区",
+        "zh": "臺北市中正區",
+        "en": "Zhongzheng District, Taipei"
+      },
+      "places": {
+        "ja": "華山1914文化創意産業園区 東3A館",
+        "zh": "華山1914文化創意產業園區 東3A館 Magic Box數位故事館",
+        "en": "Huashan 1914 Creative Park, East 3A Building"
+      },
+      "sourceURL": "https://tickets.udnfunlife.com/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G64OJ2",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "華山1914文化創意產業園區",
+            "zh": "華山1914文化創意產業園區",
+            "en": "Huashan 1914 Creative Park"
+          },
+          "lat": 25.044,
+          "lon": 121.529
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "幾米25周年の特別企画で、投影とインタラクティブ技術を使います。",
+            "zh": "幾米25週年特別企劃，使用投影與互動科技。",
+            "en": "A 25th-anniversary project using projection and interactive technology."
+          },
+          {
+            "ja": "2027年2月5日は休館です。",
+            "zh": "2027年2月5日休館。",
+            "en": "Closed on Feb 5, 2027."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜18:00、最終入場17:00",
+          "zh": "10:00〜18:00，最後入場17:00",
+          "en": "10:00-18:00, last entry 17:00"
+        },
+        "fee": {
+          "ja": "単人票NT$450",
+          "zh": "單人票NT$450",
+          "en": "Single ticket NT$450"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "cb186358cc47-a6a259.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "edc3c54f6e55",
       "brandID": "b-199672ebb1db",
       "category": "fashion",
@@ -14811,6 +15081,89 @@
       "country": "tw"
     },
     {
+      "id": "b7ce7eb5b492",
+      "brandID": "b-dd93d6b89a52",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "浮世逍遥遊：時空行者・蔡志忠の藝と道 特展",
+        "zh": "浮世逍遙遊：時空行者蔡志忠的藝與道特展",
+        "en": "Wandering the Floating World: Tsai Chih-chung Exhibition"
+      },
+      "summary": {
+        "ja": "台湾を代表する哲理漫画家・蔡志忠の世界を辿る冬の特展です。",
+        "zh": "走進臺灣哲理漫畫大師蔡志忠世界的冬季特展。",
+        "en": "A winter exhibition tracing the world of Taiwan's famed philosophy cartoonist."
+      },
+      "price": null,
+      "startsOn": "2026-12-15",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "彰化県彰化市",
+        "zh": "彰化縣彰化市",
+        "en": "Changhua City, Changhua County"
+      },
+      "places": {
+        "ja": "彰化県立美術館1・3階",
+        "zh": "彰化縣立美術館一、三樓",
+        "en": "Changhua County Art Museum (1F and 3F)"
+      },
+      "sourceURL": "https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443091",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "changhua"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "彰化縣立美術館",
+            "zh": "彰化縣立美術館",
+            "en": "Changhua County Art Museum"
+          },
+          "lat": 24.077,
+          "lon": 120.54
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "『荘子』『老子』漫画で知られる蔡志忠の原画と思想世界を紹介します。",
+            "zh": "介紹以「莊子」「老子」漫畫聞名的蔡志忠原作與思想世界。",
+            "en": "Original art and philosophy of cartoonist Tsai Chih-chung."
+          },
+          {
+            "ja": "月曜と大晦日は休館です。",
+            "zh": "週一與除夕休館。",
+            "en": "Closed Mondays and New Year’s Eve."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "b7ce7eb5b492-b3e4d7.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10007010",
+          "region": "changhua",
+          "name": {
+            "ja": "彰化市",
+            "zh": "彰化市",
+            "en": "Changhua"
+          },
+          "lat": 24.0667,
+          "lon": 120.5333
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "b9271dc6dcd1",
       "brandID": "b-9df7bf374cf9",
       "category": "popup",
@@ -15653,6 +16006,97 @@
           },
           "lat": 22.95,
           "lon": 120.2333
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "b28a416f957c",
+      "brandID": "b-4a46c85c114f",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "After the Rain 雨の後、新しい自然が生まれる",
+        "zh": "「After the Rain 雨後，新自然生成中」",
+        "en": "After the Rain"
+      },
+      "summary": {
+        "ja": "雨上がりの自然の生成を描く、勤美術館の冬の企画展です。",
+        "zh": "描繪雨後自然生成的勤美術館冬季企劃展。",
+        "en": "A winter show on nature forming after rain at CMP Inspiration."
+      },
+      "price": 350,
+      "startsOn": "2026-11-14",
+      "endsOn": "2027-03-01",
+      "area": {
+        "ja": "臺中市西区",
+        "zh": "臺中市西區",
+        "en": "West District, Taichung"
+      },
+      "places": {
+        "ja": "勤美術館",
+        "zh": "勤美術館（館前路79號）",
+        "en": "CMP Inspiration Museum"
+      },
+      "sourceURL": "https://event.moc.gov.tw/search-2887638.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taichung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "勤美術館",
+            "zh": "勤美術館",
+            "en": "CMP Inspiration Museum"
+          },
+          "lat": 24.152,
+          "lon": 120.663
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ロンドン拠点の作家ユニットが雨と自然生成をテーマに構成します。",
+            "zh": "倫敦雙人組以雨與新自然生成為主題。",
+            "en": "A London-based duo explores rain and nature in formation."
+          },
+          {
+            "ja": "月曜休館、最終入場は17:00前です。",
+            "zh": "週一休館，最後入場17:00前。",
+            "en": "Closed Mondays; last entry before 17:00."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火〜日10:00〜18:00",
+          "zh": "週二至週日10:00〜18:00",
+          "en": "Tue-Sun 10:00-18:00"
+        },
+        "fee": {
+          "ja": "全票NT$350",
+          "zh": "全票NT$350",
+          "en": "Full ticket NT$350"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "b28a416f957c-dea8b4.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw66000040",
+          "region": "taichung",
+          "name": {
+            "ja": "西区",
+            "zh": "西區",
+            "en": "West"
+          },
+          "lat": 24.1445,
+          "lon": 120.665
         }
       ],
       "country": "tw"
@@ -20192,435 +20636,92 @@
       "country": "tw"
     },
     {
-      "id": "293464320548",
-      "brandID": "b-a3fa80b76db8",
+      "id": "da38eeed10dc",
+      "brandID": "b-5fdc2488e8df",
       "category": "popup",
-      "kind": "stage",
-      "art": "mic",
+      "kind": "lights",
+      "art": "tree",
       "name": {
-        "ja": "2027清境銀河カウントダウン祭",
-        "zh": "2027清境銀河跨年祭",
-        "en": "2027 Cingjing Galaxy New Year's Eve Festival"
+        "ja": "2026苗栗クリスマス城〜苗栗來尞CHILL耶誕",
+        "zh": "2026苗栗耶誕城－苗栗來尞CHILL耶誕",
+        "en": "2026 Miaoli Christmas City"
       },
       "summary": {
-        "ja": "海抜の高い清境で星空と音楽に包まれて新年を迎える一夜です。",
-        "zh": "在高山清境的星空與音樂中迎接新年的一夜。",
-        "en": "One night of music and stars high in Cingjing to ring in the new year."
+        "ja": "竹南の夜をキャラクター燈飾で彩る、2月まで続く冬の光の祭典です。",
+        "zh": "以角色燈飾點亮竹南夜晚、延續至2月的冬季光之祭典。",
+        "en": "Character light displays brightening Zhunan nights through February."
       },
       "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
+      "startsOn": "2026-11-20",
+      "endsOn": "2027-02-21",
       "area": {
-        "ja": "南投県仁愛郷",
-        "zh": "南投縣仁愛鄉",
-        "en": "Ren'ai Township, Nantou County"
+        "ja": "苗栗県竹南鎮",
+        "zh": "苗栗縣竹南鎮",
+        "en": "Zhunan Township, Miaoli County"
       },
       "places": {
-        "ja": "清境農場遊客休閒中心",
-        "zh": "清境農場遊客休閒中心（清境統一商場）",
-        "en": "Cingjing Farm Visitor Center"
+        "ja": "苗北藝文中心・竹南運動公園",
+        "zh": "苗北藝文中心、竹南運動公園",
+        "en": "Miaobei Arts Center and Zhunan Sports Park"
       },
-      "sourceURL": "https://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%b8%85%e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8%80%e8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8b%e8%bf%8e%e6%8e%a52027%ef%bc%81-%f0%9f%8e%86/",
+      "sourceURL": "https://event.moc.gov.tw/search-2891202.html",
       "featured": false,
       "event": true,
       "prefectures": [
-        "nantou"
+        "miaoli"
       ],
       "spots": [
         {
           "name": {
-            "ja": "清境農場遊客休閒中心",
-            "zh": "清境農場遊客休閒中心",
-            "en": "Cingjing Farm Visitor Center"
+            "ja": "苗北藝文中心",
+            "zh": "苗北藝文中心",
+            "en": "Miaobei Arts Center"
           },
-          "lat": 24.056,
-          "lon": 121.162
+          "lat": 24.688,
+          "lon": 120.878
         }
       ],
       "video": null,
       "details": {
         "points": [
           {
-            "ja": "圧軸は草屯囝仔で、原住民歌手・舞踊団も出演します。",
-            "zh": "壓軸草屯囝仔，另有原民歌手與文化藝術團。",
-            "en": "Headlined by Caotun Kids, with Indigenous singers and a dance troupe."
+            "ja": "メイン展示は調整のため一時停止との公式注記があります。",
+            "zh": "官方註記主燈暫停調整中。",
+            "en": "The main display is paused for adjustment, per the official note."
           },
           {
-            "ja": "高山の星空と花火の下でカウントダウンします。",
-            "zh": "在高山星空與煙火下倒數。",
-            "en": "Countdown under high-mountain stars and fireworks."
+            "ja": "マーケットと光のショーもあります。",
+            "zh": "另有市集與燈光秀。",
+            "en": "Plus markets and light shows."
           }
         ],
         "lineup": [],
         "hours": {
-          "ja": "18:00開始",
-          "zh": "18:00開始",
-          "en": "Starts 18:00"
+          "ja": "毎日17:00〜23:00点灯",
+          "zh": "每日17:00〜23:00點燈",
+          "en": "Lit daily 17:00-23:00"
         },
-        "fee": null,
+        "fee": {
+          "ja": "チケットなし",
+          "zh": "不售票",
+          "en": "No ticket"
+        },
         "reservation": false,
         "lottery": null
       },
-      "photo": "293464320548-c287ec.webp",
+      "photo": "da38eeed10dc-31be9e.webp",
       "booking": null,
       "districts": [
         {
-          "id": "tw10008130",
-          "region": "nantou",
+          "id": "tw10005040",
+          "region": "miaoli",
           "name": {
-            "ja": "仁愛郷",
-            "zh": "仁愛鄉",
-            "en": "Renai"
+            "ja": "竹南鎮",
+            "zh": "竹南鎮",
+            "en": "Zhunan"
           },
-          "lat": 24.0253,
-          "lon": 121.1311
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "99ec75dfc907",
-      "brandID": "b-0ef5fb4ddd67",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "Holy High 音浪全開カウントダウンナイト",
-        "zh": "Holy High 音浪全開跨年夜",
-        "en": "Holy High New Year's Eve Concert"
-      },
-      "summary": {
-        "ja": "斗六の森林公園で台湾ポップス9組と迎える屋外カウントダウンです。",
-        "zh": "在斗六膨鼠森林公園與9組歌手樂團一起戶外跨年倒數。",
-        "en": "An outdoor countdown in Douliu's forest park with nine Taiwanese pop acts."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "雲林県斗六市",
-        "zh": "雲林縣斗六市",
-        "en": "Douliu City, Yunlin County"
-      },
-      "places": {
-        "ja": "斗六膨鼠森林公園",
-        "zh": "斗六膨鼠森林公園",
-        "en": "Douliu Pengshu Forest Park"
-      },
-      "sourceURL": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yunlin"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "斗六膨鼠森林公園",
-            "zh": "斗六膨鼠森林公園",
-            "en": "Douliu Pengshu Forest Park"
-          },
-          "lat": 23.698,
-          "lon": 120.541
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "李千娜・卓文萱・陳勢安・理想混蛋ら9組が出演します。",
-            "zh": "李千娜、卓文萱、陳勢安、理想混蛋等9組演出。",
-            "en": "Nine acts including Lee Chien-na and Bestards perform."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "19:00開始",
-          "zh": "19:00開始",
-          "en": "Starts 19:00"
-        },
-        "fee": null,
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "99ec75dfc907-851be7.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10009010",
-          "region": "yunlin",
-          "name": {
-            "ja": "斗六市",
-            "zh": "斗六市",
-            "en": "Douliu"
-          },
-          "lat": 23.7075,
-          "lon": 120.5439
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "cb186358cc47",
-      "brandID": "b-1d4b6a334e0f",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "「與幾米頭碰頭」全境式沉浸互動展（幾米25周年）",
-        "zh": "「與幾米頭碰頭」全境式沉浸互動展（幾米25週年）",
-        "en": "Head-to-Head with Jimmy Liao Immersive Interactive Exhibition"
-      },
-      "summary": {
-        "ja": "幾米の絵本世界に全身で入り込める、華山の没入型インタラクティブ展です。",
-        "zh": "在華山全身走進幾米繪本世界的沉浸式互動展。",
-        "en": "An immersive, interactive exhibition at Huashan that lets you step inside Jimmy Liao's picture-book world."
-      },
-      "price": 450,
-      "startsOn": "2026-12-24",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "台北市中正区",
-        "zh": "臺北市中正區",
-        "en": "Zhongzheng District, Taipei"
-      },
-      "places": {
-        "ja": "華山1914文化創意産業園区 東3A館",
-        "zh": "華山1914文化創意產業園區 東3A館 Magic Box數位故事館",
-        "en": "Huashan 1914 Creative Park, East 3A Building"
-      },
-      "sourceURL": "https://tickets.udnfunlife.com/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G64OJ2",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "華山1914文化創意產業園區",
-            "zh": "華山1914文化創意產業園區",
-            "en": "Huashan 1914 Creative Park"
-          },
-          "lat": 25.044,
-          "lon": 121.529
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "幾米25周年の特別企画で、投影とインタラクティブ技術を使います。",
-            "zh": "幾米25週年特別企劃，使用投影與互動科技。",
-            "en": "A 25th-anniversary project using projection and interactive technology."
-          },
-          {
-            "ja": "2027年2月5日は休館です。",
-            "zh": "2027年2月5日休館。",
-            "en": "Closed on Feb 5, 2027."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜18:00、最終入場17:00",
-          "zh": "10:00〜18:00，最後入場17:00",
-          "en": "10:00-18:00, last entry 17:00"
-        },
-        "fee": {
-          "ja": "単人票NT$450",
-          "zh": "單人票NT$450",
-          "en": "Single ticket NT$450"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "cb186358cc47-a6a259.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000050",
-          "region": "taipei",
-          "name": {
-            "ja": "中正区",
-            "zh": "中正區",
-            "en": "Zhongzheng"
-          },
-          "lat": 25.0317,
-          "lon": 121.5164
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "b7ce7eb5b492",
-      "brandID": "b-dd93d6b89a52",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "浮世逍遥遊：時空行者・蔡志忠の藝と道 特展",
-        "zh": "浮世逍遙遊：時空行者蔡志忠的藝與道特展",
-        "en": "Wandering the Floating World: Tsai Chih-chung Exhibition"
-      },
-      "summary": {
-        "ja": "台湾を代表する哲理漫画家・蔡志忠の世界を辿る冬の特展です。",
-        "zh": "走進臺灣哲理漫畫大師蔡志忠世界的冬季特展。",
-        "en": "A winter exhibition tracing the world of Taiwan's famed philosophy cartoonist."
-      },
-      "price": null,
-      "startsOn": "2026-12-15",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "彰化県彰化市",
-        "zh": "彰化縣彰化市",
-        "en": "Changhua City, Changhua County"
-      },
-      "places": {
-        "ja": "彰化県立美術館1・3階",
-        "zh": "彰化縣立美術館一、三樓",
-        "en": "Changhua County Art Museum (1F and 3F)"
-      },
-      "sourceURL": "https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443091",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "changhua"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "彰化縣立美術館",
-            "zh": "彰化縣立美術館",
-            "en": "Changhua County Art Museum"
-          },
-          "lat": 24.077,
-          "lon": 120.54
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "『荘子』『老子』漫画で知られる蔡志忠の原画と思想世界を紹介します。",
-            "zh": "介紹以「莊子」「老子」漫畫聞名的蔡志忠原作與思想世界。",
-            "en": "Original art and philosophy of cartoonist Tsai Chih-chung."
-          },
-          {
-            "ja": "月曜と大晦日は休館です。",
-            "zh": "週一與除夕休館。",
-            "en": "Closed Mondays and New Year’s Eve."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "b7ce7eb5b492-b3e4d7.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10007010",
-          "region": "changhua",
-          "name": {
-            "ja": "彰化市",
-            "zh": "彰化市",
-            "en": "Changhua"
-          },
-          "lat": 24.0667,
-          "lon": 120.5333
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "b28a416f957c",
-      "brandID": "b-4a46c85c114f",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "After the Rain 雨の後、新しい自然が生まれる",
-        "zh": "「After the Rain 雨後，新自然生成中」",
-        "en": "After the Rain"
-      },
-      "summary": {
-        "ja": "雨上がりの自然の生成を描く、勤美術館の冬の企画展です。",
-        "zh": "描繪雨後自然生成的勤美術館冬季企劃展。",
-        "en": "A winter show on nature forming after rain at CMP Inspiration."
-      },
-      "price": 350,
-      "startsOn": "2026-11-14",
-      "endsOn": "2027-03-01",
-      "area": {
-        "ja": "臺中市西区",
-        "zh": "臺中市西區",
-        "en": "West District, Taichung"
-      },
-      "places": {
-        "ja": "勤美術館",
-        "zh": "勤美術館（館前路79號）",
-        "en": "CMP Inspiration Museum"
-      },
-      "sourceURL": "https://event.moc.gov.tw/search-2887638.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taichung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "勤美術館",
-            "zh": "勤美術館",
-            "en": "CMP Inspiration Museum"
-          },
-          "lat": 24.152,
-          "lon": 120.663
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "ロンドン拠点の作家ユニットが雨と自然生成をテーマに構成します。",
-            "zh": "倫敦雙人組以雨與新自然生成為主題。",
-            "en": "A London-based duo explores rain and nature in formation."
-          },
-          {
-            "ja": "月曜休館、最終入場は17:00前です。",
-            "zh": "週一休館，最後入場17:00前。",
-            "en": "Closed Mondays; last entry before 17:00."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日10:00〜18:00",
-          "zh": "週二至週日10:00〜18:00",
-          "en": "Tue-Sun 10:00-18:00"
-        },
-        "fee": {
-          "ja": "全票NT$350",
-          "zh": "全票NT$350",
-          "en": "Full ticket NT$350"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "b28a416f957c-dea8b4.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw66000040",
-          "region": "taichung",
-          "name": {
-            "ja": "西区",
-            "zh": "西區",
-            "en": "West"
-          },
-          "lat": 24.1445,
-          "lon": 120.665
+          "lat": 24.6833,
+          "lon": 120.8833
         }
       ],
       "country": "tw"
