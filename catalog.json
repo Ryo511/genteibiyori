@@ -1326,6 +1326,66 @@
       "mapQuery": null
     },
     {
+      "id": "b-208cf9d0ebfc",
+      "name": "京都国立博物館",
+      "about": {
+        "ja": "国立博物館",
+        "zh": "國立博物館",
+        "en": "National museum"
+      },
+      "mapQuery": "京都国立博物館"
+    },
+    {
+      "id": "b-0b839f4a4c56",
+      "name": "神戸ルミナリエ組織委員会",
+      "about": {
+        "ja": "神戸の冬の光の祭典",
+        "zh": "神戶冬季燈飾祭典",
+        "en": "Kobe winter light festival"
+      },
+      "mapQuery": "メリケンパーク 神戸"
+    },
+    {
+      "id": "b-df478a9c84bf",
+      "name": "なら瑠璃絵実行委員会",
+      "about": {
+        "ja": "奈良の冬の燈花イベント",
+        "zh": "奈良冬季燈飾活動",
+        "en": "Nara winter illumination"
+      },
+      "mapQuery": "奈良公園"
+    },
+    {
+      "id": "b-8e0a4c99ecf6",
+      "name": "フェスタ・ルーチェ実行委員会",
+      "about": {
+        "ja": "光の祭典",
+        "zh": "光之祭典",
+        "en": "Light festival"
+      },
+      "mapQuery": "和歌山マリーナシティ ポルトヨーロッパ"
+    },
+    {
+      "id": "b-2ba133618e18",
+      "name": "遊☆戯☆王",
+      "about": {
+        "ja": "人気漫画・アニメ",
+        "zh": "人氣漫畫／動畫",
+        "en": "Popular manga and anime"
+      },
+      "mapQuery": "CREATIVE MUSEUM TOKYO"
+    },
+    {
+      "id": "b-c9fb9b8dbb2c",
+      "name": "大阪中之島美術館",
+      "about": {
+        "ja": "美術館",
+        "zh": "美術館",
+        "en": "Art museum"
+      },
+      "mapQuery": "大阪中之島美術館"
+    },
+    {
       "id": "b-f9b1cd1ec91a",
       "name": "Blend",
       "about": {
@@ -11996,6 +12056,516 @@
           },
           "lat": 35.01,
           "lon": 135.7514
+        }
+      ]
+    },
+    {
+      "id": "280b5a2e8d57",
+      "brandID": "b-208cf9d0ebfc",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "新春特集展示 ひつじづくし ―干支を愛でる―",
+        "zh": "新春特集展 羊年特展",
+        "en": "New Year's Feature Exhibition: Celebrating the Year of the Sheep"
+      },
+      "summary": {
+        "ja": "干支の羊をテーマに、日中の絵画・工芸における羊の表現を探る特集展示です。",
+        "zh": "以生肖羊為主題，探索日中繪畫工藝中羊的表現。",
+        "en": "A feature exhibition exploring how sheep were depicted in Japanese and Chinese art."
+      },
+      "price": 700,
+      "startsOn": "2026-12-22",
+      "endsOn": "2027-02-07",
+      "area": {
+        "ja": "京都・京都市東山区",
+        "zh": "京都・京都市東山區",
+        "en": "Kyoto, Higashiyama Ward, Kyoto City"
+      },
+      "places": {
+        "ja": "京都国立博物館 平成知新館",
+        "zh": "京都國立博物館 平成知新館",
+        "en": "Kyoto National Museum, Heisei Chishinkan Wing"
+      },
+      "sourceURL": "https://www.kyohaku.go.jp/eng/exhibitions/feature/b/2026_sheep/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kyoto"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "京都国立博物館",
+            "zh": "京都國立博物館",
+            "en": "Kyoto National Museum"
+          },
+          "lat": 34.99,
+          "lon": 135.772
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "12月28日〜1月1日と月曜は休館です（開館日あり）。",
+            "zh": "12月28日至1月1日及週一休館（部分週一開館）。",
+            "en": "Closed Dec 28-Jan 1 and Mondays, with exceptions."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "一般¥700・大学生¥350",
+          "zh": "一般¥700・大學生¥350",
+          "en": "Adults ¥700, university students ¥350"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "280b5a2e8d57-dcd6b4.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp26105",
+          "region": "kyoto",
+          "name": {
+            "ja": "京都市東山区",
+            "zh": "京都市東山區",
+            "en": "Higashiyama, Kyoto"
+          },
+          "lat": 34.9969,
+          "lon": 135.7764
+        }
+      ]
+    },
+    {
+      "id": "2d758699831b",
+      "brandID": "b-0b839f4a4c56",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "第32回神戸ルミナリエ",
+        "zh": "第32屆神戶 Luminarie 燈飾",
+        "en": "The 32nd Kobe Luminarie"
+      },
+      "summary": {
+        "ja": "震災の記憶を受け継ぐ神戸の冬の光の祭典で、3会場に光の作品が広がります。",
+        "zh": "承載震災記憶的神戶冬季燈飾祭典，在三個會場展開光之作品。",
+        "en": "Kobe's winter light festival carrying memories of the earthquake, spread across three venues."
+      },
+      "price": null,
+      "startsOn": "2027-01-29",
+      "endsOn": "2027-02-07",
+      "area": {
+        "ja": "兵庫・神戸市中央区",
+        "zh": "兵庫・神戶市中央區",
+        "en": "Hyogo, Chuo Ward, Kobe"
+      },
+      "places": {
+        "ja": "メリケンパーク・東遊園地・旧居留地",
+        "zh": "美利堅公園・東遊園地・舊居留地",
+        "en": "Meriken Park, Higashi-Yuenchi and Former Foreign Settlement"
+      },
+      "sourceURL": "https://kobe-luminarie.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hyogo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "メリケンパーク",
+            "zh": "美利堅公園",
+            "en": "Meriken Park"
+          },
+          "lat": 34.682,
+          "lon": 135.186
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "テーマは「港に灯る、千のしらべ」です。",
+            "zh": "主題為「港に灯る、千のしらべ」。",
+            "en": "The theme is a thousand harmonies lit at the port."
+          },
+          {
+            "ja": "メリケンパーク有料エリアは日時指定チケットが必要です。",
+            "zh": "美利堅公園付費區需指定日期時間票。",
+            "en": "The Meriken Park paid area requires a timed ticket."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "薄暮〜21:30",
+          "zh": "黃昏至21:30",
+          "en": "Dusk to 21:30"
+        },
+        "fee": {
+          "ja": "東遊園地・旧居留地無料、メリケンパーク有料エリア前売平日¥500・土日¥750",
+          "zh": "東遊園地・舊居留地免費，美利堅公園付費區預售平日¥500・週末¥750",
+          "en": "Free at Higashi-Yuenchi and Former Settlement; Meriken Park paid area advance ¥500 weekdays / ¥750 weekends"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "2d758699831b-b1d622.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp28110",
+          "region": "hyogo",
+          "name": {
+            "ja": "神戸市中央区",
+            "zh": "神戶市中央區",
+            "en": "Chuo, Kobe"
+          },
+          "lat": 34.6897,
+          "lon": 135.195
+        }
+      ]
+    },
+    {
+      "id": "118fb2c4dbc8",
+      "brandID": "b-df478a9c84bf",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "しあわせ回廊 なら瑠璃絵 2027",
+        "zh": "幸福迴廊 奈良瑠璃繪 2027",
+        "en": "Shiawase Kairo Nara Rurie 2027"
+      },
+      "summary": {
+        "ja": "深い青の光が奈良公園の社寺を結ぶ、冬の夜の回廊です。",
+        "zh": "深藍色燈光串連奈良公園社寺的冬夜迴廊。",
+        "en": "A winter-night corridor of deep blue light linking Nara Park's shrines and temples."
+      },
+      "price": null,
+      "startsOn": "2027-02-08",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "奈良・奈良市",
+        "zh": "奈良・奈良市",
+        "en": "Nara, Nara City"
+      },
+      "places": {
+        "ja": "奈良公園一帯（春日大社・興福寺・東大寺周辺）",
+        "zh": "奈良公園一帶（春日大社・興福寺・東大寺周邊）",
+        "en": "Nara Park area (around Kasuga Taisha, Kofuku-ji, Todai-ji)"
+      },
+      "sourceURL": "https://rurie.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "nara"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "奈良公園",
+            "zh": "奈良公園",
+            "en": "Nara Park"
+          },
+          "lat": 34.685,
+          "lon": 135.843
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "3社寺の夜間特別拝観と瑠璃絵マーケットがあります。",
+            "zh": "有三社寺夜間特別參拜與瑠璃繪市集。",
+            "en": "Special night openings at three shrines and temples, plus a market."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "118fb2c4dbc8-fc3916.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp29201",
+          "region": "nara",
+          "name": {
+            "ja": "奈良市",
+            "zh": "奈良市",
+            "en": "Nara"
+          },
+          "lat": 34.685,
+          "lon": 135.8048
+        }
+      ]
+    },
+    {
+      "id": "25662c80f348",
+      "brandID": "b-8e0a4c99ecf6",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "フェスタ・ルーチェ in 和歌山マリーナシティ",
+        "zh": "Festa Luce in 和歌山 Marina City（10週年）",
+        "en": "FeStA LuCe in Wakayama Marina City"
+      },
+      "summary": {
+        "ja": "ヨーロッパ風の街並みを光で彩る、10周年の冬の光の祭典です。",
+        "zh": "以燈光妝點歐風街景的10週年冬季光之祭典。",
+        "en": "A 10th-anniversary winter light festival illuminating a European-style townscape."
+      },
+      "price": 1800,
+      "startsOn": "2026-10-31",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "和歌山・和歌山市",
+        "zh": "和歌山・和歌山市",
+        "en": "Wakayama, Wakayama City"
+      },
+      "places": {
+        "ja": "和歌山マリーナシティ ポルトヨーロッパ",
+        "zh": "和歌山 Marina City Porto Europa",
+        "en": "Wakayama Marina City, Porto Europa"
+      },
+      "sourceURL": "https://festaluce.jp/wakayama/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "wakayama"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "ポルトヨーロッパ",
+            "zh": "Porto Europa",
+            "en": "Porto Europa"
+          },
+          "lat": 34.157,
+          "lon": 135.173
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2027年1月2日以降は土日祝のみ開催です。",
+            "zh": "2027年1月2日起僅週末假日舉行。",
+            "en": "From Jan 2, 2027 it runs on weekends and holidays only."
+          },
+          {
+            "ja": "ドローンショーは1月9・10日と2月13・14日の予定です。",
+            "zh": "無人機秀預定1月9、10日與2月13、14日。",
+            "en": "Drone shows are scheduled Jan 9-10 and Feb 13-14."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "大人当日¥1,800・子ども¥1,000",
+          "zh": "大人當日¥1,800・兒童¥1,000",
+          "en": "Adults ¥1,800, children ¥1,000 same-day"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "25662c80f348-1455f2.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp30201",
+          "region": "wakayama",
+          "name": {
+            "ja": "和歌山市",
+            "zh": "和歌山市",
+            "en": "Wakayama"
+          },
+          "lat": 34.2304,
+          "lon": 135.1707
+        }
+      ]
+    },
+    {
+      "id": "8335bed035d1",
+      "brandID": "b-2ba133618e18",
+      "category": "collab",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "高橋和希原画展 YU-GI-OH! ART WORKS",
+        "zh": "高橋和希原畫展 YU-GI-OH! ART WORKS",
+        "en": "Kazuki Takahashi Original Art Exhibition: YU-GI-OH! ART WORKS"
+      },
+      "summary": {
+        "ja": "『遊☆戯☆王』作者・高橋和希の原画を京橋で間近に見られる初の原画展です。",
+        "zh": "在京橋近距離欣賞「遊戲王」作者高橋和希原畫的首度原畫展。",
+        "en": "The first exhibition of original artwork by Yu-Gi-Oh! creator Kazuki Takahashi, in Kyobashi, Tokyo."
+      },
+      "price": 2200,
+      "startsOn": "2026-12-12",
+      "endsOn": "2027-02-21",
+      "area": {
+        "ja": "東京・中央区",
+        "zh": "東京・中央區",
+        "en": "Tokyo, Chuo City"
+      },
+      "places": {
+        "ja": "CREATIVE MUSEUM TOKYO（TODA BUILDING 6F）",
+        "zh": "CREATIVE MUSEUM TOKYO（TODA BUILDING 6樓）",
+        "en": "CREATIVE MUSEUM TOKYO (TODA BUILDING 6F)"
+      },
+      "sourceURL": "https://t-kazuki-ten.com/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "CREATIVE MUSEUM TOKYO",
+            "zh": "CREATIVE MUSEUM TOKYO",
+            "en": "CREATIVE MUSEUM TOKYO"
+          },
+          "lat": 35.678,
+          "lon": 139.77
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "全日日時指定制で、事前購入が必要です。",
+            "zh": "全日指定日期時段，需預購。",
+            "en": "Timed entry all days; advance purchase required."
+          },
+          {
+            "ja": "前期のグッズ付チケットは販売終了しています。",
+            "zh": "前期附周邊票已售完。",
+            "en": "Merchandise tickets for the first period have sold out."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜20:00",
+          "zh": "10:00〜20:00",
+          "en": "10:00-20:00"
+        },
+        "fee": {
+          "ja": "一般¥2,200",
+          "zh": "一般¥2,200",
+          "en": "General ¥2,200"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "8335bed035d1-6f47c0.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13102",
+          "region": "tokyo",
+          "name": {
+            "ja": "中央区",
+            "zh": "中央區",
+            "en": "Chuo"
+          },
+          "lat": 35.6706,
+          "lon": 139.772
+        }
+      ]
+    },
+    {
+      "id": "dab4b33de37b",
+      "brandID": "b-c9fb9b8dbb2c",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "つくる女性の100年",
+        "zh": "創作女性的一百年",
+        "en": "Creative Women in Japan: Paving the Way for 100 Years"
+      },
+      "summary": {
+        "ja": "日本の女性作家およそ100年の歩みを、過去最大規模で一望する展覧会です。",
+        "zh": "以歷來最大規模一覽日本女性作家約百年歷程的展覽。",
+        "en": "The largest survey yet of a century of women artists in Japan."
+      },
+      "price": 1900,
+      "startsOn": "2027-01-09",
+      "endsOn": "2027-03-22",
+      "area": {
+        "ja": "大阪・大阪市北区中之島",
+        "zh": "大阪・大阪市北區中之島",
+        "en": "Osaka, Nakanoshima, Kita Ward, Osaka City"
+      },
+      "places": {
+        "ja": "大阪中之島美術館 5階展示室",
+        "zh": "大阪中之島美術館 5樓展示室",
+        "en": "Nakanoshima Museum of Art, Osaka, 5F"
+      },
+      "sourceURL": "https://nakka-art.jp/exhibition-post/paving-the-way100/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "大阪中之島美術館",
+            "zh": "大阪中之島美術館",
+            "en": "Nakanoshima Museum of Art, Osaka"
+          },
+          "lat": 34.692,
+          "lon": 135.491
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "上村松園・草間彌生・オノ・ヨーコら約50名を紹介します。",
+            "zh": "介紹上村松園、草間彌生、小野洋子等約50位作家。",
+            "en": "About 50 artists including Shoen Uemura, Yayoi Kusama and Yoko Ono."
+          },
+          {
+            "ja": "月曜休館です（開館日あり、公式で確認）。",
+            "zh": "週一休館（部分週一開館，請查官網）。",
+            "en": "Closed Mondays, with exceptions; check the official site."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "一般¥1,900（前売¥1,700）",
+          "zh": "一般¥1,900（預售¥1,700）",
+          "en": "Adults ¥1,900 (advance ¥1,700)"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "dab4b33de37b-358b18.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         }
       ]
     },
