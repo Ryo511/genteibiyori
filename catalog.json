@@ -321,6 +321,16 @@
       "mapQuery": "阪神梅田本店"
     },
     {
+      "id": "b-d8ecfbc08a43",
+      "name": "今宮戎神社",
+      "about": {
+        "ja": "大阪の戎神社",
+        "zh": "大阪的戎神社",
+        "en": "Ebisu shrine in Osaka"
+      },
+      "mapQuery": "今宮戎神社"
+    },
+    {
       "id": "b-44d8ffe68114",
       "name": "エルメス",
       "names": {
@@ -961,6 +971,16 @@
       "mapQuery": "横浜美術館"
     },
     {
+      "id": "b-93ebb2ecf408",
+      "name": "さっぽろ雪まつり実行委員会",
+      "about": {
+        "ja": "札幌の雪の祭典",
+        "zh": "札幌雪之祭典",
+        "en": "Sapporo snow festival"
+      },
+      "mapQuery": "大通公園 札幌"
+    },
+    {
       "id": "b-d939c4383429",
       "name": "杉並区立郷土博物館",
       "names": {
@@ -1006,16 +1026,6 @@
       "mapQuery": "奈良公園"
     },
     {
-      "id": "b-8e0a4c99ecf6",
-      "name": "フェスタ・ルーチェ実行委員会",
-      "about": {
-        "ja": "光の祭典",
-        "zh": "光之祭典",
-        "en": "Light festival"
-      },
-      "mapQuery": "和歌山マリーナシティ ポルトヨーロッパ"
-    },
-    {
       "id": "b-97dc7f271ea1",
       "name": "あしかがフラワーパーク",
       "names": {
@@ -1049,16 +1059,6 @@
         "en": "Popular manga and anime"
       },
       "mapQuery": "CREATIVE MUSEUM TOKYO"
-    },
-    {
-      "id": "b-af990f09ab47",
-      "name": "浅虫ねぶた冬の陣",
-      "about": {
-        "ja": "浅虫温泉の冬まつり",
-        "zh": "淺蟲溫泉冬季祭典",
-        "en": "Asamushi Onsen winter festival"
-      },
-      "mapQuery": "浅虫温泉"
     },
     {
       "id": "b-829667337655",
@@ -1171,16 +1171,6 @@
       "mapQuery": null
     },
     {
-      "id": "b-3cd364bd0d98",
-      "name": "愛知県美術館",
-      "about": {
-        "ja": "美術館・博物館",
-        "zh": "美術館・博物館",
-        "en": "Museum"
-      },
-      "mapQuery": "愛知県美術館"
-    },
-    {
       "id": "b-7a993c801756",
       "name": "杉並アニメーションミュージアム",
       "names": {
@@ -1214,26 +1204,6 @@
         "en": "International horticultural expo"
       },
       "mapQuery": null
-    },
-    {
-      "id": "b-141cff14ac4c",
-      "name": "ひろしま美術館",
-      "about": {
-        "ja": "美術館・博物館",
-        "zh": "美術館・博物館",
-        "en": "Museum"
-      },
-      "mapQuery": "ひろしま美術館 本館"
-    },
-    {
-      "id": "b-2e3700c6dcf6",
-      "name": "大阪歴史博物館",
-      "about": {
-        "ja": "美術館・博物館",
-        "zh": "美術館・博物館",
-        "en": "Museum"
-      },
-      "mapQuery": "大阪歴史博物館"
     },
     {
       "id": "b-ff3fa5b30324",
@@ -1384,26 +1354,6 @@
         "en": "Film"
       },
       "mapQuery": null
-    },
-    {
-      "id": "b-d8ecfbc08a43",
-      "name": "今宮戎神社",
-      "about": {
-        "ja": "大阪の戎神社",
-        "zh": "大阪的戎神社",
-        "en": "Ebisu shrine in Osaka"
-      },
-      "mapQuery": "今宮戎神社"
-    },
-    {
-      "id": "b-93ebb2ecf408",
-      "name": "さっぽろ雪まつり実行委員会",
-      "about": {
-        "ja": "札幌の雪の祭典",
-        "zh": "札幌雪之祭典",
-        "en": "Sapporo snow festival"
-      },
-      "mapQuery": "大通公園 札幌"
     },
     {
       "id": "b-f9b1cd1ec91a",
@@ -3756,6 +3706,83 @@
       ]
     },
     {
+      "id": "11e385e15301",
+      "brandID": "b-d8ecfbc08a43",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "今宮戎神社 十日戎",
+        "zh": "今宮戎神社 十日戎",
+        "en": "Toka Ebisu at Imamiya Ebisu Shrine"
+      },
+      "summary": {
+        "ja": "商売繁盛を願う大阪の新春行事で、福笹と宝恵駕行列が見どころです。",
+        "zh": "祈求生意興隆的大阪新春祭典，福笹與寶惠駕行列是看點。",
+        "en": "Osaka's New Year festival for business prosperity, known for lucky bamboo and the Hoe-kago procession."
+      },
+      "price": null,
+      "startsOn": "2027-01-09",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "大阪・大阪市浪速区",
+        "zh": "大阪・大阪市浪速區",
+        "en": "Osaka, Naniwa Ward, Osaka City"
+      },
+      "places": {
+        "ja": "今宮戎神社",
+        "zh": "今宮戎神社",
+        "en": "Imamiya Ebisu Shrine"
+      },
+      "sourceURL": "https://www.imamiya-ebisu.jp/archives/2726",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "今宮戎神社",
+            "zh": "今宮戎神社",
+            "en": "Imamiya Ebisu Shrine"
+          },
+          "lat": 34.652,
+          "lon": 135.506
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "宝恵駕行列は1月9日です。",
+            "zh": "寶惠駕行列在1月9日。",
+            "en": "The Hoe-kago procession is on Jan 9."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "11e385e15301-2ed23b.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27111",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市浪速区",
+            "zh": "大阪市浪速區",
+            "en": "Naniwa, Osaka"
+          },
+          "lat": 34.6594,
+          "lon": 135.4996
+        }
+      ]
+    },
+    {
       "id": "185ce928ece0",
       "brandID": "b-44d8ffe68114",
       "category": "popup",
@@ -5203,7 +5230,8 @@
           "lat": 40.8228,
           "lon": 140.7469
         }
-      ]
+      ],
+      "official": false
     },
     {
       "id": "f7aa32891c6f",
@@ -8439,7 +8467,7 @@
         "en": "Women artists who crossed the sea and highlights from about 15,000 works."
       },
       "price": 500,
-      "startsOn": "2026-12-30",
+      "startsOn": "2026-08-01",
       "endsOn": "2027-02-11",
       "area": {
         "ja": "神奈川・横浜・みなとみらい",
@@ -8509,6 +8537,92 @@
           },
           "lat": 35.4536,
           "lon": 139.6169
+        }
+      ]
+    },
+    {
+      "id": "142a2734bda8",
+      "brandID": "b-93ebb2ecf408",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "2027さっぽろ雪まつり（第77回）",
+        "zh": "2027札幌雪祭（第77屆）",
+        "en": "2027 Sapporo Snow Festival (77th)"
+      },
+      "summary": {
+        "ja": "札幌の冬を代表する雪と氷の祭典が、2027年も市内3会場で8日間開かれます。",
+        "zh": "代表札幌冬季的雪與冰祭典，2027年將在市內3個會場舉行8天。",
+        "en": "Sapporo's signature snow and ice festival returns across three city sites for eight days in 2027."
+      },
+      "price": null,
+      "startsOn": "2027-02-04",
+      "endsOn": "2027-02-11",
+      "area": {
+        "ja": "北海道・札幌市",
+        "zh": "北海道・札幌市",
+        "en": "Sapporo, Hokkaido"
+      },
+      "places": {
+        "ja": "大通公園1〜11丁目・すすきの・つどーむ",
+        "zh": "大通公園1～11丁目・薄野・Tsudome",
+        "en": "Odori Park (1-11 chome), Susukino, Tsudome"
+      },
+      "sourceURL": "https://www.snowfes.com/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hokkaido"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "大通公園",
+            "zh": "大通公園",
+            "en": "Odori Park"
+          },
+          "lat": 43.062,
+          "lon": 141.357
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "大通会場に約200基の雪氷像が並びます。",
+            "zh": "大通會場有約200座雪冰雕。",
+            "en": "Around 200 snow and ice sculptures at Odori."
+          },
+          {
+            "ja": "2027年は体験型コンテンツと札幌国際芸術祭の作品もあります。",
+            "zh": "2027年另有體驗型內容與札幌國際藝術祭作品。",
+            "en": "In 2027 there is hands-on content and a SIAF artwork."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "入場無料",
+          "zh": "免費入場",
+          "en": "Free admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "142a2734bda8-1ad3b9.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp01101",
+          "region": "hokkaido",
+          "name": {
+            "ja": "札幌市中央区",
+            "zh": "札幌市中央區",
+            "en": "Chuo, Sapporo"
+          },
+          "lat": 43.0554,
+          "lon": 141.341
         }
       ]
     },
@@ -8860,92 +8974,6 @@
       ]
     },
     {
-      "id": "25662c80f348",
-      "brandID": "b-8e0a4c99ecf6",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "フェスタ・ルーチェ in 和歌山マリーナシティ",
-        "zh": "Festa Luce in 和歌山 Marina City（10週年）",
-        "en": "FeStA LuCe in Wakayama Marina City"
-      },
-      "summary": {
-        "ja": "ヨーロッパ風の街並みを光で彩る、10周年の冬の光の祭典です。",
-        "zh": "以燈光妝點歐風街景的10週年冬季光之祭典。",
-        "en": "A 10th-anniversary winter light festival illuminating a European-style townscape."
-      },
-      "price": 1800,
-      "startsOn": "2026-10-31",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "和歌山・和歌山市",
-        "zh": "和歌山・和歌山市",
-        "en": "Wakayama, Wakayama City"
-      },
-      "places": {
-        "ja": "和歌山マリーナシティ ポルトヨーロッパ",
-        "zh": "和歌山 Marina City Porto Europa",
-        "en": "Wakayama Marina City, Porto Europa"
-      },
-      "sourceURL": "https://festaluce.jp/wakayama/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "wakayama"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ポルトヨーロッパ",
-            "zh": "Porto Europa",
-            "en": "Porto Europa"
-          },
-          "lat": 34.157,
-          "lon": 135.173
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "2027年1月2日以降は土日祝のみ開催です。",
-            "zh": "2027年1月2日起僅週末假日舉行。",
-            "en": "From Jan 2, 2027 it runs on weekends and holidays only."
-          },
-          {
-            "ja": "ドローンショーは1月9・10日と2月13・14日の予定です。",
-            "zh": "無人機秀預定1月9、10日與2月13、14日。",
-            "en": "Drone shows are scheduled Jan 9-10 and Feb 13-14."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "大人当日¥1,800・子ども¥1,000",
-          "zh": "大人當日¥1,800・兒童¥1,000",
-          "en": "Adults ¥1,800, children ¥1,000 same-day"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "25662c80f348-1455f2.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp30201",
-          "region": "wakayama",
-          "name": {
-            "ja": "和歌山市",
-            "zh": "和歌山市",
-            "en": "Wakayama"
-          },
-          "lat": 34.2304,
-          "lon": 135.1707
-        }
-      ]
-    },
-    {
       "id": "98d6a7704967",
       "brandID": "b-97dc7f271ea1",
       "category": "popup",
@@ -9128,7 +9156,7 @@
         "zh": "在京橋近距離欣賞「遊戲王」作者高橋和希原畫的首度原畫展。",
         "en": "The first exhibition of original artwork by Yu-Gi-Oh! creator Kazuki Takahashi, in Kyobashi, Tokyo."
       },
-      "price": 2200,
+      "price": null,
       "startsOn": "2026-12-12",
       "endsOn": "2027-02-21",
       "area": {
@@ -9160,30 +9188,15 @@
       ],
       "video": null,
       "details": {
-        "points": [
-          {
-            "ja": "全日日時指定制で、事前購入が必要です。",
-            "zh": "全日指定日期時段，需預購。",
-            "en": "Timed entry all days; advance purchase required."
-          },
-          {
-            "ja": "前期のグッズ付チケットは販売終了しています。",
-            "zh": "前期附周邊票已售完。",
-            "en": "Merchandise tickets for the first period have sold out."
-          }
-        ],
+        "points": [],
         "lineup": [],
         "hours": {
           "ja": "10:00〜20:00",
           "zh": "10:00〜20:00",
           "en": "10:00-20:00"
         },
-        "fee": {
-          "ja": "一般¥2,200",
-          "zh": "一般¥2,200",
-          "en": "General ¥2,200"
-        },
-        "reservation": true,
+        "fee": null,
+        "reservation": null,
         "lottery": null
       },
       "photo": "8335bed035d1-6f47c0.webp",
@@ -9203,96 +9216,6 @@
       ]
     },
     {
-      "id": "9fd82e3190c6",
-      "brandID": "b-af990f09ab47",
-      "category": "popup",
-      "kind": "festival",
-      "art": "ticket",
-      "name": {
-        "ja": "浅虫ねぶた冬の陣2027",
-        "zh": "淺蟲睡魔冬之陣2027",
-        "en": "Asamushi Nebuta Winter Battle 2027"
-      },
-      "summary": {
-        "ja": "真冬の浅虫温泉街でねぶた運行や冬花火、跳人衣装体験などを楽しめる、ねぶた文化のイベントです。",
-        "zh": "在隆冬淺蟲溫泉街欣賞睡魔巡行、冬日煙火與跳人服裝體驗的睡魔文化活動。",
-        "en": "A midwinter nebuta culture event in Asamushi Onsen town with a lantern-float parade, fireworks and costume experiences."
-      },
-      "price": null,
-      "startsOn": "2027-01-22",
-      "endsOn": "2027-02-21",
-      "area": {
-        "ja": "青森・青森市浅虫",
-        "zh": "青森・青森市淺蟲",
-        "en": "Asamushi, Aomori City, Aomori"
-      },
-      "places": {
-        "ja": "浅虫温泉街（辰巳館〜道の駅ゆ〜さ浅虫駐車場ほか）",
-        "zh": "淺蟲溫泉街（辰巳館至道之驛 Yu-sa Asamushi 停車場等）",
-        "en": "Asamushi Onsen town"
-      },
-      "sourceURL": "https://www.asamushi.com/news/163/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "aomori"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "浅虫温泉",
-            "zh": "淺蟲溫泉",
-            "en": "Asamushi Onsen"
-          },
-          "lat": 40.897,
-          "lon": 140.861
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "土曜のフィナーレに冬花火が上がります。",
-            "zh": "週六結尾會施放冬日煙火。",
-            "en": "Winter fireworks close the Saturday parade."
-          },
-          {
-            "ja": "体験プログラムは予約制です。",
-            "zh": "體驗活動需預約。",
-            "en": "Experience programs require booking."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "ねぶた運行は毎週土曜17:15〜17:45",
-          "zh": "睡魔巡行每週六17:15〜17:45",
-          "en": "Nebuta parade Saturdays 17:15-17:45"
-        },
-        "fee": {
-          "ja": "観覧無料（体験は有料）",
-          "zh": "免費觀賞（體驗收費）",
-          "en": "Free to watch; experiences charged"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "9fd82e3190c6-2bd954.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp02201",
-          "region": "aomori",
-          "name": {
-            "ja": "青森市",
-            "zh": "青森市",
-            "en": "Aomori"
-          },
-          "lat": 40.8228,
-          "lon": 140.7469
-        }
-      ]
-    },
-    {
       "id": "2f83a5022cdb",
       "brandID": "b-829667337655",
       "category": "popup",
@@ -9308,8 +9231,8 @@
         "zh": "以具體派、物派、非定形等六章，用館藏追溯戰前至戰後的前衛。",
         "en": "Six chapters tracing prewar to postwar avant-gardes through the collection."
       },
-      "price": 550,
-      "startsOn": "2026-12-30",
+      "price": null,
+      "startsOn": "2026-10-20",
       "endsOn": "2027-02-23",
       "area": {
         "ja": "兵庫・神戸",
@@ -9321,7 +9244,7 @@
         "zh": "兵庫縣立美術館",
         "en": "Hyogo Prefectural Museum of Art"
       },
-      "sourceURL": "https://www.artm.pref.hyogo.jp/exhibition/j_2610/detail.html",
+      "sourceURL": "https://www.artm.pref.hyogo.jp/exhibition/j_2610/index.html",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -9340,29 +9263,10 @@
       ],
       "video": null,
       "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
+        "points": [],
         "lineup": [],
-        "hours": {
-          "ja": "10:00〜18:00",
-          "zh": "10:00〜18:00",
-          "en": "10:00-18:00"
-        },
-        "fee": {
-          "ja": "一般550円",
-          "zh": "一般550日圓",
-          "en": "General ¥550"
-        },
+        "hours": null,
+        "fee": null,
         "reservation": null,
         "lottery": null
       },
@@ -10072,12 +9976,12 @@
         "en": "Collection Highlights 2026-27"
       },
       "summary": {
-        "ja": "16,000点を超えるコレクションから20世紀以降の近現代美術の優品を通年展示します。",
-        "zh": "從逾16,000件館藏全年展出20世紀以後的近現代名作。",
-        "en": "Year-round highlights of modern and contemporary art from over 16,000 works."
+        "ja": "くわしい内容はリンク先をご確認ください。",
+        "zh": "詳細內容請看連結。",
+        "en": "See the link for details."
       },
-      "price": 200,
-      "startsOn": "2026-12-30",
+      "price": null,
+      "startsOn": "2026-06-30",
       "endsOn": "2027-03-31",
       "area": {
         "ja": "福岡・大濠公園",
@@ -10108,29 +10012,10 @@
       ],
       "video": null,
       "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
+        "points": [],
         "lineup": [],
-        "hours": {
-          "ja": "9:30〜17:30",
-          "zh": "9:30〜17:30",
-          "en": "9:30-17:30"
-        },
-        "fee": {
-          "ja": "一般200円",
-          "zh": "一般200日圓",
-          "en": "General ¥200"
-        },
+        "hours": null,
+        "fee": null,
         "reservation": null,
         "lottery": null
       },
@@ -10243,107 +10128,6 @@
           },
           "lat": 35.4536,
           "lon": 139.6169
-        }
-      ]
-    },
-    {
-      "id": "f392d34c42b6",
-      "brandID": "b-3cd364bd0d98",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "2026年度第4期コレクション展",
-        "zh": "2026年度第4期典藏展",
-        "en": "FY2026 Collection Exhibition, 4th Period"
-      },
-      "summary": {
-        "ja": "20世紀美術を中心とする約9,000点の収蔵品を入れ替えて紹介します。",
-        "zh": "輪換介紹約9,000件以20世紀美術為主的館藏。",
-        "en": "Rotating displays from some 9,000 works centred on 20th-century art."
-      },
-      "price": 500,
-      "startsOn": "2027-01-29",
-      "endsOn": "2027-04-04",
-      "area": {
-        "ja": "愛知・名古屋・栄",
-        "zh": "愛知・名古屋・榮",
-        "en": "Sakae, Nagoya, Aichi"
-      },
-      "places": {
-        "ja": "愛知県美術館",
-        "zh": "愛知縣美術館",
-        "en": "Aichi Prefectural Museum of Art"
-      },
-      "sourceURL": "https://apmoa.museum/en/collection/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "aichi"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "愛知県美術館",
-            "zh": "愛知縣美術館",
-            "en": "Aichi Prefectural Museum of Art"
-          },
-          "lat": 35.178,
-          "lon": 136.912
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜17:00（金曜20:00まで）",
-          "zh": "10:00〜17:00（週五至20:00）",
-          "en": "10:00-17:00 (Fri to 20:00)"
-        },
-        "fee": {
-          "ja": "一般500円",
-          "zh": "一般500日圓",
-          "en": "General ¥500"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "f392d34c42b6-ba352c.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp23102",
-          "region": "aichi",
-          "name": {
-            "ja": "名古屋市東区",
-            "zh": "名古屋市東區",
-            "en": "Higashi, Nagoya"
-          },
-          "lat": 35.1794,
-          "lon": 136.9261
-        },
-        {
-          "id": "jp23106",
-          "region": "aichi",
-          "name": {
-            "ja": "名古屋市中区",
-            "zh": "名古屋市中區",
-            "en": "Naka, Nagoya"
-          },
-          "lat": 35.1686,
-          "lon": 136.9103
         }
       ]
     },
@@ -10528,96 +10312,6 @@
       ]
     },
     {
-      "id": "b532de2e87e0",
-      "brandID": "b-6c432102d1cf",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "コレクション展2026-4（常設・典藏）",
-        "zh": "典藏展2026-4",
-        "en": "Collection Exhibition 2026-4"
-      },
-      "summary": {
-        "ja": "十和田湖をテーマとする企画と、棟方志功・奈良美智・成田亨、シャガールの舞台背景画など通年展示が見どころです。",
-        "zh": "以十和田湖為主題，並可看棟方志功、奈良美智、成田亨與夏卡爾舞台背景畫等常年展示。",
-        "en": "Lake Towada themes plus year-round Munakata, Nara, Narita and Chagall backdrop displays."
-      },
-      "price": 700,
-      "startsOn": "2027-01-02",
-      "endsOn": "2027-04-11",
-      "area": {
-        "ja": "青森・青森市",
-        "zh": "青森・青森市",
-        "en": "Aomori City, Aomori"
-      },
-      "places": {
-        "ja": "青森県立美術館",
-        "zh": "青森縣立美術館",
-        "en": "Aomori Museum of Art"
-      },
-      "sourceURL": "https://www.aomori-museum.jp/visit/?target=access",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "aomori"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "青森県立美術館",
-            "zh": "青森縣立美術館",
-            "en": "Aomori Museum of Art"
-          },
-          "lat": 40.8095,
-          "lon": 140.698
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：不定休（公式カレンダー確認）。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：不定休（請查官網日曆）。換展或臨時休館請查官網。",
-            "en": "Closed: Irregular closing days; check calendar. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:30〜17:00",
-          "zh": "9:30〜17:00",
-          "en": "9:30-17:00"
-        },
-        "fee": {
-          "ja": "一般700円",
-          "zh": "一般700日圓",
-          "en": "General ¥700"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "b532de2e87e0-0106fa.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp02201",
-          "region": "aomori",
-          "name": {
-            "ja": "青森市",
-            "zh": "青森市",
-            "en": "Aomori"
-          },
-          "lat": 40.8228,
-          "lon": 140.7469
-        }
-      ]
-    },
-    {
       "id": "306ef045bfea",
       "brandID": "b-d053591186ec",
       "category": "popup",
@@ -10684,186 +10378,6 @@
       "photo": "306ef045bfea-fa02ef.webp",
       "booking": null,
       "districts": null
-    },
-    {
-      "id": "14d5b27ddb4b",
-      "brandID": "b-141cff14ac4c",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "コレクション展示（常設展）",
-        "zh": "典藏展示（常設展）",
-        "en": "Collection Exhibition (Permanent)"
-      },
-      "summary": {
-        "ja": "フランス近代絵画を中心とする所蔵品を常設展示し、印象派などの名品が見られます。",
-        "zh": "常設展出以法國近代繪畫為主的館藏，可欣賞印象派等名作。",
-        "en": "Permanent display centred on modern French painting including Impressionist highlights."
-      },
-      "price": null,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-12-31",
-      "area": {
-        "ja": "広島・中央公園",
-        "zh": "廣島・中央公園",
-        "en": "Central Park, Hiroshima"
-      },
-      "places": {
-        "ja": "ひろしま美術館 本館",
-        "zh": "廣島美術館 本館",
-        "en": "Hiroshima Museum of Art"
-      },
-      "sourceURL": "https://www.hiroshima-museum.jp/en/guide/index.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hiroshima"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "ひろしま美術館 本館",
-            "zh": "廣島美術館 本館",
-            "en": "Hiroshima Museum of Art"
-          },
-          "lat": 34.398,
-          "lon": 132.451
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00〜17:00",
-          "zh": "9:00〜17:00",
-          "en": "9:00-17:00"
-        },
-        "fee": {
-          "ja": "展覧会ごとに設定",
-          "zh": "依當期展覽而定",
-          "en": "Set per current exhibition"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "14d5b27ddb4b-c52ba7.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp34101",
-          "region": "hiroshima",
-          "name": {
-            "ja": "広島市中区",
-            "zh": "廣島市中區",
-            "en": "Naka, Hiroshima"
-          },
-          "lat": 34.3863,
-          "lon": 132.455
-        }
-      ]
-    },
-    {
-      "id": "372cca112190",
-      "brandID": "b-2e3700c6dcf6",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "常設展示（大阪の歴史）",
-        "zh": "常設展示（大阪歷史）",
-        "en": "Permanent Exhibition: History of Osaka"
-      },
-      "summary": {
-        "ja": "古代の難波宮から近現代まで、大阪の歴史を復元展示と模型でたどれます。",
-        "zh": "從古代難波宮到近現代，以復原展示與模型追溯大阪歷史。",
-        "en": "Trace Osaka's history from ancient Naniwa Palace to modern times through reconstructions and models."
-      },
-      "price": 600,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-12-31",
-      "area": {
-        "ja": "大阪・大手前",
-        "zh": "大阪・大手前",
-        "en": "Otemae, Osaka"
-      },
-      "places": {
-        "ja": "大阪歴史博物館",
-        "zh": "大阪歷史博物館",
-        "en": "Osaka Museum of History"
-      },
-      "sourceURL": "https://www.osakamushis.jp/eng/about/faq.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "大阪歴史博物館",
-            "zh": "大阪歷史博物館",
-            "en": "Osaka Museum of History"
-          },
-          "lat": 34.682,
-          "lon": 135.521
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：火曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週二及年末年初休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Tuesdays and New Year. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:30〜17:00",
-          "zh": "9:30〜17:00",
-          "en": "9:30-17:00"
-        },
-        "fee": {
-          "ja": "大人600円",
-          "zh": "成人600日圓",
-          "en": "Adults ¥600"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "372cca112190-c6ac04.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp27128",
-          "region": "osaka",
-          "name": {
-            "ja": "大阪市中央区",
-            "zh": "大阪市中央區",
-            "en": "Chuo, Osaka"
-          },
-          "lat": 34.6811,
-          "lon": 135.5097
-        }
-      ]
     },
     {
       "id": "65f186df7476",
@@ -12586,177 +12100,6 @@
           },
           "lat": 35.01,
           "lon": 135.7514
-        }
-      ]
-    },
-    {
-      "id": "11e385e15301",
-      "brandID": "b-d8ecfbc08a43",
-      "category": "popup",
-      "kind": "festival",
-      "art": "ticket",
-      "name": {
-        "ja": "今宮戎神社 十日戎",
-        "zh": "今宮戎神社 十日戎",
-        "en": "Toka Ebisu at Imamiya Ebisu Shrine"
-      },
-      "summary": {
-        "ja": "商売繁盛を願う大阪の新春行事で、福笹と宝恵駕行列が見どころです。",
-        "zh": "祈求生意興隆的大阪新春祭典，福笹與寶惠駕行列是看點。",
-        "en": "Osaka's New Year festival for business prosperity, known for lucky bamboo and the Hoe-kago procession."
-      },
-      "price": null,
-      "startsOn": "2027-01-09",
-      "endsOn": "2027-01-11",
-      "area": {
-        "ja": "大阪・大阪市浪速区",
-        "zh": "大阪・大阪市浪速區",
-        "en": "Osaka, Naniwa Ward, Osaka City"
-      },
-      "places": {
-        "ja": "今宮戎神社",
-        "zh": "今宮戎神社",
-        "en": "Imamiya Ebisu Shrine"
-      },
-      "sourceURL": "https://www.imamiya-ebisu.jp/archives/2726",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "今宮戎神社",
-            "zh": "今宮戎神社",
-            "en": "Imamiya Ebisu Shrine"
-          },
-          "lat": 34.652,
-          "lon": 135.506
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "宝恵駕行列は1月9日です。",
-            "zh": "寶惠駕行列在1月9日。",
-            "en": "The Hoe-kago procession is on Jan 9."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "期間中24時間参拝可",
-          "zh": "期間中24小時可參拜",
-          "en": "Open 24 hours during the festival"
-        },
-        "fee": {
-          "ja": "参拝無料、福笹無料（吉兆類は有料）",
-          "zh": "參拜免費、福笹免費（吉祥飾物付費）",
-          "en": "Free entry and lucky bamboo; ornaments charged"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "11e385e15301-2ed23b.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp27111",
-          "region": "osaka",
-          "name": {
-            "ja": "大阪市浪速区",
-            "zh": "大阪市浪速區",
-            "en": "Naniwa, Osaka"
-          },
-          "lat": 34.6594,
-          "lon": 135.4996
-        }
-      ]
-    },
-    {
-      "id": "142a2734bda8",
-      "brandID": "b-93ebb2ecf408",
-      "category": "popup",
-      "kind": "festival",
-      "art": "tree",
-      "name": {
-        "ja": "2027さっぽろ雪まつり（第77回）",
-        "zh": "2027札幌雪祭（第77屆）",
-        "en": "2027 Sapporo Snow Festival (77th)"
-      },
-      "summary": {
-        "ja": "札幌の冬を代表する雪と氷の祭典が、2027年も市内3会場で8日間開かれます。",
-        "zh": "代表札幌冬季的雪與冰祭典，2027年將在市內3個會場舉行8天。",
-        "en": "Sapporo's signature snow and ice festival returns across three city sites for eight days in 2027."
-      },
-      "price": null,
-      "startsOn": "2027-02-04",
-      "endsOn": "2027-02-11",
-      "area": {
-        "ja": "北海道・札幌市",
-        "zh": "北海道・札幌市",
-        "en": "Sapporo, Hokkaido"
-      },
-      "places": {
-        "ja": "大通公園1〜11丁目・すすきの・つどーむ",
-        "zh": "大通公園1～11丁目・薄野・Tsudome",
-        "en": "Odori Park (1-11 chome), Susukino, Tsudome"
-      },
-      "sourceURL": "https://www.snowfes.com/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hokkaido"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "大通公園",
-            "zh": "大通公園",
-            "en": "Odori Park"
-          },
-          "lat": 43.062,
-          "lon": 141.357
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "大通会場に約200基の雪氷像が並びます。",
-            "zh": "大通會場有約200座雪冰雕。",
-            "en": "Around 200 snow and ice sculptures at Odori."
-          },
-          {
-            "ja": "2027年は体験型コンテンツと札幌国際芸術祭の作品もあります。",
-            "zh": "2027年另有體驗型內容與札幌國際藝術祭作品。",
-            "en": "In 2027 there is hands-on content and a SIAF artwork."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "入場無料",
-          "zh": "免費入場",
-          "en": "Free admission"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "142a2734bda8-1ad3b9.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp01101",
-          "region": "hokkaido",
-          "name": {
-            "ja": "札幌市中央区",
-            "zh": "札幌市中央區",
-            "en": "Chuo, Sapporo"
-          },
-          "lat": 43.0554,
-          "lon": 141.341
         }
       ]
     },

@@ -1331,16 +1331,6 @@
       "mapQuery": "國立臺灣美術館 U108 SPACE"
     },
     {
-      "id": "b-1d4b6a334e0f",
-      "name": "幾米",
-      "about": {
-        "ja": "絵本作家",
-        "zh": "繪本作家",
-        "en": "Picture-book artist"
-      },
-      "mapQuery": "華山1914文化創意產業園區"
-    },
-    {
       "id": "b-199672ebb1db",
       "name": "BEIDELLI",
       "about": {
@@ -1454,6 +1444,16 @@
         "en": "Original Taiwanese musical."
       },
       "mapQuery": "禾禾文化空間"
+    },
+    {
+      "id": "b-5fdc2488e8df",
+      "name": "苗栗縣政府文化觀光局",
+      "about": {
+        "ja": "文化観光局",
+        "zh": "苗栗縣政府文化觀光局",
+        "en": "Miaoli County Culture and Tourism Bureau"
+      },
+      "mapQuery": "苗北藝文中心"
     },
     {
       "id": "b-dec2486c4567",
@@ -1589,16 +1589,6 @@
         "en": "Changhua County Government."
       },
       "mapQuery": "八卦山大佛風景區"
-    },
-    {
-      "id": "b-dd93d6b89a52",
-      "name": "彰化縣文化局",
-      "about": {
-        "ja": "文化局",
-        "zh": "彰化縣文化局",
-        "en": "Changhua County Cultural Affairs Bureau"
-      },
-      "mapQuery": "彰化縣立美術館"
     },
     {
       "id": "b-9df7bf374cf9",
@@ -2186,16 +2176,6 @@
       "mapQuery": null
     },
     {
-      "id": "b-2e07dace2d1a",
-      "name": "朱銘美術館",
-      "about": {
-        "ja": "美術館・博物館",
-        "zh": "美術館・博物館",
-        "en": "Museum"
-      },
-      "mapQuery": "朱銘美術館"
-    },
-    {
       "id": "b-f3d8bfa5f604",
       "name": "臺南市立博物館",
       "about": {
@@ -2204,26 +2184,6 @@
         "en": "Museum"
       },
       "mapQuery": "臺南市立博物館"
-    },
-    {
-      "id": "b-5bf5c6c6b747",
-      "name": "國立歷史博物館",
-      "about": {
-        "ja": "美術館・博物館",
-        "zh": "美術館・博物館",
-        "en": "Museum"
-      },
-      "mapQuery": "國立歷史博物館"
-    },
-    {
-      "id": "b-5fdc2488e8df",
-      "name": "苗栗縣政府文化觀光局",
-      "about": {
-        "ja": "文化観光局",
-        "zh": "苗栗縣政府文化觀光局",
-        "en": "Miaoli County Culture and Tourism Bureau"
-      },
-      "mapQuery": "苗北藝文中心"
     },
     {
       "id": "b-cec11f954e07",
@@ -9406,8 +9366,8 @@
         "zh": "以三幕沙龍策展輪替典藏，探討黑與土地、港灣記憶。",
         "en": "Three-act collection exhibition on black, land and harbor memory."
       },
-      "price": 90,
-      "startsOn": "2026-12-30",
+      "price": null,
+      "startsOn": "2026-06-13",
       "endsOn": "2027-01-17",
       "area": {
         "ja": "高雄・鼓山",
@@ -9456,11 +9416,7 @@
           "zh": "週二至週日09:30-17:30",
           "en": "Tue-Sun 09:30-17:30"
         },
-        "fee": {
-          "ja": "一般NT$90",
-          "zh": "全票NT$90",
-          "en": "General NT$90"
-        },
+        "fee": null,
         "reservation": null,
         "lottery": null
       },
@@ -12521,97 +12477,6 @@
       "country": "tw"
     },
     {
-      "id": "cb186358cc47",
-      "brandID": "b-1d4b6a334e0f",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "「與幾米頭碰頭」全境式沉浸互動展（幾米25周年）",
-        "zh": "「與幾米頭碰頭」全境式沉浸互動展（幾米25週年）",
-        "en": "Head-to-Head with Jimmy Liao Immersive Interactive Exhibition"
-      },
-      "summary": {
-        "ja": "幾米の絵本世界に全身で入り込める、華山の没入型インタラクティブ展です。",
-        "zh": "在華山全身走進幾米繪本世界的沉浸式互動展。",
-        "en": "An immersive, interactive exhibition at Huashan that lets you step inside Jimmy Liao's picture-book world."
-      },
-      "price": 450,
-      "startsOn": "2026-12-24",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "台北市中正区",
-        "zh": "臺北市中正區",
-        "en": "Zhongzheng District, Taipei"
-      },
-      "places": {
-        "ja": "華山1914文化創意産業園区 東3A館",
-        "zh": "華山1914文化創意產業園區 東3A館 Magic Box數位故事館",
-        "en": "Huashan 1914 Creative Park, East 3A Building"
-      },
-      "sourceURL": "https://tickets.udnfunlife.com/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G64OJ2",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "華山1914文化創意產業園區",
-            "zh": "華山1914文化創意產業園區",
-            "en": "Huashan 1914 Creative Park"
-          },
-          "lat": 25.044,
-          "lon": 121.529
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "幾米25周年の特別企画で、投影とインタラクティブ技術を使います。",
-            "zh": "幾米25週年特別企劃，使用投影與互動科技。",
-            "en": "A 25th-anniversary project using projection and interactive technology."
-          },
-          {
-            "ja": "2027年2月5日は休館です。",
-            "zh": "2027年2月5日休館。",
-            "en": "Closed on Feb 5, 2027."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜18:00、最終入場17:00",
-          "zh": "10:00〜18:00，最後入場17:00",
-          "en": "10:00-18:00, last entry 17:00"
-        },
-        "fee": {
-          "ja": "単人票NT$450",
-          "zh": "單人票NT$450",
-          "en": "Single ticket NT$450"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "cb186358cc47-a6a259.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000050",
-          "region": "taipei",
-          "name": {
-            "ja": "中正区",
-            "zh": "中正區",
-            "en": "Zhongzheng"
-          },
-          "lat": 25.0317,
-          "lon": 121.5164
-        }
-      ],
-      "country": "tw"
-    },
-    {
       "id": "edc3c54f6e55",
       "brandID": "b-199672ebb1db",
       "category": "fashion",
@@ -14004,6 +13869,97 @@
       "country": "tw"
     },
     {
+      "id": "da38eeed10dc",
+      "brandID": "b-5fdc2488e8df",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2026苗栗クリスマス城〜苗栗來尞CHILL耶誕",
+        "zh": "2026苗栗耶誕城－苗栗來尞CHILL耶誕",
+        "en": "2026 Miaoli Christmas City"
+      },
+      "summary": {
+        "ja": "竹南の夜をキャラクター燈飾で彩る、2月まで続く冬の光の祭典です。",
+        "zh": "以角色燈飾點亮竹南夜晚、延續至2月的冬季光之祭典。",
+        "en": "Character light displays brightening Zhunan nights through February."
+      },
+      "price": null,
+      "startsOn": "2026-11-20",
+      "endsOn": "2027-02-21",
+      "area": {
+        "ja": "苗栗県竹南鎮",
+        "zh": "苗栗縣竹南鎮",
+        "en": "Zhunan Township, Miaoli County"
+      },
+      "places": {
+        "ja": "苗北藝文中心・竹南運動公園",
+        "zh": "苗北藝文中心、竹南運動公園",
+        "en": "Miaobei Arts Center and Zhunan Sports Park"
+      },
+      "sourceURL": "https://event.moc.gov.tw/search-2891202.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "miaoli"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "苗北藝文中心",
+            "zh": "苗北藝文中心",
+            "en": "Miaobei Arts Center"
+          },
+          "lat": 24.688,
+          "lon": 120.878
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "メイン展示は調整のため一時停止との公式注記があります。",
+            "zh": "官方註記主燈暫停調整中。",
+            "en": "The main display is paused for adjustment, per the official note."
+          },
+          {
+            "ja": "マーケットと光のショーもあります。",
+            "zh": "另有市集與燈光秀。",
+            "en": "Plus markets and light shows."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日17:00〜23:00点灯",
+          "zh": "每日17:00〜23:00點燈",
+          "en": "Lit daily 17:00-23:00"
+        },
+        "fee": {
+          "ja": "チケットなし",
+          "zh": "不售票",
+          "en": "No ticket"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "da38eeed10dc-31be9e.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10005040",
+          "region": "miaoli",
+          "name": {
+            "ja": "竹南鎮",
+            "zh": "竹南鎮",
+            "en": "Zhunan"
+          },
+          "lat": 24.6833,
+          "lon": 120.8833
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "e54dfaef3255",
       "brandID": "b-dec2486c4567",
       "category": "popup",
@@ -15076,89 +15032,6 @@
           },
           "lat": 25.0833,
           "lon": 121.517
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "b7ce7eb5b492",
-      "brandID": "b-dd93d6b89a52",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "浮世逍遥遊：時空行者・蔡志忠の藝と道 特展",
-        "zh": "浮世逍遙遊：時空行者蔡志忠的藝與道特展",
-        "en": "Wandering the Floating World: Tsai Chih-chung Exhibition"
-      },
-      "summary": {
-        "ja": "台湾を代表する哲理漫画家・蔡志忠の世界を辿る冬の特展です。",
-        "zh": "走進臺灣哲理漫畫大師蔡志忠世界的冬季特展。",
-        "en": "A winter exhibition tracing the world of Taiwan's famed philosophy cartoonist."
-      },
-      "price": null,
-      "startsOn": "2026-12-15",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "彰化県彰化市",
-        "zh": "彰化縣彰化市",
-        "en": "Changhua City, Changhua County"
-      },
-      "places": {
-        "ja": "彰化県立美術館1・3階",
-        "zh": "彰化縣立美術館一、三樓",
-        "en": "Changhua County Art Museum (1F and 3F)"
-      },
-      "sourceURL": "https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443091",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "changhua"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "彰化縣立美術館",
-            "zh": "彰化縣立美術館",
-            "en": "Changhua County Art Museum"
-          },
-          "lat": 24.077,
-          "lon": 120.54
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "『荘子』『老子』漫画で知られる蔡志忠の原画と思想世界を紹介します。",
-            "zh": "介紹以「莊子」「老子」漫畫聞名的蔡志忠原作與思想世界。",
-            "en": "Original art and philosophy of cartoonist Tsai Chih-chung."
-          },
-          {
-            "ja": "月曜と大晦日は休館です。",
-            "zh": "週一與除夕休館。",
-            "en": "Closed Mondays and New Year’s Eve."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "b7ce7eb5b492-b3e4d7.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10007010",
-          "region": "changhua",
-          "name": {
-            "ja": "彰化市",
-            "zh": "彰化市",
-            "en": "Changhua"
-          },
-          "lat": 24.0667,
-          "lon": 120.5333
         }
       ],
       "country": "tw"
@@ -19316,12 +19189,12 @@
         "en": "Imprints of the Era: Permanent Collection Exhibition"
       },
       "summary": {
-        "ja": "2万点超の典蔵から5テーマで18世紀以降の台湾美術史を紹介します。",
-        "zh": "以逾2萬件典藏分五大主題，呈現18世紀以降臺灣美術發展。",
-        "en": "Five themes tracing Taiwanese art since the 18th century from over 20,000 works."
+        "ja": "2万点を超える典蔵から明清・日本統治時代から現代までの台湾美術の流れと近年の新収蔵品を紹介する展示替え後の常設展で、修復を終えた林朝英の書の名作も公開されます。",
+        "zh": "以2萬多件典藏呈現從明清日治時期到現當代的臺灣藝術發展脈絡與近期入藏作品，換展後展出經修復的林朝英書法名作。",
+        "en": "A renewed permanent collection display from over 20,000 works tracing Taiwanese art from the Ming-Qing and Japanese colonial periods to the contemporary era with recent acquisitions, including the restored calligraphy masterpiece by Lin Chaoying."
       },
       "price": null,
-      "startsOn": "2026-12-30",
+      "startsOn": "2026-09-12",
       "endsOn": "2027-04-25",
       "area": {
         "ja": "台中・西区",
@@ -19333,7 +19206,7 @@
         "zh": "國立臺灣美術館",
         "en": "National Taiwan Museum of Fine Arts"
       },
-      "sourceURL": "https://www.ntmofa.gov.tw/News_Content.aspx?n=1384&s=249330",
+      "sourceURL": "https://www.ntmofa.gov.tw/Default.aspx",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -19352,29 +19225,10 @@
       ],
       "video": null,
       "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
+        "points": [],
         "lineup": [],
-        "hours": {
-          "ja": "火〜金曜9:00〜17:00、土日18:00まで",
-          "zh": "週二至週五09:00-17:00，週末至18:00",
-          "en": "Tue-Fri 09:00-17:00, weekends to 18:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
+        "hours": null,
+        "fee": null,
         "reservation": null,
         "lottery": null
       },
@@ -19999,97 +19853,6 @@
       "country": "tw"
     },
     {
-      "id": "2ce0927dde66",
-      "brandID": "b-2e07dace2d1a",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "典蔵精選：太極広場・人間シリーズ（常設）",
-        "zh": "典藏精選：太極廣場・人間系列（常設）",
-        "en": "Collection Highlights: Tai Chi Plaza & Living World"
-      },
-      "summary": {
-        "ja": "園内屋外に大型彫刻「太極シリーズ」「人間シリーズ」を常設展示します。",
-        "zh": "園區戶外常設展示「太極系列」與「人間系列」大型雕塑。",
-        "en": "Outdoor permanent large sculptures from the Tai Chi and Living World series."
-      },
-      "price": 350,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-12-31",
-      "area": {
-        "ja": "新北・金山",
-        "zh": "新北・金山",
-        "en": "Jinshan, New Taipei"
-      },
-      "places": {
-        "ja": "朱銘美術館",
-        "zh": "朱銘美術館",
-        "en": "Juming Museum"
-      },
-      "sourceURL": "https://www.juming.org.tw/main/modules/MySpace/BlogList.php?sn=ec&cn=ZC246296",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "new-taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "朱銘美術館",
-            "zh": "朱銘美術館",
-            "en": "Juming Museum"
-          },
-          "lat": 25.246,
-          "lon": 121.611
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：每週一休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "10:00〜17:00",
-          "zh": "10:00-17:00",
-          "en": "10:00-17:00"
-        },
-        "fee": {
-          "ja": "一般NT$350",
-          "zh": "全票NT$350",
-          "en": "General NT$350"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "2ce0927dde66-26d687.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw65000270",
-          "region": "new-taipei",
-          "name": {
-            "ja": "金山区",
-            "zh": "金山區",
-            "en": "Jinshan"
-          },
-          "lat": 25.2167,
-          "lon": 121.6
-        }
-      ],
-      "country": "tw"
-    },
-    {
       "id": "784c212b27d9",
       "brandID": "b-e55726d214bf",
       "category": "popup",
@@ -20358,370 +20121,6 @@
           },
           "lat": 22.9965,
           "lon": 120.194
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "de784fbe7176",
-      "brandID": "b-15e90858844a",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "常設展：博物台湾",
-        "zh": "常設展：博物臺灣",
-        "en": "Permanent Exhibition: Exploring Taiwan"
-      },
-      "summary": {
-        "ja": "台湾の自然と文化を館蔵資料で紹介する本館の常設展です。",
-        "zh": "以館藏資料介紹臺灣自然與文化的本館常設展。",
-        "en": "The main building permanent exhibition on Taiwan nature and culture through collections."
-      },
-      "price": 30,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-12-31",
-      "area": {
-        "ja": "台北・中正",
-        "zh": "臺北・中正",
-        "en": "Zhongzheng, Taipei"
-      },
-      "places": {
-        "ja": "國立臺灣博物館本館",
-        "zh": "國立臺灣博物館本館",
-        "en": "National Taiwan Museum Main Building"
-      },
-      "sourceURL": "https://www.ntm.gov.tw/IN/cp.aspx?n=5780",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "國立臺灣博物館本館",
-            "zh": "國立臺灣博物館本館",
-            "en": "National Taiwan Museum Main Building"
-          },
-          "lat": 25.042,
-          "lon": 121.515
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日曜9:30〜17:00",
-          "zh": "週二至週日09:30-17:00",
-          "en": "Tue-Sun 09:30-17:00"
-        },
-        "fee": {
-          "ja": "一般NT$30",
-          "zh": "全票NT$30",
-          "en": "General NT$30"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "de784fbe7176-52b421.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000050",
-          "region": "taipei",
-          "name": {
-            "ja": "中正区",
-            "zh": "中正區",
-            "en": "Zhongzheng"
-          },
-          "lat": 25.0317,
-          "lon": 121.5164
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "ffcce0a932fb",
-      "brandID": "b-5bf5c6c6b747",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "常設展：ここで、みんなと出会う",
-        "zh": "在這裡，與大家相遇—常設展",
-        "en": "Meeting Everyone Here — Permanent Exhibition"
-      },
-      "summary": {
-        "ja": "3階で館蔵約300点（国宝・重要古物含む）を紹介します。",
-        "zh": "3樓精選近300件館藏，含國寶與重要古物。",
-        "en": "Nearly 300 collection objects including national treasures on the third floor."
-      },
-      "price": 80,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-12-31",
-      "area": {
-        "ja": "台北・中正",
-        "zh": "臺北・中正",
-        "en": "Zhongzheng, Taipei"
-      },
-      "places": {
-        "ja": "國立歷史博物館",
-        "zh": "國立歷史博物館",
-        "en": "National Museum of History"
-      },
-      "sourceURL": "https://www.nmh.gov.tw/News_Content.aspx?n=7149&s=251862",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "國立歷史博物館",
-            "zh": "國立歷史博物館",
-            "en": "National Museum of History"
-          },
-          "lat": 25.0317,
-          "lon": 121.5108
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一公休。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日曜10:00〜18:00",
-          "zh": "週二至週日10:00-18:00",
-          "en": "Tue-Sun 10:00-18:00"
-        },
-        "fee": {
-          "ja": "一般NT$80",
-          "zh": "全票NT$80",
-          "en": "General NT$80"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "ffcce0a932fb-8303d1.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000050",
-          "region": "taipei",
-          "name": {
-            "ja": "中正区",
-            "zh": "中正區",
-            "en": "Zhongzheng"
-          },
-          "lat": 25.0317,
-          "lon": 121.5164
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "aa62122c125a",
-      "brandID": "b-7b07743d4e6e",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "梅澤捨次郎—アーカイブに見る生涯（長期展）",
-        "zh": "梅澤捨次郎—檔案中的生命軌跡（長期展）",
-        "en": "Umezawa Sutejirou — Echoes in the Archive"
-      },
-      "summary": {
-        "ja": "寄贈アーカイブで旧台南警察署設計者の生涯と建築様式、修復過程を紹介します。",
-        "zh": "以捐贈檔案呈現原臺南警察署設計者生平、建築風格與修護。",
-        "en": "Donated archives on the architect of the former Tainan Police Station."
-      },
-      "price": 80,
-      "startsOn": "2026-12-30",
-      "endsOn": "2029-01-31",
-      "area": {
-        "ja": "台南・中西区",
-        "zh": "臺南・中西區",
-        "en": "West Central, Tainan"
-      },
-      "places": {
-        "ja": "臺南市美術館1館",
-        "zh": "臺南市美術館1館",
-        "en": "Tainan Art Museum Building 1"
-      },
-      "sourceURL": "https://www.tnam.museum/exhibition/detail/577",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tainan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "臺南市美術館1館",
-            "zh": "臺南市美術館1館",
-            "en": "Tainan Art Museum Building 1"
-          },
-          "lat": 22.99,
-          "lon": 120.199
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "休館日：月曜休館。展示替えや臨時休館は公式サイトで確認してください。",
-            "zh": "休館日：週一休館。換展或臨時休館請查官網。",
-            "en": "Closed: Closed Mondays. Check official site for rotations and temporary closures."
-          },
-          {
-            "ja": "常設・典藏展示のため、内容は時期により変わります。",
-            "zh": "常設／典藏展示內容會隨時期調整。",
-            "en": "Permanent/collection display; contents change over time."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日曜10:00〜18:00、土曜21:00まで",
-          "zh": "週二至週日10:00-18:00，週六至21:00",
-          "en": "Tue-Sun 10:00-18:00, Sat to 21:00"
-        },
-        "fee": {
-          "ja": "NT$80",
-          "zh": "NT$80",
-          "en": "NT$80"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "aa62122c125a-805269.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw67000370",
-          "region": "tainan",
-          "name": {
-            "ja": "中西区",
-            "zh": "中西區",
-            "en": "West Central"
-          },
-          "lat": 22.9965,
-          "lon": 120.194
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "da38eeed10dc",
-      "brandID": "b-5fdc2488e8df",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "2026苗栗クリスマス城〜苗栗來尞CHILL耶誕",
-        "zh": "2026苗栗耶誕城－苗栗來尞CHILL耶誕",
-        "en": "2026 Miaoli Christmas City"
-      },
-      "summary": {
-        "ja": "竹南の夜をキャラクター燈飾で彩る、2月まで続く冬の光の祭典です。",
-        "zh": "以角色燈飾點亮竹南夜晚、延續至2月的冬季光之祭典。",
-        "en": "Character light displays brightening Zhunan nights through February."
-      },
-      "price": null,
-      "startsOn": "2026-11-20",
-      "endsOn": "2027-02-21",
-      "area": {
-        "ja": "苗栗県竹南鎮",
-        "zh": "苗栗縣竹南鎮",
-        "en": "Zhunan Township, Miaoli County"
-      },
-      "places": {
-        "ja": "苗北藝文中心・竹南運動公園",
-        "zh": "苗北藝文中心、竹南運動公園",
-        "en": "Miaobei Arts Center and Zhunan Sports Park"
-      },
-      "sourceURL": "https://event.moc.gov.tw/search-2891202.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "miaoli"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "苗北藝文中心",
-            "zh": "苗北藝文中心",
-            "en": "Miaobei Arts Center"
-          },
-          "lat": 24.688,
-          "lon": 120.878
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "メイン展示は調整のため一時停止との公式注記があります。",
-            "zh": "官方註記主燈暫停調整中。",
-            "en": "The main display is paused for adjustment, per the official note."
-          },
-          {
-            "ja": "マーケットと光のショーもあります。",
-            "zh": "另有市集與燈光秀。",
-            "en": "Plus markets and light shows."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "毎日17:00〜23:00点灯",
-          "zh": "每日17:00〜23:00點燈",
-          "en": "Lit daily 17:00-23:00"
-        },
-        "fee": {
-          "ja": "チケットなし",
-          "zh": "不售票",
-          "en": "No ticket"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "da38eeed10dc-31be9e.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10005040",
-          "region": "miaoli",
-          "name": {
-            "ja": "竹南鎮",
-            "zh": "竹南鎮",
-            "en": "Zhunan"
-          },
-          "lat": 24.6833,
-          "lon": 120.8833
         }
       ],
       "country": "tw"
