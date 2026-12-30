@@ -381,6 +381,16 @@
       "mapQuery": "恵比寿ガーデンプレイス"
     },
     {
+      "id": "b-3b914442240a",
+      "name": "八戸市美術館",
+      "about": {
+        "ja": "美術館",
+        "zh": "美術館",
+        "en": "Art museum"
+      },
+      "mapQuery": "八戸市美術館"
+    },
+    {
       "id": "b-2c19bcb86120",
       "name": "STEINS;GATE",
       "about": {
@@ -499,6 +509,16 @@
         "en": "Idol group"
       },
       "mapQuery": "バンテリンドーム ナゴヤ"
+    },
+    {
+      "id": "b-98fe3f05996a",
+      "name": "ねぶたの家ワ・ラッセ",
+      "about": {
+        "ja": "ねぶたミュージアム",
+        "zh": "睡魔博物館",
+        "en": "Nebuta museum"
+      },
+      "mapQuery": "ねぶたの家ワ・ラッセ"
     },
     {
       "id": "b-20906b089095",
@@ -886,6 +906,16 @@
       "mapQuery": "マイング"
     },
     {
+      "id": "b-b20e6e981ddf",
+      "name": "青森冬まつり",
+      "about": {
+        "ja": "青森市の冬まつり",
+        "zh": "青森市冬季祭典",
+        "en": "Aomori City winter festival"
+      },
+      "mapQuery": "青い海公園 青森"
+    },
+    {
       "id": "b-039a4a516dd8",
       "name": "僕のヒーローアカデミア",
       "names": {
@@ -916,6 +946,26 @@
       "mapQuery": "杉並区立郷土博物館"
     },
     {
+      "id": "b-31ddb799fe85",
+      "name": "十和田湖冬物語",
+      "about": {
+        "ja": "十和田湖の冬まつり",
+        "zh": "十和田湖冬季祭典",
+        "en": "Lake Towada winter festival"
+      },
+      "mapQuery": "十和田湖 休屋"
+    },
+    {
+      "id": "b-7a80ccd959af",
+      "name": "弘前城雪燈籠まつり",
+      "about": {
+        "ja": "弘前の冬まつり",
+        "zh": "弘前冬季祭典",
+        "en": "Hirosaki winter festival"
+      },
+      "mapQuery": "弘前公園"
+    },
+    {
       "id": "b-97dc7f271ea1",
       "name": "あしかがフラワーパーク",
       "names": {
@@ -929,6 +979,26 @@
         "en": "Flower park"
       },
       "mapQuery": null
+    },
+    {
+      "id": "b-795fda929ac2",
+      "name": "八戸えんぶり",
+      "about": {
+        "ja": "青森の冬まつり",
+        "zh": "青森冬季祭典",
+        "en": "Aomori winter festival"
+      },
+      "mapQuery": "八戸市中心街 十三日町"
+    },
+    {
+      "id": "b-af990f09ab47",
+      "name": "浅虫ねぶた冬の陣",
+      "about": {
+        "ja": "浅虫温泉の冬まつり",
+        "zh": "淺蟲溫泉冬季祭典",
+        "en": "Asamushi Onsen winter festival"
+      },
+      "mapQuery": "浅虫温泉"
     },
     {
       "id": "b-21c9930b7153",
@@ -959,6 +1029,16 @@
         "en": "Ward walking event"
       },
       "mapQuery": "阿佐ケ谷駅南口駅前広場"
+    },
+    {
+      "id": "b-6c432102d1cf",
+      "name": "青森県立美術館",
+      "about": {
+        "ja": "美術館",
+        "zh": "美術館",
+        "en": "Art museum"
+      },
+      "mapQuery": "青森県立美術館"
     },
     {
       "id": "b-79e08d46f8cf",
@@ -1156,84 +1236,94 @@
       "mapQuery": null
     },
     {
-      "id": "b-3b914442240a",
-      "name": "八戸市美術館",
+      "id": "b-866387b0e75c",
+      "name": "横浜美術館",
       "about": {
-        "ja": "美術館",
-        "zh": "美術館",
-        "en": "Art museum"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "八戸市美術館"
+      "mapQuery": "横浜美術館"
     },
     {
-      "id": "b-98fe3f05996a",
-      "name": "ねぶたの家ワ・ラッセ",
+      "id": "b-829667337655",
+      "name": "兵庫県立美術館",
       "about": {
-        "ja": "ねぶたミュージアム",
-        "zh": "睡魔博物館",
-        "en": "Nebuta museum"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "ねぶたの家ワ・ラッセ"
+      "mapQuery": "兵庫県立美術館"
     },
     {
-      "id": "b-b20e6e981ddf",
-      "name": "青森冬まつり",
+      "id": "b-560fc30e4dc6",
+      "name": "京都市京セラ美術館",
       "about": {
-        "ja": "青森市の冬まつり",
-        "zh": "青森市冬季祭典",
-        "en": "Aomori City winter festival"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "青い海公園 青森"
+      "mapQuery": "京都市京セラ美術館"
     },
     {
-      "id": "b-31ddb799fe85",
-      "name": "十和田湖冬物語",
+      "id": "b-3c9db6fd35db",
+      "name": "福岡市美術館",
       "about": {
-        "ja": "十和田湖の冬まつり",
-        "zh": "十和田湖冬季祭典",
-        "en": "Lake Towada winter festival"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "十和田湖 休屋"
+      "mapQuery": "福岡市美術館"
     },
     {
-      "id": "b-7a80ccd959af",
-      "name": "弘前城雪燈籠まつり",
+      "id": "b-3cd364bd0d98",
+      "name": "愛知県美術館",
       "about": {
-        "ja": "弘前の冬まつり",
-        "zh": "弘前冬季祭典",
-        "en": "Hirosaki winter festival"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "弘前公園"
+      "mapQuery": "愛知県美術館"
     },
     {
-      "id": "b-795fda929ac2",
-      "name": "八戸えんぶり",
+      "id": "b-49ed443b4231",
+      "name": "北海道立近代美術館",
       "about": {
-        "ja": "青森の冬まつり",
-        "zh": "青森冬季祭典",
-        "en": "Aomori winter festival"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "八戸市中心街 十三日町"
+      "mapQuery": "北海道立近代美術館"
     },
     {
-      "id": "b-af990f09ab47",
-      "name": "浅虫ねぶた冬の陣",
+      "id": "b-141cff14ac4c",
+      "name": "ひろしま美術館",
       "about": {
-        "ja": "浅虫温泉の冬まつり",
-        "zh": "淺蟲溫泉冬季祭典",
-        "en": "Asamushi Onsen winter festival"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "浅虫温泉"
+      "mapQuery": "ひろしま美術館 本館"
     },
     {
-      "id": "b-6c432102d1cf",
-      "name": "青森県立美術館",
+      "id": "b-2e3700c6dcf6",
+      "name": "大阪歴史博物館",
       "about": {
-        "ja": "美術館",
-        "zh": "美術館",
-        "en": "Art museum"
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
       },
-      "mapQuery": "青森県立美術館"
+      "mapQuery": "大阪歴史博物館"
+    },
+    {
+      "id": "b-ff3fa5b30324",
+      "name": "神戸市立博物館",
+      "about": {
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
+      },
+      "mapQuery": "神戸市立博物館"
     },
     {
       "id": "b-f9b1cd1ec91a",
@@ -4031,6 +4121,96 @@
       ]
     },
     {
+      "id": "7b0ff017a7e4",
+      "brandID": "b-3b914442240a",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "book",
+      "name": {
+        "ja": "ヨシタケシンスケ展かもしれない",
+        "zh": "吉竹伸介展「かもしれない」",
+        "en": "Shinsuke Yoshitake Exhibition: It Might Be"
+      },
+      "summary": {
+        "ja": "絵本作家ヨシタケシンスケの小さなスケッチや絵本原画、立体物など約400点以上で「頭のなか」をのぞく展覧会です。",
+        "zh": "以繪本作家吉竹伸介的小速寫、繪本原畫與立體作品等逾400件，一窺他的腦內世界。",
+        "en": "Over 400 small sketches, picture-book originals and objects peek inside picture-book artist Shinsuke Yoshitake's head."
+      },
+      "price": 1300,
+      "startsOn": "2026-11-21",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "青森・八戸市",
+        "zh": "青森・八戶市",
+        "en": "Aomori, Hachinohe City"
+      },
+      "places": {
+        "ja": "八戸市美術館 ホワイトキューブ",
+        "zh": "八戶市美術館 White Cube",
+        "en": "Hachinohe Art Museum, White Cube"
+      },
+      "sourceURL": "https://hachinohe-art-museum.jp/exhibition/7150",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "八戸市美術館",
+            "zh": "八戶市美術館",
+            "en": "Hachinohe Art Museum"
+          },
+          "lat": 40.508,
+          "lon": 141.491
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "火曜と12月29日〜1月1日は休館します。",
+            "zh": "週二及12月29日至1月1日休館。",
+            "en": "Closed Tuesdays and Dec 29-Jan 1."
+          },
+          {
+            "ja": "混雑緩和のためチケット事前購入が推奨されています。",
+            "zh": "為緩解擁擠，建議事先購票。",
+            "en": "Advance ticket purchase is recommended."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜19:00（最終入場は閉館30分前）",
+          "zh": "10:00〜19:00（最後入場為閉館前30分鐘）",
+          "en": "10:00-19:00 (last admission 30 min before closing)"
+        },
+        "fee": {
+          "ja": "一般¥1,300",
+          "zh": "一般1,300日圓",
+          "en": "General ¥1,300"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "7b0ff017a7e4-13de76.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02203",
+          "region": "aomori",
+          "name": {
+            "ja": "八戸市",
+            "zh": "八戶市",
+            "en": "Hachinohe"
+          },
+          "lat": 40.5123,
+          "lon": 141.4884
+        }
+      ]
+    },
+    {
       "id": "82c200305c69",
       "brandID": "b-2c19bcb86120",
       "category": "popup",
@@ -4852,6 +5032,96 @@
           },
           "lat": 35.1794,
           "lon": 136.9261
+        }
+      ]
+    },
+    {
+      "id": "f50bf93a4f88",
+      "brandID": "b-98fe3f05996a",
+      "category": "popup",
+      "kind": "festival",
+      "art": "kagamimochi",
+      "name": {
+        "ja": "ねぶたの家ワ・ラッセお正月イベント",
+        "zh": "睡魔之家 WA-RASSE 新年活動",
+        "en": "Nebuta Museum WA-RASSE New Year Event"
+      },
+      "summary": {
+        "ja": "新年のワ・ラッセで、ねぶた囃子演奏や懐かしの写真展、三味線ライブなどを楽しめるお正月イベントです。",
+        "zh": "新年期間在 WA-RASSE 欣賞睡魔囃子演奏、懷舊照片展與三味線現場演出。",
+        "en": "A New Year event at WA-RASSE with nebuta music performances, a nostalgic photo exhibition and a shamisen live show."
+      },
+      "price": null,
+      "startsOn": "2027-01-02",
+      "endsOn": "2027-01-11",
+      "area": {
+        "ja": "青森・青森市",
+        "zh": "青森・青森市",
+        "en": "Aomori, Aomori City"
+      },
+      "places": {
+        "ja": "ねぶたの家ワ・ラッセ",
+        "zh": "睡魔之家 WA-RASSE",
+        "en": "Nebuta Museum WA-RASSE"
+      },
+      "sourceURL": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/events/1008310.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "ねぶたの家ワ・ラッセ",
+            "zh": "睡魔之家 WA-RASSE",
+            "en": "Nebuta Museum WA-RASSE"
+          },
+          "lat": 40.829,
+          "lon": 140.735
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "申込みは不要です。",
+            "zh": "無需報名。",
+            "en": "No application needed."
+          },
+          {
+            "ja": "1月2日は先着100人にどらやきのプレゼントがあります。",
+            "zh": "1月2日前100名入場者贈銅鑼燒。",
+            "en": "First 100 visitors on Jan 2 receive a dorayaki."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00〜18:00",
+          "zh": "9:00〜18:00",
+          "en": "9:00-18:00"
+        },
+        "fee": {
+          "ja": "ねぶたホールは有料",
+          "zh": "睡魔大廳收費",
+          "en": "Nebuta Hall admission charged"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "f50bf93a4f88-6b31ba.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02201",
+          "region": "aomori",
+          "name": {
+            "ja": "青森市",
+            "zh": "青森市",
+            "en": "Aomori"
+          },
+          "lat": 40.8228,
+          "lon": 140.7469
         }
       ]
     },
@@ -7750,6 +8020,87 @@
       ]
     },
     {
+      "id": "3c94b4a655ba",
+      "brandID": "b-b20e6e981ddf",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "第49回青森冬まつり",
+        "zh": "第49屆青森冬祭",
+        "en": "49th Aomori Winter Festival"
+      },
+      "summary": {
+        "ja": "青い海公園でスノーラフトや雪上サッカー、ステージや出店を楽しめる、親子向けの冬の市民祭です。",
+        "zh": "在青之海公園體驗雪上泛舟、雪地足球、舞台與攤位的親子冬季市民祭。",
+        "en": "A family winter festival at Aoi Umi Park with snow rafting, snow soccer, stage events and food stalls."
+      },
+      "price": null,
+      "startsOn": "2027-02-06",
+      "endsOn": "2027-02-07",
+      "area": {
+        "ja": "青森・青森市",
+        "zh": "青森・青森市",
+        "en": "Aomori, Aomori City"
+      },
+      "places": {
+        "ja": "青い海公園（アスパム裏）",
+        "zh": "青之海公園（ASPM後方）",
+        "en": "Aoi Umi Park (behind ASPAM)"
+      },
+      "sourceURL": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005296/1005301.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "青い海公園",
+            "zh": "青之海公園",
+            "en": "Aoi Umi Park"
+          },
+          "lat": 40.831,
+          "lon": 140.744
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "雪の大型すべり台は終了しました。",
+            "zh": "大型雪滑梯已結束。",
+            "en": "The large snow slide has ended."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00〜15:00",
+          "zh": "9:00〜15:00",
+          "en": "9:00-15:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "3c94b4a655ba-af3684.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02201",
+          "region": "aomori",
+          "name": {
+            "ja": "青森市",
+            "zh": "青森市",
+            "en": "Aomori"
+          },
+          "lat": 40.8228,
+          "lon": 140.7469
+        }
+      ]
+    },
+    {
       "id": "9f0376c8481d",
       "brandID": "b-039a4a516dd8",
       "category": "popup",
@@ -7911,6 +8262,186 @@
       ]
     },
     {
+      "id": "0a0f6f52beca",
+      "brandID": "b-31ddb799fe85",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "第29回十和田湖冬物語2027",
+        "zh": "第29屆十和田湖冬物語2027",
+        "en": "29th Lake Towada Winter Story 2027"
+      },
+      "summary": {
+        "ja": "十和田湖畔の休屋で、冬花火やキャンドルの灯り、雪あかり横丁などを楽しめる冬の祭りです。",
+        "zh": "在十和田湖畔休屋欣賞冬日煙火、燭光與雪燈小巷的冬季祭典。",
+        "en": "A winter festival at Yasumiya on Lake Towada with winter fireworks, candlelight and a snow-lit food alley."
+      },
+      "price": null,
+      "startsOn": "2027-02-06",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "青森・十和田市",
+        "zh": "青森・十和田市",
+        "en": "Aomori, Towada City"
+      },
+      "places": {
+        "ja": "十和田湖畔 休屋周辺",
+        "zh": "十和田湖畔休屋周邊",
+        "en": "Yasumiya area, Lake Towada"
+      },
+      "sourceURL": "https://towadako-fes.com/winter/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "十和田湖・休屋",
+            "zh": "十和田湖・休屋",
+            "en": "Yasumiya, Lake Towada"
+          },
+          "lat": 40.426,
+          "lon": 140.897
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "冬花火は20:00からで、2月8・9日は休止します。",
+            "zh": "冬日煙火20:00開始，2月8、9日暫停。",
+            "en": "Winter fireworks start at 20:00, except Feb 8-9."
+          },
+          {
+            "ja": "防寒と滑りにくい靴がおすすめです。",
+            "zh": "建議做好防寒並穿防滑鞋。",
+            "en": "Dress warmly and wear non-slip shoes."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "11:00〜20:30",
+          "zh": "11:00〜20:30",
+          "en": "11:00-20:30"
+        },
+        "fee": {
+          "ja": "入場無料（一部有料）",
+          "zh": "免費入場（部分收費）",
+          "en": "Free admission; some activities charged"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "0a0f6f52beca-78a565.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02206",
+          "region": "aomori",
+          "name": {
+            "ja": "十和田市",
+            "zh": "十和田市",
+            "en": "Towada"
+          },
+          "lat": 40.6127,
+          "lon": 141.2059
+        }
+      ]
+    },
+    {
+      "id": "0aaa73104594",
+      "brandID": "b-7a80ccd959af",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "第51回弘前城雪燈籠まつり",
+        "zh": "第51屆弘前城雪燈籠祭",
+        "en": "51st Hirosaki Castle Snow Lantern Festival"
+      },
+      "summary": {
+        "ja": "弘前公園に約150基の雪燈籠や雪像、約300基のミニかまくらが並び、夜はろうそくの光に包まれます。",
+        "zh": "弘前公園約150座雪燈籠與雪像、約300座迷你雪屋，夜晚被燭光包圍。",
+        "en": "About 150 snow lanterns and statues plus some 300 mini igloos fill Hirosaki Park, glowing with candlelight at night."
+      },
+      "price": null,
+      "startsOn": "2027-02-10",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "青森・弘前市",
+        "zh": "青森・弘前市",
+        "en": "Aomori, Hirosaki City"
+      },
+      "places": {
+        "ja": "弘前公園",
+        "zh": "弘前公園",
+        "en": "Hirosaki Park"
+      },
+      "sourceURL": "https://www.hirosaki-kanko.or.jp/edit.html?id=snow_lantern_festival",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "弘前公園",
+            "zh": "弘前公園",
+            "en": "Hirosaki Park"
+          },
+          "lat": 40.607,
+          "lon": 140.463
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "大雪像のテーマは岩木山神社の楼門です。",
+            "zh": "大雪像主題為岩木山神社樓門。",
+            "en": "The big snow statue depicts Iwakiyama Shrine Romon Gate."
+          },
+          {
+            "ja": "雪の状態で内容が変わる場合があります。",
+            "zh": "內容可能因雪況變更。",
+            "en": "Events may change with snow conditions."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜21:00（最終日20:00まで）",
+          "zh": "10:00〜21:00（最後一天至20:00）",
+          "en": "10:00-21:00 (last day until 20:00)"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "0aaa73104594-27cdc0.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02202",
+          "region": "aomori",
+          "name": {
+            "ja": "弘前市",
+            "zh": "弘前市",
+            "en": "Hirosaki"
+          },
+          "lat": 40.6031,
+          "lon": 140.4638
+        }
+      ]
+    },
+    {
       "id": "98d6a7704967",
       "brandID": "b-97dc7f271ea1",
       "category": "popup",
@@ -7988,6 +8519,182 @@
           },
           "lat": 36.3402,
           "lon": 139.4497
+        }
+      ]
+    },
+    {
+      "id": "78773c4fa268",
+      "brandID": "b-795fda929ac2",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "八戸えんぶり",
+        "zh": "八戶えんぶり（恩布里）祭",
+        "en": "Hachinohe Enburi Festival"
+      },
+      "summary": {
+        "ja": "豊作を願う郷土芸能えんぶりが八戸の中心街や神社などで披露される、青森の冬を代表する祭りです。",
+        "zh": "在八戶市中心與神社等地上演祈求豐收的鄉土藝能「えんぶり」，是青森冬季代表祭典。",
+        "en": "A signature Aomori winter festival where Enburi folk dance praying for a good harvest is performed across central Hachinohe."
+      },
+      "price": null,
+      "startsOn": "2027-02-17",
+      "endsOn": "2027-02-20",
+      "area": {
+        "ja": "青森・八戸市",
+        "zh": "青森・八戶市",
+        "en": "Aomori, Hachinohe City"
+      },
+      "places": {
+        "ja": "八戸市中心街ほか市内各所",
+        "zh": "八戶市中心等市內各處",
+        "en": "Central Hachinohe and venues across the city"
+      },
+      "sourceURL": "https://visithachinohe.com/stories/enburi_schedule/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "八戸市中心街",
+            "zh": "八戶市中心",
+            "en": "Central Hachinohe"
+          },
+          "lat": 40.512,
+          "lon": 141.488
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "お庭えんぶりは前売チケット制です。",
+            "zh": "庭園えんぶり為預售票制。",
+            "en": "Garden Enburi requires advance tickets."
+          },
+          {
+            "ja": "初日の一斉摺りなど無料で見られる行事もあります。",
+            "zh": "首日齊舞等也有免費觀賞的活動。",
+            "en": "Some events, including the first-day mass dance, are free."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "一部公演有料",
+          "zh": "部分演出收費",
+          "en": "Some performances ticketed"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "78773c4fa268-c1c42f.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02203",
+          "region": "aomori",
+          "name": {
+            "ja": "八戸市",
+            "zh": "八戶市",
+            "en": "Hachinohe"
+          },
+          "lat": 40.5123,
+          "lon": 141.4884
+        }
+      ]
+    },
+    {
+      "id": "9fd82e3190c6",
+      "brandID": "b-af990f09ab47",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "浅虫ねぶた冬の陣2027",
+        "zh": "淺蟲睡魔冬之陣2027",
+        "en": "Asamushi Nebuta Winter Battle 2027"
+      },
+      "summary": {
+        "ja": "真冬の浅虫温泉街でねぶた運行や冬花火、跳人衣装体験などを楽しめる、ねぶた文化のイベントです。",
+        "zh": "在隆冬淺蟲溫泉街欣賞睡魔巡行、冬日煙火與跳人服裝體驗的睡魔文化活動。",
+        "en": "A midwinter nebuta culture event in Asamushi Onsen town with a lantern-float parade, fireworks and costume experiences."
+      },
+      "price": null,
+      "startsOn": "2027-01-22",
+      "endsOn": "2027-02-21",
+      "area": {
+        "ja": "青森・青森市浅虫",
+        "zh": "青森・青森市淺蟲",
+        "en": "Asamushi, Aomori City, Aomori"
+      },
+      "places": {
+        "ja": "浅虫温泉街（辰巳館〜道の駅ゆ〜さ浅虫駐車場ほか）",
+        "zh": "淺蟲溫泉街（辰巳館至道之驛 Yu-sa Asamushi 停車場等）",
+        "en": "Asamushi Onsen town"
+      },
+      "sourceURL": "https://www.asamushi.com/news/163/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "浅虫温泉",
+            "zh": "淺蟲溫泉",
+            "en": "Asamushi Onsen"
+          },
+          "lat": 40.897,
+          "lon": 140.861
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "土曜のフィナーレに冬花火が上がります。",
+            "zh": "週六結尾會施放冬日煙火。",
+            "en": "Winter fireworks close the Saturday parade."
+          },
+          {
+            "ja": "体験プログラムは予約制です。",
+            "zh": "體驗活動需預約。",
+            "en": "Experience programs require booking."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "ねぶた運行は毎週土曜17:15〜17:45",
+          "zh": "睡魔巡行每週六17:15〜17:45",
+          "en": "Nebuta parade Saturdays 17:15-17:45"
+        },
+        "fee": {
+          "ja": "観覧無料（体験は有料）",
+          "zh": "免費觀賞（體驗收費）",
+          "en": "Free to watch; experiences charged"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "9fd82e3190c6-2bd954.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02201",
+          "region": "aomori",
+          "name": {
+            "ja": "青森市",
+            "zh": "青森市",
+            "en": "Aomori"
+          },
+          "lat": 40.8228,
+          "lon": 140.7469
         }
       ]
     },
@@ -8241,6 +8948,96 @@
           },
           "lat": 35.6995,
           "lon": 139.6364
+        }
+      ]
+    },
+    {
+      "id": "674e2291209f",
+      "brandID": "b-6c432102d1cf",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "camera",
+      "name": {
+        "ja": "志賀理江子 なぬもかぬも",
+        "zh": "志賀理江子「なぬもかぬも」展",
+        "en": "SHIGA Lieko: NANUMOKANUMO, Anything and Everything"
+      },
+      "summary": {
+        "ja": "東北の土地や声に向き合ってきた志賀理江子の写真・映像・テキスト・インスタレーションを集めた過去最大規模の個展です。",
+        "zh": "集結志賀理江子面對東北土地與聲音的攝影、影像、文本與裝置，是其歷來最大規模個展。",
+        "en": "The artist's largest solo exhibition, gathering photographs, video, text and installations engaging the lands and voices of Tohoku."
+      },
+      "price": 1700,
+      "startsOn": "2026-10-31",
+      "endsOn": "2027-03-14",
+      "area": {
+        "ja": "青森・青森市",
+        "zh": "青森・青森市",
+        "en": "Aomori, Aomori City"
+      },
+      "places": {
+        "ja": "青森県立美術館",
+        "zh": "青森縣立美術館",
+        "en": "Aomori Museum of Art"
+      },
+      "sourceURL": "https://www.aomori-museum.jp/schedule/18042/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aomori"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "青森県立美術館",
+            "zh": "青森縣立美術館",
+            "en": "Aomori Museum of Art"
+          },
+          "lat": 40.824,
+          "lon": 140.7
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "休館日は1月1・12・25日、2月8日、2月13〜25日などです。",
+            "zh": "休館日包括1月1、12、25日、2月8日、2月13至25日等。",
+            "en": "Closed Jan 1, 12, 25, Feb 8, Feb 13-25 and other days."
+          },
+          {
+            "ja": "18歳以下と高校生は無料です。",
+            "zh": "18歲以下及高中生免費。",
+            "en": "Free for high school students and under-18s."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:30〜17:00（最終入場16:30）",
+          "zh": "9:30〜17:00（最後入場16:30）",
+          "en": "9:30-17:00 (last admission 16:30)"
+        },
+        "fee": {
+          "ja": "一般¥1,700",
+          "zh": "一般1,700日圓",
+          "en": "General ¥1,700"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "674e2291209f-f28094.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp02201",
+          "region": "aomori",
+          "name": {
+            "ja": "青森市",
+            "zh": "青森市",
+            "en": "Aomori"
+          },
+          "lat": 40.8228,
+          "lon": 140.7469
         }
       ]
     },
@@ -10202,652 +10999,586 @@
       ]
     },
     {
-      "id": "7b0ff017a7e4",
-      "brandID": "b-3b914442240a",
+      "id": "1252e7b8f009",
+      "brandID": "b-866387b0e75c",
       "category": "popup",
       "kind": "exhibition",
-      "art": "book",
+      "art": "frame",
       "name": {
-        "ja": "ヨシタケシンスケ展かもしれない",
-        "zh": "吉竹伸介展「かもしれない」",
-        "en": "Shinsuke Yoshitake Exhibition: It Might Be"
+        "ja": "コレクション展「海をこえてゆく彼女／ハイライト」",
+        "zh": "典藏展「跨越海洋的她們／精選」",
+        "en": "Collection Exhibition: Women Artists Crossing the Sea"
       },
       "summary": {
-        "ja": "絵本作家ヨシタケシンスケの小さなスケッチや絵本原画、立体物など約400点以上で「頭のなか」をのぞく展覧会です。",
-        "zh": "以繪本作家吉竹伸介的小速寫、繪本原畫與立體作品等逾400件，一窺他的腦內世界。",
-        "en": "Over 400 small sketches, picture-book originals and objects peek inside picture-book artist Shinsuke Yoshitake's head."
+        "ja": "約15,000点の収蔵品から、海を渡って活動した女性作家と名品ハイライトを紹介します。",
+        "zh": "從約15,000件館藏介紹跨海活動的女性藝術家與名品精選。",
+        "en": "Women artists who crossed the sea and highlights from about 15,000 works."
       },
-      "price": 1300,
-      "startsOn": "2026-11-21",
-      "endsOn": "2027-01-11",
+      "price": 500,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-02-11",
       "area": {
-        "ja": "青森・八戸市",
-        "zh": "青森・八戶市",
-        "en": "Aomori, Hachinohe City"
+        "ja": "神奈川・横浜・みなとみらい",
+        "zh": "神奈川・橫濱・港未來",
+        "en": "Minato Mirai, Yokohama, Kanagawa"
       },
       "places": {
-        "ja": "八戸市美術館 ホワイトキューブ",
-        "zh": "八戶市美術館 White Cube",
-        "en": "Hachinohe Art Museum, White Cube"
+        "ja": "横浜美術館",
+        "zh": "橫濱美術館",
+        "en": "Yokohama Museum of Art"
       },
-      "sourceURL": "https://hachinohe-art-museum.jp/exhibition/7150",
+      "sourceURL": "https://yokohama.art.museum/exhibition/202608_collection/",
       "featured": false,
       "event": true,
       "prefectures": [
-        "aomori"
+        "kanagawa"
       ],
       "spots": [
         {
           "name": {
-            "ja": "八戸市美術館",
-            "zh": "八戶市美術館",
-            "en": "Hachinohe Art Museum"
+            "ja": "横浜美術館",
+            "zh": "橫濱美術館",
+            "en": "Yokohama Museum of Art"
           },
-          "lat": 40.508,
-          "lon": 141.491
+          "lat": 35.457,
+          "lon": 139.631
         }
       ],
       "video": null,
       "details": {
         "points": [
           {
-            "ja": "火曜と12月29日〜1月1日は休館します。",
-            "zh": "週二及12月29日至1月1日休館。",
-            "en": "Closed Tuesdays and Dec 29-Jan 1."
+            "ja": "休館日：木曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週四及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Thursdays and New Year. Check official site for rotations and temporary closures."
           },
           {
-            "ja": "混雑緩和のためチケット事前購入が推奨されています。",
-            "zh": "為緩解擁擠，建議事先購票。",
-            "en": "Advance ticket purchase is recommended."
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
           }
         ],
         "lineup": [],
         "hours": {
-          "ja": "10:00〜19:00（最終入場は閉館30分前）",
-          "zh": "10:00〜19:00（最後入場為閉館前30分鐘）",
-          "en": "10:00-19:00 (last admission 30 min before closing)"
+          "ja": "10:00〜18:00",
+          "zh": "10:00〜18:00",
+          "en": "10:00-18:00"
         },
         "fee": {
-          "ja": "一般¥1,300",
-          "zh": "一般1,300日圓",
-          "en": "General ¥1,300"
+          "ja": "一般500円",
+          "zh": "一般500日圓",
+          "en": "General ¥500"
         },
         "reservation": null,
         "lottery": null
       },
-      "photo": "7b0ff017a7e4-13de76.webp",
+      "photo": "1252e7b8f009-2956b3.webp",
       "booking": null,
       "districts": [
         {
-          "id": "jp02203",
-          "region": "aomori",
+          "id": "jp14103",
+          "region": "kanagawa",
           "name": {
-            "ja": "八戸市",
-            "zh": "八戶市",
-            "en": "Hachinohe"
+            "ja": "横浜市西区",
+            "zh": "橫濱市西區",
+            "en": "Nishi, Yokohama"
           },
-          "lat": 40.5123,
-          "lon": 141.4884
+          "lat": 35.4536,
+          "lon": 139.6169
         }
       ]
     },
     {
-      "id": "f50bf93a4f88",
-      "brandID": "b-98fe3f05996a",
+      "id": "2f83a5022cdb",
+      "brandID": "b-829667337655",
       "category": "popup",
-      "kind": "festival",
-      "art": "kagamimochi",
+      "kind": "exhibition",
+      "art": "frame",
       "name": {
-        "ja": "ねぶたの家ワ・ラッセお正月イベント",
-        "zh": "睡魔之家 WA-RASSE 新年活動",
-        "en": "Nebuta Museum WA-RASSE New Year Event"
+        "ja": "2026コレクション展Ⅱ「前衛って何だ！？」",
+        "zh": "2026典藏展Ⅱ「前衛是什麼！？」",
+        "en": "Collection Exhibition II 2026: What Is the Avant-Garde!?"
       },
       "summary": {
-        "ja": "新年のワ・ラッセで、ねぶた囃子演奏や懐かしの写真展、三味線ライブなどを楽しめるお正月イベントです。",
-        "zh": "新年期間在 WA-RASSE 欣賞睡魔囃子演奏、懷舊照片展與三味線現場演出。",
-        "en": "A New Year event at WA-RASSE with nebuta music performances, a nostalgic photo exhibition and a shamisen live show."
+        "ja": "具体、もの派、非定形など6章で戦前から戦後の前衛を所蔵品でたどります。",
+        "zh": "以具體派、物派、非定形等六章，用館藏追溯戰前至戰後的前衛。",
+        "en": "Six chapters tracing prewar to postwar avant-gardes through the collection."
       },
-      "price": null,
-      "startsOn": "2027-01-02",
-      "endsOn": "2027-01-11",
+      "price": 550,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-02-23",
       "area": {
-        "ja": "青森・青森市",
-        "zh": "青森・青森市",
-        "en": "Aomori, Aomori City"
+        "ja": "兵庫・神戸",
+        "zh": "兵庫・神戶",
+        "en": "Kobe, Hyogo"
       },
       "places": {
-        "ja": "ねぶたの家ワ・ラッセ",
-        "zh": "睡魔之家 WA-RASSE",
-        "en": "Nebuta Museum WA-RASSE"
+        "ja": "兵庫県立美術館",
+        "zh": "兵庫縣立美術館",
+        "en": "Hyogo Prefectural Museum of Art"
       },
-      "sourceURL": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/events/1008310.html",
+      "sourceURL": "https://www.artm.pref.hyogo.jp/exhibition/j_2610/detail.html",
       "featured": false,
       "event": true,
       "prefectures": [
-        "aomori"
+        "hyogo"
       ],
       "spots": [
         {
           "name": {
-            "ja": "ねぶたの家ワ・ラッセ",
-            "zh": "睡魔之家 WA-RASSE",
-            "en": "Nebuta Museum WA-RASSE"
+            "ja": "兵庫県立美術館",
+            "zh": "兵庫縣立美術館",
+            "en": "Hyogo Prefectural Museum of Art"
           },
-          "lat": 40.829,
-          "lon": 140.735
+          "lat": 34.699,
+          "lon": 135.218
         }
       ],
       "video": null,
       "details": {
         "points": [
           {
-            "ja": "申込みは不要です。",
-            "zh": "無需報名。",
-            "en": "No application needed."
+            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
           },
           {
-            "ja": "1月2日は先着100人にどらやきのプレゼントがあります。",
-            "zh": "1月2日前100名入場者贈銅鑼燒。",
-            "en": "First 100 visitors on Jan 2 receive a dorayaki."
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
           }
         ],
         "lineup": [],
         "hours": {
-          "ja": "9:00〜18:00",
-          "zh": "9:00〜18:00",
-          "en": "9:00-18:00"
+          "ja": "10:00〜18:00",
+          "zh": "10:00〜18:00",
+          "en": "10:00-18:00"
         },
         "fee": {
-          "ja": "ねぶたホールは有料",
-          "zh": "睡魔大廳收費",
-          "en": "Nebuta Hall admission charged"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "f50bf93a4f88-6b31ba.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp02201",
-          "region": "aomori",
-          "name": {
-            "ja": "青森市",
-            "zh": "青森市",
-            "en": "Aomori"
-          },
-          "lat": 40.8228,
-          "lon": 140.7469
-        }
-      ]
-    },
-    {
-      "id": "3c94b4a655ba",
-      "brandID": "b-b20e6e981ddf",
-      "category": "popup",
-      "kind": "festival",
-      "art": "tree",
-      "name": {
-        "ja": "第49回青森冬まつり",
-        "zh": "第49屆青森冬祭",
-        "en": "49th Aomori Winter Festival"
-      },
-      "summary": {
-        "ja": "青い海公園でスノーラフトや雪上サッカー、ステージや出店を楽しめる、親子向けの冬の市民祭です。",
-        "zh": "在青之海公園體驗雪上泛舟、雪地足球、舞台與攤位的親子冬季市民祭。",
-        "en": "A family winter festival at Aoi Umi Park with snow rafting, snow soccer, stage events and food stalls."
-      },
-      "price": null,
-      "startsOn": "2027-02-06",
-      "endsOn": "2027-02-07",
-      "area": {
-        "ja": "青森・青森市",
-        "zh": "青森・青森市",
-        "en": "Aomori, Aomori City"
-      },
-      "places": {
-        "ja": "青い海公園（アスパム裏）",
-        "zh": "青之海公園（ASPM後方）",
-        "en": "Aoi Umi Park (behind ASPAM)"
-      },
-      "sourceURL": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005296/1005301.html",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "aomori"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "青い海公園",
-            "zh": "青之海公園",
-            "en": "Aoi Umi Park"
-          },
-          "lat": 40.831,
-          "lon": 140.744
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "雪の大型すべり台は終了しました。",
-            "zh": "大型雪滑梯已結束。",
-            "en": "The large snow slide has ended."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00〜15:00",
-          "zh": "9:00〜15:00",
-          "en": "9:00-15:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "3c94b4a655ba-af3684.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp02201",
-          "region": "aomori",
-          "name": {
-            "ja": "青森市",
-            "zh": "青森市",
-            "en": "Aomori"
-          },
-          "lat": 40.8228,
-          "lon": 140.7469
-        }
-      ]
-    },
-    {
-      "id": "0a0f6f52beca",
-      "brandID": "b-31ddb799fe85",
-      "category": "popup",
-      "kind": "festival",
-      "art": "tree",
-      "name": {
-        "ja": "第29回十和田湖冬物語2027",
-        "zh": "第29屆十和田湖冬物語2027",
-        "en": "29th Lake Towada Winter Story 2027"
-      },
-      "summary": {
-        "ja": "十和田湖畔の休屋で、冬花火やキャンドルの灯り、雪あかり横丁などを楽しめる冬の祭りです。",
-        "zh": "在十和田湖畔休屋欣賞冬日煙火、燭光與雪燈小巷的冬季祭典。",
-        "en": "A winter festival at Yasumiya on Lake Towada with winter fireworks, candlelight and a snow-lit food alley."
-      },
-      "price": null,
-      "startsOn": "2027-02-06",
-      "endsOn": "2027-02-14",
-      "area": {
-        "ja": "青森・十和田市",
-        "zh": "青森・十和田市",
-        "en": "Aomori, Towada City"
-      },
-      "places": {
-        "ja": "十和田湖畔 休屋周辺",
-        "zh": "十和田湖畔休屋周邊",
-        "en": "Yasumiya area, Lake Towada"
-      },
-      "sourceURL": "https://towadako-fes.com/winter/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "aomori"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "十和田湖・休屋",
-            "zh": "十和田湖・休屋",
-            "en": "Yasumiya, Lake Towada"
-          },
-          "lat": 40.426,
-          "lon": 140.897
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "冬花火は20:00からで、2月8・9日は休止します。",
-            "zh": "冬日煙火20:00開始，2月8、9日暫停。",
-            "en": "Winter fireworks start at 20:00, except Feb 8-9."
-          },
-          {
-            "ja": "防寒と滑りにくい靴がおすすめです。",
-            "zh": "建議做好防寒並穿防滑鞋。",
-            "en": "Dress warmly and wear non-slip shoes."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "11:00〜20:30",
-          "zh": "11:00〜20:30",
-          "en": "11:00-20:30"
-        },
-        "fee": {
-          "ja": "入場無料（一部有料）",
-          "zh": "免費入場（部分收費）",
-          "en": "Free admission; some activities charged"
+          "ja": "一般550円",
+          "zh": "一般550日圓",
+          "en": "General ¥550"
         },
         "reservation": null,
         "lottery": null
       },
-      "photo": "0a0f6f52beca-78a565.webp",
+      "photo": "2f83a5022cdb-f6097f.webp",
       "booking": null,
       "districts": [
         {
-          "id": "jp02206",
-          "region": "aomori",
+          "id": "jp28110",
+          "region": "hyogo",
           "name": {
-            "ja": "十和田市",
-            "zh": "十和田市",
-            "en": "Towada"
+            "ja": "神戸市中央区",
+            "zh": "神戶市中央區",
+            "en": "Chuo, Kobe"
           },
-          "lat": 40.6127,
-          "lon": 141.2059
+          "lat": 34.6897,
+          "lon": 135.195
         }
       ]
     },
     {
-      "id": "0aaa73104594",
-      "brandID": "b-7a80ccd959af",
+      "id": "c5092182c9a0",
+      "brandID": "b-560fc30e4dc6",
       "category": "popup",
-      "kind": "lights",
-      "art": "tree",
+      "kind": "exhibition",
+      "art": "frame",
       "name": {
-        "ja": "第51回弘前城雪燈籠まつり",
-        "zh": "第51屆弘前城雪燈籠祭",
-        "en": "51st Hirosaki Castle Snow Lantern Festival"
+        "ja": "［2026冬期］コレクションルーム 特集「時を塗る」",
+        "zh": "［2026冬季］典藏室特集「塗抹時間」",
+        "en": "Collection Room Winter 2026: Painting Time"
       },
       "summary": {
-        "ja": "弘前公園に約150基の雪燈籠や雪像、約300基のミニかまくらが並び、夜はろうそくの光に包まれます。",
-        "zh": "弘前公園約150座雪燈籠與雪像、約300座迷你雪屋，夜晚被燭光包圍。",
-        "en": "About 150 snow lanterns and statues plus some 300 mini igloos fill Hirosaki Park, glowing with candlelight at night."
+        "ja": "竹内栖鳳・上村松園ら京都の名作と、近代から戦後の京漆器の歩みを紹介します。",
+        "zh": "展出竹內栖鳳、上村松園等京都名作，並追溯近代至戰後的京漆器發展。",
+        "en": "Kyoto masterpieces and the development of Kyoto lacquer from the modern era to postwar."
       },
-      "price": null,
-      "startsOn": "2027-02-10",
-      "endsOn": "2027-02-14",
+      "price": 730,
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-03-14",
       "area": {
-        "ja": "青森・弘前市",
-        "zh": "青森・弘前市",
-        "en": "Aomori, Hirosaki City"
+        "ja": "京都・岡崎",
+        "zh": "京都・岡崎",
+        "en": "Okazaki, Kyoto"
       },
       "places": {
-        "ja": "弘前公園",
-        "zh": "弘前公園",
-        "en": "Hirosaki Park"
+        "ja": "京都市京セラ美術館",
+        "zh": "京都市京瓷美術館",
+        "en": "Kyoto City KYOCERA Museum of Art"
       },
-      "sourceURL": "https://www.hirosaki-kanko.or.jp/edit.html?id=snow_lantern_festival",
+      "sourceURL": "https://kyotocity-kyocera.museum/exhibition/20270115-20270314",
       "featured": false,
       "event": true,
       "prefectures": [
-        "aomori"
+        "kyoto"
       ],
       "spots": [
         {
           "name": {
-            "ja": "弘前公園",
-            "zh": "弘前公園",
-            "en": "Hirosaki Park"
+            "ja": "京都市京セラ美術館",
+            "zh": "京都市京瓷美術館",
+            "en": "Kyoto City KYOCERA Museum of Art"
           },
-          "lat": 40.607,
-          "lon": 140.463
+          "lat": 35.012,
+          "lon": 135.782
         }
       ],
       "video": null,
       "details": {
         "points": [
           {
-            "ja": "大雪像のテーマは岩木山神社の楼門です。",
-            "zh": "大雪像主題為岩木山神社樓門。",
-            "en": "The big snow statue depicts Iwakiyama Shrine Romon Gate."
+            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
           },
           {
-            "ja": "雪の状態で内容が変わる場合があります。",
-            "zh": "內容可能因雪況變更。",
-            "en": "Events may change with snow conditions."
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
           }
         ],
         "lineup": [],
         "hours": {
-          "ja": "10:00〜21:00（最終日20:00まで）",
-          "zh": "10:00〜21:00（最後一天至20:00）",
-          "en": "10:00-21:00 (last day until 20:00)"
+          "ja": "10:00〜18:00",
+          "zh": "10:00〜18:00",
+          "en": "10:00-18:00"
         },
         "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
+          "ja": "一般730円（市内520円）",
+          "zh": "一般730日圓（市內520日圓）",
+          "en": "General ¥730 (¥520 city residents)"
         },
         "reservation": null,
         "lottery": null
       },
-      "photo": "0aaa73104594-27cdc0.webp",
+      "photo": "c5092182c9a0-d27581.webp",
       "booking": null,
       "districts": [
         {
-          "id": "jp02202",
-          "region": "aomori",
+          "id": "jp26103",
+          "region": "kyoto",
           "name": {
-            "ja": "弘前市",
-            "zh": "弘前市",
-            "en": "Hirosaki"
+            "ja": "京都市左京区",
+            "zh": "京都市左京區",
+            "en": "Sakyo, Kyoto"
           },
-          "lat": 40.6031,
-          "lon": 140.4638
+          "lat": 35.0483,
+          "lon": 135.7783
         }
       ]
     },
     {
-      "id": "78773c4fa268",
-      "brandID": "b-795fda929ac2",
+      "id": "6b9d7d82859b",
+      "brandID": "b-3c9db6fd35db",
       "category": "popup",
-      "kind": "festival",
-      "art": "ticket",
+      "kind": "exhibition",
+      "art": "frame",
       "name": {
-        "ja": "八戸えんぶり",
-        "zh": "八戶えんぶり（恩布里）祭",
-        "en": "Hachinohe Enburi Festival"
+        "ja": "コレクション展 コレクションハイライト2026-27",
+        "zh": "典藏展 典藏精選2026-27",
+        "en": "Collection Highlights 2026-27"
       },
       "summary": {
-        "ja": "豊作を願う郷土芸能えんぶりが八戸の中心街や神社などで披露される、青森の冬を代表する祭りです。",
-        "zh": "在八戶市中心與神社等地上演祈求豐收的鄉土藝能「えんぶり」，是青森冬季代表祭典。",
-        "en": "A signature Aomori winter festival where Enburi folk dance praying for a good harvest is performed across central Hachinohe."
+        "ja": "16,000点を超えるコレクションから20世紀以降の近現代美術の優品を通年展示します。",
+        "zh": "從逾16,000件館藏全年展出20世紀以後的近現代名作。",
+        "en": "Year-round highlights of modern and contemporary art from over 16,000 works."
       },
-      "price": null,
-      "startsOn": "2027-02-17",
-      "endsOn": "2027-02-20",
+      "price": 200,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-03-31",
       "area": {
-        "ja": "青森・八戸市",
-        "zh": "青森・八戶市",
-        "en": "Aomori, Hachinohe City"
+        "ja": "福岡・大濠公園",
+        "zh": "福岡・大濠公園",
+        "en": "Ohori Park, Fukuoka"
       },
       "places": {
-        "ja": "八戸市中心街ほか市内各所",
-        "zh": "八戶市中心等市內各處",
-        "en": "Central Hachinohe and venues across the city"
+        "ja": "福岡市美術館",
+        "zh": "福岡市美術館",
+        "en": "Fukuoka Art Museum"
       },
-      "sourceURL": "https://visithachinohe.com/stories/enburi_schedule/",
+      "sourceURL": "https://www.fukuoka-art-museum.jp/exhibition/?y=2026",
       "featured": false,
       "event": true,
       "prefectures": [
-        "aomori"
+        "fukuoka"
       ],
       "spots": [
         {
           "name": {
-            "ja": "八戸市中心街",
-            "zh": "八戶市中心",
-            "en": "Central Hachinohe"
+            "ja": "福岡市美術館",
+            "zh": "福岡市美術館",
+            "en": "Fukuoka Art Museum"
           },
-          "lat": 40.512,
-          "lon": 141.488
+          "lat": 33.584,
+          "lon": 130.379
         }
       ],
       "video": null,
       "details": {
         "points": [
           {
-            "ja": "お庭えんぶりは前売チケット制です。",
-            "zh": "庭園えんぶり為預售票制。",
-            "en": "Garden Enburi requires advance tickets."
+            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
           },
           {
-            "ja": "初日の一斉摺りなど無料で見られる行事もあります。",
-            "zh": "首日齊舞等也有免費觀賞的活動。",
-            "en": "Some events, including the first-day mass dance, are free."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "一部公演有料",
-          "zh": "部分演出收費",
-          "en": "Some performances ticketed"
-        },
-        "reservation": true,
-        "lottery": null
-      },
-      "photo": "78773c4fa268-c1c42f.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp02203",
-          "region": "aomori",
-          "name": {
-            "ja": "八戸市",
-            "zh": "八戶市",
-            "en": "Hachinohe"
-          },
-          "lat": 40.5123,
-          "lon": 141.4884
-        }
-      ]
-    },
-    {
-      "id": "9fd82e3190c6",
-      "brandID": "b-af990f09ab47",
-      "category": "popup",
-      "kind": "festival",
-      "art": "ticket",
-      "name": {
-        "ja": "浅虫ねぶた冬の陣2027",
-        "zh": "淺蟲睡魔冬之陣2027",
-        "en": "Asamushi Nebuta Winter Battle 2027"
-      },
-      "summary": {
-        "ja": "真冬の浅虫温泉街でねぶた運行や冬花火、跳人衣装体験などを楽しめる、ねぶた文化のイベントです。",
-        "zh": "在隆冬淺蟲溫泉街欣賞睡魔巡行、冬日煙火與跳人服裝體驗的睡魔文化活動。",
-        "en": "A midwinter nebuta culture event in Asamushi Onsen town with a lantern-float parade, fireworks and costume experiences."
-      },
-      "price": null,
-      "startsOn": "2027-01-22",
-      "endsOn": "2027-02-21",
-      "area": {
-        "ja": "青森・青森市浅虫",
-        "zh": "青森・青森市淺蟲",
-        "en": "Asamushi, Aomori City, Aomori"
-      },
-      "places": {
-        "ja": "浅虫温泉街（辰巳館〜道の駅ゆ〜さ浅虫駐車場ほか）",
-        "zh": "淺蟲溫泉街（辰巳館至道之驛 Yu-sa Asamushi 停車場等）",
-        "en": "Asamushi Onsen town"
-      },
-      "sourceURL": "https://www.asamushi.com/news/163/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "aomori"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "浅虫温泉",
-            "zh": "淺蟲溫泉",
-            "en": "Asamushi Onsen"
-          },
-          "lat": 40.897,
-          "lon": 140.861
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "土曜のフィナーレに冬花火が上がります。",
-            "zh": "週六結尾會施放冬日煙火。",
-            "en": "Winter fireworks close the Saturday parade."
-          },
-          {
-            "ja": "体験プログラムは予約制です。",
-            "zh": "體驗活動需預約。",
-            "en": "Experience programs require booking."
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
           }
         ],
         "lineup": [],
         "hours": {
-          "ja": "ねぶた運行は毎週土曜17:15〜17:45",
-          "zh": "睡魔巡行每週六17:15〜17:45",
-          "en": "Nebuta parade Saturdays 17:15-17:45"
+          "ja": "9:30〜17:30",
+          "zh": "9:30〜17:30",
+          "en": "9:30-17:30"
         },
         "fee": {
-          "ja": "観覧無料（体験は有料）",
-          "zh": "免費觀賞（體驗收費）",
-          "en": "Free to watch; experiences charged"
+          "ja": "一般200円",
+          "zh": "一般200日圓",
+          "en": "General ¥200"
         },
         "reservation": null,
         "lottery": null
       },
-      "photo": "9fd82e3190c6-2bd954.webp",
+      "photo": "6b9d7d82859b-93b205.webp",
       "booking": null,
       "districts": [
         {
-          "id": "jp02201",
-          "region": "aomori",
+          "id": "jp40133",
+          "region": "fukuoka",
           "name": {
-            "ja": "青森市",
-            "zh": "青森市",
-            "en": "Aomori"
+            "ja": "福岡市中央区",
+            "zh": "福岡市中央區",
+            "en": "Chuo, Fukuoka"
           },
-          "lat": 40.8228,
-          "lon": 140.7469
+          "lat": 33.5892,
+          "lon": 130.3928
         }
       ]
     },
     {
-      "id": "674e2291209f",
+      "id": "f392d34c42b6",
+      "brandID": "b-3cd364bd0d98",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "2026年度第4期コレクション展",
+        "zh": "2026年度第4期典藏展",
+        "en": "FY2026 Collection Exhibition, 4th Period"
+      },
+      "summary": {
+        "ja": "20世紀美術を中心とする約9,000点の収蔵品を入れ替えて紹介します。",
+        "zh": "輪換介紹約9,000件以20世紀美術為主的館藏。",
+        "en": "Rotating displays from some 9,000 works centred on 20th-century art."
+      },
+      "price": 500,
+      "startsOn": "2027-01-29",
+      "endsOn": "2027-04-04",
+      "area": {
+        "ja": "愛知・名古屋・栄",
+        "zh": "愛知・名古屋・榮",
+        "en": "Sakae, Nagoya, Aichi"
+      },
+      "places": {
+        "ja": "愛知県美術館",
+        "zh": "愛知縣美術館",
+        "en": "Aichi Prefectural Museum of Art"
+      },
+      "sourceURL": "https://apmoa.museum/en/collection/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "aichi"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "愛知県美術館",
+            "zh": "愛知縣美術館",
+            "en": "Aichi Prefectural Museum of Art"
+          },
+          "lat": 35.178,
+          "lon": 136.912
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
+          },
+          {
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00〜17:00（金曜20:00まで）",
+          "zh": "10:00〜17:00（週五至20:00）",
+          "en": "10:00-17:00 (Fri to 20:00)"
+        },
+        "fee": {
+          "ja": "一般500円",
+          "zh": "一般500日圓",
+          "en": "General ¥500"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "f392d34c42b6-ba352c.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp23102",
+          "region": "aichi",
+          "name": {
+            "ja": "名古屋市東区",
+            "zh": "名古屋市東區",
+            "en": "Higashi, Nagoya"
+          },
+          "lat": 35.1794,
+          "lon": 136.9261
+        },
+        {
+          "id": "jp23106",
+          "region": "aichi",
+          "name": {
+            "ja": "名古屋市中区",
+            "zh": "名古屋市中區",
+            "en": "Naka, Nagoya"
+          },
+          "lat": 35.1686,
+          "lon": 136.9103
+        }
+      ]
+    },
+    {
+      "id": "b2cfe43df2ed",
+      "brandID": "b-49ed443b4231",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "近美コレクション「雪々と」ほか",
+        "zh": "近美典藏「雪雪」等",
+        "en": "Museum Collection: Snow Upon Snow"
+      },
+      "summary": {
+        "ja": "北海道の美術を中心とする収蔵品とガレのガラス作品で、雪と動植物のモチーフを紹介します。",
+        "zh": "以北海道美術為主的館藏與加萊玻璃作品，介紹雪與動植物主題。",
+        "en": "Hokkaido art and Galle glass exploring snow and nature motifs."
+      },
+      "price": 510,
+      "startsOn": "2027-01-09",
+      "endsOn": "2027-04-11",
+      "area": {
+        "ja": "北海道・札幌",
+        "zh": "北海道・札幌",
+        "en": "Sapporo, Hokkaido"
+      },
+      "places": {
+        "ja": "北海道立近代美術館",
+        "zh": "北海道立近代美術館",
+        "en": "Hokkaido Museum of Modern Art"
+      },
+      "sourceURL": "https://artmuseum.pref.hokkaido.lg.jp/knb/exhibition/program/337",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hokkaido"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "北海道立近代美術館",
+            "zh": "北海道立近代美術館",
+            "en": "Hokkaido Museum of Modern Art"
+          },
+          "lat": 43.06,
+          "lon": 141.33
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
+          },
+          {
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:30〜17:00",
+          "zh": "9:30〜17:00",
+          "en": "9:30-17:00"
+        },
+        "fee": {
+          "ja": "一般510円",
+          "zh": "一般510日圓",
+          "en": "General ¥510"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "b2cfe43df2ed-ed0443.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp01101",
+          "region": "hokkaido",
+          "name": {
+            "ja": "札幌市中央区",
+            "zh": "札幌市中央區",
+            "en": "Chuo, Sapporo"
+          },
+          "lat": 43.0554,
+          "lon": 141.341
+        }
+      ]
+    },
+    {
+      "id": "b532de2e87e0",
       "brandID": "b-6c432102d1cf",
       "category": "popup",
       "kind": "exhibition",
-      "art": "camera",
+      "art": "frame",
       "name": {
-        "ja": "志賀理江子 なぬもかぬも",
-        "zh": "志賀理江子「なぬもかぬも」展",
-        "en": "SHIGA Lieko: NANUMOKANUMO, Anything and Everything"
+        "ja": "コレクション展2026-4（常設・典藏）",
+        "zh": "典藏展2026-4",
+        "en": "Collection Exhibition 2026-4"
       },
       "summary": {
-        "ja": "東北の土地や声に向き合ってきた志賀理江子の写真・映像・テキスト・インスタレーションを集めた過去最大規模の個展です。",
-        "zh": "集結志賀理江子面對東北土地與聲音的攝影、影像、文本與裝置，是其歷來最大規模個展。",
-        "en": "The artist's largest solo exhibition, gathering photographs, video, text and installations engaging the lands and voices of Tohoku."
+        "ja": "十和田湖をテーマとする企画と、棟方志功・奈良美智・成田亨、シャガールの舞台背景画など通年展示が見どころです。",
+        "zh": "以十和田湖為主題，並可看棟方志功、奈良美智、成田亨與夏卡爾舞台背景畫等常年展示。",
+        "en": "Lake Towada themes plus year-round Munakata, Nara, Narita and Chagall backdrop displays."
       },
-      "price": 1700,
-      "startsOn": "2026-10-31",
-      "endsOn": "2027-03-14",
+      "price": 700,
+      "startsOn": "2027-01-02",
+      "endsOn": "2027-04-11",
       "area": {
         "ja": "青森・青森市",
         "zh": "青森・青森市",
-        "en": "Aomori, Aomori City"
+        "en": "Aomori City, Aomori"
       },
       "places": {
         "ja": "青森県立美術館",
         "zh": "青森縣立美術館",
         "en": "Aomori Museum of Art"
       },
-      "sourceURL": "https://www.aomori-museum.jp/schedule/18042/",
+      "sourceURL": "https://www.aomori-museum.jp/visit/?target=access",
       "featured": false,
       "event": true,
       "prefectures": [
@@ -10860,39 +11591,39 @@
             "zh": "青森縣立美術館",
             "en": "Aomori Museum of Art"
           },
-          "lat": 40.824,
-          "lon": 140.7
+          "lat": 40.8095,
+          "lon": 140.698
         }
       ],
       "video": null,
       "details": {
         "points": [
           {
-            "ja": "休館日は1月1・12・25日、2月8日、2月13〜25日などです。",
-            "zh": "休館日包括1月1、12、25日、2月8日、2月13至25日等。",
-            "en": "Closed Jan 1, 12, 25, Feb 8, Feb 13-25 and other days."
+            "ja": "休館日：不定休（公式カレンダー確認）。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：不定休（請查官網日曆）。換展或臨時休館請查官網。",
+            "en": "Closed: Irregular closing days; check calendar. Check official site for rotations and temporary closures."
           },
           {
-            "ja": "18歳以下と高校生は無料です。",
-            "zh": "18歲以下及高中生免費。",
-            "en": "Free for high school students and under-18s."
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
           }
         ],
         "lineup": [],
         "hours": {
-          "ja": "9:30〜17:00（最終入場16:30）",
-          "zh": "9:30〜17:00（最後入場16:30）",
-          "en": "9:30-17:00 (last admission 16:30)"
+          "ja": "9:30〜17:00",
+          "zh": "9:30〜17:00",
+          "en": "9:30-17:00"
         },
         "fee": {
-          "ja": "一般¥1,700",
-          "zh": "一般1,700日圓",
-          "en": "General ¥1,700"
+          "ja": "一般700円",
+          "zh": "一般700日圓",
+          "en": "General ¥700"
         },
         "reservation": null,
         "lottery": null
       },
-      "photo": "674e2291209f-f28094.webp",
+      "photo": "b532de2e87e0-0106fa.webp",
       "booking": null,
       "districts": [
         {
@@ -10905,6 +11636,366 @@
           },
           "lat": 40.8228,
           "lon": 140.7469
+        }
+      ]
+    },
+    {
+      "id": "14d5b27ddb4b",
+      "brandID": "b-141cff14ac4c",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "コレクション展示（常設展）",
+        "zh": "典藏展示（常設展）",
+        "en": "Collection Exhibition (Permanent)"
+      },
+      "summary": {
+        "ja": "フランス近代絵画を中心とする所蔵品を常設展示し、印象派などの名品が見られます。",
+        "zh": "常設展出以法國近代繪畫為主的館藏，可欣賞印象派等名作。",
+        "en": "Permanent display centred on modern French painting including Impressionist highlights."
+      },
+      "price": null,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-12-31",
+      "area": {
+        "ja": "広島・中央公園",
+        "zh": "廣島・中央公園",
+        "en": "Central Park, Hiroshima"
+      },
+      "places": {
+        "ja": "ひろしま美術館 本館",
+        "zh": "廣島美術館 本館",
+        "en": "Hiroshima Museum of Art"
+      },
+      "sourceURL": "https://www.hiroshima-museum.jp/en/guide/index.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hiroshima"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "ひろしま美術館 本館",
+            "zh": "廣島美術館 本館",
+            "en": "Hiroshima Museum of Art"
+          },
+          "lat": 34.398,
+          "lon": 132.451
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
+          },
+          {
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00〜17:00",
+          "zh": "9:00〜17:00",
+          "en": "9:00-17:00"
+        },
+        "fee": {
+          "ja": "展覧会ごとに設定",
+          "zh": "依當期展覽而定",
+          "en": "Set per current exhibition"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "14d5b27ddb4b-c52ba7.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp34101",
+          "region": "hiroshima",
+          "name": {
+            "ja": "広島市中区",
+            "zh": "廣島市中區",
+            "en": "Naka, Hiroshima"
+          },
+          "lat": 34.3863,
+          "lon": 132.455
+        }
+      ]
+    },
+    {
+      "id": "372cca112190",
+      "brandID": "b-2e3700c6dcf6",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "常設展示（大阪の歴史）",
+        "zh": "常設展示（大阪歷史）",
+        "en": "Permanent Exhibition: History of Osaka"
+      },
+      "summary": {
+        "ja": "古代の難波宮から近現代まで、大阪の歴史を復元展示と模型でたどれます。",
+        "zh": "從古代難波宮到近現代，以復原展示與模型追溯大阪歷史。",
+        "en": "Trace Osaka's history from ancient Naniwa Palace to modern times through reconstructions and models."
+      },
+      "price": 600,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-12-31",
+      "area": {
+        "ja": "大阪・大手前",
+        "zh": "大阪・大手前",
+        "en": "Otemae, Osaka"
+      },
+      "places": {
+        "ja": "大阪歴史博物館",
+        "zh": "大阪歷史博物館",
+        "en": "Osaka Museum of History"
+      },
+      "sourceURL": "https://www.osakamushis.jp/eng/about/faq.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "大阪歴史博物館",
+            "zh": "大阪歷史博物館",
+            "en": "Osaka Museum of History"
+          },
+          "lat": 34.682,
+          "lon": 135.521
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "休館日：火曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週二及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Tuesdays and New Year. Check official site for rotations and temporary closures."
+          },
+          {
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:30〜17:00",
+          "zh": "9:30〜17:00",
+          "en": "9:30-17:00"
+        },
+        "fee": {
+          "ja": "大人600円",
+          "zh": "成人600日圓",
+          "en": "Adults ¥600"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "372cca112190-c6ac04.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27128",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市中央区",
+            "zh": "大阪市中央區",
+            "en": "Chuo, Osaka"
+          },
+          "lat": 34.6811,
+          "lon": 135.5097
+        }
+      ]
+    },
+    {
+      "id": "65f186df7476",
+      "brandID": "b-a03d9233f729",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "東博コレクション展（常設展）",
+        "zh": "東博典藏展（常設展）",
+        "en": "TNM Collection Exhibition (Permanent)"
+      },
+      "summary": {
+        "ja": "約12万件の収蔵品から常時約3,000件を展示し、日本・東洋美術と考古資料を分野ごとに紹介します。",
+        "zh": "從約12萬件館藏常時展出約3,000件，分區介紹日本與東洋美術及考古資料。",
+        "en": "About 3,000 works from a 120,000-item holding, presenting Japanese and Asian art and archaeology by field."
+      },
+      "price": 1000,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-12-31",
+      "area": {
+        "ja": "東京・上野",
+        "zh": "東京・上野",
+        "en": "Ueno, Tokyo"
+      },
+      "places": {
+        "ja": "東京国立博物館",
+        "zh": "東京國立博物館",
+        "en": "Tokyo National Museum"
+      },
+      "sourceURL": "https://www.tnm.jp/modules/r_free_page/index.php?id=113",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tokyo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "東京国立博物館",
+            "zh": "東京國立博物館",
+            "en": "Tokyo National Museum"
+          },
+          "lat": 35.7188,
+          "lon": 139.7765
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "休館日：月曜・年末休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and year-end. Check official site for rotations and temporary closures."
+          },
+          {
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:30〜17:00（金・土曜など20:00まで）",
+          "zh": "9:30〜17:00（週五、六等至20:00）",
+          "en": "9:30-17:00 (to 20:00 Fri/Sat etc.)"
+        },
+        "fee": {
+          "ja": "一般1,000円",
+          "zh": "一般1,000日圓",
+          "en": "General ¥1,000"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "65f186df7476-b32a43.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp13106",
+          "region": "tokyo",
+          "name": {
+            "ja": "台東区",
+            "zh": "台東區",
+            "en": "Taito"
+          },
+          "lat": 35.7125,
+          "lon": 139.78
+        }
+      ]
+    },
+    {
+      "id": "e65d43a81003",
+      "brandID": "b-ff3fa5b30324",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "コレクション展示室（常設展示）",
+        "zh": "典藏展示室（常設展示）",
+        "en": "Collection Gallery (Permanent Exhibition)"
+      },
+      "summary": {
+        "ja": "国宝の銅鐸・銅戈群や南蛮美術、古地図、ガラスなど分野別テーマ展示を入れ替えて紹介します。",
+        "zh": "輪換展出國寶銅鐸銅戈、南蠻美術、古地圖與玻璃等主題。",
+        "en": "Rotating themes including National Treasure bronze bells, Nanban art, old maps and glass."
+      },
+      "price": 300,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-12-31",
+      "area": {
+        "ja": "兵庫・神戸・旧居留地",
+        "zh": "兵庫・神戶・舊居留地",
+        "en": "Former Foreign Settlement, Kobe, Hyogo"
+      },
+      "places": {
+        "ja": "神戸市立博物館",
+        "zh": "神戶市立博物館",
+        "en": "Kobe City Museum"
+      },
+      "sourceURL": "https://www.kobecitymuseum.jp/about/faq",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hyogo"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "神戸市立博物館",
+            "zh": "神戶市立博物館",
+            "en": "Kobe City Museum"
+          },
+          "lat": 34.689,
+          "lon": 135.193
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "休館日：月曜・年末年始休館。展示替えや臨時休館は公式サイトで確認してください。",
+            "zh": "休館日：週一及年末年初休館。換展或臨時休館請查官網。",
+            "en": "Closed: Closed Mondays and New Year. Check official site for rotations and temporary closures."
+          },
+          {
+            "ja": "常設・典藏展示のため、内容は時期により変わります。",
+            "zh": "常設／典藏展示內容會隨時期調整。",
+            "en": "Permanent/collection display; contents change over time."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:30〜17:30（金・土曜20:00まで）",
+          "zh": "9:30〜17:30（週五六至20:00）",
+          "en": "9:30-17:30 (Fri/Sat to 20:00)"
+        },
+        "fee": {
+          "ja": "一般300円（1階無料）",
+          "zh": "一般300日圓（1樓免費）",
+          "en": "General ¥300 (1F free)"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "e65d43a81003-2039e7.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp28110",
+          "region": "hyogo",
+          "name": {
+            "ja": "神戸市中央区",
+            "zh": "神戶市中央區",
+            "en": "Chuo, Kobe"
+          },
+          "lat": 34.6897,
+          "lon": 135.195
         }
       ]
     },
