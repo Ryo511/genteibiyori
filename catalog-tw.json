@@ -1,16 +1,6 @@
 {
   "brands": [
     {
-      "id": "b-7d130bbaa0f7",
-      "name": "Cartier",
-      "about": {
-        "ja": "フランスのジュエリーメゾン。",
-        "zh": "法國珠寶品牌。",
-        "en": "French jewellery maison."
-      },
-      "mapQuery": "台中大遠百1樓時尚廣場"
-    },
-    {
       "id": "b-5c2a9d7054b2",
       "name": "Penhaligon's",
       "about": {
@@ -94,6 +84,16 @@
         "en": "Nantou County Government"
       },
       "mapQuery": "清境農場遊客休閒中心"
+    },
+    {
+      "id": "b-1ea348ba73cc",
+      "name": "宜蘭縣政府",
+      "about": {
+        "ja": "自治体",
+        "zh": "宜蘭縣政府",
+        "en": "Yilan County Government"
+      },
+      "mapQuery": "壯圍沙丘旅遊服務園區"
     },
     {
       "id": "b-7b808f2ba696",
@@ -626,6 +626,16 @@
       "mapQuery": "微風信義旗艦店外牆"
     },
     {
+      "id": "b-93a09643460b",
+      "name": "花蓮縣政府",
+      "about": {
+        "ja": "自治体",
+        "zh": "花蓮縣政府",
+        "en": "Hualien County Government"
+      },
+      "mapQuery": "花蓮縣政府前石雕公園"
+    },
+    {
       "id": "b-9cfc4bbf0625",
       "name": "零零特賣",
       "names": {
@@ -986,6 +996,16 @@
       "mapQuery": "Mitsui Shopping Park LaLaport南港1F西二門"
     },
     {
+      "id": "b-4237198abf61",
+      "name": "關山鎮公所",
+      "about": {
+        "ja": "自治体",
+        "zh": "關山鎮公所",
+        "en": "Guanshan Township Office"
+      },
+      "mapQuery": "關山米國學校"
+    },
+    {
       "id": "b-e2d79db38ecc",
       "name": "台北國際電玩展",
       "names": {
@@ -1124,6 +1144,16 @@
         "en": "Theatre troupe"
       },
       "mapQuery": "D.D.Box劇場（兒童新樂園內）"
+    },
+    {
+      "id": "b-f51c44583871",
+      "name": "交通部觀光署花東縱谷國家風景區管理處",
+      "about": {
+        "ja": "国家風景区管理処",
+        "zh": "花東縱谷國家風景區管理處",
+        "en": "East Rift Valley National Scenic Area"
+      },
+      "mapQuery": "鯉魚潭遊客中心"
     },
     {
       "id": "b-77fd725ed654",
@@ -1381,6 +1411,16 @@
       "mapQuery": "台北世貿一館"
     },
     {
+      "id": "b-65c69c908924",
+      "name": "礁溪鄉公所",
+      "about": {
+        "ja": "自治体",
+        "zh": "礁溪鄉公所",
+        "en": "Jiaoxi Township Office"
+      },
+      "mapQuery": "礁溪溫泉廣場"
+    },
+    {
       "id": "b-370a8139b438",
       "name": "San-X",
       "about": {
@@ -1589,6 +1629,16 @@
         "en": "Changhua County Government."
       },
       "mapQuery": "八卦山大佛風景區"
+    },
+    {
+      "id": "b-463741ff45d3",
+      "name": "臺東縣政府文化處",
+      "about": {
+        "ja": "文化処",
+        "zh": "臺東縣政府文化處",
+        "en": "Taitung Cultural Affairs Department"
+      },
+      "mapQuery": "國立臺灣史前文化博物館"
     },
     {
       "id": "b-9df7bf374cf9",
@@ -1829,6 +1879,16 @@
         "en": "Science museum"
       },
       "mapQuery": "國立科學工藝博物館2F第1、2特展廳"
+    },
+    {
+      "id": "b-f3fc9f9de3a4",
+      "name": "宜蘭縣政府文化局",
+      "about": {
+        "ja": "文化局",
+        "zh": "宜蘭縣政府文化局",
+        "en": "Yilan Cultural Affairs Bureau"
+      },
+      "mapQuery": "中興文化創意園區"
     },
     {
       "id": "b-ccd94bcde987",
@@ -2161,6 +2221,16 @@
       "mapQuery": "國立臺灣歷史博物館展示教育大樓4樓第1特展室"
     },
     {
+      "id": "b-09494a3dc009",
+      "name": "蘭陽博物館",
+      "about": {
+        "ja": "博物館",
+        "zh": "蘭陽博物館",
+        "en": "Lanyang Museum"
+      },
+      "mapQuery": "蘭陽博物館"
+    },
+    {
       "id": "b-622f47e46e25",
       "name": "桃園市兒童美術館",
       "names": {
@@ -2176,96 +2246,6 @@
       "mapQuery": null
     },
     {
-      "id": "b-f3d8bfa5f604",
-      "name": "臺南市立博物館",
-      "about": {
-        "ja": "美術館・博物館",
-        "zh": "美術館・博物館",
-        "en": "Museum"
-      },
-      "mapQuery": "臺南市立博物館"
-    },
-    {
-      "id": "b-1ea348ba73cc",
-      "name": "宜蘭縣政府",
-      "about": {
-        "ja": "自治体",
-        "zh": "宜蘭縣政府",
-        "en": "Yilan County Government"
-      },
-      "mapQuery": "壯圍沙丘旅遊服務園區"
-    },
-    {
-      "id": "b-93a09643460b",
-      "name": "花蓮縣政府",
-      "about": {
-        "ja": "自治体",
-        "zh": "花蓮縣政府",
-        "en": "Hualien County Government"
-      },
-      "mapQuery": "花蓮縣政府前石雕公園"
-    },
-    {
-      "id": "b-4237198abf61",
-      "name": "關山鎮公所",
-      "about": {
-        "ja": "自治体",
-        "zh": "關山鎮公所",
-        "en": "Guanshan Township Office"
-      },
-      "mapQuery": "關山米國學校"
-    },
-    {
-      "id": "b-f51c44583871",
-      "name": "交通部觀光署花東縱谷國家風景區管理處",
-      "about": {
-        "ja": "国家風景区管理処",
-        "zh": "花東縱谷國家風景區管理處",
-        "en": "East Rift Valley National Scenic Area"
-      },
-      "mapQuery": "鯉魚潭遊客中心"
-    },
-    {
-      "id": "b-65c69c908924",
-      "name": "礁溪鄉公所",
-      "about": {
-        "ja": "自治体",
-        "zh": "礁溪鄉公所",
-        "en": "Jiaoxi Township Office"
-      },
-      "mapQuery": "礁溪溫泉廣場"
-    },
-    {
-      "id": "b-463741ff45d3",
-      "name": "臺東縣政府文化處",
-      "about": {
-        "ja": "文化処",
-        "zh": "臺東縣政府文化處",
-        "en": "Taitung Cultural Affairs Department"
-      },
-      "mapQuery": "國立臺灣史前文化博物館"
-    },
-    {
-      "id": "b-f3fc9f9de3a4",
-      "name": "宜蘭縣政府文化局",
-      "about": {
-        "ja": "文化局",
-        "zh": "宜蘭縣政府文化局",
-        "en": "Yilan Cultural Affairs Bureau"
-      },
-      "mapQuery": "中興文化創意園區"
-    },
-    {
-      "id": "b-09494a3dc009",
-      "name": "蘭陽博物館",
-      "about": {
-        "ja": "博物館",
-        "zh": "蘭陽博物館",
-        "en": "Lanyang Museum"
-      },
-      "mapQuery": "蘭陽博物館"
-    },
-    {
       "id": "b-948e5f8bb6ed",
       "name": "花蓮縣文化局",
       "about": {
@@ -2276,6 +2256,16 @@
       "mapQuery": "花蓮縣石雕博物館"
     },
     {
+      "id": "b-f3d8bfa5f604",
+      "name": "臺南市立博物館",
+      "about": {
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
+      },
+      "mapQuery": "臺南市立博物館"
+    },
+    {
       "id": "b-cec11f954e07",
       "name": "CHANEL",
       "about": {
@@ -2284,105 +2274,19 @@
         "en": "French luxury and beauty house."
       },
       "mapQuery": "新光三越信義A8北大門"
+    },
+    {
+      "id": "b-7d130bbaa0f7",
+      "name": "Cartier",
+      "about": {
+        "ja": "フランスのジュエリーメゾン。",
+        "zh": "法國珠寶品牌。",
+        "en": "French jewellery maison."
+      },
+      "mapQuery": "台中大遠百1樓時尚廣場"
     }
   ],
   "items": [
-    {
-      "id": "50ec656ecd06",
-      "brandID": "b-7d130bbaa0f7",
-      "category": "fashion",
-      "kind": "style",
-      "art": "tree",
-      "name": {
-        "ja": "Cartier パンテール非凡之旅（台中）",
-        "zh": "Cartier 卡地亞美洲豹非凡之旅（台中站）",
-        "en": "Cartier Panthère Journey (Taichung)"
-      },
-      "summary": {
-        "ja": "高さ12mの巨大ツリーに数百の小パンテール。投稿でブティックにてフェスティブギフト交換。",
-        "zh": "12公尺巨型耶誕樹藏數百隻小美洲豹，打卡分享可至卡地亞專賣店兌換節慶禮遇。",
-        "en": "12m tree hiding hundreds of mini panthers; share a post to redeem a festive gift in boutique."
-      },
-      "price": null,
-      "startsOn": "2026-12-02",
-      "endsOn": "2026-12-30",
-      "area": {
-        "ja": "台中市西屯区",
-        "zh": "台中市西屯區",
-        "en": "Xitun District, Taichung"
-      },
-      "places": {
-        "ja": "台中大遠百1Fファッション広場",
-        "zh": "台中大遠百1樓時尚廣場",
-        "en": "Top City Taichung 1F Fashion Plaza"
-      },
-      "sourceURL": "https://aws.feds.com.tw/faqs/34/FashionFocus/Detail/1533",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taichung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "Top City台中大遠百",
-            "zh": "Top City台中大遠百",
-            "en": "Top City"
-          },
-          "lat": 24.1646,
-          "lon": 120.6445
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台中大遠百1Fファッション広場です。",
-            "zh": "會場在台中大遠百1樓時尚廣場。",
-            "en": "Held at Top City Taichung 1F Fashion Plaza."
-          },
-          {
-            "ja": "時間は未発表です。",
-            "zh": "時間：未公布。",
-            "en": "Hours: TBA."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "未発表",
-          "zh": "未公布",
-          "en": "TBA"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "50ec656ecd06-c91ef4.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw66000060",
-          "region": "taichung",
-          "name": {
-            "ja": "西屯区",
-            "zh": "西屯區",
-            "en": "Xitun"
-          },
-          "lat": 24.1829,
-          "lon": 120.626
-        }
-      ],
-      "country": "tw"
-    },
     {
       "id": "4e9694ec02cf",
       "brandID": "b-5c2a9d7054b2",
@@ -2979,6 +2883,88 @@
           },
           "lat": 24.0253,
           "lon": 121.1311
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "2d3b7595033c",
+      "brandID": "b-1ea348ba73cc",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "龜山朝日・迎向宜蘭 元旦曙光音樂會",
+        "zh": "龜山朝日・迎向宜蘭 元旦曙光音樂會暨淨灘",
+        "en": "Guishan Sunrise New Year Concert and Beach Cleanup"
+      },
+      "summary": {
+        "ja": "元旦の朝、亀山島を望む海岸で音楽とビーチクリーンを楽しみます。",
+        "zh": "元旦清晨在眺望龜山島的海岸聽音樂、一起淨灘迎新年。",
+        "en": "Music and a beach cleanup at dawn facing Guishan Island on New Year morning."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "宜蘭県壮囲郷",
+        "zh": "宜蘭縣壯圍鄉",
+        "en": "Zhuangwei Township, Yilan"
+      },
+      "places": {
+        "ja": "壮囲沙丘旅遊服務園區隣接海岸",
+        "zh": "壯圍沙丘旅遊服務園區鄰近海灘",
+        "en": "Beach near Zhuangwei Dune Visitor Park"
+      },
+      "sourceURL": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=415420",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "壯圍沙丘旅遊服務園區",
+            "zh": "壯圍沙丘旅遊服務園區",
+            "en": "壯圍沙丘旅遊服務園區"
+          },
+          "lat": 24.757,
+          "lon": 121.823
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "亀山島の朝日を望む元旦イベントです。",
+            "zh": "可眺望龜山島日出的元旦活動。",
+            "en": "A New Year event facing the Guishan Island sunrise."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "06:00開始",
+          "zh": "06:00開始",
+          "en": "Starts 06:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "2d3b7595033c-9cd344.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002060",
+          "region": "yilan",
+          "name": {
+            "ja": "壯圍郷",
+            "zh": "壯圍鄉",
+            "en": "Zhuangwei"
+          },
+          "lat": 24.7702,
+          "lon": 121.802
         }
       ],
       "country": "tw"
@@ -6988,6 +6974,88 @@
       "country": "tw"
     },
     {
+      "id": "1ae815dcab23",
+      "brandID": "b-93a09643460b",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2026花蓮幸福聖誕城 山海共響・聖誕巡礼",
+        "zh": "2026花蓮幸福聖誕城｜山海共響・聖誕巡禮",
+        "en": "2026 Hualien Christmas City"
+      },
+      "summary": {
+        "ja": "13郷鎮市の教会や地標が聖誕の光でつながる冬の巡礼です。",
+        "zh": "13鄉鎮市教會與地標以聖誕燈光串連的冬日巡禮。",
+        "en": "Christmas lights linking churches and landmarks across 13 townships."
+      },
+      "price": null,
+      "startsOn": "2026-11-29",
+      "endsOn": "2027-01-04",
+      "area": {
+        "ja": "花蓮県花蓮市ほか13郷鎮市",
+        "zh": "花蓮縣13鄉鎮市",
+        "en": "13 townships, Hualien County"
+      },
+      "places": {
+        "ja": "花蓮県13郷鎮市指定点灯場域",
+        "zh": "花蓮縣13鄉鎮市指定點燈場域",
+        "en": "Designated lighting sites in 13 townships"
+      },
+      "sourceURL": "https://east.taiwan.net.tw/zh-tw/event/6956",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮縣政府前石雕公園",
+            "zh": "花蓮縣政府前石雕公園",
+            "en": "花蓮縣政府前石雕公園"
+          },
+          "lat": 23.993,
+          "lon": 121.601
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "音楽市集や集点抽選もあります。",
+            "zh": "另有音樂市集與集點抽獎。",
+            "en": "Plus music markets and a stamp rally draw."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日17:00-22:00点灯",
+          "zh": "每日17:00-22:00亮燈",
+          "en": "Lit daily 17:00-22:00"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "1ae815dcab23-533c60.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "4de5175cfbf6",
       "brandID": "b-9cfc4bbf0625",
       "category": "beauty",
@@ -9941,6 +10009,88 @@
       "country": "tw"
     },
     {
+      "id": "868ff6ada58d",
+      "brandID": "b-4237198abf61",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "2027関山千人抜蘿蔔季",
+        "zh": "2027關山千人拔蘿蔔季",
+        "en": "2027 Guanshan Thousand-Person Radish Harvest"
+      },
+      "summary": {
+        "ja": "縱谷の畑で大根を抜く、親子に人気の冬の収穫祭です。",
+        "zh": "在縱谷田野拔蘿蔔，是親子喜愛的冬季收穫祭。",
+        "en": "A family winter harvest festival pulling radishes in Rift Valley fields."
+      },
+      "price": null,
+      "startsOn": "2027-01-23",
+      "endsOn": "2027-01-23",
+      "area": {
+        "ja": "臺東県関山鎮",
+        "zh": "臺東縣關山鎮",
+        "en": "Guanshan Township, Taitung"
+      },
+      "places": {
+        "ja": "関山鎮指定蘿蔔田區（台9線315.5km）",
+        "zh": "關山鎮指定蘿蔔田區（台9線315.5公里處）",
+        "en": "Designated radish fields, Highway 9 km 315.5, Guanshan"
+      },
+      "sourceURL": "https://www.guanshan.gov.tw/news/detail/3620",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taitung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "關山鎮蘿蔔田區",
+            "zh": "關山鎮蘿蔔田區",
+            "en": "關山鎮蘿蔔田區"
+          },
+          "lat": 23.045,
+          "lon": 121.162
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "米國學校の体験場は1月16〜24日、有料体験です。",
+            "zh": "米國學校體驗場1月16至24日，為付費體驗。",
+            "en": "Rice School experience field runs Jan 16-24, paid."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "09:00開始",
+          "zh": "09:00開始",
+          "en": "Starts 09:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "868ff6ada58d-f53acc.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10014030",
+          "region": "taitung",
+          "name": {
+            "ja": "關山鎮",
+            "zh": "關山鎮",
+            "en": "Guanshan"
+          },
+          "lat": 23.0181,
+          "lon": 121.1939
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "04d66156fc4a",
       "brandID": "b-e2d79db38ecc",
       "category": "popup",
@@ -10914,6 +11064,88 @@
       "country": "tw"
     },
     {
+      "id": "865e2debf91b",
+      "brandID": "b-f51c44583871",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2026花蓮鯉魚潭水岸光影節",
+        "zh": "2026花蓮鯉魚潭水岸光影節",
+        "en": "2026 Hualien Liyu Lake Waterfront Light Festival"
+      },
+      "summary": {
+        "ja": "湖面の光の列車など12の光影作品が鯉魚潭の夜を彩ります。",
+        "zh": "湖面光影列車等12處作品點亮鯉魚潭的夜晚。",
+        "en": "Twelve light installations including a glowing train on Liyu Lake."
+      },
+      "price": null,
+      "startsOn": "2026-11-28",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "花蓮県寿豊郷",
+        "zh": "花蓮縣壽豐鄉",
+        "en": "Shoufeng Township, Hualien"
+      },
+      "places": {
+        "ja": "鯉魚潭潭北遊客中心周辺",
+        "zh": "鯉魚潭潭北遊客中心周邊",
+        "en": "Liyu Lake North Visitor Center area"
+      },
+      "sourceURL": "https://www.erv-nsa.gov.tw/en/event/news/7343",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "鯉魚潭",
+            "zh": "鯉魚潭",
+            "en": "鯉魚潭"
+          },
+          "lat": 23.934,
+          "lon": 121.51
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "テーマは「鯉想世界―夢への列車」です。",
+            "zh": "主題為「鯉想世界－開往夢想的列車」。",
+            "en": "Themed around a train bound for dreams."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日18:00-22:00",
+          "zh": "每日18:00-22:00",
+          "en": "Daily 18:00-22:00"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "865e2debf91b-6d83bb.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015060",
+          "region": "hualien",
+          "name": {
+            "ja": "壽豐郷",
+            "zh": "壽豐鄉",
+            "en": "Shoufeng"
+          },
+          "lat": 23.8667,
+          "lon": 121.5167
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "903b1dd71d99",
       "brandID": "b-77fd725ed654",
       "category": "collab",
@@ -11640,6 +11872,84 @@
           },
           "lat": 25.0533,
           "lon": 121.6074
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "b1c3642fea40",
+      "brandID": "b-1ea348ba73cc",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "2027歓楽宜蘭年 除夕晚會",
+        "zh": "2027歡樂宜蘭年－蘭羊勁賀，宜然好年 除夕晚會",
+        "en": "2027 Happy Yilan Year Lunar New Year Eve Party"
+      },
+      "summary": {
+        "ja": "大晦日の夜、市集と祈福行事で旧正月を迎える宜蘭の年越しです。",
+        "zh": "除夕夜結合市集與祈福儀式，在宜蘭迎接農曆新年。",
+        "en": "A Lunar New Year Eve celebration with market and blessing rituals in Yilan."
+      },
+      "price": null,
+      "startsOn": "2027-02-05",
+      "endsOn": "2027-02-05",
+      "area": {
+        "ja": "宜蘭県宜蘭市",
+        "zh": "宜蘭縣宜蘭市",
+        "en": "Yilan City, Yilan"
+      },
+      "places": {
+        "ja": "中興文化創意園區",
+        "zh": "中興文化創意園區",
+        "en": "Zhongxing Cultural and Creative Park"
+      },
+      "sourceURL": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=415449",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "中興文化創意園區",
+            "zh": "中興文化創意園區",
+            "en": "中興文化創意園區"
+          },
+          "lat": 24.746,
+          "lon": 121.753
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "市集・起爐祈福・趕年獸などがあります。",
+            "zh": "有市集、起爐祈福、趕年獸等活動。",
+            "en": "Market, blessing ceremony and festive rituals."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "b1c3642fea40-3bc9c0.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002010",
+          "region": "yilan",
+          "name": {
+            "ja": "宜蘭市",
+            "zh": "宜蘭市",
+            "en": "Yilan"
+          },
+          "lat": 24.75,
+          "lon": 121.75
         }
       ],
       "country": "tw"
@@ -13042,6 +13352,88 @@
           },
           "lat": 25.0288,
           "lon": 121.5548
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "13c1d1957dd9",
+      "brandID": "b-65c69c908924",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2026礁溪温泉燈花季",
+        "zh": "2026礁溪溫泉燈花季",
+        "en": "2026 Jiaoxi Hot Spring Lantern Festival"
+      },
+      "summary": {
+        "ja": "温泉街の夜を燈飾で彩る、冬の礁溪の光の祭典です。",
+        "zh": "燈飾點亮溫泉街夜晚，是礁溪冬季的光之祭典。",
+        "en": "Lantern lights brighten the hot spring town nights in Jiaoxi."
+      },
+      "price": null,
+      "startsOn": "2026-11-19",
+      "endsOn": "2027-02-21",
+      "area": {
+        "ja": "宜蘭県礁溪郷",
+        "zh": "宜蘭縣礁溪鄉",
+        "en": "Jiaoxi Township, Yilan"
+      },
+      "places": {
+        "ja": "礁溪温泉区",
+        "zh": "礁溪溫泉區",
+        "en": "Jiaoxi Hot Spring Area"
+      },
+      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/375/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "礁溪溫泉區",
+            "zh": "礁溪溫泉區",
+            "en": "礁溪溫泉區"
+          },
+          "lat": 24.826,
+          "lon": 121.776
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "温泉と合わせて夜の散歩が楽しめます。",
+            "zh": "可搭配泡湯享受夜間散步。",
+            "en": "Pair it with a hot spring soak and an evening stroll."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "屋外賞燈は無料",
+          "zh": "戶外賞燈免費",
+          "en": "Free outdoor viewing"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "13c1d1957dd9-60ceff.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002050",
+          "region": "yilan",
+          "name": {
+            "ja": "礁溪郷",
+            "zh": "礁溪鄉",
+            "en": "Jiaoxi"
+          },
+          "lat": 24.8167,
+          "lon": 121.7333
         }
       ],
       "country": "tw"
@@ -15127,6 +15519,92 @@
       "country": "tw"
     },
     {
+      "id": "897e3e878469",
+      "brandID": "b-463741ff45d3",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "2026汎太平洋国際駐村交流展 Moana",
+        "zh": "2026泛太平洋國際駐村交流展－Moana：從海而來，向島而歸",
+        "en": "2026 Pan-Pacific Residency Exhibition: Moana"
+      },
+      "summary": {
+        "ja": "太平洋の島々から集まった作家が海と島の未来を問う展覧会です。",
+        "zh": "來自太平洋島嶼的藝術家共同叩問海洋與島嶼未來。",
+        "en": "Artists across the Pacific question the future of ocean and islands."
+      },
+      "price": 100,
+      "startsOn": "2026-10-16",
+      "endsOn": "2027-02-28",
+      "area": {
+        "ja": "臺東県臺東市",
+        "zh": "臺東縣臺東市",
+        "en": "Taitung City, Taitung"
+      },
+      "places": {
+        "ja": "國立臺灣史前文化博物館 第三特展室",
+        "zh": "國立臺灣史前文化博物館第三特展室",
+        "en": "National Museum of Prehistory, Special Exhibition Room 3"
+      },
+      "sourceURL": "https://culture.taitung.gov.tw/activity/2026%E6%B3%9B%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%9C%8B%E9%9A%9B%E9%A7%90%E6%9D%91%E4%BA%A4%E6%B5%81%E5%B1%95-moana%EF%BC%9A%E5%BE%9E%E6%B5%B7%E8%80%8C%E4%BE%86%EF%BC%8C%E5%90%91%E5%B3%B6%E8%80%8C%E6%AD%B8",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taitung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "國立臺灣史前文化博物館",
+            "zh": "國立臺灣史前文化博物館",
+            "en": "國立臺灣史前文化博物館"
+          },
+          "lat": 22.762,
+          "lon": 121.108
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "約40名の駐村作家が参加します。",
+            "zh": "約40位駐村藝術家參展。",
+            "en": "About 40 resident artists take part."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火〜日09:00-17:00、月曜休館",
+          "zh": "週二至週日09:00-17:00，週一休館",
+          "en": "Tue-Sun 09:00-17:00, closed Mondays"
+        },
+        "fee": {
+          "ja": "一般NT$100",
+          "zh": "全票NT$100",
+          "en": "General NT$100"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "897e3e878469-4e47ec.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10014010",
+          "region": "taitung",
+          "name": {
+            "ja": "台東市",
+            "zh": "台東市",
+            "en": "Taitung"
+          },
+          "lat": 22.7583,
+          "lon": 121.1444
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "b9271dc6dcd1",
       "brandID": "b-9df7bf374cf9",
       "category": "popup",
@@ -17000,6 +17478,88 @@
       "country": "tw"
     },
     {
+      "id": "317dafb7cac3",
+      "brandID": "b-f3fc9f9de3a4",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "2026映像節「追光 LIGHT CHASING」",
+        "zh": "2026映像節「追光 LIGHT CHASING」",
+        "en": "2026 Image Festival: Light Chasing"
+      },
+      "summary": {
+        "ja": "旧紙工場の園区で光と映像を追う冬の企画です。",
+        "zh": "在舊紙廠園區追逐光與影像的冬季企劃。",
+        "en": "A winter program chasing light and moving images in a former paper factory park."
+      },
+      "price": null,
+      "startsOn": "2026-12-10",
+      "endsOn": "2027-03-08",
+      "area": {
+        "ja": "宜蘭県宜蘭市",
+        "zh": "宜蘭縣宜蘭市",
+        "en": "Yilan City, Yilan"
+      },
+      "places": {
+        "ja": "中興文化創意園區",
+        "zh": "中興文化創意園區",
+        "en": "Zhongxing Cultural and Creative Park"
+      },
+      "sourceURL": "https://www.ilccb.gov.tw/News_Content.aspx?n=10537&s=413832",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "中興文化創意園區",
+            "zh": "中興文化創意園區",
+            "en": "中興文化創意園區"
+          },
+          "lat": 24.746,
+          "lon": 121.753
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "有料倉庫は1月17日まで、水曜休館です。",
+            "zh": "有料倉庫展至1月17日，週三休。",
+            "en": "The warehouse show runs to Jan 17, closed Wednesdays."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "南榕廣場17:00-22:00点灯",
+          "zh": "南榕廣場17:00-22:00亮燈",
+          "en": "Lit 17:00-22:00 at Nanrong Plaza"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "317dafb7cac3-f42dda.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002010",
+          "region": "yilan",
+          "name": {
+            "ja": "宜蘭市",
+            "zh": "宜蘭市",
+            "en": "Yilan"
+          },
+          "lat": 24.75,
+          "lon": 121.75
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "88d4ed2c54d9",
       "brandID": "b-ccd94bcde987",
       "category": "popup",
@@ -17379,6 +17939,92 @@
           },
           "lat": 24.6128,
           "lon": 121.2962
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "7b56ddf7a666",
+      "brandID": "b-f3fc9f9de3a4",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "虚実交映―日本現代女性作家の双方向感知",
+        "zh": "虛實交映—日本當代女性藝術家的雙向感知",
+        "en": "Interweaving Real and Virtual: Japanese Women Artists"
+      },
+      "summary": {
+        "ja": "日本の女性作家15名による、現実と仮想を往復する展覧会です。",
+        "zh": "15位日本女性藝術家往返現實與虛擬的展覽。",
+        "en": "Fifteen Japanese women artists moving between real and virtual worlds."
+      },
+      "price": null,
+      "startsOn": "2026-11-21",
+      "endsOn": "2027-03-14",
+      "area": {
+        "ja": "宜蘭県羅東鎮",
+        "zh": "宜蘭縣羅東鎮",
+        "en": "Luodong Township, Yilan"
+      },
+      "places": {
+        "ja": "羅東文化工場 天空藝廊",
+        "zh": "羅東文化工場天空藝廊",
+        "en": "Luodong Cultural Working House Sky Gallery"
+      },
+      "sourceURL": "https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s=412211",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "羅東文化工場",
+            "zh": "羅東文化工場",
+            "en": "羅東文化工場"
+          },
+          "lat": 24.678,
+          "lon": 121.77
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "月曜休館です。",
+            "zh": "週一休館。",
+            "en": "Closed Mondays."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火〜日09:00-12:00/13:00-17:00",
+          "zh": "週二至週日09:00-12:00/13:00-17:00",
+          "en": "Tue-Sun 09:00-12:00 and 13:00-17:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "7b56ddf7a666-575c93.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002020",
+          "region": "yilan",
+          "name": {
+            "ja": "羅東鎮",
+            "zh": "羅東鎮",
+            "en": "Luodong"
+          },
+          "lat": 24.6767,
+          "lon": 121.7669
         }
       ],
       "country": "tw"
@@ -19866,6 +20512,92 @@
       "country": "tw"
     },
     {
+      "id": "6397db7e8898",
+      "brandID": "b-09494a3dc009",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "正港宜蘭―烏石港正口200年特展",
+        "zh": "正港宜蘭－烏石港正口200年特展",
+        "en": "Authentic Yilan: 200 Years of Wushi Harbor"
+      },
+      "summary": {
+        "ja": "烏石港200年の歴史から宜蘭の港と人々の物語を辿ります。",
+        "zh": "從烏石港200年歷史走讀宜蘭港口與人們的故事。",
+        "en": "Two centuries of Wushi Harbor and the people of Yilan port life."
+      },
+      "price": 80,
+      "startsOn": "2026-04-13",
+      "endsOn": "2027-05-18",
+      "area": {
+        "ja": "宜蘭県頭城鎮",
+        "zh": "宜蘭縣頭城鎮",
+        "en": "Toucheng Township, Yilan"
+      },
+      "places": {
+        "ja": "蘭陽博物館特展廳",
+        "zh": "蘭陽博物館特展廳",
+        "en": "Lanyang Museum Special Exhibition Hall"
+      },
+      "sourceURL": "https://www.lym.gov.tw/ch/press-releases/news/TSLymNews-000717/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "蘭陽博物館",
+            "zh": "蘭陽博物館",
+            "en": "蘭陽博物館"
+          },
+          "lat": 24.869,
+          "lon": 121.832
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "烏石港正口200年を記念する特展です。",
+            "zh": "紀念烏石港正口200年的特展。",
+            "en": "Marking 200 years since Wushi became an official port."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "09:00-17:00、水曜休館",
+          "zh": "09:00-17:00，週三休館",
+          "en": "09:00-17:00, closed Wednesdays"
+        },
+        "fee": {
+          "ja": "一般NT$80、県民NT$50",
+          "zh": "全票NT$80、縣民NT$50",
+          "en": "General NT$80, residents NT$50"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "6397db7e8898-a93912.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002040",
+          "region": "yilan",
+          "name": {
+            "ja": "頭城鎮",
+            "zh": "頭城鎮",
+            "en": "Toucheng"
+          },
+          "lat": 24.9,
+          "lon": 121.85
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "1a38d6472adc",
       "brandID": "b-622f47e46e25",
       "category": "popup",
@@ -19938,6 +20670,178 @@
           },
           "lat": 24.9569,
           "lon": 121.2236
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "00a7a51fed3e",
+      "brandID": "b-463741ff45d3",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "臺東，組隊中 TTDC CALLING",
+        "zh": "「臺東，組隊中」TTDC CALLING",
+        "en": "Taitung, Team Up: TTDC Calling"
+      },
+      "summary": {
+        "ja": "復古ゲームの世界で臺東のデザインとまちづくりを攻略する展覧会です。",
+        "zh": "在復古遊戲世界裡攻略臺東設計與城市規劃的展覽。",
+        "en": "A retro-game exhibition questing through Taitung design and city making."
+      },
+      "price": null,
+      "startsOn": "2026-12-04",
+      "endsOn": "2027-10-29",
+      "area": {
+        "ja": "臺東県臺東市",
+        "zh": "臺東縣臺東市",
+        "en": "Taitung City, Taitung"
+      },
+      "places": {
+        "ja": "臺東設計中心",
+        "zh": "臺東設計中心（鐵花路369號）",
+        "en": "Taitung Design Center"
+      },
+      "sourceURL": "https://culture.taitung.gov.tw/activity/%E5%B1%95%E9%96%8B%E4%BD%A0%E5%9C%A8%E8%87%BA%E6%9D%B1%E7%9A%84%E8%A8%AD%E8%A8%88%E5%86%92%E9%9A%AA%EF%BC%81-%E3%80%8A%E8%87%BA%E6%9D%B1%EF%BC%8C%E7%B5%84%E9%9A%8A%E4%B8%AD%E3%80%8B%E5%85%A8%E6%96%B0",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taitung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "臺東設計中心",
+            "zh": "臺東設計中心",
+            "en": "臺東設計中心"
+          },
+          "lat": 22.754,
+          "lon": 121.145
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "団体導覽は事前予約がおすすめです。",
+            "zh": "團體導覽建議提前預約。",
+            "en": "Group tours should book ahead."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火〜日12:00-20:00、金土21:00まで",
+          "zh": "週二至週日12:00-20:00，週五週六至21:00",
+          "en": "Tue-Sun 12:00-20:00, Fri-Sat to 21:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免票入場",
+          "en": "Free admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "00a7a51fed3e-089fb4.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10014010",
+          "region": "taitung",
+          "name": {
+            "ja": "台東市",
+            "zh": "台東市",
+            "en": "Taitung"
+          },
+          "lat": 22.7583,
+          "lon": 121.1444
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "52d9ef255bbc",
+      "brandID": "b-948e5f8bb6ed",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "常設展：花蓮縣石雕博物館",
+        "zh": "常設展：花蓮縣石雕博物館",
+        "en": "Permanent Exhibition: Hualien Stone Sculpture Museum"
+      },
+      "summary": {
+        "ja": "台湾石彫芸術の中心で、石材と彫刻の常設展示を見られます。",
+        "zh": "在臺灣石雕藝術重鎮欣賞石材與雕刻常設展示。",
+        "en": "Stone and sculpture displays in Taiwan stone-carving heartland."
+      },
+      "price": 20,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-12-31",
+      "area": {
+        "ja": "花蓮県花蓮市",
+        "zh": "花蓮縣花蓮市",
+        "en": "Hualien City, Hualien"
+      },
+      "places": {
+        "ja": "花蓮縣石雕博物館",
+        "zh": "花蓮縣石雕博物館",
+        "en": "Hualien County Stone Sculpture Museum"
+      },
+      "sourceURL": "https://www.hccc.gov.tw/zh-tw/LocalCulturalHall/Detail/19",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮縣石雕博物館",
+            "zh": "花蓮縣石雕博物館",
+            "en": "花蓮縣石雕博物館"
+          },
+          "lat": 23.982,
+          "lon": 121.593
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "同じチケットで花蓮美術館も見られます。",
+            "zh": "同一門票可同時參觀花蓮美術館。",
+            "en": "One ticket also covers Hualien Art Museum."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火〜日09:00-17:00、月曜・祝日休館",
+          "zh": "週二至週日09:00-17:00，週一與國定假日休館",
+          "en": "Tue-Sun 09:00-17:00, closed Mondays and holidays"
+        },
+        "fee": {
+          "ja": "一般NT$20、半票NT$10",
+          "zh": "全票NT$20、半票NT$10",
+          "en": "General NT$20, concession NT$10"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "52d9ef255bbc-eb739f.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
         }
       ],
       "country": "tw"
@@ -20125,6 +21029,92 @@
       "country": "tw"
     },
     {
+      "id": "8358e8a83890",
+      "brandID": "b-948e5f8bb6ed",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "常設展：花蓮縣考古博物館",
+        "zh": "常設展：花蓮縣考古博物館",
+        "en": "Permanent Exhibition: Hualien Archaeological Museum"
+      },
+      "summary": {
+        "ja": "旧市場を改修した館で、花蓮の先史と台湾玉の物語を辿ります。",
+        "zh": "在舊市場改建的館舍走讀花蓮史前與臺灣玉故事。",
+        "en": "Prehistory and Taiwan jade stories in a converted old market hall."
+      },
+      "price": 50,
+      "startsOn": "2026-12-30",
+      "endsOn": "2027-12-31",
+      "area": {
+        "ja": "花蓮県寿豊郷",
+        "zh": "花蓮縣壽豐鄉",
+        "en": "Shoufeng Township, Hualien"
+      },
+      "places": {
+        "ja": "花蓮縣考古博物館",
+        "zh": "花蓮縣考古博物館",
+        "en": "Hualien Archaeological Museum"
+      },
+      "sourceURL": "https://www.hccc.gov.tw/zh-tw/LocalCulturalHall/Detail/101",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮縣考古博物館",
+            "zh": "花蓮縣考古博物館",
+            "en": "花蓮縣考古博物館"
+          },
+          "lat": 23.874,
+          "lon": 121.516
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "台湾玉の製作と交易が展示の核です。",
+            "zh": "臺灣玉製作與貿易是展示核心。",
+            "en": "Taiwan jade making and trade are central themes."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "水〜日09:30-17:00、月火休館",
+          "zh": "週三至週日09:30-17:00，週一週二休館",
+          "en": "Wed-Sun 09:30-17:00, closed Mon-Tue"
+        },
+        "fee": {
+          "ja": "一般NT$50",
+          "zh": "全票NT$50",
+          "en": "General NT$50"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "8358e8a83890-6db21a.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015060",
+          "region": "hualien",
+          "name": {
+            "ja": "壽豐郷",
+            "zh": "壽豐鄉",
+            "en": "Shoufeng"
+          },
+          "lat": 23.8667,
+          "lon": 121.5167
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "8d011a8d9158",
       "brandID": "b-f3d8bfa5f604",
       "category": "popup",
@@ -20216,1092 +21206,6 @@
       "country": "tw"
     },
     {
-      "id": "2d3b7595033c",
-      "brandID": "b-1ea348ba73cc",
-      "category": "popup",
-      "kind": "festival",
-      "art": "tree",
-      "name": {
-        "ja": "龜山朝日・迎向宜蘭 元旦曙光音樂會",
-        "zh": "龜山朝日・迎向宜蘭 元旦曙光音樂會暨淨灘",
-        "en": "Guishan Sunrise New Year Concert and Beach Cleanup"
-      },
-      "summary": {
-        "ja": "元旦の朝、亀山島を望む海岸で音楽とビーチクリーンを楽しみます。",
-        "zh": "元旦清晨在眺望龜山島的海岸聽音樂、一起淨灘迎新年。",
-        "en": "Music and a beach cleanup at dawn facing Guishan Island on New Year morning."
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "宜蘭県壮囲郷",
-        "zh": "宜蘭縣壯圍鄉",
-        "en": "Zhuangwei Township, Yilan"
-      },
-      "places": {
-        "ja": "壮囲沙丘旅遊服務園區隣接海岸",
-        "zh": "壯圍沙丘旅遊服務園區鄰近海灘",
-        "en": "Beach near Zhuangwei Dune Visitor Park"
-      },
-      "sourceURL": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=415420",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "壯圍沙丘旅遊服務園區",
-            "zh": "壯圍沙丘旅遊服務園區",
-            "en": "壯圍沙丘旅遊服務園區"
-          },
-          "lat": 24.757,
-          "lon": 121.823
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "亀山島の朝日を望む元旦イベントです。",
-            "zh": "可眺望龜山島日出的元旦活動。",
-            "en": "A New Year event facing the Guishan Island sunrise."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "06:00開始",
-          "zh": "06:00開始",
-          "en": "Starts 06:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "2d3b7595033c-9cd344.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002060",
-          "region": "yilan",
-          "name": {
-            "ja": "壯圍郷",
-            "zh": "壯圍鄉",
-            "en": "Zhuangwei"
-          },
-          "lat": 24.7702,
-          "lon": 121.802
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "1ae815dcab23",
-      "brandID": "b-93a09643460b",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "2026花蓮幸福聖誕城 山海共響・聖誕巡礼",
-        "zh": "2026花蓮幸福聖誕城｜山海共響・聖誕巡禮",
-        "en": "2026 Hualien Christmas City"
-      },
-      "summary": {
-        "ja": "13郷鎮市の教会や地標が聖誕の光でつながる冬の巡礼です。",
-        "zh": "13鄉鎮市教會與地標以聖誕燈光串連的冬日巡禮。",
-        "en": "Christmas lights linking churches and landmarks across 13 townships."
-      },
-      "price": null,
-      "startsOn": "2026-11-29",
-      "endsOn": "2027-01-04",
-      "area": {
-        "ja": "花蓮県花蓮市ほか13郷鎮市",
-        "zh": "花蓮縣13鄉鎮市",
-        "en": "13 townships, Hualien County"
-      },
-      "places": {
-        "ja": "花蓮県13郷鎮市指定点灯場域",
-        "zh": "花蓮縣13鄉鎮市指定點燈場域",
-        "en": "Designated lighting sites in 13 townships"
-      },
-      "sourceURL": "https://east.taiwan.net.tw/zh-tw/event/6956",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "花蓮縣政府前石雕公園",
-            "zh": "花蓮縣政府前石雕公園",
-            "en": "花蓮縣政府前石雕公園"
-          },
-          "lat": 23.993,
-          "lon": 121.601
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "音楽市集や集点抽選もあります。",
-            "zh": "另有音樂市集與集點抽獎。",
-            "en": "Plus music markets and a stamp rally draw."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "毎日17:00-22:00点灯",
-          "zh": "每日17:00-22:00亮燈",
-          "en": "Lit daily 17:00-22:00"
-        },
-        "fee": null,
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "1ae815dcab23-533c60.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015010",
-          "region": "hualien",
-          "name": {
-            "ja": "花蓮市",
-            "zh": "花蓮市",
-            "en": "Hualien"
-          },
-          "lat": 23.9722,
-          "lon": 121.6064
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "868ff6ada58d",
-      "brandID": "b-4237198abf61",
-      "category": "popup",
-      "kind": "festival",
-      "art": "ticket",
-      "name": {
-        "ja": "2027関山千人抜蘿蔔季",
-        "zh": "2027關山千人拔蘿蔔季",
-        "en": "2027 Guanshan Thousand-Person Radish Harvest"
-      },
-      "summary": {
-        "ja": "縱谷の畑で大根を抜く、親子に人気の冬の収穫祭です。",
-        "zh": "在縱谷田野拔蘿蔔，是親子喜愛的冬季收穫祭。",
-        "en": "A family winter harvest festival pulling radishes in Rift Valley fields."
-      },
-      "price": null,
-      "startsOn": "2027-01-23",
-      "endsOn": "2027-01-23",
-      "area": {
-        "ja": "臺東県関山鎮",
-        "zh": "臺東縣關山鎮",
-        "en": "Guanshan Township, Taitung"
-      },
-      "places": {
-        "ja": "関山鎮指定蘿蔔田區（台9線315.5km）",
-        "zh": "關山鎮指定蘿蔔田區（台9線315.5公里處）",
-        "en": "Designated radish fields, Highway 9 km 315.5, Guanshan"
-      },
-      "sourceURL": "https://www.guanshan.gov.tw/news/detail/3620",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taitung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "關山鎮蘿蔔田區",
-            "zh": "關山鎮蘿蔔田區",
-            "en": "關山鎮蘿蔔田區"
-          },
-          "lat": 23.045,
-          "lon": 121.162
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "米國學校の体験場は1月16〜24日、有料体験です。",
-            "zh": "米國學校體驗場1月16至24日，為付費體驗。",
-            "en": "Rice School experience field runs Jan 16-24, paid."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "09:00開始",
-          "zh": "09:00開始",
-          "en": "Starts 09:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "868ff6ada58d-f53acc.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10014030",
-          "region": "taitung",
-          "name": {
-            "ja": "關山鎮",
-            "zh": "關山鎮",
-            "en": "Guanshan"
-          },
-          "lat": 23.0181,
-          "lon": 121.1939
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "865e2debf91b",
-      "brandID": "b-f51c44583871",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "2026花蓮鯉魚潭水岸光影節",
-        "zh": "2026花蓮鯉魚潭水岸光影節",
-        "en": "2026 Hualien Liyu Lake Waterfront Light Festival"
-      },
-      "summary": {
-        "ja": "湖面の光の列車など12の光影作品が鯉魚潭の夜を彩ります。",
-        "zh": "湖面光影列車等12處作品點亮鯉魚潭的夜晚。",
-        "en": "Twelve light installations including a glowing train on Liyu Lake."
-      },
-      "price": null,
-      "startsOn": "2026-11-28",
-      "endsOn": "2027-01-31",
-      "area": {
-        "ja": "花蓮県寿豊郷",
-        "zh": "花蓮縣壽豐鄉",
-        "en": "Shoufeng Township, Hualien"
-      },
-      "places": {
-        "ja": "鯉魚潭潭北遊客中心周辺",
-        "zh": "鯉魚潭潭北遊客中心周邊",
-        "en": "Liyu Lake North Visitor Center area"
-      },
-      "sourceURL": "https://www.erv-nsa.gov.tw/en/event/news/7343",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "鯉魚潭",
-            "zh": "鯉魚潭",
-            "en": "鯉魚潭"
-          },
-          "lat": 23.934,
-          "lon": 121.51
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "テーマは「鯉想世界―夢への列車」です。",
-            "zh": "主題為「鯉想世界－開往夢想的列車」。",
-            "en": "Themed around a train bound for dreams."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "毎日18:00-22:00",
-          "zh": "每日18:00-22:00",
-          "en": "Daily 18:00-22:00"
-        },
-        "fee": null,
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "865e2debf91b-6d83bb.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015060",
-          "region": "hualien",
-          "name": {
-            "ja": "壽豐郷",
-            "zh": "壽豐鄉",
-            "en": "Shoufeng"
-          },
-          "lat": 23.8667,
-          "lon": 121.5167
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "b1c3642fea40",
-      "brandID": "b-1ea348ba73cc",
-      "category": "popup",
-      "kind": "festival",
-      "art": "ticket",
-      "name": {
-        "ja": "2027歓楽宜蘭年 除夕晚會",
-        "zh": "2027歡樂宜蘭年－蘭羊勁賀，宜然好年 除夕晚會",
-        "en": "2027 Happy Yilan Year Lunar New Year Eve Party"
-      },
-      "summary": {
-        "ja": "大晦日の夜、市集と祈福行事で旧正月を迎える宜蘭の年越しです。",
-        "zh": "除夕夜結合市集與祈福儀式，在宜蘭迎接農曆新年。",
-        "en": "A Lunar New Year Eve celebration with market and blessing rituals in Yilan."
-      },
-      "price": null,
-      "startsOn": "2027-02-05",
-      "endsOn": "2027-02-05",
-      "area": {
-        "ja": "宜蘭県宜蘭市",
-        "zh": "宜蘭縣宜蘭市",
-        "en": "Yilan City, Yilan"
-      },
-      "places": {
-        "ja": "中興文化創意園區",
-        "zh": "中興文化創意園區",
-        "en": "Zhongxing Cultural and Creative Park"
-      },
-      "sourceURL": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=415449",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "中興文化創意園區",
-            "zh": "中興文化創意園區",
-            "en": "中興文化創意園區"
-          },
-          "lat": 24.746,
-          "lon": 121.753
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "市集・起爐祈福・趕年獸などがあります。",
-            "zh": "有市集、起爐祈福、趕年獸等活動。",
-            "en": "Market, blessing ceremony and festive rituals."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "b1c3642fea40-3bc9c0.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002010",
-          "region": "yilan",
-          "name": {
-            "ja": "宜蘭市",
-            "zh": "宜蘭市",
-            "en": "Yilan"
-          },
-          "lat": 24.75,
-          "lon": 121.75
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "13c1d1957dd9",
-      "brandID": "b-65c69c908924",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "2026礁溪温泉燈花季",
-        "zh": "2026礁溪溫泉燈花季",
-        "en": "2026 Jiaoxi Hot Spring Lantern Festival"
-      },
-      "summary": {
-        "ja": "温泉街の夜を燈飾で彩る、冬の礁溪の光の祭典です。",
-        "zh": "燈飾點亮溫泉街夜晚，是礁溪冬季的光之祭典。",
-        "en": "Lantern lights brighten the hot spring town nights in Jiaoxi."
-      },
-      "price": null,
-      "startsOn": "2026-11-19",
-      "endsOn": "2027-02-21",
-      "area": {
-        "ja": "宜蘭県礁溪郷",
-        "zh": "宜蘭縣礁溪鄉",
-        "en": "Jiaoxi Township, Yilan"
-      },
-      "places": {
-        "ja": "礁溪温泉区",
-        "zh": "礁溪溫泉區",
-        "en": "Jiaoxi Hot Spring Area"
-      },
-      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/375/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "礁溪溫泉區",
-            "zh": "礁溪溫泉區",
-            "en": "礁溪溫泉區"
-          },
-          "lat": 24.826,
-          "lon": 121.776
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "温泉と合わせて夜の散歩が楽しめます。",
-            "zh": "可搭配泡湯享受夜間散步。",
-            "en": "Pair it with a hot spring soak and an evening stroll."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "屋外賞燈は無料",
-          "zh": "戶外賞燈免費",
-          "en": "Free outdoor viewing"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "13c1d1957dd9-60ceff.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002050",
-          "region": "yilan",
-          "name": {
-            "ja": "礁溪郷",
-            "zh": "礁溪鄉",
-            "en": "Jiaoxi"
-          },
-          "lat": 24.8167,
-          "lon": 121.7333
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "897e3e878469",
-      "brandID": "b-463741ff45d3",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "2026汎太平洋国際駐村交流展 Moana",
-        "zh": "2026泛太平洋國際駐村交流展－Moana：從海而來，向島而歸",
-        "en": "2026 Pan-Pacific Residency Exhibition: Moana"
-      },
-      "summary": {
-        "ja": "太平洋の島々から集まった作家が海と島の未来を問う展覧会です。",
-        "zh": "來自太平洋島嶼的藝術家共同叩問海洋與島嶼未來。",
-        "en": "Artists across the Pacific question the future of ocean and islands."
-      },
-      "price": 100,
-      "startsOn": "2026-10-16",
-      "endsOn": "2027-02-28",
-      "area": {
-        "ja": "臺東県臺東市",
-        "zh": "臺東縣臺東市",
-        "en": "Taitung City, Taitung"
-      },
-      "places": {
-        "ja": "國立臺灣史前文化博物館 第三特展室",
-        "zh": "國立臺灣史前文化博物館第三特展室",
-        "en": "National Museum of Prehistory, Special Exhibition Room 3"
-      },
-      "sourceURL": "https://culture.taitung.gov.tw/activity/2026%E6%B3%9B%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%9C%8B%E9%9A%9B%E9%A7%90%E6%9D%91%E4%BA%A4%E6%B5%81%E5%B1%95-moana%EF%BC%9A%E5%BE%9E%E6%B5%B7%E8%80%8C%E4%BE%86%EF%BC%8C%E5%90%91%E5%B3%B6%E8%80%8C%E6%AD%B8",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taitung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "國立臺灣史前文化博物館",
-            "zh": "國立臺灣史前文化博物館",
-            "en": "國立臺灣史前文化博物館"
-          },
-          "lat": 22.762,
-          "lon": 121.108
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "約40名の駐村作家が参加します。",
-            "zh": "約40位駐村藝術家參展。",
-            "en": "About 40 resident artists take part."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日09:00-17:00、月曜休館",
-          "zh": "週二至週日09:00-17:00，週一休館",
-          "en": "Tue-Sun 09:00-17:00, closed Mondays"
-        },
-        "fee": {
-          "ja": "一般NT$100",
-          "zh": "全票NT$100",
-          "en": "General NT$100"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "897e3e878469-4e47ec.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10014010",
-          "region": "taitung",
-          "name": {
-            "ja": "台東市",
-            "zh": "台東市",
-            "en": "Taitung"
-          },
-          "lat": 22.7583,
-          "lon": 121.1444
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "317dafb7cac3",
-      "brandID": "b-f3fc9f9de3a4",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "2026映像節「追光 LIGHT CHASING」",
-        "zh": "2026映像節「追光 LIGHT CHASING」",
-        "en": "2026 Image Festival: Light Chasing"
-      },
-      "summary": {
-        "ja": "旧紙工場の園区で光と映像を追う冬の企画です。",
-        "zh": "在舊紙廠園區追逐光與影像的冬季企劃。",
-        "en": "A winter program chasing light and moving images in a former paper factory park."
-      },
-      "price": null,
-      "startsOn": "2026-12-10",
-      "endsOn": "2027-03-08",
-      "area": {
-        "ja": "宜蘭県宜蘭市",
-        "zh": "宜蘭縣宜蘭市",
-        "en": "Yilan City, Yilan"
-      },
-      "places": {
-        "ja": "中興文化創意園區",
-        "zh": "中興文化創意園區",
-        "en": "Zhongxing Cultural and Creative Park"
-      },
-      "sourceURL": "https://www.ilccb.gov.tw/News_Content.aspx?n=10537&s=413832",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "中興文化創意園區",
-            "zh": "中興文化創意園區",
-            "en": "中興文化創意園區"
-          },
-          "lat": 24.746,
-          "lon": 121.753
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "有料倉庫は1月17日まで、水曜休館です。",
-            "zh": "有料倉庫展至1月17日，週三休。",
-            "en": "The warehouse show runs to Jan 17, closed Wednesdays."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "南榕廣場17:00-22:00点灯",
-          "zh": "南榕廣場17:00-22:00亮燈",
-          "en": "Lit 17:00-22:00 at Nanrong Plaza"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "317dafb7cac3-f42dda.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002010",
-          "region": "yilan",
-          "name": {
-            "ja": "宜蘭市",
-            "zh": "宜蘭市",
-            "en": "Yilan"
-          },
-          "lat": 24.75,
-          "lon": 121.75
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "7b56ddf7a666",
-      "brandID": "b-f3fc9f9de3a4",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "虚実交映―日本現代女性作家の双方向感知",
-        "zh": "虛實交映—日本當代女性藝術家的雙向感知",
-        "en": "Interweaving Real and Virtual: Japanese Women Artists"
-      },
-      "summary": {
-        "ja": "日本の女性作家15名による、現実と仮想を往復する展覧会です。",
-        "zh": "15位日本女性藝術家往返現實與虛擬的展覽。",
-        "en": "Fifteen Japanese women artists moving between real and virtual worlds."
-      },
-      "price": null,
-      "startsOn": "2026-11-21",
-      "endsOn": "2027-03-14",
-      "area": {
-        "ja": "宜蘭県羅東鎮",
-        "zh": "宜蘭縣羅東鎮",
-        "en": "Luodong Township, Yilan"
-      },
-      "places": {
-        "ja": "羅東文化工場 天空藝廊",
-        "zh": "羅東文化工場天空藝廊",
-        "en": "Luodong Cultural Working House Sky Gallery"
-      },
-      "sourceURL": "https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s=412211",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "羅東文化工場",
-            "zh": "羅東文化工場",
-            "en": "羅東文化工場"
-          },
-          "lat": 24.678,
-          "lon": 121.77
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "月曜休館です。",
-            "zh": "週一休館。",
-            "en": "Closed Mondays."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日09:00-12:00/13:00-17:00",
-          "zh": "週二至週日09:00-12:00/13:00-17:00",
-          "en": "Tue-Sun 09:00-12:00 and 13:00-17:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "7b56ddf7a666-575c93.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002020",
-          "region": "yilan",
-          "name": {
-            "ja": "羅東鎮",
-            "zh": "羅東鎮",
-            "en": "Luodong"
-          },
-          "lat": 24.6767,
-          "lon": 121.7669
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "6397db7e8898",
-      "brandID": "b-09494a3dc009",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "正港宜蘭―烏石港正口200年特展",
-        "zh": "正港宜蘭－烏石港正口200年特展",
-        "en": "Authentic Yilan: 200 Years of Wushi Harbor"
-      },
-      "summary": {
-        "ja": "烏石港200年の歴史から宜蘭の港と人々の物語を辿ります。",
-        "zh": "從烏石港200年歷史走讀宜蘭港口與人們的故事。",
-        "en": "Two centuries of Wushi Harbor and the people of Yilan port life."
-      },
-      "price": 80,
-      "startsOn": "2026-04-13",
-      "endsOn": "2027-05-18",
-      "area": {
-        "ja": "宜蘭県頭城鎮",
-        "zh": "宜蘭縣頭城鎮",
-        "en": "Toucheng Township, Yilan"
-      },
-      "places": {
-        "ja": "蘭陽博物館特展廳",
-        "zh": "蘭陽博物館特展廳",
-        "en": "Lanyang Museum Special Exhibition Hall"
-      },
-      "sourceURL": "https://www.lym.gov.tw/ch/press-releases/news/TSLymNews-000717/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "蘭陽博物館",
-            "zh": "蘭陽博物館",
-            "en": "蘭陽博物館"
-          },
-          "lat": 24.869,
-          "lon": 121.832
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "烏石港正口200年を記念する特展です。",
-            "zh": "紀念烏石港正口200年的特展。",
-            "en": "Marking 200 years since Wushi became an official port."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "09:00-17:00、水曜休館",
-          "zh": "09:00-17:00，週三休館",
-          "en": "09:00-17:00, closed Wednesdays"
-        },
-        "fee": {
-          "ja": "一般NT$80、県民NT$50",
-          "zh": "全票NT$80、縣民NT$50",
-          "en": "General NT$80, residents NT$50"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "6397db7e8898-a93912.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002040",
-          "region": "yilan",
-          "name": {
-            "ja": "頭城鎮",
-            "zh": "頭城鎮",
-            "en": "Toucheng"
-          },
-          "lat": 24.9,
-          "lon": 121.85
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "00a7a51fed3e",
-      "brandID": "b-463741ff45d3",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "臺東，組隊中 TTDC CALLING",
-        "zh": "「臺東，組隊中」TTDC CALLING",
-        "en": "Taitung, Team Up: TTDC Calling"
-      },
-      "summary": {
-        "ja": "復古ゲームの世界で臺東のデザインとまちづくりを攻略する展覧会です。",
-        "zh": "在復古遊戲世界裡攻略臺東設計與城市規劃的展覽。",
-        "en": "A retro-game exhibition questing through Taitung design and city making."
-      },
-      "price": null,
-      "startsOn": "2026-12-04",
-      "endsOn": "2027-10-29",
-      "area": {
-        "ja": "臺東県臺東市",
-        "zh": "臺東縣臺東市",
-        "en": "Taitung City, Taitung"
-      },
-      "places": {
-        "ja": "臺東設計中心",
-        "zh": "臺東設計中心（鐵花路369號）",
-        "en": "Taitung Design Center"
-      },
-      "sourceURL": "https://culture.taitung.gov.tw/activity/%E5%B1%95%E9%96%8B%E4%BD%A0%E5%9C%A8%E8%87%BA%E6%9D%B1%E7%9A%84%E8%A8%AD%E8%A8%88%E5%86%92%E9%9A%AA%EF%BC%81-%E3%80%8A%E8%87%BA%E6%9D%B1%EF%BC%8C%E7%B5%84%E9%9A%8A%E4%B8%AD%E3%80%8B%E5%85%A8%E6%96%B0",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taitung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "臺東設計中心",
-            "zh": "臺東設計中心",
-            "en": "臺東設計中心"
-          },
-          "lat": 22.754,
-          "lon": 121.145
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "団体導覽は事前予約がおすすめです。",
-            "zh": "團體導覽建議提前預約。",
-            "en": "Group tours should book ahead."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日12:00-20:00、金土21:00まで",
-          "zh": "週二至週日12:00-20:00，週五週六至21:00",
-          "en": "Tue-Sun 12:00-20:00, Fri-Sat to 21:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免票入場",
-          "en": "Free admission"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "00a7a51fed3e-089fb4.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10014010",
-          "region": "taitung",
-          "name": {
-            "ja": "台東市",
-            "zh": "台東市",
-            "en": "Taitung"
-          },
-          "lat": 22.7583,
-          "lon": 121.1444
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "52d9ef255bbc",
-      "brandID": "b-948e5f8bb6ed",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "常設展：花蓮縣石雕博物館",
-        "zh": "常設展：花蓮縣石雕博物館",
-        "en": "Permanent Exhibition: Hualien Stone Sculpture Museum"
-      },
-      "summary": {
-        "ja": "台湾石彫芸術の中心で、石材と彫刻の常設展示を見られます。",
-        "zh": "在臺灣石雕藝術重鎮欣賞石材與雕刻常設展示。",
-        "en": "Stone and sculpture displays in Taiwan stone-carving heartland."
-      },
-      "price": 20,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-12-31",
-      "area": {
-        "ja": "花蓮県花蓮市",
-        "zh": "花蓮縣花蓮市",
-        "en": "Hualien City, Hualien"
-      },
-      "places": {
-        "ja": "花蓮縣石雕博物館",
-        "zh": "花蓮縣石雕博物館",
-        "en": "Hualien County Stone Sculpture Museum"
-      },
-      "sourceURL": "https://www.hccc.gov.tw/zh-tw/LocalCulturalHall/Detail/19",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "花蓮縣石雕博物館",
-            "zh": "花蓮縣石雕博物館",
-            "en": "花蓮縣石雕博物館"
-          },
-          "lat": 23.982,
-          "lon": 121.593
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "同じチケットで花蓮美術館も見られます。",
-            "zh": "同一門票可同時參觀花蓮美術館。",
-            "en": "One ticket also covers Hualien Art Museum."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火〜日09:00-17:00、月曜・祝日休館",
-          "zh": "週二至週日09:00-17:00，週一與國定假日休館",
-          "en": "Tue-Sun 09:00-17:00, closed Mondays and holidays"
-        },
-        "fee": {
-          "ja": "一般NT$20、半票NT$10",
-          "zh": "全票NT$20、半票NT$10",
-          "en": "General NT$20, concession NT$10"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "52d9ef255bbc-eb739f.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015010",
-          "region": "hualien",
-          "name": {
-            "ja": "花蓮市",
-            "zh": "花蓮市",
-            "en": "Hualien"
-          },
-          "lat": 23.9722,
-          "lon": 121.6064
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "8358e8a83890",
-      "brandID": "b-948e5f8bb6ed",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "常設展：花蓮縣考古博物館",
-        "zh": "常設展：花蓮縣考古博物館",
-        "en": "Permanent Exhibition: Hualien Archaeological Museum"
-      },
-      "summary": {
-        "ja": "旧市場を改修した館で、花蓮の先史と台湾玉の物語を辿ります。",
-        "zh": "在舊市場改建的館舍走讀花蓮史前與臺灣玉故事。",
-        "en": "Prehistory and Taiwan jade stories in a converted old market hall."
-      },
-      "price": 50,
-      "startsOn": "2026-12-30",
-      "endsOn": "2027-12-31",
-      "area": {
-        "ja": "花蓮県寿豊郷",
-        "zh": "花蓮縣壽豐鄉",
-        "en": "Shoufeng Township, Hualien"
-      },
-      "places": {
-        "ja": "花蓮縣考古博物館",
-        "zh": "花蓮縣考古博物館",
-        "en": "Hualien Archaeological Museum"
-      },
-      "sourceURL": "https://www.hccc.gov.tw/zh-tw/LocalCulturalHall/Detail/101",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "花蓮縣考古博物館",
-            "zh": "花蓮縣考古博物館",
-            "en": "花蓮縣考古博物館"
-          },
-          "lat": 23.874,
-          "lon": 121.516
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "台湾玉の製作と交易が展示の核です。",
-            "zh": "臺灣玉製作與貿易是展示核心。",
-            "en": "Taiwan jade making and trade are central themes."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "水〜日09:30-17:00、月火休館",
-          "zh": "週三至週日09:30-17:00，週一週二休館",
-          "en": "Wed-Sun 09:30-17:00, closed Mon-Tue"
-        },
-        "fee": {
-          "ja": "一般NT$50",
-          "zh": "全票NT$50",
-          "en": "General NT$50"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "8358e8a83890-6db21a.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015060",
-          "region": "hualien",
-          "name": {
-            "ja": "壽豐郷",
-            "zh": "壽豐鄉",
-            "en": "Shoufeng"
-          },
-          "lat": 23.8667,
-          "lon": 121.5167
-        }
-      ],
-      "country": "tw"
-    },
-    {
       "id": "ad782ab8eca0",
       "brandID": "b-09494a3dc009",
       "category": "popup",
@@ -21383,6 +21287,279 @@
           },
           "lat": 24.9,
           "lon": 121.85
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "3d41e0222e4e",
+      "brandID": "b-2b841646274a",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "正白#FFFFFF 李杰恩個展",
+        "zh": "「正白#FFFFFF」李杰恩個展",
+        "en": "Pure White #FFFFFF: Lee Jayen Solo Exhibition"
+      },
+      "summary": {
+        "ja": "壁や照明、木作など展示空間の裏側そのものを主役にする個展です。",
+        "zh": "將牆面、燈具、木作等展場幕後本身變成主角的個展。",
+        "en": "A solo show making gallery walls, lighting and woodwork themselves the subject."
+      },
+      "price": null,
+      "startsOn": "2026-12-25",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "高雄市鼓山区",
+        "zh": "高雄市鼓山區",
+        "en": "Gushan District, Kaohsiung"
+      },
+      "places": {
+        "ja": "高雄市立美術館 B1 KSpace",
+        "zh": "高雄市立美術館 B1 KSpace高雄實驗場",
+        "en": "KMFA B1 KSpace"
+      },
+      "sourceURL": "https://www.kmfa.gov.tw/ActivitiesDetailC005100.aspx?Cond=e3b3d9b6-8596-4266-8c07-ddd6792fa871",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kaohsiung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "高雄市立美術館",
+            "zh": "高雄市立美術館",
+            "en": "Kaohsiung Museum of Fine Arts"
+          },
+          "lat": 22.657,
+          "lon": 120.286
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "展場に応答する新作6点が並びます。",
+            "zh": "展出6件回應展場的新作。",
+            "en": "Six new works respond to the gallery space."
+          },
+          {
+            "ja": "ウェブ色コードの白と実空間の白を問い直します。",
+            "zh": "重新追問網路色碼的白與實體空間的白。",
+            "en": "It questions web-code white versus physical white."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "美術館開館時間に準じます",
+          "zh": "依美術館開放時間",
+          "en": "Museum opening hours"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費入場",
+          "en": "Free admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "3d41e0222e4e-df7164.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw64000020",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鼓山区",
+            "zh": "鼓山區",
+            "en": "Gushan"
+          },
+          "lat": 22.6489,
+          "lon": 120.2725
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "a26fbf8ba3fb",
+      "brandID": "b-7664d0faf672",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2027屏東ランタンフェスティバル",
+        "zh": "2027屏東燈節",
+        "en": "2027 Pingtung Lantern Festival"
+      },
+      "summary": {
+        "ja": "県民公園や萬年渓など4つの灯区に、46基以上の灯りの作品が広がります。",
+        "zh": "縣民公園、萬年溪等四大燈區，展開46座以上燈飾作品。",
+        "en": "Over 46 lantern installations across four zones including County Park and Wannian Creek."
+      },
+      "price": null,
+      "startsOn": "2027-01-22",
+      "endsOn": "2027-03-01",
+      "area": {
+        "ja": "屏東県屏東市ほか",
+        "zh": "屏東縣屏東市等",
+        "en": "Pingtung City and beyond, Pingtung"
+      },
+      "places": {
+        "ja": "県民公園・萬年渓・勝利星村・客家灯区",
+        "zh": "縣民公園・萬年溪・勝利星村・客家燈區",
+        "en": "County Park, Wannian Creek, Shengli Star Village and Hakka zone"
+      },
+      "sourceURL": "https://www.amazing-pingtung.com/ptlf",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "pingtung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "県民公園",
+            "zh": "屏東縣民公園",
+            "en": "Pingtung County Park"
+          },
+          "lat": 22.677,
+          "lon": 120.481
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "無料シャトルバスの案内があります。",
+            "zh": "有免費接駁車資訊。",
+            "en": "Free shuttle bus information is available."
+          },
+          {
+            "ja": "客家灯区は内埔の龍頸渓エリアです。",
+            "zh": "客家燈區在內埔龍頸溪一帶。",
+            "en": "The Hakka zone is along Longjing Creek in Neipu."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日17:30-22:00点灯",
+          "zh": "每日17:30-22:00亮燈",
+          "en": "Lit daily 17:30-22:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "a26fbf8ba3fb-dc7e74.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10013010",
+          "region": "pingtung",
+          "name": {
+            "ja": "屏東市",
+            "zh": "屏東市",
+            "en": "Pingtung"
+          },
+          "lat": 22.6761,
+          "lon": 120.4942
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "d9a8099ffa29",
+      "brandID": "b-2b841646274a",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "時間に書かれた文字 ― 名家書帖に見る大時代と台湾の記憶",
+        "zh": "被時間書寫的文字－名家書帖中的大時代與臺灣記憶",
+        "en": "Brushes of Time: Remembering the Epochs of Taiwan through Renowned Calligraphy"
+      },
+      "summary": {
+        "ja": "歴史人物100人の書や手紙を通して、台湾の時代の移り変わりをたどる展覧会です。",
+        "zh": "透過100位歷史人物的書法與書信，追溯臺灣時代變遷的展覽。",
+        "en": "Calligraphy and correspondence of 100 historical figures tracing Taiwan through changing eras."
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": "2027-04-25",
+      "area": {
+        "ja": "高雄市鼓山区",
+        "zh": "高雄市鼓山區",
+        "en": "Gushan District, Kaohsiung"
+      },
+      "places": {
+        "ja": "高雄市立美術館 301-304展示室",
+        "zh": "高雄市立美術館 301-304展覽室",
+        "en": "KMFA Galleries 301-304"
+      },
+      "sourceURL": "https://www.kmfa.gov.tw/English/ExhibitionDetailE001100.aspx?Cond=537803a6-5c8f-4f11-9ce5-39477436ec34",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kaohsiung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "高雄市立美術館",
+            "zh": "高雄市立美術館",
+            "en": "Kaohsiung Museum of Fine Arts"
+          },
+          "lat": 22.657,
+          "lon": 120.286
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "何創時書法芸術基金会の協力による展覧会です。",
+            "zh": "與何創時書法藝術基金會合作的展覽。",
+            "en": "Presented with the HCS Calligraphy Foundation."
+          },
+          {
+            "ja": "明清から日本統治期、詩社の活動までを扱います。",
+            "zh": "涵蓋明清、日本統治時期到詩社活動。",
+            "en": "Covers Ming-Qing transition, Japanese era and poetry societies."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "美術館開館時間に準じます",
+          "zh": "依美術館開放時間",
+          "en": "Museum opening hours"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "票價請看官方",
+          "en": "Check official site for admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "d9a8099ffa29-32bf03.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw64000020",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "鼓山区",
+            "zh": "鼓山區",
+            "en": "Gushan"
+          },
+          "lat": 22.6489,
+          "lon": 120.2725
         }
       ],
       "country": "tw"
@@ -21546,6 +21723,102 @@
           },
           "lat": 25.0288,
           "lon": 121.5548
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "50ec656ecd06",
+      "brandID": "b-7d130bbaa0f7",
+      "category": "fashion",
+      "kind": "style",
+      "art": "tree",
+      "name": {
+        "ja": "Cartier パンテール非凡之旅（台中）",
+        "zh": "Cartier 卡地亞美洲豹非凡之旅（台中站）",
+        "en": "Cartier Panthère Journey (Taichung)"
+      },
+      "summary": {
+        "ja": "高さ12mの巨大ツリーに数百の小パンテール。投稿でブティックにてフェスティブギフト交換。",
+        "zh": "12公尺巨型耶誕樹藏數百隻小美洲豹，打卡分享可至卡地亞專賣店兌換節慶禮遇。",
+        "en": "12m tree hiding hundreds of mini panthers; share a post to redeem a festive gift in boutique."
+      },
+      "price": null,
+      "startsOn": "2026-12-02",
+      "endsOn": "2026-12-30",
+      "area": {
+        "ja": "台中市西屯区",
+        "zh": "台中市西屯區",
+        "en": "Xitun District, Taichung"
+      },
+      "places": {
+        "ja": "台中大遠百1Fファッション広場",
+        "zh": "台中大遠百1樓時尚廣場",
+        "en": "Top City Taichung 1F Fashion Plaza"
+      },
+      "sourceURL": "https://aws.feds.com.tw/faqs/34/FashionFocus/Detail/1533",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taichung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "Top City台中大遠百",
+            "zh": "Top City台中大遠百",
+            "en": "Top City"
+          },
+          "lat": 24.1646,
+          "lon": 120.6445
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は台中大遠百1Fファッション広場です。",
+            "zh": "會場在台中大遠百1樓時尚廣場。",
+            "en": "Held at Top City Taichung 1F Fashion Plaza."
+          },
+          {
+            "ja": "時間は未発表です。",
+            "zh": "時間：未公布。",
+            "en": "Hours: TBA."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "未発表",
+          "zh": "未公布",
+          "en": "TBA"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "50ec656ecd06-c91ef4.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          },
+          "lat": 24.1829,
+          "lon": 120.626
         }
       ],
       "country": "tw"
