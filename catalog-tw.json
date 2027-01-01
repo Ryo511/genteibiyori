@@ -776,6 +776,16 @@
       "mapQuery": "FANFANS CAFÉ 台北西門店"
     },
     {
+      "id": "b-948e5f8bb6ed",
+      "name": "花蓮縣文化局",
+      "about": {
+        "ja": "花蓮県文化局",
+        "zh": "花蓮縣文化局",
+        "en": "Hualien County Cultural Affairs Bureau"
+      },
+      "mapQuery": "花蓮縣運動休閒園區"
+    },
+    {
       "id": "b-0346a1d8daae",
       "name": "王裔婷",
       "names": {
@@ -974,6 +984,16 @@
         "en": "Marathon race"
       },
       "mapQuery": "尖石鄉公所前廣場"
+    },
+    {
+      "id": "b-382da0b99485",
+      "name": "花蓮國際石雕藝術季",
+      "about": {
+        "ja": "花蓮の石彫芸術祭",
+        "zh": "花蓮國際石雕藝術季",
+        "en": "Hualien International Stone Sculpture Festival"
+      },
+      "mapQuery": "花蓮美術館"
     },
     {
       "id": "b-dd64f2e6021d",
@@ -1499,6 +1519,16 @@
         "en": "Cultural museum"
       },
       "mapQuery": "南澳泰雅文化館"
+    },
+    {
+      "id": "b-fda39e37e65c",
+      "name": "金門縣政府",
+      "about": {
+        "ja": "金門県政府",
+        "zh": "金門縣政府",
+        "en": "Kinmen County Government"
+      },
+      "mapQuery": "金沙鎮風獅爺"
     },
     {
       "id": "b-7c6d8b36174d",
@@ -2181,46 +2211,6 @@
       "mapQuery": null
     },
     {
-      "id": "b-f3d8bfa5f604",
-      "name": "臺南市立博物館",
-      "about": {
-        "ja": "美術館・博物館",
-        "zh": "美術館・博物館",
-        "en": "Museum"
-      },
-      "mapQuery": "臺南市立博物館"
-    },
-    {
-      "id": "b-948e5f8bb6ed",
-      "name": "花蓮縣文化局",
-      "about": {
-        "ja": "花蓮県文化局",
-        "zh": "花蓮縣文化局",
-        "en": "Hualien County Cultural Affairs Bureau"
-      },
-      "mapQuery": "花蓮縣運動休閒園區"
-    },
-    {
-      "id": "b-382da0b99485",
-      "name": "花蓮國際石雕藝術季",
-      "about": {
-        "ja": "花蓮の石彫芸術祭",
-        "zh": "花蓮國際石雕藝術季",
-        "en": "Hualien International Stone Sculpture Festival"
-      },
-      "mapQuery": "花蓮美術館"
-    },
-    {
-      "id": "b-fda39e37e65c",
-      "name": "金門縣政府",
-      "about": {
-        "ja": "金門県政府",
-        "zh": "金門縣政府",
-        "en": "Kinmen County Government"
-      },
-      "mapQuery": "金沙鎮風獅爺"
-    },
-    {
       "id": "b-97331112eb82",
       "name": "花蓮文化創意產業園區",
       "about": {
@@ -2229,6 +2219,16 @@
         "en": "Hualien Cultural and Creative Industries Park"
       },
       "mapQuery": "花蓮文化創意產業園區"
+    },
+    {
+      "id": "b-f3d8bfa5f604",
+      "name": "臺南市立博物館",
+      "about": {
+        "ja": "美術館・博物館",
+        "zh": "美術館・博物館",
+        "en": "Museum"
+      },
+      "mapQuery": "臺南市立博物館"
     },
     {
       "id": "b-5c2a9d7054b2",
@@ -8455,6 +8455,97 @@
       "official": false
     },
     {
+      "id": "1b8c88fb15ad",
+      "brandID": "b-948e5f8bb6ed",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "2026洄瀾美展",
+        "zh": "2026洄瀾美展",
+        "en": "2026 Hualien Art Exhibition"
+      },
+      "summary": {
+        "ja": "285点の応募から選ばれた24点の決審作品が並ぶ、第29回洄瀾美展です。",
+        "zh": "第29屆洄瀾美展，從285件參賽作品中選出24件決審作品展出。",
+        "en": "The 29th Hualien art exhibition, showing 24 finalist works selected from 285 entries."
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": "2027-01-17",
+      "area": {
+        "ja": "花蓮県吉安郷",
+        "zh": "花蓮縣吉安鄉",
+        "en": "Ji'an Township, Hualien"
+      },
+      "places": {
+        "ja": "花蓮県運動休閒園区A棟",
+        "zh": "花蓮縣運動休閒園區A棟",
+        "en": "Hualien Sports and Leisure Park Building A"
+      },
+      "sourceURL": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15827",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮県運動休閒園区",
+            "zh": "花蓮縣運動休閒園區",
+            "en": "Hualien Sports and Leisure Park"
+          },
+          "lat": 23.967,
+          "lon": 121.59
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "当代表現と東洋・西洋の素材、立体造形の部門があります。",
+            "zh": "含當代藝術、東方／西方媒材與立體造型類。",
+            "en": "Contemporary, Eastern/Western media and sculpture categories."
+          },
+          {
+            "ja": "花蓮の記憶や環境に応答する作品が多いです。",
+            "zh": "許多作品回應花蓮地方記憶與環境。",
+            "en": "Many works respond to Hualien memory and environment."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00-17:00、月曜・祝日休館",
+          "zh": "09:00-17:00，週一及國定假日休館",
+          "en": "9:00-17:00, closed Mondays and holidays"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "票價請看官方",
+          "en": "Check official site for admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "1b8c88fb15ad-07476b.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015050",
+          "region": "hualien",
+          "name": {
+            "ja": "吉安郷",
+            "zh": "吉安鄉",
+            "en": "Jian"
+          },
+          "lat": 23.95,
+          "lon": 121.5722
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "51661808fb2b",
       "brandID": "b-0346a1d8daae",
       "category": "popup",
@@ -9855,6 +9946,97 @@
       ],
       "country": "tw",
       "official": false
+    },
+    {
+      "id": "5301a10525d2",
+      "brandID": "b-382da0b99485",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "石の詩学：地底・表層・反響",
+        "zh": "石的詩意：地底、表層與回聲",
+        "en": "Poetics of Stone: Underground, Surface and Echo"
+      },
+      "summary": {
+        "ja": "歴代石彫芸術祭の18作家が、石材と土地の痕跡、創作の労働を見つめ直す展覧会です。",
+        "zh": "邀集歷屆石雕藝術季18位藝術家，重新凝視石材、土地痕跡與創作勞動。",
+        "en": "Eighteen past festival artists revisit stone, traces of land and the labor of making."
+      },
+      "price": null,
+      "startsOn": "2026-10-31",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "花蓮県花蓮市",
+        "zh": "花蓮縣花蓮市",
+        "en": "Hualien City, Hualien"
+      },
+      "places": {
+        "ja": "花蓮美術館 A・B・D展示室",
+        "zh": "花蓮美術館 A、B、D展廳",
+        "en": "Hualien Art Museum Galleries A, B, D"
+      },
+      "sourceURL": "https://hualien-stone-sculpture.tw/en/exhibitions/poetics-of-stone",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮美術館",
+            "zh": "花蓮美術館",
+            "en": "Hualien Art Museum"
+          },
+          "lat": 23.978,
+          "lon": 121.605
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "「地底―表層―反響」の3展示室構成です。",
+            "zh": "以「地底—表層—回聲」三展廳構成。",
+            "en": "Three galleries: underground, surface, echo."
+          },
+          {
+            "ja": "2026花蓮国際石彫芸術季の一環です。",
+            "zh": "為2026花蓮國際石雕藝術季一部分。",
+            "en": "Part of the 2026 Hualien stone sculpture festival."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-日9:00-17:00、月曜・祝日休館",
+          "zh": "週二至週日09:00-17:00，週一及國定假日休館",
+          "en": "Tue-Sun 9:00-17:00, closed Mondays and holidays"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "票價請看官方",
+          "en": "Check official site for admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "5301a10525d2-a49f12.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
+        }
+      ],
+      "country": "tw"
     },
     {
       "id": "841592804648",
@@ -14370,6 +14552,97 @@
           },
           "lat": 24.4667,
           "lon": 121.8
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "a520ffb9d32c",
+      "brandID": "b-fda39e37e65c",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "風獅爺を探せ APP（年度イベント）",
+        "zh": "尋找風獅爺 APP（年度活動）",
+        "en": "Find the Wind Lion Gods APP (Annual Event)"
+      },
+      "summary": {
+        "ja": "APPで金門各集落の石獅子・風獅爺を巡る、年度限定の宝探しイベントです。",
+        "zh": "透過APP走訪金門各聚落石獅爺的年度限定尋寶活動。",
+        "en": "An annual treasure hunt visiting stone wind lion gods across Kinmen villages via app."
+      },
+      "price": null,
+      "startsOn": "2026-08-21",
+      "endsOn": "2027-02-26",
+      "area": {
+        "ja": "金門県全域",
+        "zh": "金門縣全縣",
+        "en": "Across Kinmen County"
+      },
+      "places": {
+        "ja": "金門各集落の風獅爺スポット",
+        "zh": "金門各聚落風獅爺點位",
+        "en": "Wind lion god spots in Kinmen villages"
+      },
+      "sourceURL": "https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kinmen"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "金沙鎮",
+            "zh": "金門縣金沙鎮",
+            "en": "Jinsha Township, Kinmen"
+          },
+          "lat": 24.491,
+          "lon": 118.42
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "集落を巡りながら集める楽しみがあります。",
+            "zh": "邊逛聚落邊蒐集。",
+            "en": "Collect as you tour the villages."
+          },
+          {
+            "ja": "詳細ルールは公式で確認してください。",
+            "zh": "詳細規則請看官方。",
+            "en": "Check official site for detailed rules."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "終日（屋外スポット）",
+          "zh": "全天（戶外點位）",
+          "en": "All day (outdoor spots)"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "費用請看官方",
+          "en": "Check official site for fees"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "a520ffb9d32c-8584e5.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw09020020",
+          "region": "kinmen",
+          "name": {
+            "ja": "金沙鎮",
+            "zh": "金沙鎮",
+            "en": "Jinsha"
+          },
+          "lat": 24.4811,
+          "lon": 118.428
         }
       ],
       "country": "tw"
@@ -20178,6 +20451,97 @@
       "country": "tw"
     },
     {
+      "id": "ca365cc5b11b",
+      "brandID": "b-97331112eb82",
+      "category": "popup",
+      "kind": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "花創キャラクター郵便バス POP-UP かわいいエネルギー展",
+        "zh": "花創角色集郵巴 POP-UP 可愛能量展",
+        "en": "Hualien Character Post Bus POP-UP Cute Energy Exhibition"
+      },
+      "summary": {
+        "ja": "台湾原創キャラクター16ブランド以上が集まる、期間限定「花星キャラクター郵便局」の展示です。",
+        "zh": "集結16個以上台灣原創角色品牌，期間限定「花星角色郵局」展覽。",
+        "en": "Over 16 Taiwanese original character brands in a limited-time character post office exhibition."
+      },
+      "price": null,
+      "startsOn": "2026-12-05",
+      "endsOn": "2027-05-30",
+      "area": {
+        "ja": "花蓮県花蓮市",
+        "zh": "花蓮縣花蓮市",
+        "en": "Hualien City, Hualien"
+      },
+      "places": {
+        "ja": "花蓮文化創意産業園区 第7棟",
+        "zh": "花蓮文化創意產業園區第七棟",
+        "en": "Hualien Cultural Park Building 7"
+      },
+      "sourceURL": "https://hualien1913.nat.gov.tw/2026/11/12-5-5-30-%e8%b6%85%e9%81%8e16%e5%80%8b%e8%87%ba%e7%81%a3%e8%a7%92%e8%89%b2%e6%98%8e%e6%98%9f%e5%8c%96%e8%ba%ab%e5%8f%af%e6%84%9b%e9%83%b5%e5%b7%ae%ef%bc%81%e3%80%8c%e8%8a%b1%e5%89%b5%e8%a7%92/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮文化創意産業園区",
+            "zh": "花蓮文化創意產業園區",
+            "en": "Hualien Cultural Park"
+          },
+          "lat": 23.973,
+          "lon": 121.603
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "美食・風景・幸福の3テーマ郵便局ブースがあります。",
+            "zh": "有美食、風景、幸福三大主題郵站。",
+            "en": "Three themed post stations: food, scenery, happiness."
+          },
+          {
+            "ja": "キャラクターグッズ販売と上映室もあります。",
+            "zh": "有角色商品販售與放映廳。",
+            "en": "Character goods shop and screening room included."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-日10:00-18:00",
+          "zh": "週二至週日10:00-18:00",
+          "en": "Tue-Sun 10:00-18:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費入場",
+          "en": "Free admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "ca365cc5b11b-461295.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "00a7a51fed3e",
       "brandID": "b-463741ff45d3",
       "category": "popup",
@@ -20532,370 +20896,6 @@
           },
           "lat": 22.9965,
           "lon": 120.194
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "1b8c88fb15ad",
-      "brandID": "b-948e5f8bb6ed",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "2026洄瀾美展",
-        "zh": "2026洄瀾美展",
-        "en": "2026 Hualien Art Exhibition"
-      },
-      "summary": {
-        "ja": "285点の応募から選ばれた24点の決審作品が並ぶ、第29回洄瀾美展です。",
-        "zh": "第29屆洄瀾美展，從285件參賽作品中選出24件決審作品展出。",
-        "en": "The 29th Hualien art exhibition, showing 24 finalist works selected from 285 entries."
-      },
-      "price": null,
-      "startsOn": "2026-12-19",
-      "endsOn": "2027-01-17",
-      "area": {
-        "ja": "花蓮県吉安郷",
-        "zh": "花蓮縣吉安鄉",
-        "en": "Ji'an Township, Hualien"
-      },
-      "places": {
-        "ja": "花蓮県運動休閒園区A棟",
-        "zh": "花蓮縣運動休閒園區A棟",
-        "en": "Hualien Sports and Leisure Park Building A"
-      },
-      "sourceURL": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15827",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "花蓮県運動休閒園区",
-            "zh": "花蓮縣運動休閒園區",
-            "en": "Hualien Sports and Leisure Park"
-          },
-          "lat": 23.967,
-          "lon": 121.59
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "当代表現と東洋・西洋の素材、立体造形の部門があります。",
-            "zh": "含當代藝術、東方／西方媒材與立體造型類。",
-            "en": "Contemporary, Eastern/Western media and sculpture categories."
-          },
-          {
-            "ja": "花蓮の記憶や環境に応答する作品が多いです。",
-            "zh": "許多作品回應花蓮地方記憶與環境。",
-            "en": "Many works respond to Hualien memory and environment."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "9:00-17:00、月曜・祝日休館",
-          "zh": "09:00-17:00，週一及國定假日休館",
-          "en": "9:00-17:00, closed Mondays and holidays"
-        },
-        "fee": {
-          "ja": "料金は公式で確認",
-          "zh": "票價請看官方",
-          "en": "Check official site for admission"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "1b8c88fb15ad-07476b.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015050",
-          "region": "hualien",
-          "name": {
-            "ja": "吉安郷",
-            "zh": "吉安鄉",
-            "en": "Jian"
-          },
-          "lat": 23.95,
-          "lon": 121.5722
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "5301a10525d2",
-      "brandID": "b-382da0b99485",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "石の詩学：地底・表層・反響",
-        "zh": "石的詩意：地底、表層與回聲",
-        "en": "Poetics of Stone: Underground, Surface and Echo"
-      },
-      "summary": {
-        "ja": "歴代石彫芸術祭の18作家が、石材と土地の痕跡、創作の労働を見つめ直す展覧会です。",
-        "zh": "邀集歷屆石雕藝術季18位藝術家，重新凝視石材、土地痕跡與創作勞動。",
-        "en": "Eighteen past festival artists revisit stone, traces of land and the labor of making."
-      },
-      "price": null,
-      "startsOn": "2026-10-31",
-      "endsOn": "2027-01-24",
-      "area": {
-        "ja": "花蓮県花蓮市",
-        "zh": "花蓮縣花蓮市",
-        "en": "Hualien City, Hualien"
-      },
-      "places": {
-        "ja": "花蓮美術館 A・B・D展示室",
-        "zh": "花蓮美術館 A、B、D展廳",
-        "en": "Hualien Art Museum Galleries A, B, D"
-      },
-      "sourceURL": "https://hualien-stone-sculpture.tw/en/exhibitions/poetics-of-stone",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "花蓮美術館",
-            "zh": "花蓮美術館",
-            "en": "Hualien Art Museum"
-          },
-          "lat": 23.978,
-          "lon": 121.605
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "「地底―表層―反響」の3展示室構成です。",
-            "zh": "以「地底—表層—回聲」三展廳構成。",
-            "en": "Three galleries: underground, surface, echo."
-          },
-          {
-            "ja": "2026花蓮国際石彫芸術季の一環です。",
-            "zh": "為2026花蓮國際石雕藝術季一部分。",
-            "en": "Part of the 2026 Hualien stone sculpture festival."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火-日9:00-17:00、月曜・祝日休館",
-          "zh": "週二至週日09:00-17:00，週一及國定假日休館",
-          "en": "Tue-Sun 9:00-17:00, closed Mondays and holidays"
-        },
-        "fee": {
-          "ja": "料金は公式で確認",
-          "zh": "票價請看官方",
-          "en": "Check official site for admission"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "5301a10525d2-a49f12.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015010",
-          "region": "hualien",
-          "name": {
-            "ja": "花蓮市",
-            "zh": "花蓮市",
-            "en": "Hualien"
-          },
-          "lat": 23.9722,
-          "lon": 121.6064
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "a520ffb9d32c",
-      "brandID": "b-fda39e37e65c",
-      "category": "popup",
-      "kind": "festival",
-      "art": "ticket",
-      "name": {
-        "ja": "風獅爺を探せ APP（年度イベント）",
-        "zh": "尋找風獅爺 APP（年度活動）",
-        "en": "Find the Wind Lion Gods APP (Annual Event)"
-      },
-      "summary": {
-        "ja": "APPで金門各集落の石獅子・風獅爺を巡る、年度限定の宝探しイベントです。",
-        "zh": "透過APP走訪金門各聚落石獅爺的年度限定尋寶活動。",
-        "en": "An annual treasure hunt visiting stone wind lion gods across Kinmen villages via app."
-      },
-      "price": null,
-      "startsOn": "2026-08-21",
-      "endsOn": "2027-02-26",
-      "area": {
-        "ja": "金門県全域",
-        "zh": "金門縣全縣",
-        "en": "Across Kinmen County"
-      },
-      "places": {
-        "ja": "金門各集落の風獅爺スポット",
-        "zh": "金門各聚落風獅爺點位",
-        "en": "Wind lion god spots in Kinmen villages"
-      },
-      "sourceURL": "https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kinmen"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "金沙鎮",
-            "zh": "金門縣金沙鎮",
-            "en": "Jinsha Township, Kinmen"
-          },
-          "lat": 24.491,
-          "lon": 118.42
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "集落を巡りながら集める楽しみがあります。",
-            "zh": "邊逛聚落邊蒐集。",
-            "en": "Collect as you tour the villages."
-          },
-          {
-            "ja": "詳細ルールは公式で確認してください。",
-            "zh": "詳細規則請看官方。",
-            "en": "Check official site for detailed rules."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "終日（屋外スポット）",
-          "zh": "全天（戶外點位）",
-          "en": "All day (outdoor spots)"
-        },
-        "fee": {
-          "ja": "料金は公式で確認",
-          "zh": "費用請看官方",
-          "en": "Check official site for fees"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "a520ffb9d32c-8584e5.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw09020020",
-          "region": "kinmen",
-          "name": {
-            "ja": "金沙鎮",
-            "zh": "金沙鎮",
-            "en": "Jinsha"
-          },
-          "lat": 24.4811,
-          "lon": 118.428
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "ca365cc5b11b",
-      "brandID": "b-97331112eb82",
-      "category": "popup",
-      "kind": "popup",
-      "art": "plush",
-      "name": {
-        "ja": "花創キャラクター郵便バス POP-UP かわいいエネルギー展",
-        "zh": "花創角色集郵巴 POP-UP 可愛能量展",
-        "en": "Hualien Character Post Bus POP-UP Cute Energy Exhibition"
-      },
-      "summary": {
-        "ja": "台湾原創キャラクター16ブランド以上が集まる、期間限定「花星キャラクター郵便局」の展示です。",
-        "zh": "集結16個以上台灣原創角色品牌，期間限定「花星角色郵局」展覽。",
-        "en": "Over 16 Taiwanese original character brands in a limited-time character post office exhibition."
-      },
-      "price": null,
-      "startsOn": "2026-12-05",
-      "endsOn": "2027-05-30",
-      "area": {
-        "ja": "花蓮県花蓮市",
-        "zh": "花蓮縣花蓮市",
-        "en": "Hualien City, Hualien"
-      },
-      "places": {
-        "ja": "花蓮文化創意産業園区 第7棟",
-        "zh": "花蓮文化創意產業園區第七棟",
-        "en": "Hualien Cultural Park Building 7"
-      },
-      "sourceURL": "https://hualien1913.nat.gov.tw/2026/11/12-5-5-30-%e8%b6%85%e9%81%8e16%e5%80%8b%e8%87%ba%e7%81%a3%e8%a7%92%e8%89%b2%e6%98%8e%e6%98%9f%e5%8c%96%e8%ba%ab%e5%8f%af%e6%84%9b%e9%83%b5%e5%b7%ae%ef%bc%81%e3%80%8c%e8%8a%b1%e5%89%b5%e8%a7%92/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "花蓮文化創意産業園区",
-            "zh": "花蓮文化創意產業園區",
-            "en": "Hualien Cultural Park"
-          },
-          "lat": 23.973,
-          "lon": 121.603
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "美食・風景・幸福の3テーマ郵便局ブースがあります。",
-            "zh": "有美食、風景、幸福三大主題郵站。",
-            "en": "Three themed post stations: food, scenery, happiness."
-          },
-          {
-            "ja": "キャラクターグッズ販売と上映室もあります。",
-            "zh": "有角色商品販售與放映廳。",
-            "en": "Character goods shop and screening room included."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火-日10:00-18:00",
-          "zh": "週二至週日10:00-18:00",
-          "en": "Tue-Sun 10:00-18:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費入場",
-          "en": "Free admission"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "ca365cc5b11b-461295.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015010",
-          "region": "hualien",
-          "name": {
-            "ja": "花蓮市",
-            "zh": "花蓮市",
-            "en": "Hualien"
-          },
-          "lat": 23.9722,
-          "lon": 121.6064
         }
       ],
       "country": "tw"
