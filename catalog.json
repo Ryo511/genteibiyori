@@ -1,51 +1,6 @@
 {
   "brands": [
     {
-      "id": "b-2d483517fbde",
-      "name": "御堂筋イルミネーション",
-      "names": {
-        "ja": "御堂筋イルミネーション",
-        "zh": "御堂筋燈飾",
-        "en": "Midosuji Illumination"
-      },
-      "about": {
-        "ja": "イルミネーションイベント",
-        "zh": "燈飾活動",
-        "en": "Illumination event"
-      },
-      "mapQuery": "御堂筋 阪神前交差点"
-    },
-    {
-      "id": "b-1b0b5259337e",
-      "name": "鎌倉紅谷",
-      "names": {
-        "ja": "鎌倉紅谷",
-        "zh": "鎌倉紅谷",
-        "en": "Kamakura Beniya"
-      },
-      "about": {
-        "ja": "鎌倉発の和菓子店",
-        "zh": "鎌倉和菓子店",
-        "en": "Japanese confectionery shop from Kamakura"
-      },
-      "mapQuery": "阪急うめだ本店"
-    },
-    {
-      "id": "b-0f1bbf958c56",
-      "name": "桑田佳祐",
-      "names": {
-        "ja": "桑田佳祐",
-        "zh": "桑田佳祐",
-        "en": "Keisuke Kuwata"
-      },
-      "about": {
-        "ja": "ミュージシャン",
-        "zh": "音樂人",
-        "en": "Musician"
-      },
-      "mapQuery": "横浜アリーナ"
-    },
-    {
       "id": "b-b881578358c8",
       "name": "ニデック京都タワー",
       "names": {
@@ -1396,6 +1351,146 @@
       "mapQuery": null
     },
     {
+      "id": "b-e5321a119637",
+      "name": "ART MIYAZAKI実行委員会",
+      "about": {
+        "ja": "宮崎のアートフェア",
+        "zh": "宮崎藝術博覽會",
+        "en": "Art fair in Miyazaki"
+      },
+      "mapQuery": "みやざきアートセンター"
+    },
+    {
+      "id": "b-1e4c39b2353a",
+      "name": "福岡三越",
+      "about": {
+        "ja": "福岡・天神の百貨店",
+        "zh": "福岡・天神百貨公司",
+        "en": "Department store in Tenjin, Fukuoka"
+      },
+      "mapQuery": "福岡三越"
+    },
+    {
+      "id": "b-f38678c481ff",
+      "name": "鹿児島県観光連盟",
+      "about": {
+        "ja": "鹿児島県の観光連盟",
+        "zh": "鹿兒島縣觀光聯盟",
+        "en": "Kagoshima prefectural tourism federation"
+      },
+      "mapQuery": "みなと大通り公園 鹿児島"
+    },
+    {
+      "id": "b-95f2d212730d",
+      "name": "本部町",
+      "about": {
+        "ja": "沖縄県本部町",
+        "zh": "沖繩縣本部町",
+        "en": "Motobu Town, Okinawa"
+      },
+      "mapQuery": "八重岳桜の森公園"
+    },
+    {
+      "id": "b-3dd94ef40c51",
+      "name": "スクウェア・エニックス",
+      "about": {
+        "ja": "漫画・ゲームの出版社",
+        "zh": "漫畫・遊戲出版社",
+        "en": "Manga and game publisher"
+      },
+      "mapQuery": "BOSS E・ZO FUKUOKA"
+    },
+    {
+      "id": "b-0cd19b9dd176",
+      "name": "今帰仁村観光協会",
+      "about": {
+        "ja": "沖縄県今帰仁村の観光協会",
+        "zh": "沖繩縣今歸仁村觀光協會",
+        "en": "Nakijin Village Tourism Association, Okinawa"
+      },
+      "mapQuery": "今帰仁城跡"
+    },
+    {
+      "id": "b-1bb55574e03e",
+      "name": "荒尾市観光協会",
+      "about": {
+        "ja": "熊本県荒尾市の観光協会",
+        "zh": "熊本縣荒尾市觀光協會",
+        "en": "Arao City Tourism Association, Kumamoto"
+      },
+      "mapQuery": "万田坑"
+    },
+    {
+      "id": "b-da0a7b48cf5c",
+      "name": "佐賀県立美術館",
+      "about": {
+        "ja": "佐賀市の美術館",
+        "zh": "佐賀市美術館",
+        "en": "Art museum in Saga City"
+      },
+      "mapQuery": "佐賀県立美術館"
+    },
+    {
+      "id": "b-ba88e149b785",
+      "name": "長崎市",
+      "about": {
+        "ja": "長崎県長崎市",
+        "zh": "長崎縣長崎市",
+        "en": "Nagasaki City"
+      },
+      "mapQuery": "湊公園 長崎"
+    },
+    {
+      "id": "b-280253293353",
+      "name": "佐賀城下ひなまつり実行委員会",
+      "about": {
+        "ja": "佐賀市の雛祭り",
+        "zh": "佐賀市女兒節活動",
+        "en": "Hina festival in Saga City"
+      },
+      "mapQuery": "佐賀市歴史民俗館"
+    },
+    {
+      "id": "b-61b34da49a0f",
+      "name": "体験王国むら咲むら",
+      "about": {
+        "ja": "沖縄・読谷村の体験施設",
+        "zh": "沖繩・讀谷村體驗設施",
+        "en": "Experience park in Yomitan, Okinawa"
+      },
+      "mapQuery": "体験王国むら咲むら"
+    },
+    {
+      "id": "b-2d483517fbde",
+      "name": "御堂筋イルミネーション",
+      "names": {
+        "ja": "御堂筋イルミネーション",
+        "zh": "御堂筋燈飾",
+        "en": "Midosuji Illumination"
+      },
+      "about": {
+        "ja": "イルミネーションイベント",
+        "zh": "燈飾活動",
+        "en": "Illumination event"
+      },
+      "mapQuery": "御堂筋 阪神前交差点"
+    },
+    {
+      "id": "b-0f1bbf958c56",
+      "name": "桑田佳祐",
+      "names": {
+        "ja": "桑田佳祐",
+        "zh": "桑田佳祐",
+        "en": "Keisuke Kuwata"
+      },
+      "about": {
+        "ja": "ミュージシャン",
+        "zh": "音樂人",
+        "en": "Musician"
+      },
+      "mapQuery": "横浜アリーナ"
+    },
+    {
       "id": "b-f9b1cd1ec91a",
       "name": "Blend",
       "about": {
@@ -1449,6 +1544,21 @@
         "en": "Illumination event"
       },
       "mapQuery": "代々木公園ケヤキ並木"
+    },
+    {
+      "id": "b-1b0b5259337e",
+      "name": "鎌倉紅谷",
+      "names": {
+        "ja": "鎌倉紅谷",
+        "zh": "鎌倉紅谷",
+        "en": "Kamakura Beniya"
+      },
+      "about": {
+        "ja": "鎌倉発の和菓子店",
+        "zh": "鎌倉和菓子店",
+        "en": "Japanese confectionery shop from Kamakura"
+      },
+      "mapQuery": "阪急うめだ本店"
     },
     {
       "id": "b-b75ea69f7566",
@@ -1542,290 +1652,6 @@
     }
   ],
   "items": [
-    {
-      "id": "3f62e58af792",
-      "brandID": "b-2d483517fbde",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "御堂筋イルミネーション2026",
-        "zh": "御堂筋燈飾2026",
-        "en": "Midosuji Illumination 2026"
-      },
-      "summary": {
-        "ja": "梅田から難波まで約4kmの御堂筋が、時代ごとに表情を変える光で彩られます。大晦日までの開催です。",
-        "zh": "從梅田到難波約4公里的御堂筋，以不同年代風格的燈光妝點，舉辦到除夕夜。",
-        "en": "About 4 km of Midosuji from Umeda to Namba glows in era-by-era lighting, through New Year's Eve."
-      },
-      "price": null,
-      "startsOn": "2026-11-03",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "大阪・梅田〜難波",
-        "zh": "大阪・梅田〜難波",
-        "en": "Osaka, Umeda to Namba"
-      },
-      "places": {
-        "ja": "御堂筋（阪神前交差点〜難波西口交差点）",
-        "zh": "御堂筋（阪神前路口〜難波西口路口）",
-        "en": "Midosuji (Hanshin-mae to Namba Nishiguchi crossings)"
-      },
-      "sourceURL": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687506.html",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "御堂筋の開通90周年を記念し、全長を5つのエリアに分けて1940年代から現代までの時代を表現しています。",
-            "zh": "為紀念御堂筋開通90週年，全長分為5個區域，呈現1940年代到現代的不同時代風格。",
-            "en": "Marking 90 years since Midosuji opened, five zones evoke eras from the 1940s to today."
-          },
-          {
-            "ja": "北御堂では、来場者の動きに合わせて映像が変化するデジタルアートも実施されます。",
-            "zh": "北御堂還有會隨訪客動作變化的互動數位藝術。",
-            "en": "At Kita-Mido, interactive digital art responds to visitors' movements."
-          },
-          {
-            "ja": "最寄りはOsaka Metro梅田駅からなんば駅までの各駅です。深夜1時まで点灯します。",
-            "zh": "最近車站是Osaka Metro梅田站到難波站之間的各站，亮燈到凌晨1點。",
-            "en": "Use any Osaka Metro station from Umeda to Namba; lights stay on until 1 a.m."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "17:00頃〜25:00",
-          "zh": "17:00左右〜25:00",
-          "en": "Around 17:00-25:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "3f62e58af792-75715e.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp27127",
-          "region": "osaka",
-          "name": {
-            "ja": "大阪市北区",
-            "zh": "大阪市北區",
-            "en": "Kita, Osaka"
-          },
-          "lat": 34.7056,
-          "lon": 135.51
-        },
-        {
-          "id": "jp27128",
-          "region": "osaka",
-          "name": {
-            "ja": "大阪市中央区",
-            "zh": "大阪市中央區",
-            "en": "Chuo, Osaka"
-          },
-          "lat": 34.6811,
-          "lon": 135.5097
-        }
-      ]
-    },
-    {
-      "id": "8448b4905af1",
-      "brandID": "b-1b0b5259337e",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cookie",
-      "name": {
-        "ja": "詰合せ01 2027初春限定デザイン",
-        "zh": "綜合點心01 2027初春限定款",
-        "en": "Assortment 01 2027 Early Spring Limited Design"
-      },
-      "summary": {
-        "ja": "クルミッ子など3種の焼き菓子を、新年向けの限定パッケージに詰め合わせたセットです。",
-        "zh": "把包含胡桃菓子在內的三種餅乾，裝進新年限定包裝的綜合禮盒。",
-        "en": "An assorted set of three baked sweets including Kurumikko in a New Year limited-edition package."
-      },
-      "price": 915,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "大阪府",
-        "zh": "大阪府",
-        "en": "Osaka Prefecture"
-      },
-      "places": {
-        "ja": "阪急うめだ本店 地下1階 フードステージ",
-        "zh": "阪急梅田本店 地下1樓 美食舞台",
-        "en": "Hankyu Umeda Main Store, B1F Food Stage"
-      },
-      "sourceURL": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12719095_2067.html",
-      "featured": false,
-      "event": false,
-      "prefectures": [
-        "osaka"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "阪急うめだ本店",
-            "zh": "阪急梅田本店",
-            "en": "Hankyu Umeda Main Store"
-          },
-          "lat": 34.70281,
-          "lon": 135.49858
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "クルミッ子2個、あじさい1枚、鎌倉だより3枚が入っています。",
-            "zh": "內含胡桃菓子2個、紫陽花餅乾1片、鎌倉餅乾3片。",
-            "en": "Contains 2 Kurumikko, 1 Ajisai cookie, and 3 Kamakura Dayori cookies."
-          },
-          {
-            "ja": "鎌倉だよりはプレーン、あずき、抹茶の3種の味が楽しめます。",
-            "zh": "鎌倉餅乾一次可以吃到原味、紅豆、抹茶三種口味。",
-            "en": "Kamakura Dayori includes plain, azuki red bean, and matcha flavors."
-          },
-          {
-            "ja": "期間中は通常の和菓子売場での販売はなく、フードステージでのみ購入できます。",
-            "zh": "活動期間內和菓子賣場沒有販售，只能到美食舞台購買。",
-            "en": "During this period it is only available at the Food Stage, not at the regular wagashi counter."
-          },
-          {
-            "ja": "スマートフォンで注文し、配送または店舗受取が選べるRemo Orderも利用できます。",
-            "zh": "也可以用手機下單，並選擇宅配或到店取貨的Remo Order服務。",
-            "en": "You can also order by smartphone with Remo Order for delivery or store pickup."
-          }
-        ],
-        "lineup": [
-          {
-            "name": {
-              "ja": "クルミッ子",
-              "zh": "胡桃菓子",
-              "en": "Kurumikko"
-            },
-            "price": null
-          },
-          {
-            "name": {
-              "ja": "あじさい",
-              "zh": "紫陽花餅乾",
-              "en": "Ajisai cookie"
-            },
-            "price": null
-          },
-          {
-            "name": {
-              "ja": "鎌倉だより プレーン・あずき・抹茶",
-              "zh": "鎌倉餅乾 原味・紅豆・抹茶",
-              "en": "Kamakura Dayori Plain, Azuki and Matcha"
-            },
-            "price": null
-          }
-        ],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "8448b4905af1-0dc7de.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp27127",
-          "region": "osaka",
-          "name": {
-            "ja": "大阪市北区",
-            "zh": "大阪市北區",
-            "en": "Kita, Osaka"
-          },
-          "lat": 34.7056,
-          "lon": 135.51
-        }
-      ]
-    },
-    {
-      "id": "d3245ac59901",
-      "brandID": "b-0f1bbf958c56",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "桑田佳祐 夏祭りツアー2026 横浜追加公演",
-        "zh": "桑田佳祐 夏祭巡演2026 橫濱追加公演",
-        "en": "Keisuke Kuwata Summer Festival Tour 2026, Yokohama extra shows"
-      },
-      "summary": {
-        "ja": "桑田佳祐のツアー追加公演が横浜アリーナで開催。大晦日は年越しの深夜公演になります。",
-        "zh": "桑田佳祐巡演追加場次在橫濱Arena舉行，除夕夜是跨年的深夜公演。",
-        "en": "Extra dates of Keisuke Kuwata's tour at Yokohama Arena, including a New Year's Eve late show."
-      },
-      "price": 11000,
-      "startsOn": "2026-12-28",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "神奈川・横浜",
-        "zh": "神奈川・橫濱",
-        "en": "Kanagawa, Yokohama"
-      },
-      "places": {
-        "ja": "横浜アリーナ",
-        "zh": "橫濱Arena",
-        "en": "Yokohama Arena"
-      },
-      "sourceURL": "https://southernallstars.jp/feature/kuwata2026live",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kanagawa"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "横浜アリーナ",
-            "zh": "橫濱體育館",
-            "en": "Yokohama Arena"
-          },
-          "lat": 35.512389,
-          "lon": 139.620056
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "全席指定11,000円、立ち見指定10,500円（税込）",
-          "zh": "全席指定11,000日圓、站席指定10,500日圓（含稅）",
-          "en": "Reserved seats 11,000 yen; standing 10,500 yen (tax incl.)"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "d3245ac59901-f9e786.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "jp14109",
-          "region": "kanagawa",
-          "name": {
-            "ja": "横浜市港北区",
-            "zh": "橫濱市港北區",
-            "en": "Kohoku, Yokohama"
-          },
-          "lat": 35.5189,
-          "lon": 139.6331
-        }
-      ]
-    },
     {
       "id": "5a874e153b97",
       "brandID": "b-b881578358c8",
@@ -12560,6 +12386,1163 @@
       ]
     },
     {
+      "id": "4e5731063832",
+      "brandID": "b-e5321a119637",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "ART MIYAZAKI 2027",
+        "zh": "ART MIYAZAKI 2027 宮崎藝術博覽會",
+        "en": "ART MIYAZAKI 2027"
+      },
+      "summary": {
+        "ja": "宮崎初開催のアートフェアで、国内外13ギャラリーと街なかインスタレーションが集まります。",
+        "zh": "宮崎首次舉辦的藝術博覽會，匯集國內外13家畫廊與街區裝置藝術。",
+        "en": "Miyazaki first art fair, gathering 13 galleries from Japan and abroad plus city installations."
+      },
+      "price": 1200,
+      "startsOn": "2027-01-23",
+      "endsOn": "2027-01-25",
+      "area": {
+        "ja": "宮崎・宮崎市",
+        "zh": "宮崎・宮崎市",
+        "en": "Miyazaki City, Miyazaki"
+      },
+      "places": {
+        "ja": "みやざきアートセンターほか市内5会場",
+        "zh": "宮崎藝術中心等市內5會場",
+        "en": "Miyazaki Art Center and 4 other city venues"
+      },
+      "sourceURL": "https://artmiyazaki.main.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "miyazaki"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "みやざきアートセンター",
+            "zh": "宮崎藝術中心",
+            "en": "Miyazaki Art Center"
+          },
+          "lat": 31.915,
+          "lon": 131.42
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "1月22日は招待者限定VIPプレビュー、一般公開は1月23日からです。",
+            "zh": "1月22日為受邀VIP預覽，一般公開1月23日起。",
+            "en": "Jan 22 is invitation-only VIP preview; public from Jan 23."
+          },
+          {
+            "ja": "ワークショップも開催されます。",
+            "zh": "也有工作坊。",
+            "en": "Workshops are also held."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "みやざきアートセンター11:00-19:00（最終日17:00まで）",
+          "zh": "宮崎藝術中心11:00-19:00（最終日17:00）",
+          "en": "Miyazaki Art Center 11:00-19:00 (to 17:00 final day)"
+        },
+        "fee": {
+          "ja": "5階有料エリア当日¥1,200、前売¥1,000、他会場無料",
+          "zh": "5樓付費區當日¥1,200、預售¥1,000，其他會場免費",
+          "en": "5F paid area ¥1,200 same-day / ¥1,000 advance; other venues free"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "4e5731063832-3fe3db.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp45201",
+          "region": "miyazaki",
+          "name": {
+            "ja": "宮崎市",
+            "zh": "宮崎市",
+            "en": "Miyazaki"
+          },
+          "lat": 31.9077,
+          "lon": 131.4202
+        }
+      ]
+    },
+    {
+      "id": "6c64a50b3c87",
+      "brandID": "b-1e4c39b2353a",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "plush",
+      "name": {
+        "ja": "30周年記念 大たまごっち展（福岡）",
+        "zh": "30週年紀念 大塔麻可吉展（福岡）",
+        "en": "30th Anniversary Great Tamagotchi Exhibition (Fukuoka)"
+      },
+      "summary": {
+        "ja": "たまごっち30周年を記念し、世界に入り込んだような体験型展示と限定グッズが楽しめます。",
+        "zh": "紀念塔麻可吉30週年，像走進其世界般的體驗型展示與限定周邊。",
+        "en": "A 30th-anniversary immersive exhibition stepping inside the Tamagotchi world, with limited goods."
+      },
+      "price": 1800,
+      "startsOn": "2026-12-29",
+      "endsOn": "2027-01-25",
+      "area": {
+        "ja": "福岡・福岡市中央区天神",
+        "zh": "福岡・福岡市中央區天神",
+        "en": "Tenjin, Chuo Ward, Fukuoka"
+      },
+      "places": {
+        "ja": "福岡三越9階 三越ギャラリー",
+        "zh": "福岡三越9樓 三越藝廊",
+        "en": "Fukuoka Mitsukoshi 9F Gallery"
+      },
+      "sourceURL": "https://www.iwataya-mitsukoshi.mistore.jp/mitsukoshi/event_calendar/TAMAGOTCHI.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "福岡三越",
+            "zh": "福岡三越",
+            "en": "Fukuoka Mitsukoshi"
+          },
+          "lat": 33.59,
+          "lon": 130.399
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "土日祝は日時指定制です。",
+            "zh": "週末與假日為日時指定制。",
+            "en": "Weekends/holidays use timed entry."
+          },
+          {
+            "ja": "来場者特典アクリルカードがあります。",
+            "zh": "有入場特典壓克力卡。",
+            "en": "Visitors receive an acrylic card gift."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00-19:00（最終入場は終了1時間前、1月1日休館）",
+          "zh": "10:00-19:00（最後入場為結束前1小時，1月1日休館）",
+          "en": "10:00-19:00 (last entry 1h before close; closed Jan 1)"
+        },
+        "fee": {
+          "ja": "一般・大学生当日¥1,800",
+          "zh": "一般・大學生當日¥1,800",
+          "en": "General/students ¥1,800 same-day"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "6c64a50b3c87-008226.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40133",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市中央区",
+            "zh": "福岡市中央區",
+            "en": "Chuo, Fukuoka"
+          },
+          "lat": 33.5892,
+          "lon": 130.3928
+        }
+      ]
+    },
+    {
+      "id": "53c204d18be3",
+      "brandID": "b-f38678c481ff",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "みなと大通り公園イルミネーション",
+        "zh": "港大通公園燈飾（鹿兒島）",
+        "en": "Minato Odori Park Illumination (Kagoshima)"
+      },
+      "summary": {
+        "ja": "1992年から続く鹿児島の冬の風物詩で、高さ4.9mの星型ゲートなどが並木道を彩ります。",
+        "zh": "自1992年延續的鹿兒島冬日風物詩，4.9公尺星型拱門點亮林蔭道。",
+        "en": "A Kagoshima winter tradition since 1992, with a 4.9m star gate along the tree-lined avenue."
+      },
+      "price": null,
+      "startsOn": "2026-12-01",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "鹿児島・鹿児島市名山町",
+        "zh": "鹿兒島・鹿兒島市名山町",
+        "en": "Meizan-cho, Kagoshima City"
+      },
+      "places": {
+        "ja": "みなと大通り公園",
+        "zh": "港大通公園",
+        "en": "Minato Odori Park"
+      },
+      "sourceURL": "https://www.kagoshima-kankou.com/event/51963",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kagoshima"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "みなと大通り公園",
+            "zh": "港大通公園",
+            "en": "Minato Odori Park"
+          },
+          "lat": 31.596,
+          "lon": 130.557
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "テーマは「光の並木道 2nd Season」です。",
+            "zh": "主題為「光之林蔭道 2nd Season」。",
+            "en": "Theme: Avenue of Light, 2nd Season."
+          },
+          {
+            "ja": "市電「市役所前」下車すぐです。",
+            "zh": "市電「市役所前」下車即達。",
+            "en": "By the Shiyakusho-mae tram stop."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "点灯18:00-22:00",
+          "zh": "點燈18:00-22:00",
+          "en": "Lit 18:00-22:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "53c204d18be3-480ce2.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp46201",
+          "region": "kagoshima",
+          "name": {
+            "ja": "鹿児島市",
+            "zh": "鹿兒島市",
+            "en": "Kagoshima"
+          },
+          "lat": 31.5968,
+          "lon": 130.5571
+        }
+      ]
+    },
+    {
+      "id": "80c902e2f992",
+      "brandID": "b-95f2d212730d",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "第49回本部八重岳桜まつり",
+        "zh": "第49屆本部八重岳櫻花祭",
+        "en": "49th Motobu Yaedake Cherry Blossom Festival"
+      },
+      "summary": {
+        "ja": "「日本一早咲き」を掲げる八重岳の寒緋桜まつりで、無料シャトルバスが運行します。",
+        "zh": "號稱「日本最早開」的八重岳寒緋櫻祭，有免費接駁巴士運行。",
+        "en": "Yaedake boasts Japan earliest cherry blossoms, with a free shuttle bus during the festival."
+      },
+      "price": null,
+      "startsOn": "2027-01-16",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "沖縄・国頭郡本部町",
+        "zh": "沖繩・國頭郡本部町",
+        "en": "Motobu Town, Okinawa"
+      },
+      "places": {
+        "ja": "八重岳・八重岳桜の森公園",
+        "zh": "八重岳・八重岳櫻之森公園",
+        "en": "Mt. Yaedake and Yaedake Sakura Park"
+      },
+      "sourceURL": "https://www.town.motobu.okinawa.jp/doc/2026111700026/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "okinawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "八重岳桜の森公園",
+            "zh": "八重岳櫻之森公園",
+            "en": "Yaedake Sakura Park"
+          },
+          "lat": 26.643,
+          "lon": 127.906
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "本部町観光協会前から無料シャトルバスがあります。",
+            "zh": "本部町觀光協會前有免費接駁巴士。",
+            "en": "Free shuttle from Motobu tourism association."
+          },
+          {
+            "ja": "イベント日程は決定次第公式で更新されます。",
+            "zh": "活動日程決定後於官方更新。",
+            "en": "Event schedule updates on the official page."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "開催時間は公式で確認",
+          "zh": "舉辦時間請看官方",
+          "en": "Check official site for hours"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "票價請看官方",
+          "en": "Check official site for admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "80c902e2f992-7aa93b.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp47308",
+          "region": "okinawa",
+          "name": {
+            "ja": "本部町",
+            "zh": "本部町",
+            "en": "Motobu"
+          },
+          "lat": 26.6575,
+          "lon": 127.8978
+        }
+      ]
+    },
+    {
+      "id": "d4357978d34b",
+      "brandID": "b-3dd94ef40c51",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "鋼の錬金術師×黄泉のツガイ展（福岡会場）",
+        "zh": "鋼之鍊金術師×黃泉裂變展（福岡場）",
+        "en": "Fullmetal Alchemist x Yomi no Tsugai Exhibition (Fukuoka)"
+      },
+      "summary": {
+        "ja": "「鋼の錬金術師」25周年と「黄泉のツガイ」5周年を記念し、原画300点超と立体展示が並びます。",
+        "zh": "紀念「鋼之鍊金術師」25週年與「黃泉裂變」5週年，展出300件以上原畫與立體展示。",
+        "en": "Celebrating 25 years of Fullmetal Alchemist and 5 of Yomi no Tsugai, with over 300 original artworks and 3D displays."
+      },
+      "price": 2000,
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-31",
+      "area": {
+        "ja": "福岡・福岡市中央区地行浜",
+        "zh": "福岡・福岡市中央區地行濱",
+        "en": "Jigyohama, Chuo Ward, Fukuoka"
+      },
+      "places": {
+        "ja": "BOSS E・ZO FUKUOKA 6階イベントホール",
+        "zh": "BOSS E・ZO FUKUOKA 6樓活動廳",
+        "en": "BOSS E-ZO FUKUOKA 6F Event Hall"
+      },
+      "sourceURL": "https://magazine.jp.square-enix.com/gangan/campaign/hagaren_yomi_ten/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "fukuoka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "BOSS E・ZO FUKUOKA",
+            "zh": "BOSS E・ZO FUKUOKA",
+            "en": "BOSS E-ZO FUKUOKA"
+          },
+          "lat": 33.595,
+          "lon": 130.362
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "初日・土日は日時指定、その他は日付指定です。",
+            "zh": "首日與週末日時指定，其餘日期指定。",
+            "en": "Timed entry on opening day/weekends, date entry otherwise."
+          },
+          {
+            "ja": "前売は1月14日23:59までです。",
+            "zh": "預售至1月14日23:59。",
+            "en": "Advance tickets until Jan 14, 23:59."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "平日11:00-18:00、土日祝10:00-18:00",
+          "zh": "平日11:00-18:00、週末假日10:00-18:00",
+          "en": "Weekdays 11:00-18:00, weekends/holidays 10:00-18:00"
+        },
+        "fee": {
+          "ja": "一般当日¥2,000、前売¥1,800",
+          "zh": "一般當日¥2,000、預售¥1,800",
+          "en": "General ¥2,000 same-day / ¥1,800 advance"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "d4357978d34b-4f6453.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp40133",
+          "region": "fukuoka",
+          "name": {
+            "ja": "福岡市中央区",
+            "zh": "福岡市中央區",
+            "en": "Chuo, Fukuoka"
+          },
+          "lat": 33.5892,
+          "lon": 130.3928
+        }
+      ]
+    },
+    {
+      "id": "016079571d87",
+      "brandID": "b-0cd19b9dd176",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "第20回今帰仁グスク桜まつり",
+        "zh": "第20屆今歸仁城跡櫻花祭",
+        "en": "20th Nakijin Gusuku Cherry Blossom Festival"
+      },
+      "summary": {
+        "ja": "世界遺産の城跡で沖縄の早咲き寒緋桜を昼と夜のライトアップで楽しむ桜まつりです。",
+        "zh": "在世界遺產城跡欣賞沖繩早開寒緋櫻，白天與夜間點燈皆美。",
+        "en": "Early-blooming Okinawan cherry blossoms at a World Heritage castle ruin, lit up at night."
+      },
+      "price": 1000,
+      "startsOn": "2027-01-30",
+      "endsOn": "2027-02-07",
+      "area": {
+        "ja": "沖縄・国頭郡今帰仁村",
+        "zh": "沖繩・國頭郡今歸仁村",
+        "en": "Nakijin Village, Okinawa"
+      },
+      "places": {
+        "ja": "今帰仁城跡",
+        "zh": "今歸仁城跡",
+        "en": "Nakijin Castle Ruins"
+      },
+      "sourceURL": "https://www.nakijinson.jp/news.php?id=332",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "okinawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "今帰仁城跡",
+            "zh": "今歸仁城跡",
+            "en": "Nakijin Castle Ruins"
+          },
+          "lat": 26.691,
+          "lon": 127.93
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "無料駐車場があります。",
+            "zh": "有免費停車場。",
+            "en": "Free parking available."
+          },
+          {
+            "ja": "沖縄北部の早咲き桜の代表的なまつりです。",
+            "zh": "是沖繩北部早開櫻的代表祭典。",
+            "en": "A signature early-sakura festival in northern Okinawa."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "8:00-21:00（最終入場20:30）、夜桜ライトアップ18:00-21:00",
+          "zh": "8:00-21:00（最後入場20:30），夜櫻點燈18:00-21:00",
+          "en": "8:00-21:00 (last entry 20:30); night illumination 18:00-21:00"
+        },
+        "fee": {
+          "ja": "大人¥1,000、中高生¥500、小学生以下無料",
+          "zh": "成人¥1,000、國高中生¥500、小學生以下免費",
+          "en": "Adults ¥1,000, students ¥500, elementary and under free"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "016079571d87-e8b2ba.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp47306",
+          "region": "okinawa",
+          "name": {
+            "ja": "今帰仁村",
+            "zh": "今帰仁村",
+            "en": "Nakijin"
+          },
+          "lat": 26.6825,
+          "lon": 127.9728
+        }
+      ]
+    },
+    {
+      "id": "3429e7f9ec28",
+      "brandID": "b-1bb55574e03e",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "時を灯す、万田坑。竹あかりナイトウォーク",
+        "zh": "點亮時光的萬田坑 竹燈夜行",
+        "en": "Lighting Time at Manda Pit: Bamboo Light Night Walk"
+      },
+      "summary": {
+        "ja": "約2万個の竹あかりで世界遺産・万田坑の煉瓦造り施設を照らす夜間特別開放です。",
+        "zh": "以約2萬盞竹燈照亮世界遺產萬田坑磚造設施的夜間特別開放。",
+        "en": "Some 20,000 bamboo lights illuminate the World Heritage Manda Pit brick facilities at night."
+      },
+      "price": 1300,
+      "startsOn": "2026-12-18",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "熊本・荒尾市",
+        "zh": "熊本・荒尾市",
+        "en": "Arao City, Kumamoto"
+      },
+      "places": {
+        "ja": "万田坑",
+        "zh": "萬田坑",
+        "en": "Manda Pit"
+      },
+      "sourceURL": "https://arao-takeakari.jp",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kumamoto"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "万田坑",
+            "zh": "萬田坑",
+            "en": "Manda Pit"
+          },
+          "lat": 33.018,
+          "lon": 130.433
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "開催は金・土・日・祝日中心、全28日間です。",
+            "zh": "以週五至週日與假日為主，共28天。",
+            "en": "Held mainly Fri-Sun/holidays, 28 days total."
+          },
+          {
+            "ja": "中国語ガイド付きツアーもあります（要予約）。",
+            "zh": "另有中文導覽團（需預約）。",
+            "en": "A Chinese-guided tour is also available by reservation."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "金土日祝17:30-20:30（最終入場20:00）",
+          "zh": "週五至週日與假日17:30-20:30（最後入場20:00）",
+          "en": "Fri-Sun/holidays 17:30-20:30 (last entry 20:00)"
+        },
+        "fee": {
+          "ja": "大人当日¥1,300、前売¥1,000",
+          "zh": "成人當日¥1,300、預售¥1,000",
+          "en": "Adults ¥1,300 same-day / ¥1,000 advance"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "3429e7f9ec28-3ca420.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp43204",
+          "region": "kumamoto",
+          "name": {
+            "ja": "荒尾市",
+            "zh": "荒尾市",
+            "en": "Arao"
+          },
+          "lat": 32.9867,
+          "lon": 130.4332
+        }
+      ]
+    },
+    {
+      "id": "7d912b3bbc0b",
+      "brandID": "b-da0a7b48cf5c",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "金曜ロードショーとジブリ展【佐賀展】",
+        "zh": "週五電影院與吉卜力展【佐賀展】",
+        "en": "Friday Roadshow and Ghibli Exhibition (Saga)"
+      },
+      "summary": {
+        "ja": "金曜ロードショーとスタジオジブリ作品の歩みを、時代の記憶と空間展示で体感します。",
+        "zh": "透過時代記憶與空間展示，體驗週五電影院與吉卜力作品的歷程。",
+        "en": "Relive the history of Friday Roadshow and Studio Ghibli films through era memories and immersive sets."
+      },
+      "price": 1900,
+      "startsOn": "2026-11-03",
+      "endsOn": "2027-02-14",
+      "area": {
+        "ja": "佐賀・佐賀市城内",
+        "zh": "佐賀・佐賀市城內",
+        "en": "Jonai, Saga City"
+      },
+      "places": {
+        "ja": "佐賀県立美術館・佐賀県立博物館",
+        "zh": "佐賀縣立美術館・佐賀縣立博物館",
+        "en": "Saga Prefectural Art Museum and Museum"
+      },
+      "sourceURL": "https://kinro-ghibli.com/saga/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "saga"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "佐賀県立美術館",
+            "zh": "佐賀縣立美術館",
+            "en": "Saga Prefectural Art Museum"
+          },
+          "lat": 33.244,
+          "lon": 130.303
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場での当日券販売はありません、事前購入必須です。",
+            "zh": "會場不售當日票，必須事先購買。",
+            "en": "No same-day tickets at venue; advance purchase required."
+          },
+          {
+            "ja": "土日祝と12月22日以降の平日は日時指定制です。",
+            "zh": "週末假日與12月22日後平日為日時指定。",
+            "en": "Timed entry on weekends/holidays and weekdays from Dec 22."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:30-18:00（最終入場17:00）、金土祝前日20:00まで、月曜休館",
+          "zh": "9:30-18:00（最後入場17:00），週五週六假日前夕至20:00，週一休館",
+          "en": "9:30-18:00 (last entry 17:00), Fri/Sat/eve of holidays to 20:00, closed Mondays"
+        },
+        "fee": {
+          "ja": "一般¥1,900",
+          "zh": "一般¥1,900",
+          "en": "General ¥1,900"
+        },
+        "reservation": true,
+        "lottery": null
+      },
+      "photo": "7d912b3bbc0b-717d63.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp41201",
+          "region": "saga",
+          "name": {
+            "ja": "佐賀市",
+            "zh": "佐賀市",
+            "en": "Saga"
+          },
+          "lat": 33.2635,
+          "lon": 130.3008
+        }
+      ]
+    },
+    {
+      "id": "29d8f019b257",
+      "brandID": "b-ba88e149b785",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "長崎ランタンフェスティバル2027",
+        "zh": "長崎燈會2027",
+        "en": "Nagasaki Lantern Festival 2027"
+      },
+      "summary": {
+        "ja": "春節に合わせ約15,000個のランタンと巨大オブジェが長崎中心部を彩る冬の祭りです。",
+        "zh": "配合春節，約15,000盞燈籠與巨大裝置點亮長崎中心部的冬季祭典。",
+        "en": "Around 15,000 lanterns and giant installations light up central Nagasaki for Lunar New Year."
+      },
+      "price": null,
+      "startsOn": "2027-02-05",
+      "endsOn": "2027-02-21",
+      "area": {
+        "ja": "長崎・長崎市中心部",
+        "zh": "長崎・長崎市中心部",
+        "en": "Central Nagasaki City"
+      },
+      "places": {
+        "ja": "新地中華街・湊公園、中央公園ほか",
+        "zh": "新地中華街・湊公園、中央公園等",
+        "en": "Shinchi Chinatown, Minato Park, Central Park and more"
+      },
+      "sourceURL": "https://www.at-nagasaki.jp/lantern-festival",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "nagasaki"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "湊公園",
+            "zh": "湊公園",
+            "en": "Minato Park"
+          },
+          "lat": 32.741,
+          "lon": 129.874
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "皇帝パレードは2月13日・20日です。",
+            "zh": "皇帝遊行在2月13日・20日。",
+            "en": "Emperor parade on Feb 13 and 20."
+          },
+          {
+            "ja": "媽祖行列は2月7日・14日、龍踊りは期間中毎日あります。",
+            "zh": "媽祖行列2月7日・14日，舞龍期間中每日演出。",
+            "en": "Mazu procession Feb 7 and 14; dragon dance daily."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "点灯時間は公式で確認",
+          "zh": "亮燈時間請看官方",
+          "en": "Check official site for lighting hours"
+        },
+        "fee": {
+          "ja": "メイン会場無料（有料席あり）",
+          "zh": "主會場免費（另有付費席）",
+          "en": "Main venues free; paid seats available"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "29d8f019b257-5e7a0e.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp42201",
+          "region": "nagasaki",
+          "name": {
+            "ja": "長崎市",
+            "zh": "長崎市",
+            "en": "Nagasaki"
+          },
+          "lat": 32.7495,
+          "lon": 129.8796
+        }
+      ]
+    },
+    {
+      "id": "462bd9d6fa07",
+      "brandID": "b-280253293353",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "第27回 佐賀城下ひなまつり",
+        "zh": "第27屆 佐賀城下女兒節",
+        "en": "27th Saga Castle Town Hinamatsuri"
+      },
+      "summary": {
+        "ja": "鍋島家の雛飾りや伝統工芸の雛人形が城下町の歴史建築に並ぶ、花めぐりがテーマの30日間です。",
+        "zh": "鍋島家雛飾與傳統工藝雛人形陳列於城下町歷史建築，以賞花為主題的30天。",
+        "en": "Nabeshima family hina dolls and traditional craft dolls fill historic castle-town buildings for 30 days."
+      },
+      "price": 1000,
+      "startsOn": "2027-02-13",
+      "endsOn": "2027-03-14",
+      "area": {
+        "ja": "佐賀・佐賀市",
+        "zh": "佐賀・佐賀市",
+        "en": "Saga City, Saga"
+      },
+      "places": {
+        "ja": "佐賀市歴史民俗館、徴古館、佐賀城本丸歴史館ほか",
+        "zh": "佐賀市歷史民俗館、徵古館、佐賀城本丸歷史館等",
+        "en": "Saga City History and Folklore Museum, Chokokan, Saga Castle History Museum and more"
+      },
+      "sourceURL": "https://saga-hinamatsuri.jp/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "saga"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "佐賀市歴史民俗館",
+            "zh": "佐賀市歷史民俗館",
+            "en": "Saga City History and Folklore Museum"
+          },
+          "lat": 33.247,
+          "lon": 130.301
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2027年のテーマは「花めぐり」です。",
+            "zh": "2027年主題為「花めぐり」。",
+            "en": "The 2027 theme is a flower tour."
+          },
+          {
+            "ja": "鍋島小紋・鍋島緞通・佐賀錦の雛も見られます。",
+            "zh": "可看鍋島小紋・鍋島緞通・佐賀錦雛人形。",
+            "en": "See hina dolls in Nabeshima textiles and Saga brocade."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "10:00-17:00（最終入館16:30、一部会場は異なる）",
+          "zh": "10:00-17:00（最後入館16:30，部分會場不同）",
+          "en": "10:00-17:00 (last entry 16:30; some venues differ)"
+        },
+        "fee": {
+          "ja": "周遊チケット¥1,000",
+          "zh": "周遊票¥1,000",
+          "en": "Tour ticket ¥1,000"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "462bd9d6fa07-55c781.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp41201",
+          "region": "saga",
+          "name": {
+            "ja": "佐賀市",
+            "zh": "佐賀市",
+            "en": "Saga"
+          },
+          "lat": 33.2635,
+          "lon": 130.3008
+        }
+      ]
+    },
+    {
+      "id": "a46230b256d8",
+      "brandID": "b-61b34da49a0f",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "琉球ランタンフェスティバル2026-2027",
+        "zh": "琉球燈會2026-2027",
+        "en": "Ryukyu Lantern Festival 2026-2027"
+      },
+      "summary": {
+        "ja": "琉球王朝時代の街並みを再現した園内が中華ランタンや和紙灯籠に包まれる冬の夜イベントです。",
+        "zh": "重現琉球王朝街道的園區，被中華燈籠與和紙燈籠包圍的冬夜活動。",
+        "en": "A recreated Ryukyu-era townscape wrapped in Chinese lanterns and washi lights on winter nights."
+      },
+      "price": 1800,
+      "startsOn": "2026-12-01",
+      "endsOn": "2027-03-31",
+      "area": {
+        "ja": "沖縄・中頭郡読谷村",
+        "zh": "沖繩・中頭郡讀谷村",
+        "en": "Yomitan Village, Okinawa"
+      },
+      "places": {
+        "ja": "体験王国むら咲むら",
+        "zh": "體驗王國村咲村",
+        "en": "Murasakimura Experience Park"
+      },
+      "sourceURL": "https://murasakimura.com/?p=11947",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "okinawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "体験王国むら咲むら",
+            "zh": "體驗王國村咲村",
+            "en": "Murasakimura"
+          },
+          "lat": 26.407,
+          "lon": 127.746
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "中華ランタンと和紙灯籠の両方が楽しめます。",
+            "zh": "中華燈籠與和紙燈籠都可欣賞。",
+            "en": "Both Chinese lanterns and washi lanterns."
+          },
+          {
+            "ja": "3月末まで長く開催されます。",
+            "zh": "舉辦至3月底，期間長。",
+            "en": "Runs through the end of March."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "17:30-22:00（最終入園21:30）",
+          "zh": "17:30-22:00（最後入園21:30）",
+          "en": "17:30-22:00 (last entry 21:30)"
+        },
+        "fee": {
+          "ja": "大人¥1,800",
+          "zh": "成人¥1,800",
+          "en": "Adults ¥1,800"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "a46230b256d8-ce181c.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp47324",
+          "region": "okinawa",
+          "name": {
+            "ja": "読谷村",
+            "zh": "讀谷村",
+            "en": "Yomitan"
+          },
+          "lat": 26.3961,
+          "lon": 127.7444
+        }
+      ]
+    },
+    {
+      "id": "3f62e58af792",
+      "brandID": "b-2d483517fbde",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "御堂筋イルミネーション2026",
+        "zh": "御堂筋燈飾2026",
+        "en": "Midosuji Illumination 2026"
+      },
+      "summary": {
+        "ja": "梅田から難波まで約4kmの御堂筋が、時代ごとに表情を変える光で彩られます。大晦日までの開催です。",
+        "zh": "從梅田到難波約4公里的御堂筋，以不同年代風格的燈光妝點，舉辦到除夕夜。",
+        "en": "About 4 km of Midosuji from Umeda to Namba glows in era-by-era lighting, through New Year's Eve."
+      },
+      "price": null,
+      "startsOn": "2026-11-03",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "大阪・梅田〜難波",
+        "zh": "大阪・梅田〜難波",
+        "en": "Osaka, Umeda to Namba"
+      },
+      "places": {
+        "ja": "御堂筋（阪神前交差点〜難波西口交差点）",
+        "zh": "御堂筋（阪神前路口〜難波西口路口）",
+        "en": "Midosuji (Hanshin-mae to Namba Nishiguchi crossings)"
+      },
+      "sourceURL": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687506.html",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "御堂筋の開通90周年を記念し、全長を5つのエリアに分けて1940年代から現代までの時代を表現しています。",
+            "zh": "為紀念御堂筋開通90週年，全長分為5個區域，呈現1940年代到現代的不同時代風格。",
+            "en": "Marking 90 years since Midosuji opened, five zones evoke eras from the 1940s to today."
+          },
+          {
+            "ja": "北御堂では、来場者の動きに合わせて映像が変化するデジタルアートも実施されます。",
+            "zh": "北御堂還有會隨訪客動作變化的互動數位藝術。",
+            "en": "At Kita-Mido, interactive digital art responds to visitors' movements."
+          },
+          {
+            "ja": "最寄りはOsaka Metro梅田駅からなんば駅までの各駅です。深夜1時まで点灯します。",
+            "zh": "最近車站是Osaka Metro梅田站到難波站之間的各站，亮燈到凌晨1點。",
+            "en": "Use any Osaka Metro station from Umeda to Namba; lights stay on until 1 a.m."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "17:00頃〜25:00",
+          "zh": "17:00左右〜25:00",
+          "en": "Around 17:00-25:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "3f62e58af792-75715e.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          },
+          "lat": 34.7056,
+          "lon": 135.51
+        },
+        {
+          "id": "jp27128",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市中央区",
+            "zh": "大阪市中央區",
+            "en": "Chuo, Osaka"
+          },
+          "lat": 34.6811,
+          "lon": 135.5097
+        }
+      ]
+    },
+    {
+      "id": "d3245ac59901",
+      "brandID": "b-0f1bbf958c56",
+      "category": "popup",
+      "kind": "stage",
+      "art": "mic",
+      "name": {
+        "ja": "桑田佳祐 夏祭りツアー2026 横浜追加公演",
+        "zh": "桑田佳祐 夏祭巡演2026 橫濱追加公演",
+        "en": "Keisuke Kuwata Summer Festival Tour 2026, Yokohama extra shows"
+      },
+      "summary": {
+        "ja": "桑田佳祐のツアー追加公演が横浜アリーナで開催。大晦日は年越しの深夜公演になります。",
+        "zh": "桑田佳祐巡演追加場次在橫濱Arena舉行，除夕夜是跨年的深夜公演。",
+        "en": "Extra dates of Keisuke Kuwata's tour at Yokohama Arena, including a New Year's Eve late show."
+      },
+      "price": 11000,
+      "startsOn": "2026-12-28",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "神奈川・横浜",
+        "zh": "神奈川・橫濱",
+        "en": "Kanagawa, Yokohama"
+      },
+      "places": {
+        "ja": "横浜アリーナ",
+        "zh": "橫濱Arena",
+        "en": "Yokohama Arena"
+      },
+      "sourceURL": "https://southernallstars.jp/feature/kuwata2026live",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kanagawa"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "横浜アリーナ",
+            "zh": "橫濱體育館",
+            "en": "Yokohama Arena"
+          },
+          "lat": 35.512389,
+          "lon": 139.620056
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "全席指定11,000円、立ち見指定10,500円（税込）",
+          "zh": "全席指定11,000日圓、站席指定10,500日圓（含稅）",
+          "en": "Reserved seats 11,000 yen; standing 10,500 yen (tax incl.)"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "d3245ac59901-f9e786.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp14109",
+          "region": "kanagawa",
+          "name": {
+            "ja": "横浜市港北区",
+            "zh": "橫濱市港北區",
+            "en": "Kohoku, Yokohama"
+          },
+          "lat": 35.5189,
+          "lon": 139.6331
+        }
+      ]
+    },
+    {
       "id": "377d3c88e6b8",
       "brandID": "b-f9b1cd1ec91a",
       "category": "popup",
@@ -12927,6 +13910,123 @@
           },
           "lat": 35.6637,
           "lon": 139.6977
+        }
+      ]
+    },
+    {
+      "id": "8448b4905af1",
+      "brandID": "b-1b0b5259337e",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cookie",
+      "name": {
+        "ja": "詰合せ01 2027初春限定デザイン",
+        "zh": "綜合點心01 2027初春限定款",
+        "en": "Assortment 01 2027 Early Spring Limited Design"
+      },
+      "summary": {
+        "ja": "クルミッ子など3種の焼き菓子を、新年向けの限定パッケージに詰め合わせたセットです。",
+        "zh": "把包含胡桃菓子在內的三種餅乾，裝進新年限定包裝的綜合禮盒。",
+        "en": "An assorted set of three baked sweets including Kurumikko in a New Year limited-edition package."
+      },
+      "price": 915,
+      "startsOn": "2026-12-26",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "大阪府",
+        "zh": "大阪府",
+        "en": "Osaka Prefecture"
+      },
+      "places": {
+        "ja": "阪急うめだ本店 地下1階 フードステージ",
+        "zh": "阪急梅田本店 地下1樓 美食舞台",
+        "en": "Hankyu Umeda Main Store, B1F Food Stage"
+      },
+      "sourceURL": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12719095_2067.html",
+      "featured": false,
+      "event": false,
+      "prefectures": [
+        "osaka"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "阪急うめだ本店",
+            "zh": "阪急梅田本店",
+            "en": "Hankyu Umeda Main Store"
+          },
+          "lat": 34.70281,
+          "lon": 135.49858
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "クルミッ子2個、あじさい1枚、鎌倉だより3枚が入っています。",
+            "zh": "內含胡桃菓子2個、紫陽花餅乾1片、鎌倉餅乾3片。",
+            "en": "Contains 2 Kurumikko, 1 Ajisai cookie, and 3 Kamakura Dayori cookies."
+          },
+          {
+            "ja": "鎌倉だよりはプレーン、あずき、抹茶の3種の味が楽しめます。",
+            "zh": "鎌倉餅乾一次可以吃到原味、紅豆、抹茶三種口味。",
+            "en": "Kamakura Dayori includes plain, azuki red bean, and matcha flavors."
+          },
+          {
+            "ja": "期間中は通常の和菓子売場での販売はなく、フードステージでのみ購入できます。",
+            "zh": "活動期間內和菓子賣場沒有販售，只能到美食舞台購買。",
+            "en": "During this period it is only available at the Food Stage, not at the regular wagashi counter."
+          },
+          {
+            "ja": "スマートフォンで注文し、配送または店舗受取が選べるRemo Orderも利用できます。",
+            "zh": "也可以用手機下單，並選擇宅配或到店取貨的Remo Order服務。",
+            "en": "You can also order by smartphone with Remo Order for delivery or store pickup."
+          }
+        ],
+        "lineup": [
+          {
+            "name": {
+              "ja": "クルミッ子",
+              "zh": "胡桃菓子",
+              "en": "Kurumikko"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "あじさい",
+              "zh": "紫陽花餅乾",
+              "en": "Ajisai cookie"
+            },
+            "price": null
+          },
+          {
+            "name": {
+              "ja": "鎌倉だより プレーン・あずき・抹茶",
+              "zh": "鎌倉餅乾 原味・紅豆・抹茶",
+              "en": "Kamakura Dayori Plain, Azuki and Matcha"
+            },
+            "price": null
+          }
+        ],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "8448b4905af1-0dc7de.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "jp27127",
+          "region": "osaka",
+          "name": {
+            "ja": "大阪市北区",
+            "zh": "大阪市北區",
+            "en": "Kita, Osaka"
+          },
+          "lat": 34.7056,
+          "lon": 135.51
         }
       ]
     },

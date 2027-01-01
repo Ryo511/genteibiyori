@@ -1,66 +1,6 @@
 {
   "brands": [
     {
-      "id": "b-5c2a9d7054b2",
-      "name": "Penhaligon's",
-      "about": {
-        "ja": "英国の老舗フレグランスブランド。",
-        "zh": "英國老牌香氛品牌。",
-        "en": "Heritage British fragrance house."
-      },
-      "mapQuery": "台北文華東方酒店1樓青隅"
-    },
-    {
-      "id": "b-0b4903316a6e",
-      "name": "L'Artisan Parfumeur",
-      "about": {
-        "ja": "フランスのニッチフレグランスブランド。",
-        "zh": "法國小眾香氛品牌。",
-        "en": "French niche fragrance house."
-      },
-      "mapQuery": "Fourninetine Bakery南京三民店（八德路四段245巷32弄22號）"
-    },
-    {
-      "id": "b-101d267c6fc3",
-      "name": "臺北自來水園區",
-      "names": {
-        "ja": "臺北自來水園區",
-        "zh": "臺北自來水園區",
-        "en": "Taipei Water Park"
-      },
-      "about": {
-        "ja": "公館にある水道をテーマにした公園。",
-        "zh": "位於公館、以自來水為主題的園區。",
-        "en": "Water-themed park in Gongguan."
-      },
-      "mapQuery": "臺北自來水園區"
-    },
-    {
-      "id": "b-5f17388bb546",
-      "name": "新北市政府",
-      "names": {
-        "ja": "新北市政府",
-        "zh": "新北市政府",
-        "en": "New Taipei City"
-      },
-      "about": {
-        "ja": "自治体イベント",
-        "zh": "市政府活動",
-        "en": "City event"
-      },
-      "mapQuery": "新北市民廣場、站前廣場、府中廣場、萬坪公園"
-    },
-    {
-      "id": "b-3862b7ad5320",
-      "name": "Joël Robuchon",
-      "about": {
-        "ja": "フランスの著名シェフのブランド。",
-        "zh": "法國名廚品牌。",
-        "en": "Brand of the celebrated French chef."
-      },
-      "mapQuery": "BELLAVITA寶麗廣塲1F中庭"
-    },
-    {
       "id": "b-60d37200fc45",
       "name": "台中市政府",
       "names": {
@@ -1376,6 +1316,21 @@
       "mapQuery": "鹽水武廟及鹽水市區"
     },
     {
+      "id": "b-5f17388bb546",
+      "name": "新北市政府",
+      "names": {
+        "ja": "新北市政府",
+        "zh": "新北市政府",
+        "en": "New Taipei City"
+      },
+      "about": {
+        "ja": "自治体イベント",
+        "zh": "市政府活動",
+        "en": "City event"
+      },
+      "mapQuery": "新北市民廣場、站前廣場、府中廣場、萬坪公園"
+    },
+    {
       "id": "b-8df70f859674",
       "name": "5566",
       "about": {
@@ -2236,6 +2191,71 @@
       "mapQuery": "臺南市立博物館"
     },
     {
+      "id": "b-948e5f8bb6ed",
+      "name": "花蓮縣文化局",
+      "about": {
+        "ja": "花蓮県文化局",
+        "zh": "花蓮縣文化局",
+        "en": "Hualien County Cultural Affairs Bureau"
+      },
+      "mapQuery": "花蓮縣運動休閒園區"
+    },
+    {
+      "id": "b-382da0b99485",
+      "name": "花蓮國際石雕藝術季",
+      "about": {
+        "ja": "花蓮の石彫芸術祭",
+        "zh": "花蓮國際石雕藝術季",
+        "en": "Hualien International Stone Sculpture Festival"
+      },
+      "mapQuery": "花蓮美術館"
+    },
+    {
+      "id": "b-fda39e37e65c",
+      "name": "金門縣政府",
+      "about": {
+        "ja": "金門県政府",
+        "zh": "金門縣政府",
+        "en": "Kinmen County Government"
+      },
+      "mapQuery": "金沙鎮風獅爺"
+    },
+    {
+      "id": "b-97331112eb82",
+      "name": "花蓮文化創意產業園區",
+      "about": {
+        "ja": "花蓮の文化創意園区",
+        "zh": "花蓮文化創意產業園區",
+        "en": "Hualien Cultural and Creative Industries Park"
+      },
+      "mapQuery": "花蓮文化創意產業園區"
+    },
+    {
+      "id": "b-5c2a9d7054b2",
+      "name": "Penhaligon's",
+      "about": {
+        "ja": "英国の老舗フレグランスブランド。",
+        "zh": "英國老牌香氛品牌。",
+        "en": "Heritage British fragrance house."
+      },
+      "mapQuery": "台北文華東方酒店1樓青隅"
+    },
+    {
+      "id": "b-101d267c6fc3",
+      "name": "臺北自來水園區",
+      "names": {
+        "ja": "臺北自來水園區",
+        "zh": "臺北自來水園區",
+        "en": "Taipei Water Park"
+      },
+      "about": {
+        "ja": "公館にある水道をテーマにした公園。",
+        "zh": "位於公館、以自來水為主題的園區。",
+        "en": "Water-themed park in Gongguan."
+      },
+      "mapQuery": "臺北自來水園區"
+    },
+    {
       "id": "b-cec11f954e07",
       "name": "CHANEL",
       "about": {
@@ -2254,436 +2274,29 @@
         "en": "French jewellery maison."
       },
       "mapQuery": "台中大遠百1樓時尚廣場"
+    },
+    {
+      "id": "b-3862b7ad5320",
+      "name": "Joël Robuchon",
+      "about": {
+        "ja": "フランスの著名シェフのブランド。",
+        "zh": "法國名廚品牌。",
+        "en": "Brand of the celebrated French chef."
+      },
+      "mapQuery": "BELLAVITA寶麗廣塲1F中庭"
+    },
+    {
+      "id": "b-0b4903316a6e",
+      "name": "L'Artisan Parfumeur",
+      "about": {
+        "ja": "フランスのニッチフレグランスブランド。",
+        "zh": "法國小眾香氛品牌。",
+        "en": "French niche fragrance house."
+      },
+      "mapQuery": "Fourninetine Bakery南京三民店（八德路四段245巷32弄22號）"
     }
   ],
   "items": [
-    {
-      "id": "4e9694ec02cf",
-      "brandID": "b-5c2a9d7054b2",
-      "category": "beauty",
-      "kind": "gourmet",
-      "art": "cake",
-      "name": {
-        "ja": "Penhaligon's 英倫爵旅コラボ クリスマスアフタヌーンティー",
-        "zh": "Penhaligon's 潘海利根英倫爵旅聯名聖誕下午茶",
-        "en": "Penhaligon's Christmas Afternoon Tea"
-      },
-      "summary": {
-        "ja": "Portraits獣首シリーズの香調で設計した甘塩点心、限定香水と体験カード付き。",
-        "zh": "以Portraits獸首肖像系列香調設計甜鹹點，附贈限定淡香精與香氛體驗禮卡。",
-        "en": "Sweet and savoury bites inspired by Portraits scents, with limited fragrance and experience card."
-      },
-      "price": null,
-      "startsOn": "2026-11-05",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "台北市松山区",
-        "zh": "台北市松山區",
-        "en": "Songshan District, Taipei"
-      },
-      "places": {
-        "ja": "台北マンダリンオリエンタル 1階 青隅",
-        "zh": "台北文華東方酒店1樓青隅",
-        "en": "Mandarin Oriental Taipei, 1F The Jade Lounge"
-      },
-      "sourceURL": "https://www.walkerland.com.tw/subject/view/425567",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "台北文華東方酒店",
-            "zh": "台北文華東方酒店",
-            "en": "Mandarin Oriental, Taipei"
-          },
-          "lat": 25.055806,
-          "lon": 121.548278
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北マンダリンオリエンタル 1階 青隅です。",
-            "zh": "會場在台北文華東方酒店1樓青隅。",
-            "en": "Held at Mandarin Oriental Taipei, 1F The Jade Lounge."
-          },
-          {
-            "ja": "時間は毎日13:00-17:00です。",
-            "zh": "時間：每日13:00–17:00。",
-            "en": "Hours: Daily 13:00-17:00."
-          },
-          {
-            "ja": "料金はクラシックアフタヌーンティー1セット1,580元+10%〜です。",
-            "zh": "費用：經典下午茶每套1,580元+10%起。",
-            "en": "Fee: Classic afternoon tea from NT$1,580+10% per set."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "毎日13:00-17:00",
-          "zh": "每日13:00–17:00",
-          "en": "Daily 13:00-17:00"
-        },
-        "fee": {
-          "ja": "クラシックアフタヌーンティー1セット1,580元+10%〜",
-          "zh": "經典下午茶每套1,580元+10%起",
-          "en": "Classic afternoon tea from NT$1,580+10% per set"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "4e9694ec02cf-4997a5.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000010",
-          "region": "taipei",
-          "name": {
-            "ja": "松山区",
-            "zh": "松山區",
-            "en": "Songshan"
-          },
-          "lat": 25.0592,
-          "lon": 121.559
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
-    {
-      "id": "92883611e3e7",
-      "brandID": "b-0b4903316a6e",
-      "category": "beauty",
-      "kind": "style",
-      "art": "perfume",
-      "name": {
-        "ja": "L'Artisan Parfumeur クリスマス限定クロワッサン店",
-        "zh": "L’Artisan Parfumeur阿蒂仙之香聖誕限定可頌店",
-        "en": "L'Artisan Parfumeur Christmas Croissant Shop"
-      },
-      "summary": {
-        "ja": "フレグランスブランドとクロワッサン店がコラボし、香りを限定スイーツとドリンクに。限定セット購入で香水ギフト券。",
-        "zh": "法國香氛品牌攜手可頌店，將經典香氣化為限定甜點與飲品，購限定組合贈香氛禮兌換券。",
-        "en": "Fragrance house teams with a croissant bakery, turning scents into limited desserts and drinks."
-      },
-      "price": null,
-      "startsOn": "2026-11-12",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "台北市松山区",
-        "zh": "台北市松山區",
-        "en": "Songshan District, Taipei"
-      },
-      "places": {
-        "ja": "Fourninetine Bakery 南京三民店",
-        "zh": "Fourninetine Bakery南京三民店（八德路四段245巷32弄22號）",
-        "en": "Fourninetine Bakery Nanjing Sanmin"
-      },
-      "sourceURL": "https://www.japaholic.com/tw/article/detail/945064",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場はFourninetine Bakery 南京三民店です。",
-            "zh": "會場在Fourninetine Bakery南京三民店（八德路四段245巷32弄22號）。",
-            "en": "Held at Fourninetine Bakery Nanjing Sanmin."
-          },
-          {
-            "ja": "料金は現場消費によるです。",
-            "zh": "費用：依現場消費。",
-            "en": "Fee: Pay per purchase."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": {
-          "ja": "現場消費による",
-          "zh": "依現場消費",
-          "en": "Pay per purchase"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "92883611e3e7-e584dd.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000010",
-          "region": "taipei",
-          "name": {
-            "ja": "松山区",
-            "zh": "松山區",
-            "en": "Songshan"
-          },
-          "lat": 25.0592,
-          "lon": 121.559
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
-    {
-      "id": "c336a557848a",
-      "brandID": "b-101d267c6fc3",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "2026 公館クリスマスシーズン",
-        "zh": "2026 公館聖誕季",
-        "en": "2026 Gongguan Christmas Season"
-      },
-      "summary": {
-        "ja": "夜のクリスマスイルミネーションと昼の花の造景で自来水園区を彩り、学生や大道芸人の公演も開催。",
-        "zh": "以夜間聖誕燈飾與日間花卉造景妝點自來水園區，並安排校園及街頭藝人演出。",
-        "en": "Christmas lights at night and floral displays by day at the Water Park, with student and street performances."
-      },
-      "price": null,
-      "startsOn": "2026-12-05",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "台北市中正区",
-        "zh": "臺北市中正區",
-        "en": "Zhongzheng District, Taipei"
-      },
-      "places": {
-        "ja": "台北自来水園区",
-        "zh": "臺北自來水園區",
-        "en": "Taipei Water Park"
-      },
-      "sourceURL": "https://travel.taipei/zh-tw/event-calendar/details/66399",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "台北自来水園区",
-            "zh": "臺北自來水園區",
-            "en": "Taipei Water Park"
-          },
-          "lat": 25.012559,
-          "lon": 121.530015
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北自来水園区です。",
-            "zh": "會場在臺北自來水園區。",
-            "en": "Held at Taipei Water Park."
-          }
-        ],
-        "lineup": [],
-        "hours": null,
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "c336a557848a-e94036.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000050",
-          "region": "taipei",
-          "name": {
-            "ja": "中正区",
-            "zh": "中正區",
-            "en": "Zhongzheng"
-          },
-          "lat": 25.0317,
-          "lon": 121.5164
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "e829a2cf2b35",
-      "brandID": "b-5f17388bb546",
-      "category": "popup",
-      "kind": "festival",
-      "art": "tree",
-      "name": {
-        "ja": "2027閃耀新北1314跨河花火",
-        "zh": "2027閃耀新北1314跨河煙火",
-        "en": "2027 Shining New Taipei 1314 Cross-River Fireworks"
-      },
-      "summary": {
-        "ja": "淡水河口の超ワイド跨河花火に、河岸マーケットとステージ公演をあわせる。",
-        "zh": "淡水河口超廣角跨河煙火，結合河岸市集與舞台演出。",
-        "en": "Ultra-wide fireworks across the Tamsui River mouth, with a riverside market and stage performances."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "新北市淡水区",
-        "zh": "新北市淡水區",
-        "en": "Tamsui District, New Taipei"
-      },
-      "places": {
-        "ja": "淡水金色水岸広場",
-        "zh": "淡水金色水岸廣場",
-        "en": "Tamsui Golden Coast Plaza"
-      },
-      "sourceURL": "https://newtaipei.travel/zh-tw/calendar/detail/4147",
-      "featured": true,
-      "event": true,
-      "prefectures": [
-        "new-taipei"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は淡水金色水岸広場です。",
-            "zh": "會場在淡水金色水岸廣場。",
-            "en": "Held at Tamsui Golden Coast Plaza."
-          },
-          {
-            "ja": "時間は16:00開始、20:27から13分14秒花火です。",
-            "zh": "時間：16:00起，20:27施放13分14秒煙火。",
-            "en": "Hours: From 16:00; fireworks 20:27 for 13m14s."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "16:00開始、20:27から13分14秒花火",
-          "zh": "16:00起，20:27施放13分14秒煙火",
-          "en": "From 16:00; fireworks 20:27 for 13m14s"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "e829a2cf2b35-0be879.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw65000100",
-          "region": "new-taipei",
-          "name": {
-            "ja": "淡水区",
-            "zh": "淡水區",
-            "en": "Tamsui"
-          },
-          "lat": 25.1667,
-          "lon": 121.4333
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "fd22609aa6fe",
-      "brandID": "b-3862b7ad5320",
-      "category": "sweets",
-      "kind": "gourmet",
-      "art": "cake",
-      "name": {
-        "ja": "ロブション Le Petit Comptoir de Noël ポップアップ",
-        "zh": "侯布雄法式茶點沙龍Le Petit Comptoir de Noël du Salon de Thé快閃店",
-        "en": "Robuchon Le Petit Comptoir de Noël Pop-up"
-      },
-      "summary": {
-        "ja": "アトリウムで熊とツリー型の限定スイーツ、マカロン、コーヒーを期間限定提供。",
-        "zh": "侯布雄法式茶點沙龍於中庭限時供應小熊與耶誕樹造型限定甜點、馬卡龍與咖啡。",
-        "en": "Limited bear and tree-shaped desserts, macarons and coffee in the atrium."
-      },
-      "price": null,
-      "startsOn": "2026-12-11",
-      "endsOn": "2026-12-31",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "BELLAVITA 1Fアトリウム",
-        "zh": "BELLAVITA寶麗廣塲1F中庭",
-        "en": "BELLAVITA 1F Atrium"
-      },
-      "sourceURL": "https://fashion.ettoday.net/news/3279609",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "BELLAVITA",
-            "zh": "BELLAVITA寶麗廣場",
-            "en": "BELLAVITA"
-          },
-          "lat": 25.03956,
-          "lon": 121.56771
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場はBELLAVITA 1Fアトリウムです。",
-            "zh": "會場在BELLAVITA寶麗廣塲1F中庭。",
-            "en": "Held at BELLAVITA 1F Atrium."
-          },
-          {
-            "ja": "時間は毎日13:00–17:00です。",
-            "zh": "時間：每日13:00–17:00。",
-            "en": "Hours: Daily 13:00–17:00."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "毎日13:00–17:00",
-          "zh": "每日13:00–17:00",
-          "en": "Daily 13:00–17:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "fd22609aa6fe-ea06f0.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          },
-          "lat": 25.0288,
-          "lon": 121.5548
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
     {
       "id": "13f26656bc1b",
       "brandID": "b-60d37200fc45",
@@ -14879,7 +14492,7 @@
         "en": "Pingxi Junior High School"
       },
       "sourceURL": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/event_a15010000h_081958",
-      "featured": false,
+      "featured": true,
       "event": true,
       "prefectures": [
         "new-taipei"
@@ -20924,6 +20537,370 @@
       "country": "tw"
     },
     {
+      "id": "1b8c88fb15ad",
+      "brandID": "b-948e5f8bb6ed",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "2026洄瀾美展",
+        "zh": "2026洄瀾美展",
+        "en": "2026 Hualien Art Exhibition"
+      },
+      "summary": {
+        "ja": "285点の応募から選ばれた24点の決審作品が並ぶ、第29回洄瀾美展です。",
+        "zh": "第29屆洄瀾美展，從285件參賽作品中選出24件決審作品展出。",
+        "en": "The 29th Hualien art exhibition, showing 24 finalist works selected from 285 entries."
+      },
+      "price": null,
+      "startsOn": "2026-12-19",
+      "endsOn": "2027-01-17",
+      "area": {
+        "ja": "花蓮県吉安郷",
+        "zh": "花蓮縣吉安鄉",
+        "en": "Ji'an Township, Hualien"
+      },
+      "places": {
+        "ja": "花蓮県運動休閒園区A棟",
+        "zh": "花蓮縣運動休閒園區A棟",
+        "en": "Hualien Sports and Leisure Park Building A"
+      },
+      "sourceURL": "https://www.hccc.gov.tw/zh-tw/Activity/Detail/15827",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮県運動休閒園区",
+            "zh": "花蓮縣運動休閒園區",
+            "en": "Hualien Sports and Leisure Park"
+          },
+          "lat": 23.967,
+          "lon": 121.59
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "当代表現と東洋・西洋の素材、立体造形の部門があります。",
+            "zh": "含當代藝術、東方／西方媒材與立體造型類。",
+            "en": "Contemporary, Eastern/Western media and sculpture categories."
+          },
+          {
+            "ja": "花蓮の記憶や環境に応答する作品が多いです。",
+            "zh": "許多作品回應花蓮地方記憶與環境。",
+            "en": "Many works respond to Hualien memory and environment."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "9:00-17:00、月曜・祝日休館",
+          "zh": "09:00-17:00，週一及國定假日休館",
+          "en": "9:00-17:00, closed Mondays and holidays"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "票價請看官方",
+          "en": "Check official site for admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "1b8c88fb15ad-07476b.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015050",
+          "region": "hualien",
+          "name": {
+            "ja": "吉安郷",
+            "zh": "吉安鄉",
+            "en": "Jian"
+          },
+          "lat": 23.95,
+          "lon": 121.5722
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "5301a10525d2",
+      "brandID": "b-382da0b99485",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "石の詩学：地底・表層・反響",
+        "zh": "石的詩意：地底、表層與回聲",
+        "en": "Poetics of Stone: Underground, Surface and Echo"
+      },
+      "summary": {
+        "ja": "歴代石彫芸術祭の18作家が、石材と土地の痕跡、創作の労働を見つめ直す展覧会です。",
+        "zh": "邀集歷屆石雕藝術季18位藝術家，重新凝視石材、土地痕跡與創作勞動。",
+        "en": "Eighteen past festival artists revisit stone, traces of land and the labor of making."
+      },
+      "price": null,
+      "startsOn": "2026-10-31",
+      "endsOn": "2027-01-24",
+      "area": {
+        "ja": "花蓮県花蓮市",
+        "zh": "花蓮縣花蓮市",
+        "en": "Hualien City, Hualien"
+      },
+      "places": {
+        "ja": "花蓮美術館 A・B・D展示室",
+        "zh": "花蓮美術館 A、B、D展廳",
+        "en": "Hualien Art Museum Galleries A, B, D"
+      },
+      "sourceURL": "https://hualien-stone-sculpture.tw/en/exhibitions/poetics-of-stone",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮美術館",
+            "zh": "花蓮美術館",
+            "en": "Hualien Art Museum"
+          },
+          "lat": 23.978,
+          "lon": 121.605
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "「地底―表層―反響」の3展示室構成です。",
+            "zh": "以「地底—表層—回聲」三展廳構成。",
+            "en": "Three galleries: underground, surface, echo."
+          },
+          {
+            "ja": "2026花蓮国際石彫芸術季の一環です。",
+            "zh": "為2026花蓮國際石雕藝術季一部分。",
+            "en": "Part of the 2026 Hualien stone sculpture festival."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-日9:00-17:00、月曜・祝日休館",
+          "zh": "週二至週日09:00-17:00，週一及國定假日休館",
+          "en": "Tue-Sun 9:00-17:00, closed Mondays and holidays"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "票價請看官方",
+          "en": "Check official site for admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "5301a10525d2-a49f12.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "a520ffb9d32c",
+      "brandID": "b-fda39e37e65c",
+      "category": "popup",
+      "kind": "festival",
+      "art": "ticket",
+      "name": {
+        "ja": "風獅爺を探せ APP（年度イベント）",
+        "zh": "尋找風獅爺 APP（年度活動）",
+        "en": "Find the Wind Lion Gods APP (Annual Event)"
+      },
+      "summary": {
+        "ja": "APPで金門各集落の石獅子・風獅爺を巡る、年度限定の宝探しイベントです。",
+        "zh": "透過APP走訪金門各聚落石獅爺的年度限定尋寶活動。",
+        "en": "An annual treasure hunt visiting stone wind lion gods across Kinmen villages via app."
+      },
+      "price": null,
+      "startsOn": "2026-08-21",
+      "endsOn": "2027-02-26",
+      "area": {
+        "ja": "金門県全域",
+        "zh": "金門縣全縣",
+        "en": "Across Kinmen County"
+      },
+      "places": {
+        "ja": "金門各集落の風獅爺スポット",
+        "zh": "金門各聚落風獅爺點位",
+        "en": "Wind lion god spots in Kinmen villages"
+      },
+      "sourceURL": "https://www.kinmen.travel/zh-tw/event-calendar/download?id=2027",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kinmen"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "金沙鎮",
+            "zh": "金門縣金沙鎮",
+            "en": "Jinsha Township, Kinmen"
+          },
+          "lat": 24.491,
+          "lon": 118.42
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "集落を巡りながら集める楽しみがあります。",
+            "zh": "邊逛聚落邊蒐集。",
+            "en": "Collect as you tour the villages."
+          },
+          {
+            "ja": "詳細ルールは公式で確認してください。",
+            "zh": "詳細規則請看官方。",
+            "en": "Check official site for detailed rules."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "終日（屋外スポット）",
+          "zh": "全天（戶外點位）",
+          "en": "All day (outdoor spots)"
+        },
+        "fee": {
+          "ja": "料金は公式で確認",
+          "zh": "費用請看官方",
+          "en": "Check official site for fees"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "a520ffb9d32c-8584e5.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw09020020",
+          "region": "kinmen",
+          "name": {
+            "ja": "金沙鎮",
+            "zh": "金沙鎮",
+            "en": "Jinsha"
+          },
+          "lat": 24.4811,
+          "lon": 118.428
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "ca365cc5b11b",
+      "brandID": "b-97331112eb82",
+      "category": "popup",
+      "kind": "popup",
+      "art": "plush",
+      "name": {
+        "ja": "花創キャラクター郵便バス POP-UP かわいいエネルギー展",
+        "zh": "花創角色集郵巴 POP-UP 可愛能量展",
+        "en": "Hualien Character Post Bus POP-UP Cute Energy Exhibition"
+      },
+      "summary": {
+        "ja": "台湾原創キャラクター16ブランド以上が集まる、期間限定「花星キャラクター郵便局」の展示です。",
+        "zh": "集結16個以上台灣原創角色品牌，期間限定「花星角色郵局」展覽。",
+        "en": "Over 16 Taiwanese original character brands in a limited-time character post office exhibition."
+      },
+      "price": null,
+      "startsOn": "2026-12-05",
+      "endsOn": "2027-05-30",
+      "area": {
+        "ja": "花蓮県花蓮市",
+        "zh": "花蓮縣花蓮市",
+        "en": "Hualien City, Hualien"
+      },
+      "places": {
+        "ja": "花蓮文化創意産業園区 第7棟",
+        "zh": "花蓮文化創意產業園區第七棟",
+        "en": "Hualien Cultural Park Building 7"
+      },
+      "sourceURL": "https://hualien1913.nat.gov.tw/2026/11/12-5-5-30-%e8%b6%85%e9%81%8e16%e5%80%8b%e8%87%ba%e7%81%a3%e8%a7%92%e8%89%b2%e6%98%8e%e6%98%9f%e5%8c%96%e8%ba%ab%e5%8f%af%e6%84%9b%e9%83%b5%e5%b7%ae%ef%bc%81%e3%80%8c%e8%8a%b1%e5%89%b5%e8%a7%92/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "花蓮文化創意産業園区",
+            "zh": "花蓮文化創意產業園區",
+            "en": "Hualien Cultural Park"
+          },
+          "lat": 23.973,
+          "lon": 121.603
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "美食・風景・幸福の3テーマ郵便局ブースがあります。",
+            "zh": "有美食、風景、幸福三大主題郵站。",
+            "en": "Three themed post stations: food, scenery, happiness."
+          },
+          {
+            "ja": "キャラクターグッズ販売と上映室もあります。",
+            "zh": "有角色商品販售與放映廳。",
+            "en": "Character goods shop and screening room included."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-日10:00-18:00",
+          "zh": "週二至週日10:00-18:00",
+          "en": "Tue-Sun 10:00-18:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費入場",
+          "en": "Free admission"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "ca365cc5b11b-461295.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "e8faa69eaf02",
       "brandID": "b-5f17388bb546",
       "category": "collab",
@@ -20996,6 +20973,267 @@
           },
           "lat": 25.0111,
           "lon": 121.4458
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "e829a2cf2b35",
+      "brandID": "b-5f17388bb546",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "2027閃耀新北1314跨河花火",
+        "zh": "2027閃耀新北1314跨河煙火",
+        "en": "2027 Shining New Taipei 1314 Cross-River Fireworks"
+      },
+      "summary": {
+        "ja": "淡水河口の超ワイド跨河花火に、河岸マーケットとステージ公演をあわせる。",
+        "zh": "淡水河口超廣角跨河煙火，結合河岸市集與舞台演出。",
+        "en": "Ultra-wide fireworks across the Tamsui River mouth, with a riverside market and stage performances."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "新北市淡水区",
+        "zh": "新北市淡水區",
+        "en": "Tamsui District, New Taipei"
+      },
+      "places": {
+        "ja": "淡水金色水岸広場",
+        "zh": "淡水金色水岸廣場",
+        "en": "Tamsui Golden Coast Plaza"
+      },
+      "sourceURL": "https://newtaipei.travel/zh-tw/calendar/detail/4147",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "new-taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は淡水金色水岸広場です。",
+            "zh": "會場在淡水金色水岸廣場。",
+            "en": "Held at Tamsui Golden Coast Plaza."
+          },
+          {
+            "ja": "時間は16:00開始、20:27から13分14秒花火です。",
+            "zh": "時間：16:00起，20:27施放13分14秒煙火。",
+            "en": "Hours: From 16:00; fireworks 20:27 for 13m14s."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "16:00開始、20:27から13分14秒花火",
+          "zh": "16:00起，20:27施放13分14秒煙火",
+          "en": "From 16:00; fireworks 20:27 for 13m14s"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "e829a2cf2b35-0be879.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw65000100",
+          "region": "new-taipei",
+          "name": {
+            "ja": "淡水区",
+            "zh": "淡水區",
+            "en": "Tamsui"
+          },
+          "lat": 25.1667,
+          "lon": 121.4333
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "4e9694ec02cf",
+      "brandID": "b-5c2a9d7054b2",
+      "category": "beauty",
+      "kind": "gourmet",
+      "art": "cake",
+      "name": {
+        "ja": "Penhaligon's 英倫爵旅コラボ クリスマスアフタヌーンティー",
+        "zh": "Penhaligon's 潘海利根英倫爵旅聯名聖誕下午茶",
+        "en": "Penhaligon's Christmas Afternoon Tea"
+      },
+      "summary": {
+        "ja": "Portraits獣首シリーズの香調で設計した甘塩点心、限定香水と体験カード付き。",
+        "zh": "以Portraits獸首肖像系列香調設計甜鹹點，附贈限定淡香精與香氛體驗禮卡。",
+        "en": "Sweet and savoury bites inspired by Portraits scents, with limited fragrance and experience card."
+      },
+      "price": null,
+      "startsOn": "2026-11-05",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "台北市松山区",
+        "zh": "台北市松山區",
+        "en": "Songshan District, Taipei"
+      },
+      "places": {
+        "ja": "台北マンダリンオリエンタル 1階 青隅",
+        "zh": "台北文華東方酒店1樓青隅",
+        "en": "Mandarin Oriental Taipei, 1F The Jade Lounge"
+      },
+      "sourceURL": "https://www.walkerland.com.tw/subject/view/425567",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "台北文華東方酒店",
+            "zh": "台北文華東方酒店",
+            "en": "Mandarin Oriental, Taipei"
+          },
+          "lat": 25.055806,
+          "lon": 121.548278
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は台北マンダリンオリエンタル 1階 青隅です。",
+            "zh": "會場在台北文華東方酒店1樓青隅。",
+            "en": "Held at Mandarin Oriental Taipei, 1F The Jade Lounge."
+          },
+          {
+            "ja": "時間は毎日13:00-17:00です。",
+            "zh": "時間：每日13:00–17:00。",
+            "en": "Hours: Daily 13:00-17:00."
+          },
+          {
+            "ja": "料金はクラシックアフタヌーンティー1セット1,580元+10%〜です。",
+            "zh": "費用：經典下午茶每套1,580元+10%起。",
+            "en": "Fee: Classic afternoon tea from NT$1,580+10% per set."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日13:00-17:00",
+          "zh": "每日13:00–17:00",
+          "en": "Daily 13:00-17:00"
+        },
+        "fee": {
+          "ja": "クラシックアフタヌーンティー1セット1,580元+10%〜",
+          "zh": "經典下午茶每套1,580元+10%起",
+          "en": "Classic afternoon tea from NT$1,580+10% per set"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "4e9694ec02cf-4997a5.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          },
+          "lat": 25.0592,
+          "lon": 121.559
+        }
+      ],
+      "country": "tw",
+      "official": false
+    },
+    {
+      "id": "c336a557848a",
+      "brandID": "b-101d267c6fc3",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2026 公館クリスマスシーズン",
+        "zh": "2026 公館聖誕季",
+        "en": "2026 Gongguan Christmas Season"
+      },
+      "summary": {
+        "ja": "夜のクリスマスイルミネーションと昼の花の造景で自来水園区を彩り、学生や大道芸人の公演も開催。",
+        "zh": "以夜間聖誕燈飾與日間花卉造景妝點自來水園區，並安排校園及街頭藝人演出。",
+        "en": "Christmas lights at night and floral displays by day at the Water Park, with student and street performances."
+      },
+      "price": null,
+      "startsOn": "2026-12-05",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "台北市中正区",
+        "zh": "臺北市中正區",
+        "en": "Zhongzheng District, Taipei"
+      },
+      "places": {
+        "ja": "台北自来水園区",
+        "zh": "臺北自來水園區",
+        "en": "Taipei Water Park"
+      },
+      "sourceURL": "https://travel.taipei/zh-tw/event-calendar/details/66399",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "台北自来水園区",
+            "zh": "臺北自來水園區",
+            "en": "Taipei Water Park"
+          },
+          "lat": 25.012559,
+          "lon": 121.530015
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は台北自来水園区です。",
+            "zh": "會場在臺北自來水園區。",
+            "en": "Held at Taipei Water Park."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "c336a557848a-e94036.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000050",
+          "region": "taipei",
+          "name": {
+            "ja": "中正区",
+            "zh": "中正區",
+            "en": "Zhongzheng"
+          },
+          "lat": 25.0317,
+          "lon": 121.5164
         }
       ],
       "country": "tw"
@@ -21181,6 +21419,172 @@
         }
       ],
       "country": "tw"
+    },
+    {
+      "id": "fd22609aa6fe",
+      "brandID": "b-3862b7ad5320",
+      "category": "sweets",
+      "kind": "gourmet",
+      "art": "cake",
+      "name": {
+        "ja": "ロブション Le Petit Comptoir de Noël ポップアップ",
+        "zh": "侯布雄法式茶點沙龍Le Petit Comptoir de Noël du Salon de Thé快閃店",
+        "en": "Robuchon Le Petit Comptoir de Noël Pop-up"
+      },
+      "summary": {
+        "ja": "アトリウムで熊とツリー型の限定スイーツ、マカロン、コーヒーを期間限定提供。",
+        "zh": "侯布雄法式茶點沙龍於中庭限時供應小熊與耶誕樹造型限定甜點、馬卡龍與咖啡。",
+        "en": "Limited bear and tree-shaped desserts, macarons and coffee in the atrium."
+      },
+      "price": null,
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "BELLAVITA 1Fアトリウム",
+        "zh": "BELLAVITA寶麗廣塲1F中庭",
+        "en": "BELLAVITA 1F Atrium"
+      },
+      "sourceURL": "https://fashion.ettoday.net/news/3279609",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "BELLAVITA",
+            "zh": "BELLAVITA寶麗廣場",
+            "en": "BELLAVITA"
+          },
+          "lat": 25.03956,
+          "lon": 121.56771
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場はBELLAVITA 1Fアトリウムです。",
+            "zh": "會場在BELLAVITA寶麗廣塲1F中庭。",
+            "en": "Held at BELLAVITA 1F Atrium."
+          },
+          {
+            "ja": "時間は毎日13:00–17:00です。",
+            "zh": "時間：每日13:00–17:00。",
+            "en": "Hours: Daily 13:00–17:00."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日13:00–17:00",
+          "zh": "每日13:00–17:00",
+          "en": "Daily 13:00–17:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "fd22609aa6fe-ea06f0.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
+        }
+      ],
+      "country": "tw",
+      "official": false
+    },
+    {
+      "id": "92883611e3e7",
+      "brandID": "b-0b4903316a6e",
+      "category": "beauty",
+      "kind": "style",
+      "art": "perfume",
+      "name": {
+        "ja": "L'Artisan Parfumeur クリスマス限定クロワッサン店",
+        "zh": "L’Artisan Parfumeur阿蒂仙之香聖誕限定可頌店",
+        "en": "L'Artisan Parfumeur Christmas Croissant Shop"
+      },
+      "summary": {
+        "ja": "フレグランスブランドとクロワッサン店がコラボし、香りを限定スイーツとドリンクに。限定セット購入で香水ギフト券。",
+        "zh": "法國香氛品牌攜手可頌店，將經典香氣化為限定甜點與飲品，購限定組合贈香氛禮兌換券。",
+        "en": "Fragrance house teams with a croissant bakery, turning scents into limited desserts and drinks."
+      },
+      "price": null,
+      "startsOn": "2026-11-12",
+      "endsOn": "2026-12-31",
+      "area": {
+        "ja": "台北市松山区",
+        "zh": "台北市松山區",
+        "en": "Songshan District, Taipei"
+      },
+      "places": {
+        "ja": "Fourninetine Bakery 南京三民店",
+        "zh": "Fourninetine Bakery南京三民店（八德路四段245巷32弄22號）",
+        "en": "Fourninetine Bakery Nanjing Sanmin"
+      },
+      "sourceURL": "https://www.japaholic.com/tw/article/detail/945064",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場はFourninetine Bakery 南京三民店です。",
+            "zh": "會場在Fourninetine Bakery南京三民店（八德路四段245巷32弄22號）。",
+            "en": "Held at Fourninetine Bakery Nanjing Sanmin."
+          },
+          {
+            "ja": "料金は現場消費によるです。",
+            "zh": "費用：依現場消費。",
+            "en": "Fee: Pay per purchase."
+          }
+        ],
+        "lineup": [],
+        "hours": null,
+        "fee": {
+          "ja": "現場消費による",
+          "zh": "依現場消費",
+          "en": "Pay per purchase"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "92883611e3e7-e584dd.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000010",
+          "region": "taipei",
+          "name": {
+            "ja": "松山区",
+            "zh": "松山區",
+            "en": "Songshan"
+          },
+          "lat": 25.0592,
+          "lon": 121.559
+        }
+      ],
+      "country": "tw",
+      "official": false
     }
   ]
 }
