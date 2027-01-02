@@ -1,226 +1,6 @@
 {
   "brands": [
     {
-      "id": "b-60d37200fc45",
-      "name": "台中市政府",
-      "names": {
-        "ja": "台中市政府",
-        "zh": "台中市政府",
-        "en": "Taichung City"
-      },
-      "about": {
-        "ja": "自治体イベント",
-        "zh": "市政府活動",
-        "en": "City event"
-      },
-      "mapQuery": "舊台中火車站前廣場、綠川、柳川"
-    },
-    {
-      "id": "b-a3fa80b76db8",
-      "name": "南投縣政府",
-      "about": {
-        "ja": "自治体",
-        "zh": "南投縣政府",
-        "en": "Nantou County Government"
-      },
-      "mapQuery": "清境農場遊客休閒中心"
-    },
-    {
-      "id": "b-1ea348ba73cc",
-      "name": "宜蘭縣政府",
-      "about": {
-        "ja": "自治体",
-        "zh": "宜蘭縣政府",
-        "en": "Yilan County Government"
-      },
-      "mapQuery": "壯圍沙丘旅遊服務園區"
-    },
-    {
-      "id": "b-7b808f2ba696",
-      "name": "宜蘭市",
-      "names": {
-        "ja": "宜蘭市",
-        "zh": "宜蘭市",
-        "en": "Yilan City"
-      },
-      "about": {
-        "ja": "自治体",
-        "zh": "政府機關",
-        "en": "City government"
-      },
-      "mapQuery": "宜蘭運動公園"
-    },
-    {
-      "id": "b-00f1f8fae5fb",
-      "name": "臺北耶誕",
-      "names": {
-        "ja": "臺北耶誕",
-        "zh": "臺北耶誕",
-        "en": "Taipei Christmas"
-      },
-      "about": {
-        "ja": "クリスマスイベント",
-        "zh": "聖誕活動",
-        "en": "Christmas event"
-      },
-      "mapQuery": "大安森林公園、捷運大安森林公園站陽光大廳"
-    },
-    {
-      "id": "b-b7d8fde12c51",
-      "name": "桃園市政府",
-      "names": {
-        "ja": "桃園市政府",
-        "zh": "桃園市政府",
-        "en": "Taoyuan City"
-      },
-      "about": {
-        "ja": "桃園市の自治体。",
-        "zh": "桃園市政府。",
-        "en": "Taoyuan City Government."
-      },
-      "mapQuery": "機場捷運A16橫山站旁航青路與群英大道口廣場"
-    },
-    {
-      "id": "b-68d2096f6e8e",
-      "name": "花蓮県政府",
-      "names": {
-        "ja": "花蓮県政府",
-        "zh": "花蓮縣政府",
-        "en": "Hualien County"
-      },
-      "about": {
-        "ja": "花蓮県の自治体。",
-        "zh": "花蓮縣政府。",
-        "en": "Hualien County Government."
-      },
-      "mapQuery": "東大門廣場"
-    },
-    {
-      "id": "b-13746ddd9300",
-      "name": "羅東鎮",
-      "names": {
-        "ja": "羅東鎮",
-        "zh": "羅東鎮",
-        "en": "Luodong Township"
-      },
-      "about": {
-        "ja": "宜蘭の商業中心の町。",
-        "zh": "宜蘭商業中心鄉鎮。",
-        "en": "Yilan's commercial hub town."
-      },
-      "mapQuery": "羅東中山公園"
-    },
-    {
-      "id": "b-abf7d533400f",
-      "name": "A. Lange & Söhne",
-      "about": {
-        "ja": "ドイツの高級時計ブランド。",
-        "zh": "德國高級腕錶品牌。",
-        "en": "German luxury watchmaker."
-      },
-      "mapQuery": "台北101松智路入口廣場"
-    },
-    {
-      "id": "b-0ef5fb4ddd67",
-      "name": "雲林縣政府",
-      "about": {
-        "ja": "自治体",
-        "zh": "雲林縣政府",
-        "en": "Yunlin County Government"
-      },
-      "mapQuery": "斗六膨鼠森林公園"
-    },
-    {
-      "id": "b-19255c8713a2",
-      "name": "國立自然科學博物館",
-      "names": {
-        "ja": "國立自然科學博物館",
-        "zh": "國立自然科學博物館",
-        "en": "National Museum of Natural Science"
-      },
-      "about": {
-        "ja": "台中の国立科学博物館。",
-        "zh": "台中國立科學博物館。",
-        "en": "National science museum in Taichung."
-      },
-      "mapQuery": "國立自然科學博物館植物園特展室"
-    },
-    {
-      "id": "b-a3fe4363c24a",
-      "name": "台南好Young",
-      "names": {
-        "ja": "台南好Young",
-        "zh": "台南好Young",
-        "en": "Tainan Hao Young"
-      },
-      "about": {
-        "ja": "台南市の年越しイベント。",
-        "zh": "台南市跨年活動。",
-        "en": "Tainan City's New Year's Eve event."
-      },
-      "mapQuery": "永華市政中心西側廣場"
-    },
-    {
-      "id": "b-8b6674065dcb",
-      "name": "高雄市青年局",
-      "names": {
-        "ja": "高雄市青年局",
-        "zh": "高雄市青年局",
-        "en": "Kaohsiung Youth Bureau"
-      },
-      "about": {
-        "ja": "高雄市の青年支援部門。",
-        "zh": "高雄市青年事務單位。",
-        "en": "Kaohsiung City Youth Bureau."
-      },
-      "mapQuery": "時代大道周邊"
-    },
-    {
-      "id": "b-dd65276951ae",
-      "name": "高雄夢時代",
-      "names": {
-        "ja": "高雄夢時代",
-        "zh": "高雄夢時代",
-        "en": "Kaohsiung Dream Mall"
-      },
-      "about": {
-        "ja": "ショッピングモール",
-        "zh": "購物中心",
-        "en": "Shopping mall"
-      },
-      "mapQuery": "高雄夢時代／時代大道"
-    },
-    {
-      "id": "b-39b3a72cb675",
-      "name": "台北市政府",
-      "names": {
-        "ja": "台北市政府",
-        "zh": "台北市政府",
-        "en": "Taipei City"
-      },
-      "about": {
-        "ja": "自治体イベント",
-        "zh": "市政府活動",
-        "en": "City event"
-      },
-      "mapQuery": "西門町周邊"
-    },
-    {
-      "id": "b-9942188bd6a6",
-      "name": "臺東縣政府",
-      "names": {
-        "ja": "臺東縣政府",
-        "zh": "臺東縣政府",
-        "en": "Taitung County"
-      },
-      "about": {
-        "ja": "自治体イベント",
-        "zh": "縣政府活動",
-        "en": "County event"
-      },
-      "mapQuery": "臺東國際地標（海濱公園）"
-    },
-    {
       "id": "b-f27f3da49555",
       "name": "NCT 127",
       "about": {
@@ -341,6 +121,21 @@
       "mapQuery": "國立故宮博物院北部院區第一展覽館202"
     },
     {
+      "id": "b-19255c8713a2",
+      "name": "國立自然科學博物館",
+      "names": {
+        "ja": "國立自然科學博物館",
+        "zh": "國立自然科學博物館",
+        "en": "National Museum of Natural Science"
+      },
+      "about": {
+        "ja": "台中の国立科学博物館。",
+        "zh": "台中國立科學博物館。",
+        "en": "National science museum in Taichung."
+      },
+      "mapQuery": "國立自然科學博物館植物園特展室"
+    },
+    {
       "id": "b-c67a62784f28",
       "name": "南紡購物中心",
       "names": {
@@ -394,6 +189,21 @@
         "en": "Department store"
       },
       "mapQuery": "新光三越台北南西店（心中山／中山站4號出口旁）"
+    },
+    {
+      "id": "b-60d37200fc45",
+      "name": "台中市政府",
+      "names": {
+        "ja": "台中市政府",
+        "zh": "台中市政府",
+        "en": "Taichung City"
+      },
+      "about": {
+        "ja": "自治体イベント",
+        "zh": "市政府活動",
+        "en": "City event"
+      },
+      "mapQuery": "舊台中火車站前廣場、綠川、柳川"
     },
     {
       "id": "b-8e30a8a5fe63",
@@ -1211,6 +1021,16 @@
       "mapQuery": "Mitsui Shopping Park LaLaport 南港1F西二門（經貿二路131號1樓）"
     },
     {
+      "id": "b-1ea348ba73cc",
+      "name": "宜蘭縣政府",
+      "about": {
+        "ja": "自治体",
+        "zh": "宜蘭縣政府",
+        "en": "Yilan County Government"
+      },
+      "mapQuery": "中興文化創意園區"
+    },
+    {
       "id": "b-64b44613b31d",
       "name": "TAEMIN",
       "about": {
@@ -1424,6 +1244,21 @@
         "en": "Band"
       },
       "mapQuery": "台北流行音樂中心表演廳"
+    },
+    {
+      "id": "b-b7d8fde12c51",
+      "name": "桃園市政府",
+      "names": {
+        "ja": "桃園市政府",
+        "zh": "桃園市政府",
+        "en": "Taoyuan City"
+      },
+      "about": {
+        "ja": "桃園市の自治体。",
+        "zh": "桃園市政府。",
+        "en": "Taoyuan City Government."
+      },
+      "mapQuery": "機場捷運A16橫山站旁航青路與群英大道口廣場"
     },
     {
       "id": "b-76a5ed8abb71",
@@ -1659,6 +1494,21 @@
         "en": "Lantern festival"
       },
       "mapQuery": "月津港親水公園、鹽水巷弄"
+    },
+    {
+      "id": "b-39b3a72cb675",
+      "name": "台北市政府",
+      "names": {
+        "ja": "台北市政府",
+        "zh": "台北市政府",
+        "en": "Taipei City"
+      },
+      "about": {
+        "ja": "自治体イベント",
+        "zh": "市政府活動",
+        "en": "City event"
+      },
+      "mapQuery": "西門町周邊"
     },
     {
       "id": "b-4debf558b54b",
@@ -2231,6 +2081,46 @@
       "mapQuery": "臺南市立博物館"
     },
     {
+      "id": "b-af2082bfa0bc",
+      "name": "臺北市立美術館",
+      "about": {
+        "ja": "台北市立美術館",
+        "zh": "臺北市立美術館",
+        "en": "Taipei Fine Arts Museum"
+      },
+      "mapQuery": "臺北市立美術館"
+    },
+    {
+      "id": "b-9942188bd6a6",
+      "name": "臺東縣政府",
+      "names": {
+        "ja": "臺東縣政府",
+        "zh": "臺東縣政府",
+        "en": "Taitung County"
+      },
+      "about": {
+        "ja": "自治体イベント",
+        "zh": "縣政府活動",
+        "en": "County event"
+      },
+      "mapQuery": "臺東國際地標（海濱公園）"
+    },
+    {
+      "id": "b-68d2096f6e8e",
+      "name": "花蓮県政府",
+      "names": {
+        "ja": "花蓮県政府",
+        "zh": "花蓮縣政府",
+        "en": "Hualien County"
+      },
+      "about": {
+        "ja": "花蓮県の自治体。",
+        "zh": "花蓮縣政府。",
+        "en": "Hualien County Government."
+      },
+      "mapQuery": "東大門廣場"
+    },
+    {
       "id": "b-5c2a9d7054b2",
       "name": "Penhaligon's",
       "about": {
@@ -2239,6 +2129,61 @@
         "en": "Heritage British fragrance house."
       },
       "mapQuery": "台北文華東方酒店1樓青隅"
+    },
+    {
+      "id": "b-abf7d533400f",
+      "name": "A. Lange & Söhne",
+      "about": {
+        "ja": "ドイツの高級時計ブランド。",
+        "zh": "德國高級腕錶品牌。",
+        "en": "German luxury watchmaker."
+      },
+      "mapQuery": "台北101松智路入口廣場"
+    },
+    {
+      "id": "b-00f1f8fae5fb",
+      "name": "臺北耶誕",
+      "names": {
+        "ja": "臺北耶誕",
+        "zh": "臺北耶誕",
+        "en": "Taipei Christmas"
+      },
+      "about": {
+        "ja": "クリスマスイベント",
+        "zh": "聖誕活動",
+        "en": "Christmas event"
+      },
+      "mapQuery": "大安森林公園、捷運大安森林公園站陽光大廳"
+    },
+    {
+      "id": "b-dd65276951ae",
+      "name": "高雄夢時代",
+      "names": {
+        "ja": "高雄夢時代",
+        "zh": "高雄夢時代",
+        "en": "Kaohsiung Dream Mall"
+      },
+      "about": {
+        "ja": "ショッピングモール",
+        "zh": "購物中心",
+        "en": "Shopping mall"
+      },
+      "mapQuery": "高雄夢時代／時代大道"
+    },
+    {
+      "id": "b-7b808f2ba696",
+      "name": "宜蘭市",
+      "names": {
+        "ja": "宜蘭市",
+        "zh": "宜蘭市",
+        "en": "Yilan City"
+      },
+      "about": {
+        "ja": "自治体",
+        "zh": "政府機關",
+        "en": "City government"
+      },
+      "mapQuery": "宜蘭運動公園"
     },
     {
       "id": "b-101d267c6fc3",
@@ -2254,6 +2199,51 @@
         "en": "Water-themed park in Gongguan."
       },
       "mapQuery": "臺北自來水園區"
+    },
+    {
+      "id": "b-a3fe4363c24a",
+      "name": "台南好Young",
+      "names": {
+        "ja": "台南好Young",
+        "zh": "台南好Young",
+        "en": "Tainan Hao Young"
+      },
+      "about": {
+        "ja": "台南市の年越しイベント。",
+        "zh": "台南市跨年活動。",
+        "en": "Tainan City's New Year's Eve event."
+      },
+      "mapQuery": "永華市政中心西側廣場"
+    },
+    {
+      "id": "b-8b6674065dcb",
+      "name": "高雄市青年局",
+      "names": {
+        "ja": "高雄市青年局",
+        "zh": "高雄市青年局",
+        "en": "Kaohsiung Youth Bureau"
+      },
+      "about": {
+        "ja": "高雄市の青年支援部門。",
+        "zh": "高雄市青年事務單位。",
+        "en": "Kaohsiung City Youth Bureau."
+      },
+      "mapQuery": "時代大道周邊"
+    },
+    {
+      "id": "b-13746ddd9300",
+      "name": "羅東鎮",
+      "names": {
+        "ja": "羅東鎮",
+        "zh": "羅東鎮",
+        "en": "Luodong Township"
+      },
+      "about": {
+        "ja": "宜蘭の商業中心の町。",
+        "zh": "宜蘭商業中心鄉鎮。",
+        "en": "Yilan's commercial hub town."
+      },
+      "mapQuery": "羅東中山公園"
     },
     {
       "id": "b-cec11f954e07",
@@ -2294,1451 +2284,29 @@
         "en": "French niche fragrance house."
       },
       "mapQuery": "Fourninetine Bakery南京三民店（八德路四段245巷32弄22號）"
+    },
+    {
+      "id": "b-0ef5fb4ddd67",
+      "name": "雲林縣政府",
+      "about": {
+        "ja": "自治体",
+        "zh": "雲林縣政府",
+        "en": "Yunlin County Government"
+      },
+      "mapQuery": "斗六膨鼠森林公園"
+    },
+    {
+      "id": "b-a3fa80b76db8",
+      "name": "南投縣政府",
+      "about": {
+        "ja": "自治体",
+        "zh": "南投縣政府",
+        "en": "Nantou County Government"
+      },
+      "mapQuery": "清境農場遊客休閒中心"
     }
   ],
   "items": [
-    {
-      "id": "13f26656bc1b",
-      "brandID": "b-60d37200fc45",
-      "category": "popup",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "2027台中最強カウントダウン",
-        "zh": "2027台中最強跨年夜",
-        "en": "2027 Taichung New Year's Eve Party"
-      },
-      "summary": {
-        "ja": "20組のアーティストが6時間リレー出演する屋外カウントダウン音楽パーティーで2027年を迎える。",
-        "zh": "20組卡司接力演出6小時戶外跨年音樂派對，迎接2027年。",
-        "en": "Twenty acts perform back-to-back at a six-hour outdoor New Year's Eve music party welcoming 2027."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台中市西屯区",
-        "zh": "台中市西屯區",
-        "en": "Xitun District, Taichung"
-      },
-      "places": {
-        "ja": "水湳中央公園",
-        "zh": "水湳中央公園",
-        "en": "Shuinan Central Park"
-      },
-      "sourceURL": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10512?utm_source=chatgpt.com",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taichung"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は水湳中央公園です。",
-            "zh": "會場在水湳中央公園。",
-            "en": "Held at Shuinan Central Park."
-          },
-          {
-            "ja": "時間は12/31 18:00–1/1 01:00です。",
-            "zh": "時間：12/31 18:00–1/1 01:00。",
-            "en": "Hours: Dec 31 18:00-Jan 1 01:00."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "12/31 18:00–1/1 01:00",
-          "zh": "12/31 18:00–1/1 01:00",
-          "en": "Dec 31 18:00-Jan 1 01:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "13f26656bc1b-d2d587.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw66000060",
-          "region": "taichung",
-          "name": {
-            "ja": "西屯区",
-            "zh": "西屯區",
-            "en": "Xitun"
-          },
-          "lat": 24.1829,
-          "lon": 120.626
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "293464320548",
-      "brandID": "b-a3fa80b76db8",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "2027清境銀河カウントダウン祭",
-        "zh": "2027清境銀河跨年祭",
-        "en": "2027 Cingjing Galaxy New Year's Eve Festival"
-      },
-      "summary": {
-        "ja": "海抜の高い清境で星空と音楽に包まれて新年を迎える一夜です。",
-        "zh": "在高山清境的星空與音樂中迎接新年的一夜。",
-        "en": "One night of music and stars high in Cingjing to ring in the new year."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "南投県仁愛郷",
-        "zh": "南投縣仁愛鄉",
-        "en": "Ren'ai Township, Nantou County"
-      },
-      "places": {
-        "ja": "清境農場遊客休閒中心",
-        "zh": "清境農場遊客休閒中心（清境統一商場）",
-        "en": "Cingjing Farm Visitor Center"
-      },
-      "sourceURL": "https://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%b8%85%e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8%80%e8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8b%e8%bf%8e%e6%8e%a52027%ef%bc%81-%f0%9f%8e%86/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "nantou"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "清境農場遊客休閒中心",
-            "zh": "清境農場遊客休閒中心",
-            "en": "Cingjing Farm Visitor Center"
-          },
-          "lat": 24.056,
-          "lon": 121.162
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "圧軸は草屯囝仔で、原住民歌手・舞踊団も出演します。",
-            "zh": "壓軸草屯囝仔，另有原民歌手與文化藝術團。",
-            "en": "Headlined by Caotun Kids, with Indigenous singers and a dance troupe."
-          },
-          {
-            "ja": "高山の星空と花火の下でカウントダウンします。",
-            "zh": "在高山星空與煙火下倒數。",
-            "en": "Countdown under high-mountain stars and fireworks."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "18:00開始",
-          "zh": "18:00開始",
-          "en": "Starts 18:00"
-        },
-        "fee": null,
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "293464320548-c287ec.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10008130",
-          "region": "nantou",
-          "name": {
-            "ja": "仁愛郷",
-            "zh": "仁愛鄉",
-            "en": "Renai"
-          },
-          "lat": 24.0253,
-          "lon": 121.1311
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "2d3b7595033c",
-      "brandID": "b-1ea348ba73cc",
-      "category": "popup",
-      "kind": "festival",
-      "art": "tree",
-      "name": {
-        "ja": "龜山朝日・迎向宜蘭 元旦曙光音樂會",
-        "zh": "龜山朝日・迎向宜蘭 元旦曙光音樂會暨淨灘",
-        "en": "Guishan Sunrise New Year Concert and Beach Cleanup"
-      },
-      "summary": {
-        "ja": "元旦の朝、亀山島を望む海岸で音楽とビーチクリーンを楽しみます。",
-        "zh": "元旦清晨在眺望龜山島的海岸聽音樂、一起淨灘迎新年。",
-        "en": "Music and a beach cleanup at dawn facing Guishan Island on New Year morning."
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "宜蘭県壮囲郷",
-        "zh": "宜蘭縣壯圍鄉",
-        "en": "Zhuangwei Township, Yilan"
-      },
-      "places": {
-        "ja": "壮囲沙丘旅遊服務園區隣接海岸",
-        "zh": "壯圍沙丘旅遊服務園區鄰近海灘",
-        "en": "Beach near Zhuangwei Dune Visitor Park"
-      },
-      "sourceURL": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=415420",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "壯圍沙丘旅遊服務園區",
-            "zh": "壯圍沙丘旅遊服務園區",
-            "en": "壯圍沙丘旅遊服務園區"
-          },
-          "lat": 24.757,
-          "lon": 121.823
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "亀山島の朝日を望む元旦イベントです。",
-            "zh": "可眺望龜山島日出的元旦活動。",
-            "en": "A New Year event facing the Guishan Island sunrise."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "06:00開始",
-          "zh": "06:00開始",
-          "en": "Starts 06:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "2d3b7595033c-9cd344.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002060",
-          "region": "yilan",
-          "name": {
-            "ja": "壯圍郷",
-            "zh": "壯圍鄉",
-            "en": "Zhuangwei"
-          },
-          "lat": 24.7702,
-          "lon": 121.802
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "43b4348326d0",
-      "brandID": "b-7b808f2ba696",
-      "category": "popup",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "2027璀璨蘭城・幸福宜市 宜蘭市カウントダウン",
-        "zh": "2027璀璨蘭城・幸福宜市宜蘭市跨年晚會",
-        "en": "2027 Yilan City New Year's Eve Party"
-      },
-      "summary": {
-        "ja": "15組のアーティスト出演に180秒のカウントダウン花火とグルメ市集。",
-        "zh": "15組卡司演出，搭配180秒跨年煙火與美食市集。",
-        "en": "Fifteen acts, 180 seconds of countdown fireworks and a food market."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "宜蘭県宜蘭市",
-        "zh": "宜蘭縣宜蘭市",
-        "en": "Yilan City, Yilan County"
-      },
-      "places": {
-        "ja": "宜蘭運動公園",
-        "zh": "宜蘭運動公園",
-        "en": "Yilan Sports Park"
-      },
-      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/385/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "宜蘭運動公園",
-            "zh": "宜蘭運動公園",
-            "en": "Ilan Sports Park"
-          },
-          "lat": 24.738056,
-          "lon": 121.7525
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は宜蘭運動公園です。",
-            "zh": "會場在宜蘭運動公園。",
-            "en": "Held at Yilan Sports Park."
-          },
-          {
-            "ja": "時間は19:00からです。",
-            "zh": "時間：19:00起。",
-            "en": "Hours: From 19:00."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "19:00から",
-          "zh": "19:00起",
-          "en": "From 19:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "43b4348326d0-1d83cf.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002010",
-          "region": "yilan",
-          "name": {
-            "ja": "宜蘭市",
-            "zh": "宜蘭市",
-            "en": "Yilan"
-          },
-          "lat": 24.75,
-          "lon": 121.75
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "4468ccb5a900",
-      "brandID": "b-00f1f8fae5fb",
-      "category": "popup",
-      "kind": "lights",
-      "art": "tree",
-      "name": {
-        "ja": "2026台北クリスマス 愛無限",
-        "zh": "2026臺北耶誕愛無限",
-        "en": "2026 Taipei Christmas: Love Without Limits"
-      },
-      "summary": {
-        "ja": "大安森林公園に4つのテーマのクリスマスイルミネーションエリアを設け、コンサートや文化カーニバルも開催。",
-        "zh": "在大安森林公園設置四大主題耶誕燈區，並舉辦耶誕音樂會與文化嘉年華。",
-        "en": "Four themed Christmas light zones in Daan Park, plus Christmas concerts and a cultural carnival."
-      },
-      "price": null,
-      "startsOn": "2026-12-03",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台北市大安区",
-        "zh": "臺北市大安區",
-        "en": "Da'an District, Taipei"
-      },
-      "places": {
-        "ja": "大安森林公園、MRT大安森林公園駅陽光大廳",
-        "zh": "大安森林公園、捷運大安森林公園站陽光大廳",
-        "en": "Daan Park and the Sunshine Hall of MRT Daan Park Station"
-      },
-      "sourceURL": "https://travel.taipei/zh-tw/event-calendar/details/66401",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "大安森林公園",
-            "zh": "大安森林公園",
-            "en": "Daan Forest Park"
-          },
-          "lat": 25.030178,
-          "lon": 121.535692
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は大安森林公園、MRT大安森林公園駅陽光大廳です。",
-            "zh": "會場在大安森林公園、捷運大安森林公園站陽光大廳。",
-            "en": "Held at Daan Park and the Sunshine Hall of MRT Daan Park Station."
-          },
-          {
-            "ja": "時間は毎日 17:00-22:00 点灯です。",
-            "zh": "時間：每日17:00-22:00亮燈。",
-            "en": "Hours: Lit daily 17:00-22:00."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "毎日 17:00-22:00 点灯",
-          "zh": "每日17:00-22:00亮燈",
-          "en": "Lit daily 17:00-22:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "4468ccb5a900-15beba.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000030",
-          "region": "taipei",
-          "name": {
-            "ja": "大安区",
-            "zh": "大安區",
-            "en": "Daan"
-          },
-          "lat": 25.0264,
-          "lon": 121.5344
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "44ac8f1f3b1a",
-      "brandID": "b-b7d8fde12c51",
-      "category": "popup",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "2027桃園カウントダウン SMART ON 未来へ出航",
-        "zh": "2027桃園跨年晚會 SMART ON 啟航未來",
-        "en": "2027 Taoyuan New Year's Eve SMART ON"
-      },
-      "summary": {
-        "ja": "11組のアーティスト、カウントダウン花火とグルメ市集。",
-        "zh": "11組卡司接力演唱，倒數施放主題煙火並設美食市集。",
-        "en": "Eleven acts, countdown fireworks and a food market."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "桃園市大園区",
-        "zh": "桃園市大園區",
-        "en": "Dayuan District, Taoyuan"
-      },
-      "places": {
-        "ja": "空港捷運A16横山駅そば 航青路・群英大道交差点広場",
-        "zh": "機場捷運A16橫山站旁航青路與群英大道口廣場",
-        "en": "Plaza by Airport MRT A16 Hengshan Station"
-      },
-      "sourceURL": "https://www.tycg.gov.tw/NewsPage_Content.aspx?n=7&s=2081500",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taoyuan"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は空港捷運A16横山駅そば 航青路・群英大道交差点広場です。",
-            "zh": "會場在機場捷運A16橫山站旁航青路與群英大道口廣場。",
-            "en": "Held at Plaza by Airport MRT A16 Hengshan Station."
-          },
-          {
-            "ja": "時間は19:00〜です。",
-            "zh": "時間：19:00起。",
-            "en": "Hours: From 19:00."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "19:00〜",
-          "zh": "19:00起",
-          "en": "From 19:00"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "44ac8f1f3b1a-1f9145.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw68000060",
-          "region": "taoyuan",
-          "name": {
-            "ja": "大園区",
-            "zh": "大園區",
-            "en": "Dayuan"
-          },
-          "lat": 25.0667,
-          "lon": 121.2
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "692ec3ef26e4",
-      "brandID": "b-68d2096f6e8e",
-      "category": "popup",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "2026-2027花蓮太平洋観光節カウントダウンコンサート",
-        "zh": "2026-2027花蓮太平洋觀光節跨年演唱會",
-        "en": "2026-2027 Hualien Pacific Tourism Festival New Year's Eve Concert"
-      },
-      "summary": {
-        "ja": "11組が出演し、カウントダウンに太平洋高空花火。",
-        "zh": "11組卡司演出，倒數時刻施放太平洋高空煙火。",
-        "en": "Eleven acts with Pacific fireworks at midnight."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "花蓮県花蓮市",
-        "zh": "花蓮縣花蓮市",
-        "en": "Hualien City, Hualien County"
-      },
-      "places": {
-        "ja": "東大門広場",
-        "zh": "東大門廣場",
-        "en": "Dongdamen Plaza"
-      },
-      "sourceURL": "https://east.taiwan.net.tw/zh-tw/event/6992",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "hualien"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "東大門夜市",
-            "zh": "東大門夜市",
-            "en": "Dongdamen Night Market"
-          },
-          "lat": 23.973722,
-          "lon": 121.611389
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は東大門広場です。",
-            "zh": "會場在東大門廣場。",
-            "en": "Held at Dongdamen Plaza."
-          },
-          {
-            "ja": "時間は20:00-翌00:30です。",
-            "zh": "時間：20:00–翌日00:30。",
-            "en": "Hours: 20:00-00:30 next day."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "20:00-翌00:30",
-          "zh": "20:00–翌日00:30",
-          "en": "20:00-00:30 next day"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "692ec3ef26e4-cb626f.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10015010",
-          "region": "hualien",
-          "name": {
-            "ja": "花蓮市",
-            "zh": "花蓮市",
-            "en": "Hualien"
-          },
-          "lat": 23.9722,
-          "lon": 121.6064
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "85167bf02f9d",
-      "brandID": "b-13746ddd9300",
-      "category": "collab",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "2027羅東年越しライブ NEW LOOK",
-        "zh": "2027羅東跨年晚會 NEW LOOK",
-        "en": "2027 Luodong New Year's Eve NEW LOOK"
-      },
-      "summary": {
-        "ja": "8組が出演し、カウントダウンに180秒超の高空花火。",
-        "zh": "8組卡司演出，倒數施放逾180秒高空煙火。",
-        "en": "Eight acts perform, with 180-plus seconds of fireworks at midnight."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "宜蘭県羅東鎮",
-        "zh": "宜蘭縣羅東鎮",
-        "en": "Luodong Township, Yilan"
-      },
-      "places": {
-        "ja": "羅東中山公園",
-        "zh": "羅東中山公園",
-        "en": "Luodong Zhongshan Park"
-      },
-      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/384/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yilan"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "羅東中山公園",
-            "zh": "羅東中山公園",
-            "en": "Zhongshan Park (Luodong, Taiwan)"
-          },
-          "lat": 24.676667,
-          "lon": 121.768611
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は羅東中山公園です。",
-            "zh": "會場在羅東中山公園。",
-            "en": "Held at Luodong Zhongshan Park."
-          },
-          {
-            "ja": "時間は21:00–翌00:20です。",
-            "zh": "時間：21:00–翌日00:20。",
-            "en": "Hours: 21:00–00:20 next day."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "21:00–翌00:20",
-          "zh": "21:00–翌日00:20",
-          "en": "21:00–00:20 next day"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "85167bf02f9d-d8ff9f.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10002020",
-          "region": "yilan",
-          "name": {
-            "ja": "羅東鎮",
-            "zh": "羅東鎮",
-            "en": "Luodong"
-          },
-          "lat": 24.6767,
-          "lon": 121.7669
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "8faa6bd93640",
-      "brandID": "b-abf7d533400f",
-      "category": "fashion",
-      "kind": "style",
-      "art": "goods",
-      "name": {
-        "ja": "A. Lange & Söhne 巨大ZEITWERK DATEクリスマス装置",
-        "zh": "A. Lange & Söhne 朗格巨型ZEITWERK DATE聖誕裝置",
-        "en": "A. Lange & Söhne Giant ZEITWERK DATE Christmas Installation"
-      },
-      "summary": {
-        "ja": "27,000倍に拡大したZEITWERK DATEとザクセン伝統木造小屋の造型。",
-        "zh": "放大27,000倍的ZEITWERK DATE腕錶結合薩克森傳統木屋造型。",
-        "en": "A ZEITWERK DATE enlarged 27,000 times with a traditional Saxon wooden house."
-      },
-      "price": null,
-      "startsOn": "2026-11-26",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "台北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "台北101松智路入口広場",
-        "zh": "台北101松智路入口廣場",
-        "en": "Taipei 101 Songzhi Road entrance plaza"
-      },
-      "sourceURL": "https://www.iwatchome.net/article/theme/260020466",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "台北101",
-            "zh": "台北101",
-            "en": "Taipei 101"
-          },
-          "lat": 25.033611,
-          "lon": 121.564722
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北101松智路入口広場です。",
-            "zh": "會場在台北101松智路入口廣場。",
-            "en": "Held at Taipei 101 Songzhi Road entrance plaza."
-          },
-          {
-            "ja": "時間は未発表です。",
-            "zh": "時間：未公布。",
-            "en": "Hours: Not announced."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "未発表",
-          "zh": "未公布",
-          "en": "Not announced"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "8faa6bd93640-fe1651.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          },
-          "lat": 25.0288,
-          "lon": 121.5548
-        }
-      ],
-      "country": "tw",
-      "official": false
-    },
-    {
-      "id": "99ec75dfc907",
-      "brandID": "b-0ef5fb4ddd67",
-      "category": "popup",
-      "kind": "stage",
-      "art": "mic",
-      "name": {
-        "ja": "Holy High 音浪全開カウントダウンナイト",
-        "zh": "Holy High 音浪全開跨年夜",
-        "en": "Holy High New Year's Eve Concert"
-      },
-      "summary": {
-        "ja": "斗六の森林公園で台湾ポップス9組と迎える屋外カウントダウンです。",
-        "zh": "在斗六膨鼠森林公園與9組歌手樂團一起戶外跨年倒數。",
-        "en": "An outdoor countdown in Douliu's forest park with nine Taiwanese pop acts."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "雲林県斗六市",
-        "zh": "雲林縣斗六市",
-        "en": "Douliu City, Yunlin County"
-      },
-      "places": {
-        "ja": "斗六膨鼠森林公園",
-        "zh": "斗六膨鼠森林公園",
-        "en": "Douliu Pengshu Forest Park"
-      },
-      "sourceURL": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "yunlin"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "斗六膨鼠森林公園",
-            "zh": "斗六膨鼠森林公園",
-            "en": "Douliu Pengshu Forest Park"
-          },
-          "lat": 23.698,
-          "lon": 120.541
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "李千娜・卓文萱・陳勢安・理想混蛋ら9組が出演します。",
-            "zh": "李千娜、卓文萱、陳勢安、理想混蛋等9組演出。",
-            "en": "Nine acts including Lee Chien-na and Bestards perform."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "19:00開始",
-          "zh": "19:00開始",
-          "en": "Starts 19:00"
-        },
-        "fee": null,
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "99ec75dfc907-851be7.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10009010",
-          "region": "yunlin",
-          "name": {
-            "ja": "斗六市",
-            "zh": "斗六市",
-            "en": "Douliu"
-          },
-          "lat": 23.7075,
-          "lon": 120.5439
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "a18f3971ec5e",
-      "brandID": "b-19255c8713a2",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "ticket",
-      "name": {
-        "ja": "国立自然科学博物館41周年 元旦無料入館",
-        "zh": "科博館41週年館慶元旦免費入館",
-        "en": "National Museum of Natural Science 41st Anniversary Free Entry"
-      },
-      "summary": {
-        "ja": "元旦1日限定で全館と3園区が無料。2つの劇場で新作を初上映。",
-        "zh": "元旦一日限定全館與三園區免費，兩劇場年度新片首映。",
-        "en": "One-day New Year's free admission to the whole museum and three parks, with new theatre films."
-      },
-      "price": null,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台中市北区",
-        "zh": "台中市北區",
-        "en": "North District, Taichung"
-      },
-      "places": {
-        "ja": "国立自然科学博物館 全館・3園区",
-        "zh": "國立自然科學博物館全館與3園區",
-        "en": "National Museum of Natural Science and its three parks"
-      },
-      "sourceURL": "https://www.nmns.edu.tw/ch/information/news/News-002806/",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taichung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "国立自然科学博物館",
-            "zh": "國立自然科學博物館",
-            "en": "National Museum of Natural Science"
-          },
-          "lat": 24.1575,
-          "lon": 120.666389
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は国立自然科学博物館 全館・3園区です。",
-            "zh": "會場在國立自然科學博物館全館與3園區。",
-            "en": "Held at National Museum of Natural Science and its three parks."
-          },
-          {
-            "ja": "時間は館の開館時間によるです。",
-            "zh": "時間：依館方開放時間。",
-            "en": "Hours: Per museum hours."
-          },
-          {
-            "ja": "料金は無料（劇場・地震体験を除く）です。",
-            "zh": "費用：免費（劇場、地震體驗平台除外）。",
-            "en": "Fee: Free (excl. theatres & earthquake platform)."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "館の開館時間による",
-          "zh": "依館方開放時間",
-          "en": "Per museum hours"
-        },
-        "fee": {
-          "ja": "無料（劇場・地震体験を除く）",
-          "zh": "免費（劇場、地震體驗平台除外）",
-          "en": "Free (excl. theatres & earthquake platform)"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "a18f3971ec5e-20fde3.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw66000050",
-          "region": "taichung",
-          "name": {
-            "ja": "北区",
-            "zh": "北區",
-            "en": "North"
-          },
-          "lat": 24.1576,
-          "lon": 120.681
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "a727fd3c699e",
-      "brandID": "b-a3fe4363c24a",
-      "category": "collab",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "台南好Young 年越しライブ",
-        "zh": "台南好Young跨年晚會",
-        "en": "Tainan Hao Young New Year's Eve Concert"
-      },
-      "summary": {
-        "ja": "Solar（頌楽）、玖壹壹など14組が年越しカウントダウンを盛り上げる。",
-        "zh": "Solar頌樂、玖壹壹等14組藝人陪你跨年倒數。",
-        "en": "14 acts including Solar and Nine One One count down to the New Year."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台南市安平区",
-        "zh": "台南市安平區",
-        "en": "Anping District, Tainan"
-      },
-      "places": {
-        "ja": "永華市政センター西側広場",
-        "zh": "永華市政中心西側廣場",
-        "en": "West Plaza, Yonghua Civic Center"
-      },
-      "sourceURL": "https://www.tainan.gov.tw/News_Content.aspx?n=13372&s=8852050",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "tainan"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は永華市政センター西側広場です。",
-            "zh": "會場在永華市政中心西側廣場。",
-            "en": "Held at West Plaza, Yonghua Civic Center."
-          },
-          {
-            "ja": "時間は12/31 18:00–1/1 00:30です。",
-            "zh": "時間：12/31 18:00–1/1 00:30。",
-            "en": "Hours: Dec 31 18:00–Jan 1 00:30."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "12/31 18:00–1/1 00:30",
-          "zh": "12/31 18:00–1/1 00:30",
-          "en": "Dec 31 18:00–Jan 1 00:30"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "a727fd3c699e-b98873.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw67000360",
-          "region": "tainan",
-          "name": {
-            "ja": "安平区",
-            "zh": "安平區",
-            "en": "Anping"
-          },
-          "lat": 22.9935,
-          "lon": 120.1649
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "b8ebcd4a5d14",
-      "brandID": "b-8b6674065dcb",
-      "category": "popup",
-      "kind": "festival",
-      "art": "shop",
-      "name": {
-        "ja": "2027高雄年越し青年創業マーケット「今晚不關燈」",
-        "zh": "2027高雄跨年青創市集「今晚不關燈」",
-        "en": "2027 Kaohsiung New Year Youth Market"
-      },
-      "summary": {
-        "ja": "青年創業80ブランドと伝統市集130店が年越しを彩る。",
-        "zh": "80家青創品牌與130攤傳統市集陪民眾邊逛邊跨年。",
-        "en": "80 youth brands and 130 traditional market stalls for New Year's Eve."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "高雄市前鎮区",
-        "zh": "高雄市前鎮區",
-        "en": "Qianzhen District, Kaohsiung"
-      },
-      "places": {
-        "ja": "時代大道周辺",
-        "zh": "時代大道周邊",
-        "en": "Around Shidai Avenue"
-      },
-      "sourceURL": "https://youth.kcg.gov.tw/News_Content.aspx?n=9&s=14102",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kaohsiung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "統一夢時代",
-            "zh": "夢時代",
-            "en": "Dream Mall"
-          },
-          "lat": 22.595,
-          "lon": 120.306944
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は時代大道周辺です。",
-            "zh": "會場在時代大道周邊。",
-            "en": "Held at Around Shidai Avenue."
-          },
-          {
-            "ja": "時間は16:00–翌01:00です。",
-            "zh": "時間：16:00–翌日01:00。",
-            "en": "Hours: 16:00–01:00 next day."
-          },
-          {
-            "ja": "料金は無料入場です。",
-            "zh": "費用：免費入場。",
-            "en": "Fee: Free entry."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "16:00–翌01:00",
-          "zh": "16:00–翌日01:00",
-          "en": "16:00–01:00 next day"
-        },
-        "fee": {
-          "ja": "無料入場",
-          "zh": "免費入場",
-          "en": "Free entry"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "b8ebcd4a5d14-2447fb.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw64000090",
-          "region": "kaohsiung",
-          "name": {
-            "ja": "前鎮区",
-            "zh": "前鎮區",
-            "en": "Qianzhen"
-          },
-          "lat": 22.6006,
-          "lon": 120.315
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "bc8916438fc2",
-      "brandID": "b-dd65276951ae",
-      "category": "popup",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "2027雄嗨趴高雄カウントダウン",
-        "zh": "2027雄嗨趴高雄跨年晚會",
-        "en": "2027 Kaohsiung New Year's Eve Party"
-      },
-      "summary": {
-        "ja": "夢時代のカウントダウンコンサートと港の花火で2027年を迎える。",
-        "zh": "夢時代跨年演唱會與港區煙火迎接2027年。",
-        "en": "A New Year's Eve concert at Dream Mall with harbour fireworks to welcome 2027."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "高雄市前鎮区",
-        "zh": "高雄市前鎮區",
-        "en": "Qianzhen District, Kaohsiung"
-      },
-      "places": {
-        "ja": "高雄夢時代／時代大道",
-        "zh": "高雄夢時代／時代大道",
-        "en": "Dream Mall Kaohsiung / Shihdai Boulevard"
-      },
-      "sourceURL": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=82D9633F42C4BF03",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "kaohsiung"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "時代大道",
-            "zh": "時代大道",
-            "en": "Shihdai Boulevard"
-          },
-          "lat": 22.596865,
-          "lon": 120.30926
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は高雄夢時代／時代大道です。",
-            "zh": "會場在高雄夢時代／時代大道。",
-            "en": "Held at Dream Mall Kaohsiung / Shihdai Boulevard."
-          },
-          {
-            "ja": "時間は夜から開始、花火 00:00–00:04です。",
-            "zh": "時間：晚間起，煙火00:00–00:04。",
-            "en": "Hours: From evening; fireworks 00:00-00:04."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "夜から開始、花火 00:00–00:04",
-          "zh": "晚間起，煙火00:00–00:04",
-          "en": "From evening; fireworks 00:00-00:04"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "bc8916438fc2-94a16c.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw64000090",
-          "region": "kaohsiung",
-          "name": {
-            "ja": "前鎮区",
-            "zh": "前鎮區",
-            "en": "Qianzhen"
-          },
-          "lat": 22.6006,
-          "lon": 120.315
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "e92421e99d39",
-      "brandID": "b-39b3a72cb675",
-      "category": "popup",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "台北最High新年城-2027カウントダウン",
-        "zh": "臺北最High新年城-2027跨年活動",
-        "en": "Taipei High New Year City 2027 Countdown"
-      },
-      "summary": {
-        "ja": "市政府前市民広場のカウントダウンライブに人気アーティストが出演し、台北101の新年ショーと連動する。",
-        "zh": "市政府前市民廣場跨年晚會邀請知名藝人演唱，倒數結合台北101新年大秀。",
-        "en": "A New Year's Eve concert by popular artists in Civic Plaza, with the countdown paired with the Taipei 101 show."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台北市信義区",
-        "zh": "臺北市信義區",
-        "en": "Xinyi District, Taipei"
-      },
-      "places": {
-        "ja": "台北市政府周辺と府前広場",
-        "zh": "臺北市政府周邊及府前廣場",
-        "en": "Around Taipei City Hall and Civic Plaza"
-      },
-      "sourceURL": "https://www.travel.taipei/zh-tw/event-calendar/details/66403",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "台北市政府",
-            "zh": "臺北市政府",
-            "en": "Taipei City Hall"
-          },
-          "lat": 25.0375,
-          "lon": 121.564444
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台北市政府周辺と府前広場です。",
-            "zh": "會場在臺北市政府周邊及府前廣場。",
-            "en": "Held at Around Taipei City Hall and Civic Plaza."
-          },
-          {
-            "ja": "時間は12月31日 19:00〜1月1日 01:00です。",
-            "zh": "時間：12月31日19:00至1月1日01:00。",
-            "en": "Hours: Dec 31 19:00 to Jan 1 01:00."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "12月31日 19:00〜1月1日 01:00",
-          "zh": "12月31日19:00至1月1日01:00",
-          "en": "Dec 31 19:00 to Jan 1 01:00"
-        },
-        "fee": null,
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "e92421e99d39-90f9ae.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000020",
-          "region": "taipei",
-          "name": {
-            "ja": "信義区",
-            "zh": "信義區",
-            "en": "Xinyi"
-          },
-          "lat": 25.0288,
-          "lon": 121.5548
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "ed7778e233ad",
-      "brandID": "b-9942188bd6a6",
-      "category": "popup",
-      "kind": "festival",
-      "art": "mic",
-      "name": {
-        "ja": "2027台東年越しライブ「東漂去旅行」",
-        "zh": "2027台東跨年晚會「東漂去旅行」",
-        "en": "2027 Taitung New Year's Eve Concert: Drift East, Go Travel"
-      },
-      "summary": {
-        "ja": "金曲賞級アーティストが海浜公園で歌い、音楽と山海で新年を迎える。",
-        "zh": "金曲卡司在海濱公園開唱，以音樂與山海迎接新年。",
-        "en": "Golden Melody-calibre artists perform at Seashore Park to welcome the new year with music, mountains and sea."
-      },
-      "price": null,
-      "startsOn": "2026-12-31",
-      "endsOn": "2027-01-01",
-      "area": {
-        "ja": "台東県台東市",
-        "zh": "臺東縣臺東市",
-        "en": "Taitung City, Taitung County"
-      },
-      "places": {
-        "ja": "台東国際ランドマーク（海浜公園）",
-        "zh": "臺東國際地標（海濱公園）",
-        "en": "Taitung International Landmark (Seashore Park)"
-      },
-      "sourceURL": "https://culture.taitung.gov.tw/activity/2027%E5%8F%B0%E6%9D%B1%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83%E3%80%8C%E6%9D%B1%E6%BC%82%E5%8E%BB%E6%97%85%E8%A1%8C%E3%80%8D",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taitung"
-      ],
-      "spots": null,
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "会場は台東国際ランドマーク（海浜公園）です。",
-            "zh": "會場在臺東國際地標（海濱公園）。",
-            "en": "Held at Taitung International Landmark (Seashore Park)."
-          },
-          {
-            "ja": "時間は17:30–翌01:00です。",
-            "zh": "時間：17:30–翌日01:00。",
-            "en": "Hours: 17:30–01:00 next day."
-          },
-          {
-            "ja": "料金は無料です。",
-            "zh": "費用：免費。",
-            "en": "Fee: Free."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "17:30–翌01:00",
-          "zh": "17:30–翌日01:00",
-          "en": "17:30–01:00 next day"
-        },
-        "fee": {
-          "ja": "無料",
-          "zh": "免費",
-          "en": "Free"
-        },
-        "reservation": null,
-        "lottery": null
-      },
-      "photo": "ed7778e233ad-076907.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw10014010",
-          "region": "taitung",
-          "name": {
-            "ja": "台東市",
-            "zh": "台東市",
-            "en": "Taitung"
-          },
-          "lat": 22.7583,
-          "lon": 121.1444
-        }
-      ],
-      "country": "tw"
-    },
     {
       "id": "2d5f27046e45",
       "brandID": "b-f27f3da49555",
@@ -20901,6 +19469,264 @@
       "country": "tw"
     },
     {
+      "id": "a39b46b9dae3",
+      "brandID": "b-e55726d214bf",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "我要上疏（故宮博物院）",
+        "zh": "我要上疏（故宮）",
+        "en": "I Want to Present a Memorial (National Palace Museum)"
+      },
+      "summary": {
+        "ja": "募縁疏や祈願疏文、臣下の奏疏など、古人の正式な「疏」の文体をたどる展覧会です。",
+        "zh": "以「疏」為主題，涵蓋募緣疏、祈願疏文與臣子上奏的奏疏，呈現古人正式溝通的文體。",
+        "en": "An exhibition on the formal memorial genre, from fundraising and prayer texts to officials petitions to the throne."
+      },
+      "price": 350,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-03-28",
+      "area": {
+        "ja": "台北・士林区",
+        "zh": "臺北市士林區",
+        "en": "Shilin District, Taipei"
+      },
+      "places": {
+        "ja": "国立故宮博物院 北部院区 第一展示館 N204・N206",
+        "zh": "國立故宮博物院北部院區第一展覽館 N204、N206",
+        "en": "National Palace Museum Northern Branch, Exhibition Hall I, N204 and N206"
+      },
+      "sourceURL": "https://www.npm.gov.tw/Exhibition-Preview.aspx?sno=03000061&l=1&cat=,11,,05",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102,
+          "lon": 121.548
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2027年1月1日に始まった新しい展覧会です。",
+            "zh": "2027年1月1日才開展的新展覽。",
+            "en": "A new exhibition that opened Jan 1, 2027."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-日9:00-17:00、月曜休館",
+          "zh": "週二至週日09:00-17:00，週一休館",
+          "en": "Tue-Sun 9:00-17:00, closed Mondays"
+        },
+        "fee": {
+          "ja": "普通参観券NT$350、国人優待NT$150、18歳未満無料",
+          "zh": "普通參觀券NT$350、國人優待NT$150、未滿18歲免費",
+          "en": "General NT$350, citizens NT$150, under 18 free"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "a39b46b9dae3-8bd8ee.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          },
+          "lat": 25.0833,
+          "lon": 121.517
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "60d1244c73c2",
+      "brandID": "b-af2082bfa0bc",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "散歩──邱子晏個展",
+        "zh": "散步──邱子晏個展",
+        "en": "Stroll: Chiu Tzu-Yen Solo Exhibition"
+      },
+      "summary": {
+        "ja": "2024年台北美術賞首賞作家の個展。映像やインスタレーションで日本植民秩序の残響と家族の記憶をたどります。",
+        "zh": "2024臺北美術獎首獎得主邱子晏個展，以影像、裝置與空間重構回望日本殖民秩序的延續與家族記憶。",
+        "en": "Solo show by 2024 Taipei Art Awards grand prize winner Chiu Tzu-Yen, using video and installation to trace colonial order and family memory."
+      },
+      "price": 30,
+      "startsOn": "2027-01-16",
+      "endsOn": "2027-05-16",
+      "area": {
+        "ja": "台北・中山区",
+        "zh": "臺北市中山區",
+        "en": "Zhongshan District, Taipei"
+      },
+      "places": {
+        "ja": "台北市立美術館 地下階E・F展示室",
+        "zh": "臺北市立美術館地下樓 E、F 展覽室",
+        "en": "Taipei Fine Arts Museum, Basement Galleries E and F"
+      },
+      "sourceURL": "https://www.tfam.museum/News/News_page.aspx?id=2163&ddlLang=zh-tw",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市立美術館",
+            "zh": "臺北市立美術館",
+            "en": "Taipei Fine Arts Museum"
+          },
+          "lat": 25.072,
+          "lon": 121.524
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "展名「散歩」は台湾語・日本語・客家語で発音が似ています。",
+            "zh": "展名「散步」在臺語、日語、客語發音相近。",
+            "en": "The title Stroll sounds similar in Taiwanese, Japanese and Hakka."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-金・日9:30-17:30、土9:30-20:30、月曜休館",
+          "zh": "週二至週五及週日09:30-17:30、週六09:30-20:30、週一休館",
+          "en": "Tue-Fri and Sun 9:30-17:30, Sat 9:30-20:30, closed Mondays"
+        },
+        "fee": {
+          "ja": "普通票NT$30、優待票NT$15、台北市民票NT$15",
+          "zh": "普通票NT$30、優待票NT$15、臺北市民票NT$15",
+          "en": "General NT$30, concession NT$15, Taipei citizens NT$15"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "60d1244c73c2-ea9eb4.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "e3c848736c48",
+      "brandID": "b-af2082bfa0bc",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "摹仿者行動（模倣者行動）",
+        "zh": "摹仿者行動",
+        "en": "The Imitators Action"
+      },
+      "summary": {
+        "ja": "26人の作家が模倣・臨摹・挪用・パロディをめぐって集まる、館内キュレーター企画の展覧会です。",
+        "zh": "館內策展人莊偉慈策劃，26位藝術家談模仿、臨摹、挪用與諧擬。",
+        "en": "Curated in-house by Chuang Wei-Tzu, 26 artists explore imitation, copying, appropriation and parody."
+      },
+      "price": 30,
+      "startsOn": "2027-01-30",
+      "endsOn": "2027-05-23",
+      "area": {
+        "ja": "台北・中山区",
+        "zh": "臺北市中山區",
+        "en": "Zhongshan District, Taipei"
+      },
+      "places": {
+        "ja": "台北市立美術館 2階2A・2B展示室",
+        "zh": "臺北市立美術館二樓 2A、2B 展覽室",
+        "en": "Taipei Fine Arts Museum, 2F Galleries 2A and 2B"
+      },
+      "sourceURL": "https://www.tfam.museum/News/News_page.aspx?id=2163&ddlLang=zh-tw",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市立美術館",
+            "zh": "臺北市立美術館",
+            "en": "Taipei Fine Arts Museum"
+          },
+          "lat": 25.072,
+          "lon": 121.524
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "ケイト・ブランシェット主演の映像作品も上映されます。",
+            "zh": "也放映凱特・布蘭琪摹仿行為藝術家的影像作品。",
+            "en": "Includes the Cate Blanchett film of imitated performance artists."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-金・日9:30-17:30、土9:30-20:30、月曜休館",
+          "zh": "週二至週五及週日09:30-17:30、週六09:30-20:30、週一休館",
+          "en": "Tue-Fri and Sun 9:30-17:30, Sat 9:30-20:30, closed Mondays"
+        },
+        "fee": {
+          "ja": "普通票NT$30、優待票NT$15、台北市民票NT$15",
+          "zh": "普通票NT$30、優待票NT$15、臺北市民票NT$15",
+          "en": "General NT$30, concession NT$15, Taipei citizens NT$15"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "e3c848736c48-bc5c0d.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000040",
+          "region": "taipei",
+          "name": {
+            "ja": "中山区",
+            "zh": "中山區",
+            "en": "Zhongshan"
+          },
+          "lat": 25.0689,
+          "lon": 121.5331
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "e8faa69eaf02",
       "brandID": "b-5f17388bb546",
       "category": "collab",
@@ -21064,6 +19890,274 @@
       "country": "tw"
     },
     {
+      "id": "ed7778e233ad",
+      "brandID": "b-9942188bd6a6",
+      "category": "popup",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "2027台東年越しライブ「東漂去旅行」",
+        "zh": "2027台東跨年晚會「東漂去旅行」",
+        "en": "2027 Taitung New Year's Eve Concert: Drift East, Go Travel"
+      },
+      "summary": {
+        "ja": "金曲賞級アーティストが海浜公園で歌い、音楽と山海で新年を迎える。",
+        "zh": "金曲卡司在海濱公園開唱，以音樂與山海迎接新年。",
+        "en": "Golden Melody-calibre artists perform at Seashore Park to welcome the new year with music, mountains and sea."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "台東県台東市",
+        "zh": "臺東縣臺東市",
+        "en": "Taitung City, Taitung County"
+      },
+      "places": {
+        "ja": "台東国際ランドマーク（海浜公園）",
+        "zh": "臺東國際地標（海濱公園）",
+        "en": "Taitung International Landmark (Seashore Park)"
+      },
+      "sourceURL": "https://culture.taitung.gov.tw/activity/2027%E5%8F%B0%E6%9D%B1%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83%E3%80%8C%E6%9D%B1%E6%BC%82%E5%8E%BB%E6%97%85%E8%A1%8C%E3%80%8D",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taitung"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は台東国際ランドマーク（海浜公園）です。",
+            "zh": "會場在臺東國際地標（海濱公園）。",
+            "en": "Held at Taitung International Landmark (Seashore Park)."
+          },
+          {
+            "ja": "時間は17:30–翌01:00です。",
+            "zh": "時間：17:30–翌日01:00。",
+            "en": "Hours: 17:30–01:00 next day."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "17:30–翌01:00",
+          "zh": "17:30–翌日01:00",
+          "en": "17:30–01:00 next day"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "ed7778e233ad-076907.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10014010",
+          "region": "taitung",
+          "name": {
+            "ja": "台東市",
+            "zh": "台東市",
+            "en": "Taitung"
+          },
+          "lat": 22.7583,
+          "lon": 121.1444
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "44ac8f1f3b1a",
+      "brandID": "b-b7d8fde12c51",
+      "category": "popup",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "2027桃園カウントダウン SMART ON 未来へ出航",
+        "zh": "2027桃園跨年晚會 SMART ON 啟航未來",
+        "en": "2027 Taoyuan New Year's Eve SMART ON"
+      },
+      "summary": {
+        "ja": "11組のアーティスト、カウントダウン花火とグルメ市集。",
+        "zh": "11組卡司接力演唱，倒數施放主題煙火並設美食市集。",
+        "en": "Eleven acts, countdown fireworks and a food market."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "桃園市大園区",
+        "zh": "桃園市大園區",
+        "en": "Dayuan District, Taoyuan"
+      },
+      "places": {
+        "ja": "空港捷運A16横山駅そば 航青路・群英大道交差点広場",
+        "zh": "機場捷運A16橫山站旁航青路與群英大道口廣場",
+        "en": "Plaza by Airport MRT A16 Hengshan Station"
+      },
+      "sourceURL": "https://www.tycg.gov.tw/NewsPage_Content.aspx?n=7&s=2081500",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taoyuan"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は空港捷運A16横山駅そば 航青路・群英大道交差点広場です。",
+            "zh": "會場在機場捷運A16橫山站旁航青路與群英大道口廣場。",
+            "en": "Held at Plaza by Airport MRT A16 Hengshan Station."
+          },
+          {
+            "ja": "時間は19:00〜です。",
+            "zh": "時間：19:00起。",
+            "en": "Hours: From 19:00."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "19:00〜",
+          "zh": "19:00起",
+          "en": "From 19:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "44ac8f1f3b1a-1f9145.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw68000060",
+          "region": "taoyuan",
+          "name": {
+            "ja": "大園区",
+            "zh": "大園區",
+            "en": "Dayuan"
+          },
+          "lat": 25.0667,
+          "lon": 121.2
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "692ec3ef26e4",
+      "brandID": "b-68d2096f6e8e",
+      "category": "popup",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "2026-2027花蓮太平洋観光節カウントダウンコンサート",
+        "zh": "2026-2027花蓮太平洋觀光節跨年演唱會",
+        "en": "2026-2027 Hualien Pacific Tourism Festival New Year's Eve Concert"
+      },
+      "summary": {
+        "ja": "11組が出演し、カウントダウンに太平洋高空花火。",
+        "zh": "11組卡司演出，倒數時刻施放太平洋高空煙火。",
+        "en": "Eleven acts with Pacific fireworks at midnight."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "花蓮県花蓮市",
+        "zh": "花蓮縣花蓮市",
+        "en": "Hualien City, Hualien County"
+      },
+      "places": {
+        "ja": "東大門広場",
+        "zh": "東大門廣場",
+        "en": "Dongdamen Plaza"
+      },
+      "sourceURL": "https://east.taiwan.net.tw/zh-tw/event/6992",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "hualien"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "東大門夜市",
+            "zh": "東大門夜市",
+            "en": "Dongdamen Night Market"
+          },
+          "lat": 23.973722,
+          "lon": 121.611389
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は東大門広場です。",
+            "zh": "會場在東大門廣場。",
+            "en": "Held at Dongdamen Plaza."
+          },
+          {
+            "ja": "時間は20:00-翌00:30です。",
+            "zh": "時間：20:00–翌日00:30。",
+            "en": "Hours: 20:00-00:30 next day."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "20:00-翌00:30",
+          "zh": "20:00–翌日00:30",
+          "en": "20:00-00:30 next day"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "692ec3ef26e4-cb626f.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10015010",
+          "region": "hualien",
+          "name": {
+            "ja": "花蓮市",
+            "zh": "花蓮市",
+            "en": "Hualien"
+          },
+          "lat": 23.9722,
+          "lon": 121.6064
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "4e9694ec02cf",
       "brandID": "b-5c2a9d7054b2",
       "category": "beauty",
@@ -21161,6 +20255,555 @@
       "official": false
     },
     {
+      "id": "8faa6bd93640",
+      "brandID": "b-abf7d533400f",
+      "category": "fashion",
+      "kind": "style",
+      "art": "goods",
+      "name": {
+        "ja": "A. Lange & Söhne 巨大ZEITWERK DATEクリスマス装置",
+        "zh": "A. Lange & Söhne 朗格巨型ZEITWERK DATE聖誕裝置",
+        "en": "A. Lange & Söhne Giant ZEITWERK DATE Christmas Installation"
+      },
+      "summary": {
+        "ja": "27,000倍に拡大したZEITWERK DATEとザクセン伝統木造小屋の造型。",
+        "zh": "放大27,000倍的ZEITWERK DATE腕錶結合薩克森傳統木屋造型。",
+        "en": "A ZEITWERK DATE enlarged 27,000 times with a traditional Saxon wooden house."
+      },
+      "price": null,
+      "startsOn": "2026-11-26",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "台北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "台北101松智路入口広場",
+        "zh": "台北101松智路入口廣場",
+        "en": "Taipei 101 Songzhi Road entrance plaza"
+      },
+      "sourceURL": "https://www.iwatchome.net/article/theme/260020466",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "台北101",
+            "zh": "台北101",
+            "en": "Taipei 101"
+          },
+          "lat": 25.033611,
+          "lon": 121.564722
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は台北101松智路入口広場です。",
+            "zh": "會場在台北101松智路入口廣場。",
+            "en": "Held at Taipei 101 Songzhi Road entrance plaza."
+          },
+          {
+            "ja": "時間は未発表です。",
+            "zh": "時間：未公布。",
+            "en": "Hours: Not announced."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "未発表",
+          "zh": "未公布",
+          "en": "Not announced"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "8faa6bd93640-fe1651.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
+        }
+      ],
+      "country": "tw",
+      "official": false
+    },
+    {
+      "id": "4468ccb5a900",
+      "brandID": "b-00f1f8fae5fb",
+      "category": "popup",
+      "kind": "lights",
+      "art": "tree",
+      "name": {
+        "ja": "2026台北クリスマス 愛無限",
+        "zh": "2026臺北耶誕愛無限",
+        "en": "2026 Taipei Christmas: Love Without Limits"
+      },
+      "summary": {
+        "ja": "大安森林公園に4つのテーマのクリスマスイルミネーションエリアを設け、コンサートや文化カーニバルも開催。",
+        "zh": "在大安森林公園設置四大主題耶誕燈區，並舉辦耶誕音樂會與文化嘉年華。",
+        "en": "Four themed Christmas light zones in Daan Park, plus Christmas concerts and a cultural carnival."
+      },
+      "price": null,
+      "startsOn": "2026-12-03",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "台北市大安区",
+        "zh": "臺北市大安區",
+        "en": "Da'an District, Taipei"
+      },
+      "places": {
+        "ja": "大安森林公園、MRT大安森林公園駅陽光大廳",
+        "zh": "大安森林公園、捷運大安森林公園站陽光大廳",
+        "en": "Daan Park and the Sunshine Hall of MRT Daan Park Station"
+      },
+      "sourceURL": "https://travel.taipei/zh-tw/event-calendar/details/66401",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "大安森林公園",
+            "zh": "大安森林公園",
+            "en": "Daan Forest Park"
+          },
+          "lat": 25.030178,
+          "lon": 121.535692
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は大安森林公園、MRT大安森林公園駅陽光大廳です。",
+            "zh": "會場在大安森林公園、捷運大安森林公園站陽光大廳。",
+            "en": "Held at Daan Park and the Sunshine Hall of MRT Daan Park Station."
+          },
+          {
+            "ja": "時間は毎日 17:00-22:00 点灯です。",
+            "zh": "時間：每日17:00-22:00亮燈。",
+            "en": "Hours: Lit daily 17:00-22:00."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "毎日 17:00-22:00 点灯",
+          "zh": "每日17:00-22:00亮燈",
+          "en": "Lit daily 17:00-22:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "4468ccb5a900-15beba.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000030",
+          "region": "taipei",
+          "name": {
+            "ja": "大安区",
+            "zh": "大安區",
+            "en": "Daan"
+          },
+          "lat": 25.0264,
+          "lon": 121.5344
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "e92421e99d39",
+      "brandID": "b-39b3a72cb675",
+      "category": "popup",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "台北最High新年城-2027カウントダウン",
+        "zh": "臺北最High新年城-2027跨年活動",
+        "en": "Taipei High New Year City 2027 Countdown"
+      },
+      "summary": {
+        "ja": "市政府前市民広場のカウントダウンライブに人気アーティストが出演し、台北101の新年ショーと連動する。",
+        "zh": "市政府前市民廣場跨年晚會邀請知名藝人演唱，倒數結合台北101新年大秀。",
+        "en": "A New Year's Eve concert by popular artists in Civic Plaza, with the countdown paired with the Taipei 101 show."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "台北市信義区",
+        "zh": "臺北市信義區",
+        "en": "Xinyi District, Taipei"
+      },
+      "places": {
+        "ja": "台北市政府周辺と府前広場",
+        "zh": "臺北市政府周邊及府前廣場",
+        "en": "Around Taipei City Hall and Civic Plaza"
+      },
+      "sourceURL": "https://www.travel.taipei/zh-tw/event-calendar/details/66403",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "台北市政府",
+            "zh": "臺北市政府",
+            "en": "Taipei City Hall"
+          },
+          "lat": 25.0375,
+          "lon": 121.564444
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は台北市政府周辺と府前広場です。",
+            "zh": "會場在臺北市政府周邊及府前廣場。",
+            "en": "Held at Around Taipei City Hall and Civic Plaza."
+          },
+          {
+            "ja": "時間は12月31日 19:00〜1月1日 01:00です。",
+            "zh": "時間：12月31日19:00至1月1日01:00。",
+            "en": "Hours: Dec 31 19:00 to Jan 1 01:00."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "12月31日 19:00〜1月1日 01:00",
+          "zh": "12月31日19:00至1月1日01:00",
+          "en": "Dec 31 19:00 to Jan 1 01:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "e92421e99d39-90f9ae.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000020",
+          "region": "taipei",
+          "name": {
+            "ja": "信義区",
+            "zh": "信義區",
+            "en": "Xinyi"
+          },
+          "lat": 25.0288,
+          "lon": 121.5548
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "13f26656bc1b",
+      "brandID": "b-60d37200fc45",
+      "category": "popup",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "2027台中最強カウントダウン",
+        "zh": "2027台中最強跨年夜",
+        "en": "2027 Taichung New Year's Eve Party"
+      },
+      "summary": {
+        "ja": "20組のアーティストが6時間リレー出演する屋外カウントダウン音楽パーティーで2027年を迎える。",
+        "zh": "20組卡司接力演出6小時戶外跨年音樂派對，迎接2027年。",
+        "en": "Twenty acts perform back-to-back at a six-hour outdoor New Year's Eve music party welcoming 2027."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "台中市西屯区",
+        "zh": "台中市西屯區",
+        "en": "Xitun District, Taichung"
+      },
+      "places": {
+        "ja": "水湳中央公園",
+        "zh": "水湳中央公園",
+        "en": "Shuinan Central Park"
+      },
+      "sourceURL": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10512?utm_source=chatgpt.com",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taichung"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は水湳中央公園です。",
+            "zh": "會場在水湳中央公園。",
+            "en": "Held at Shuinan Central Park."
+          },
+          {
+            "ja": "時間は12/31 18:00–1/1 01:00です。",
+            "zh": "時間：12/31 18:00–1/1 01:00。",
+            "en": "Hours: Dec 31 18:00-Jan 1 01:00."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "12/31 18:00–1/1 01:00",
+          "zh": "12/31 18:00–1/1 01:00",
+          "en": "Dec 31 18:00-Jan 1 01:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "13f26656bc1b-d2d587.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw66000060",
+          "region": "taichung",
+          "name": {
+            "ja": "西屯区",
+            "zh": "西屯區",
+            "en": "Xitun"
+          },
+          "lat": 24.1829,
+          "lon": 120.626
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "bc8916438fc2",
+      "brandID": "b-dd65276951ae",
+      "category": "popup",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "2027雄嗨趴高雄カウントダウン",
+        "zh": "2027雄嗨趴高雄跨年晚會",
+        "en": "2027 Kaohsiung New Year's Eve Party"
+      },
+      "summary": {
+        "ja": "夢時代のカウントダウンコンサートと港の花火で2027年を迎える。",
+        "zh": "夢時代跨年演唱會與港區煙火迎接2027年。",
+        "en": "A New Year's Eve concert at Dream Mall with harbour fireworks to welcome 2027."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "高雄市前鎮区",
+        "zh": "高雄市前鎮區",
+        "en": "Qianzhen District, Kaohsiung"
+      },
+      "places": {
+        "ja": "高雄夢時代／時代大道",
+        "zh": "高雄夢時代／時代大道",
+        "en": "Dream Mall Kaohsiung / Shihdai Boulevard"
+      },
+      "sourceURL": "https://kcginfo.kcg.gov.tw/pda/active_content.aspx?s=82D9633F42C4BF03",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kaohsiung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "時代大道",
+            "zh": "時代大道",
+            "en": "Shihdai Boulevard"
+          },
+          "lat": 22.596865,
+          "lon": 120.30926
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は高雄夢時代／時代大道です。",
+            "zh": "會場在高雄夢時代／時代大道。",
+            "en": "Held at Dream Mall Kaohsiung / Shihdai Boulevard."
+          },
+          {
+            "ja": "時間は夜から開始、花火 00:00–00:04です。",
+            "zh": "時間：晚間起，煙火00:00–00:04。",
+            "en": "Hours: From evening; fireworks 00:00-00:04."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "夜から開始、花火 00:00–00:04",
+          "zh": "晚間起，煙火00:00–00:04",
+          "en": "From evening; fireworks 00:00-00:04"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "bc8916438fc2-94a16c.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          },
+          "lat": 22.6006,
+          "lon": 120.315
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "43b4348326d0",
+      "brandID": "b-7b808f2ba696",
+      "category": "popup",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "2027璀璨蘭城・幸福宜市 宜蘭市カウントダウン",
+        "zh": "2027璀璨蘭城・幸福宜市宜蘭市跨年晚會",
+        "en": "2027 Yilan City New Year's Eve Party"
+      },
+      "summary": {
+        "ja": "15組のアーティスト出演に180秒のカウントダウン花火とグルメ市集。",
+        "zh": "15組卡司演出，搭配180秒跨年煙火與美食市集。",
+        "en": "Fifteen acts, 180 seconds of countdown fireworks and a food market."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "宜蘭県宜蘭市",
+        "zh": "宜蘭縣宜蘭市",
+        "en": "Yilan City, Yilan County"
+      },
+      "places": {
+        "ja": "宜蘭運動公園",
+        "zh": "宜蘭運動公園",
+        "en": "Yilan Sports Park"
+      },
+      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/385/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "宜蘭運動公園",
+            "zh": "宜蘭運動公園",
+            "en": "Ilan Sports Park"
+          },
+          "lat": 24.738056,
+          "lon": 121.7525
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は宜蘭運動公園です。",
+            "zh": "會場在宜蘭運動公園。",
+            "en": "Held at Yilan Sports Park."
+          },
+          {
+            "ja": "時間は19:00からです。",
+            "zh": "時間：19:00起。",
+            "en": "Hours: From 19:00."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "19:00から",
+          "zh": "19:00起",
+          "en": "From 19:00"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "43b4348326d0-1d83cf.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002010",
+          "region": "yilan",
+          "name": {
+            "ja": "宜蘭市",
+            "zh": "宜蘭市",
+            "en": "Yilan"
+          },
+          "lat": 24.75,
+          "lon": 121.75
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "c336a557848a",
       "brandID": "b-101d267c6fc3",
       "category": "popup",
@@ -21234,6 +20877,380 @@
           },
           "lat": 25.0317,
           "lon": 121.5164
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "a18f3971ec5e",
+      "brandID": "b-19255c8713a2",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "ticket",
+      "name": {
+        "ja": "国立自然科学博物館41周年 元旦無料入館",
+        "zh": "科博館41週年館慶元旦免費入館",
+        "en": "National Museum of Natural Science 41st Anniversary Free Entry"
+      },
+      "summary": {
+        "ja": "元旦1日限定で全館と3園区が無料。2つの劇場で新作を初上映。",
+        "zh": "元旦一日限定全館與三園區免費，兩劇場年度新片首映。",
+        "en": "One-day New Year's free admission to the whole museum and three parks, with new theatre films."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "台中市北区",
+        "zh": "台中市北區",
+        "en": "North District, Taichung"
+      },
+      "places": {
+        "ja": "国立自然科学博物館 全館・3園区",
+        "zh": "國立自然科學博物館全館與3園區",
+        "en": "National Museum of Natural Science and its three parks"
+      },
+      "sourceURL": "https://www.nmns.edu.tw/ch/information/news/News-002806/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taichung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "国立自然科学博物館",
+            "zh": "國立自然科學博物館",
+            "en": "National Museum of Natural Science"
+          },
+          "lat": 24.1575,
+          "lon": 120.666389
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は国立自然科学博物館 全館・3園区です。",
+            "zh": "會場在國立自然科學博物館全館與3園區。",
+            "en": "Held at National Museum of Natural Science and its three parks."
+          },
+          {
+            "ja": "時間は館の開館時間によるです。",
+            "zh": "時間：依館方開放時間。",
+            "en": "Hours: Per museum hours."
+          },
+          {
+            "ja": "料金は無料（劇場・地震体験を除く）です。",
+            "zh": "費用：免費（劇場、地震體驗平台除外）。",
+            "en": "Fee: Free (excl. theatres & earthquake platform)."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "館の開館時間による",
+          "zh": "依館方開放時間",
+          "en": "Per museum hours"
+        },
+        "fee": {
+          "ja": "無料（劇場・地震体験を除く）",
+          "zh": "免費（劇場、地震體驗平台除外）",
+          "en": "Free (excl. theatres & earthquake platform)"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "a18f3971ec5e-20fde3.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw66000050",
+          "region": "taichung",
+          "name": {
+            "ja": "北区",
+            "zh": "北區",
+            "en": "North"
+          },
+          "lat": 24.1576,
+          "lon": 120.681
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "a727fd3c699e",
+      "brandID": "b-a3fe4363c24a",
+      "category": "collab",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "台南好Young 年越しライブ",
+        "zh": "台南好Young跨年晚會",
+        "en": "Tainan Hao Young New Year's Eve Concert"
+      },
+      "summary": {
+        "ja": "Solar（頌楽）、玖壹壹など14組が年越しカウントダウンを盛り上げる。",
+        "zh": "Solar頌樂、玖壹壹等14組藝人陪你跨年倒數。",
+        "en": "14 acts including Solar and Nine One One count down to the New Year."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "台南市安平区",
+        "zh": "台南市安平區",
+        "en": "Anping District, Tainan"
+      },
+      "places": {
+        "ja": "永華市政センター西側広場",
+        "zh": "永華市政中心西側廣場",
+        "en": "West Plaza, Yonghua Civic Center"
+      },
+      "sourceURL": "https://www.tainan.gov.tw/News_Content.aspx?n=13372&s=8852050",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "tainan"
+      ],
+      "spots": null,
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は永華市政センター西側広場です。",
+            "zh": "會場在永華市政中心西側廣場。",
+            "en": "Held at West Plaza, Yonghua Civic Center."
+          },
+          {
+            "ja": "時間は12/31 18:00–1/1 00:30です。",
+            "zh": "時間：12/31 18:00–1/1 00:30。",
+            "en": "Hours: Dec 31 18:00–Jan 1 00:30."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "12/31 18:00–1/1 00:30",
+          "zh": "12/31 18:00–1/1 00:30",
+          "en": "Dec 31 18:00–Jan 1 00:30"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "a727fd3c699e-b98873.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw67000360",
+          "region": "tainan",
+          "name": {
+            "ja": "安平区",
+            "zh": "安平區",
+            "en": "Anping"
+          },
+          "lat": 22.9935,
+          "lon": 120.1649
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "b8ebcd4a5d14",
+      "brandID": "b-8b6674065dcb",
+      "category": "popup",
+      "kind": "festival",
+      "art": "shop",
+      "name": {
+        "ja": "2027高雄年越し青年創業マーケット「今晚不關燈」",
+        "zh": "2027高雄跨年青創市集「今晚不關燈」",
+        "en": "2027 Kaohsiung New Year Youth Market"
+      },
+      "summary": {
+        "ja": "青年創業80ブランドと伝統市集130店が年越しを彩る。",
+        "zh": "80家青創品牌與130攤傳統市集陪民眾邊逛邊跨年。",
+        "en": "80 youth brands and 130 traditional market stalls for New Year's Eve."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "高雄市前鎮区",
+        "zh": "高雄市前鎮區",
+        "en": "Qianzhen District, Kaohsiung"
+      },
+      "places": {
+        "ja": "時代大道周辺",
+        "zh": "時代大道周邊",
+        "en": "Around Shidai Avenue"
+      },
+      "sourceURL": "https://youth.kcg.gov.tw/News_Content.aspx?n=9&s=14102",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "kaohsiung"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "統一夢時代",
+            "zh": "夢時代",
+            "en": "Dream Mall"
+          },
+          "lat": 22.595,
+          "lon": 120.306944
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は時代大道周辺です。",
+            "zh": "會場在時代大道周邊。",
+            "en": "Held at Around Shidai Avenue."
+          },
+          {
+            "ja": "時間は16:00–翌01:00です。",
+            "zh": "時間：16:00–翌日01:00。",
+            "en": "Hours: 16:00–01:00 next day."
+          },
+          {
+            "ja": "料金は無料入場です。",
+            "zh": "費用：免費入場。",
+            "en": "Fee: Free entry."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "16:00–翌01:00",
+          "zh": "16:00–翌日01:00",
+          "en": "16:00–01:00 next day"
+        },
+        "fee": {
+          "ja": "無料入場",
+          "zh": "免費入場",
+          "en": "Free entry"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "b8ebcd4a5d14-2447fb.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw64000090",
+          "region": "kaohsiung",
+          "name": {
+            "ja": "前鎮区",
+            "zh": "前鎮區",
+            "en": "Qianzhen"
+          },
+          "lat": 22.6006,
+          "lon": 120.315
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "85167bf02f9d",
+      "brandID": "b-13746ddd9300",
+      "category": "collab",
+      "kind": "festival",
+      "art": "mic",
+      "name": {
+        "ja": "2027羅東年越しライブ NEW LOOK",
+        "zh": "2027羅東跨年晚會 NEW LOOK",
+        "en": "2027 Luodong New Year's Eve NEW LOOK"
+      },
+      "summary": {
+        "ja": "8組が出演し、カウントダウンに180秒超の高空花火。",
+        "zh": "8組卡司演出，倒數施放逾180秒高空煙火。",
+        "en": "Eight acts perform, with 180-plus seconds of fireworks at midnight."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "宜蘭県羅東鎮",
+        "zh": "宜蘭縣羅東鎮",
+        "en": "Luodong Township, Yilan"
+      },
+      "places": {
+        "ja": "羅東中山公園",
+        "zh": "羅東中山公園",
+        "en": "Luodong Zhongshan Park"
+      },
+      "sourceURL": "https://travel.yilan.gov.tw/zh-tw/event/384/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "羅東中山公園",
+            "zh": "羅東中山公園",
+            "en": "Zhongshan Park (Luodong, Taiwan)"
+          },
+          "lat": 24.676667,
+          "lon": 121.768611
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "会場は羅東中山公園です。",
+            "zh": "會場在羅東中山公園。",
+            "en": "Held at Luodong Zhongshan Park."
+          },
+          {
+            "ja": "時間は21:00–翌00:20です。",
+            "zh": "時間：21:00–翌日00:20。",
+            "en": "Hours: 21:00–00:20 next day."
+          },
+          {
+            "ja": "料金は無料です。",
+            "zh": "費用：免費。",
+            "en": "Fee: Free."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "21:00–翌00:20",
+          "zh": "21:00–翌日00:20",
+          "en": "21:00–00:20 next day"
+        },
+        "fee": {
+          "ja": "無料",
+          "zh": "免費",
+          "en": "Free"
+        },
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "85167bf02f9d-d8ff9f.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002020",
+          "region": "yilan",
+          "name": {
+            "ja": "羅東鎮",
+            "zh": "羅東鎮",
+            "en": "Luodong"
+          },
+          "lat": 24.6767,
+          "lon": 121.7669
         }
       ],
       "country": "tw"
@@ -21585,6 +21602,257 @@
       ],
       "country": "tw",
       "official": false
+    },
+    {
+      "id": "99ec75dfc907",
+      "brandID": "b-0ef5fb4ddd67",
+      "category": "popup",
+      "kind": "stage",
+      "art": "mic",
+      "name": {
+        "ja": "Holy High 音浪全開カウントダウンナイト",
+        "zh": "Holy High 音浪全開跨年夜",
+        "en": "Holy High New Year's Eve Concert"
+      },
+      "summary": {
+        "ja": "斗六の森林公園で台湾ポップス9組と迎える屋外カウントダウンです。",
+        "zh": "在斗六膨鼠森林公園與9組歌手樂團一起戶外跨年倒數。",
+        "en": "An outdoor countdown in Douliu's forest park with nine Taiwanese pop acts."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "雲林県斗六市",
+        "zh": "雲林縣斗六市",
+        "en": "Douliu City, Yunlin County"
+      },
+      "places": {
+        "ja": "斗六膨鼠森林公園",
+        "zh": "斗六膨鼠森林公園",
+        "en": "Douliu Pengshu Forest Park"
+      },
+      "sourceURL": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yunlin"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "斗六膨鼠森林公園",
+            "zh": "斗六膨鼠森林公園",
+            "en": "Douliu Pengshu Forest Park"
+          },
+          "lat": 23.698,
+          "lon": 120.541
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "李千娜・卓文萱・陳勢安・理想混蛋ら9組が出演します。",
+            "zh": "李千娜、卓文萱、陳勢安、理想混蛋等9組演出。",
+            "en": "Nine acts including Lee Chien-na and Bestards perform."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "19:00開始",
+          "zh": "19:00開始",
+          "en": "Starts 19:00"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "99ec75dfc907-851be7.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10009010",
+          "region": "yunlin",
+          "name": {
+            "ja": "斗六市",
+            "zh": "斗六市",
+            "en": "Douliu"
+          },
+          "lat": 23.7075,
+          "lon": 120.5439
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "293464320548",
+      "brandID": "b-a3fa80b76db8",
+      "category": "popup",
+      "kind": "stage",
+      "art": "mic",
+      "name": {
+        "ja": "2027清境銀河カウントダウン祭",
+        "zh": "2027清境銀河跨年祭",
+        "en": "2027 Cingjing Galaxy New Year's Eve Festival"
+      },
+      "summary": {
+        "ja": "海抜の高い清境で星空と音楽に包まれて新年を迎える一夜です。",
+        "zh": "在高山清境的星空與音樂中迎接新年的一夜。",
+        "en": "One night of music and stars high in Cingjing to ring in the new year."
+      },
+      "price": null,
+      "startsOn": "2026-12-31",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "南投県仁愛郷",
+        "zh": "南投縣仁愛鄉",
+        "en": "Ren'ai Township, Nantou County"
+      },
+      "places": {
+        "ja": "清境農場遊客休閒中心",
+        "zh": "清境農場遊客休閒中心（清境統一商場）",
+        "en": "Cingjing Farm Visitor Center"
+      },
+      "sourceURL": "https://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%b8%85%e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8%80%e8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8b%e8%bf%8e%e6%8e%a52027%ef%bc%81-%f0%9f%8e%86/",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "nantou"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "清境農場遊客休閒中心",
+            "zh": "清境農場遊客休閒中心",
+            "en": "Cingjing Farm Visitor Center"
+          },
+          "lat": 24.056,
+          "lon": 121.162
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "圧軸は草屯囝仔で、原住民歌手・舞踊団も出演します。",
+            "zh": "壓軸草屯囝仔，另有原民歌手與文化藝術團。",
+            "en": "Headlined by Caotun Kids, with Indigenous singers and a dance troupe."
+          },
+          {
+            "ja": "高山の星空と花火の下でカウントダウンします。",
+            "zh": "在高山星空與煙火下倒數。",
+            "en": "Countdown under high-mountain stars and fireworks."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "18:00開始",
+          "zh": "18:00開始",
+          "en": "Starts 18:00"
+        },
+        "fee": null,
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "293464320548-c287ec.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10008130",
+          "region": "nantou",
+          "name": {
+            "ja": "仁愛郷",
+            "zh": "仁愛鄉",
+            "en": "Renai"
+          },
+          "lat": 24.0253,
+          "lon": 121.1311
+        }
+      ],
+      "country": "tw"
+    },
+    {
+      "id": "2d3b7595033c",
+      "brandID": "b-1ea348ba73cc",
+      "category": "popup",
+      "kind": "festival",
+      "art": "tree",
+      "name": {
+        "ja": "龜山朝日・迎向宜蘭 元旦曙光音樂會",
+        "zh": "龜山朝日・迎向宜蘭 元旦曙光音樂會暨淨灘",
+        "en": "Guishan Sunrise New Year Concert and Beach Cleanup"
+      },
+      "summary": {
+        "ja": "元旦の朝、亀山島を望む海岸で音楽とビーチクリーンを楽しみます。",
+        "zh": "元旦清晨在眺望龜山島的海岸聽音樂、一起淨灘迎新年。",
+        "en": "Music and a beach cleanup at dawn facing Guishan Island on New Year morning."
+      },
+      "price": null,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-01",
+      "area": {
+        "ja": "宜蘭県壮囲郷",
+        "zh": "宜蘭縣壯圍鄉",
+        "en": "Zhuangwei Township, Yilan"
+      },
+      "places": {
+        "ja": "壮囲沙丘旅遊服務園區隣接海岸",
+        "zh": "壯圍沙丘旅遊服務園區鄰近海灘",
+        "en": "Beach near Zhuangwei Dune Visitor Park"
+      },
+      "sourceURL": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=415420",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "yilan"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "壯圍沙丘旅遊服務園區",
+            "zh": "壯圍沙丘旅遊服務園區",
+            "en": "壯圍沙丘旅遊服務園區"
+          },
+          "lat": 24.757,
+          "lon": 121.823
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "亀山島の朝日を望む元旦イベントです。",
+            "zh": "可眺望龜山島日出的元旦活動。",
+            "en": "A New Year event facing the Guishan Island sunrise."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "06:00開始",
+          "zh": "06:00開始",
+          "en": "Starts 06:00"
+        },
+        "fee": null,
+        "reservation": null,
+        "lottery": null
+      },
+      "photo": "2d3b7595033c-9cd344.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw10002060",
+          "region": "yilan",
+          "name": {
+            "ja": "壯圍郷",
+            "zh": "壯圍鄉",
+            "en": "Zhuangwei"
+          },
+          "lat": 24.7702,
+          "lon": 121.802
+        }
+      ],
+      "country": "tw"
     }
   ]
 }
