@@ -2081,16 +2081,6 @@
       "mapQuery": "臺南市立博物館"
     },
     {
-      "id": "b-af2082bfa0bc",
-      "name": "臺北市立美術館",
-      "about": {
-        "ja": "台北市立美術館",
-        "zh": "臺北市立美術館",
-        "en": "Taipei Fine Arts Museum"
-      },
-      "mapQuery": "臺北市立美術館"
-    },
-    {
       "id": "b-9942188bd6a6",
       "name": "臺東縣政府",
       "names": {
@@ -16841,6 +16831,92 @@
       "country": "tw"
     },
     {
+      "id": "a39b46b9dae3",
+      "brandID": "b-e55726d214bf",
+      "category": "popup",
+      "kind": "exhibition",
+      "art": "frame",
+      "name": {
+        "ja": "我要上疏（故宮博物院）",
+        "zh": "我要上疏（故宮）",
+        "en": "I Want to Present a Memorial (National Palace Museum)"
+      },
+      "summary": {
+        "ja": "募縁疏や祈願疏文、臣下の奏疏など、古人の正式な「疏」の文体をたどる展覧会です。",
+        "zh": "以「疏」為主題，涵蓋募緣疏、祈願疏文與臣子上奏的奏疏，呈現古人正式溝通的文體。",
+        "en": "An exhibition on the formal memorial genre, from fundraising and prayer texts to officials petitions to the throne."
+      },
+      "price": 350,
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-03-28",
+      "area": {
+        "ja": "台北・士林区",
+        "zh": "臺北市士林區",
+        "en": "Shilin District, Taipei"
+      },
+      "places": {
+        "ja": "国立故宮博物院 北部院区 第一展示館 N204・N206",
+        "zh": "國立故宮博物院北部院區第一展覽館 N204、N206",
+        "en": "National Palace Museum Northern Branch, Exhibition Hall I, N204 and N206"
+      },
+      "sourceURL": "https://www.npm.gov.tw/Exhibition-Preview.aspx?sno=03000061&l=1&cat=,11,,05",
+      "featured": false,
+      "event": true,
+      "prefectures": [
+        "taipei"
+      ],
+      "spots": [
+        {
+          "name": {
+            "ja": "国立故宮博物院",
+            "zh": "國立故宮博物院",
+            "en": "National Palace Museum"
+          },
+          "lat": 25.102,
+          "lon": 121.548
+        }
+      ],
+      "video": null,
+      "details": {
+        "points": [
+          {
+            "ja": "2027年1月1日に始まった新しい展覧会です。",
+            "zh": "2027年1月1日才開展的新展覽。",
+            "en": "A new exhibition that opened Jan 1, 2027."
+          }
+        ],
+        "lineup": [],
+        "hours": {
+          "ja": "火-日9:00-17:00、月曜休館",
+          "zh": "週二至週日09:00-17:00，週一休館",
+          "en": "Tue-Sun 9:00-17:00, closed Mondays"
+        },
+        "fee": {
+          "ja": "普通参観券NT$350、国人優待NT$150、18歳未満無料",
+          "zh": "普通參觀券NT$350、國人優待NT$150、未滿18歲免費",
+          "en": "General NT$350, citizens NT$150, under 18 free"
+        },
+        "reservation": false,
+        "lottery": null
+      },
+      "photo": "a39b46b9dae3-8bd8ee.webp",
+      "booking": null,
+      "districts": [
+        {
+          "id": "tw63000110",
+          "region": "taipei",
+          "name": {
+            "ja": "士林区",
+            "zh": "士林區",
+            "en": "Shilin"
+          },
+          "lat": 25.0833,
+          "lon": 121.517
+        }
+      ],
+      "country": "tw"
+    },
+    {
       "id": "e2e5f336417e",
       "brandID": "b-debde0062542",
       "category": "popup",
@@ -19464,264 +19540,6 @@
           },
           "lat": 22.9965,
           "lon": 120.194
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "a39b46b9dae3",
-      "brandID": "b-e55726d214bf",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "我要上疏（故宮博物院）",
-        "zh": "我要上疏（故宮）",
-        "en": "I Want to Present a Memorial (National Palace Museum)"
-      },
-      "summary": {
-        "ja": "募縁疏や祈願疏文、臣下の奏疏など、古人の正式な「疏」の文体をたどる展覧会です。",
-        "zh": "以「疏」為主題，涵蓋募緣疏、祈願疏文與臣子上奏的奏疏，呈現古人正式溝通的文體。",
-        "en": "An exhibition on the formal memorial genre, from fundraising and prayer texts to officials petitions to the throne."
-      },
-      "price": 350,
-      "startsOn": "2027-01-01",
-      "endsOn": "2027-03-28",
-      "area": {
-        "ja": "台北・士林区",
-        "zh": "臺北市士林區",
-        "en": "Shilin District, Taipei"
-      },
-      "places": {
-        "ja": "国立故宮博物院 北部院区 第一展示館 N204・N206",
-        "zh": "國立故宮博物院北部院區第一展覽館 N204、N206",
-        "en": "National Palace Museum Northern Branch, Exhibition Hall I, N204 and N206"
-      },
-      "sourceURL": "https://www.npm.gov.tw/Exhibition-Preview.aspx?sno=03000061&l=1&cat=,11,,05",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "国立故宮博物院",
-            "zh": "國立故宮博物院",
-            "en": "National Palace Museum"
-          },
-          "lat": 25.102,
-          "lon": 121.548
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "2027年1月1日に始まった新しい展覧会です。",
-            "zh": "2027年1月1日才開展的新展覽。",
-            "en": "A new exhibition that opened Jan 1, 2027."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火-日9:00-17:00、月曜休館",
-          "zh": "週二至週日09:00-17:00，週一休館",
-          "en": "Tue-Sun 9:00-17:00, closed Mondays"
-        },
-        "fee": {
-          "ja": "普通参観券NT$350、国人優待NT$150、18歳未満無料",
-          "zh": "普通參觀券NT$350、國人優待NT$150、未滿18歲免費",
-          "en": "General NT$350, citizens NT$150, under 18 free"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "a39b46b9dae3-8bd8ee.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000110",
-          "region": "taipei",
-          "name": {
-            "ja": "士林区",
-            "zh": "士林區",
-            "en": "Shilin"
-          },
-          "lat": 25.0833,
-          "lon": 121.517
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "60d1244c73c2",
-      "brandID": "b-af2082bfa0bc",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "散歩──邱子晏個展",
-        "zh": "散步──邱子晏個展",
-        "en": "Stroll: Chiu Tzu-Yen Solo Exhibition"
-      },
-      "summary": {
-        "ja": "2024年台北美術賞首賞作家の個展。映像やインスタレーションで日本植民秩序の残響と家族の記憶をたどります。",
-        "zh": "2024臺北美術獎首獎得主邱子晏個展，以影像、裝置與空間重構回望日本殖民秩序的延續與家族記憶。",
-        "en": "Solo show by 2024 Taipei Art Awards grand prize winner Chiu Tzu-Yen, using video and installation to trace colonial order and family memory."
-      },
-      "price": 30,
-      "startsOn": "2027-01-16",
-      "endsOn": "2027-05-16",
-      "area": {
-        "ja": "台北・中山区",
-        "zh": "臺北市中山區",
-        "en": "Zhongshan District, Taipei"
-      },
-      "places": {
-        "ja": "台北市立美術館 地下階E・F展示室",
-        "zh": "臺北市立美術館地下樓 E、F 展覽室",
-        "en": "Taipei Fine Arts Museum, Basement Galleries E and F"
-      },
-      "sourceURL": "https://www.tfam.museum/News/News_page.aspx?id=2163&ddlLang=zh-tw",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "台北市立美術館",
-            "zh": "臺北市立美術館",
-            "en": "Taipei Fine Arts Museum"
-          },
-          "lat": 25.072,
-          "lon": 121.524
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "展名「散歩」は台湾語・日本語・客家語で発音が似ています。",
-            "zh": "展名「散步」在臺語、日語、客語發音相近。",
-            "en": "The title Stroll sounds similar in Taiwanese, Japanese and Hakka."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火-金・日9:30-17:30、土9:30-20:30、月曜休館",
-          "zh": "週二至週五及週日09:30-17:30、週六09:30-20:30、週一休館",
-          "en": "Tue-Fri and Sun 9:30-17:30, Sat 9:30-20:30, closed Mondays"
-        },
-        "fee": {
-          "ja": "普通票NT$30、優待票NT$15、台北市民票NT$15",
-          "zh": "普通票NT$30、優待票NT$15、臺北市民票NT$15",
-          "en": "General NT$30, concession NT$15, Taipei citizens NT$15"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "60d1244c73c2-ea9eb4.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000040",
-          "region": "taipei",
-          "name": {
-            "ja": "中山区",
-            "zh": "中山區",
-            "en": "Zhongshan"
-          },
-          "lat": 25.0689,
-          "lon": 121.5331
-        }
-      ],
-      "country": "tw"
-    },
-    {
-      "id": "e3c848736c48",
-      "brandID": "b-af2082bfa0bc",
-      "category": "popup",
-      "kind": "exhibition",
-      "art": "frame",
-      "name": {
-        "ja": "摹仿者行動（模倣者行動）",
-        "zh": "摹仿者行動",
-        "en": "The Imitators Action"
-      },
-      "summary": {
-        "ja": "26人の作家が模倣・臨摹・挪用・パロディをめぐって集まる、館内キュレーター企画の展覧会です。",
-        "zh": "館內策展人莊偉慈策劃，26位藝術家談模仿、臨摹、挪用與諧擬。",
-        "en": "Curated in-house by Chuang Wei-Tzu, 26 artists explore imitation, copying, appropriation and parody."
-      },
-      "price": 30,
-      "startsOn": "2027-01-30",
-      "endsOn": "2027-05-23",
-      "area": {
-        "ja": "台北・中山区",
-        "zh": "臺北市中山區",
-        "en": "Zhongshan District, Taipei"
-      },
-      "places": {
-        "ja": "台北市立美術館 2階2A・2B展示室",
-        "zh": "臺北市立美術館二樓 2A、2B 展覽室",
-        "en": "Taipei Fine Arts Museum, 2F Galleries 2A and 2B"
-      },
-      "sourceURL": "https://www.tfam.museum/News/News_page.aspx?id=2163&ddlLang=zh-tw",
-      "featured": false,
-      "event": true,
-      "prefectures": [
-        "taipei"
-      ],
-      "spots": [
-        {
-          "name": {
-            "ja": "台北市立美術館",
-            "zh": "臺北市立美術館",
-            "en": "Taipei Fine Arts Museum"
-          },
-          "lat": 25.072,
-          "lon": 121.524
-        }
-      ],
-      "video": null,
-      "details": {
-        "points": [
-          {
-            "ja": "ケイト・ブランシェット主演の映像作品も上映されます。",
-            "zh": "也放映凱特・布蘭琪摹仿行為藝術家的影像作品。",
-            "en": "Includes the Cate Blanchett film of imitated performance artists."
-          }
-        ],
-        "lineup": [],
-        "hours": {
-          "ja": "火-金・日9:30-17:30、土9:30-20:30、月曜休館",
-          "zh": "週二至週五及週日09:30-17:30、週六09:30-20:30、週一休館",
-          "en": "Tue-Fri and Sun 9:30-17:30, Sat 9:30-20:30, closed Mondays"
-        },
-        "fee": {
-          "ja": "普通票NT$30、優待票NT$15、台北市民票NT$15",
-          "zh": "普通票NT$30、優待票NT$15、臺北市民票NT$15",
-          "en": "General NT$30, concession NT$15, Taipei citizens NT$15"
-        },
-        "reservation": false,
-        "lottery": null
-      },
-      "photo": "e3c848736c48-bc5c0d.webp",
-      "booking": null,
-      "districts": [
-        {
-          "id": "tw63000040",
-          "region": "taipei",
-          "name": {
-            "ja": "中山区",
-            "zh": "中山區",
-            "en": "Zhongshan"
-          },
-          "lat": 25.0689,
-          "lon": 121.5331
         }
       ],
       "country": "tw"
